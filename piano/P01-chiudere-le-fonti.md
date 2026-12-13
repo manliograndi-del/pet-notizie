@@ -1,6 +1,6 @@
 # P01 · Chiudere le fonti
 
-Versione 1 del 2026-12-13. Stato: in attesa dell'ok del committente sulla fase A.
+Versione 1 del 2026-12-13. Stato: fase A fatta il 2026-12-13 (`fonti/registro-fonti.csv`); fase B fatta il 2026-12-13 (`fonti/prova-feed.csv`); fase C fatta il 2026-12-13 (`ricerche/R13-analisi-critica.md`); fase D fatta il 2026-12-13 per tutte le sezioni scoperte (`ricerche/R14-R20-sezioni-scoperte.md`); controllo di tutte le fasi fatto il 2026-12-13 (`rapporti/2026-12-13-controllo-fasi-A-D.md`); fase E fatta il 2026-12-13 (`piano/P02-mappa-del-sito.md`) e confermata dal committente lo stesso giorno. Il piano P01 è chiuso; il lavoro continua con il sito (vedi P02, «Il sito, versione 1»).
 
 Scopo: arrivare a un registro delle fonti completo e provato, e a una mappa del sito, senza nuove ricerche larghe. Ogni fase si ferma per l'ok.
 

@@ -16,5 +16,7 @@ Tutte del 2026-12-12, fatte aprendo le fonti quel giorno. Ogni nota elenca fonti
 | R10 | R10_asia_pacifico.md | Asia-Pacifico |
 | R11 | R11_resto_mondo_lingue.md | Resto del mondo, fonti in lingua |
 | R12 | R12_aspetti_nascosti_fonti_alternative.md | Aspetti laterali, podcast, video, strumenti |
+| R13 | R13-analisi-critica.md | Un mese di notizie davvero arrivate (fase C, 13 dicembre) |
+| R14–R20 | R14-R20-sezioni-scoperte.md | Vita di fabbrica, salute, materie prime, concorrenti, opinione pubblica, consumi, Cina e Medio Oriente (fase D, 13 dicembre) |
 
-Sintesi: `rapporti/2026-12-12-aspetti-e-fonti.md`, aggiornato con la riprova nel browser.
+Sintesi: `rapporti/2026-12-12-aspetti-e-fonti.md`, aggiornato con la riprova nel browser. Controllo delle fasi A–D: `rapporti/2026-12-13-controllo-fasi-A-D.md`. Mappa del sito: `piano/P02-mappa-del-sito.md`.

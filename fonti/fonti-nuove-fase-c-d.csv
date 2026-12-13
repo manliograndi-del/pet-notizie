@@ -1,0 +1,23 @@
+﻿dominio,ruolo,giudizio,sezione,lingua,area,accesso,url_principale,nota,trovata_in
+alcircle.com,fonte-notizie,alta,12,en,mondo,libero,https://www.alcircle.com/,lattine e alluminio,fase D
+futures.stockstar.com,fonte-notizie,media-alta,7,zh,,libero,https://futures.stockstar.com/,"chiusura giornaliera dei future cinesi su PET per bottiglie, PTA e glicole",fase D
+thegrocer.co.uk,fonte-notizie,media,16,en,,"parziale: titoli liberi, testo a pagamento",https://www.thegrocer.co.uk/,vendite di acqua e bibite nel Regno Unito,fase D
+ciel.org,fonte-notizie,media-alta,14,en,mondo,libero,https://www.ciel.org/,trattato ONU sulla plastica,fase D
+salute.gov.it,fonte-riferimento,media,15,it,,libero,https://www.salute.gov.it/new/it/avvisi/avvisi-e-richiami-di-prodotti-alimentari/,avvisi e richiami di prodotti alimentari; pagina fissa da controllare,fase D
+assolombarda.it,fonte-riferimento,media,19,it,,libero,https://www.assolombarda.it/servizi/assistenza-sindacale/informazioni/rinnovo-ccnl-per-l2019industria-della-gomma-plastica-e-cavi-elettrici-ed-affini-26-1-2023-2013-ipotesi-di-accordo-10-12-2025,contratto nazionale gomma-plastica 2026-2028; pagina fissa,fase D
+mexicobusiness.news,fonte-notizie,media-alta,1,en,America Latina,libero,https://mexicobusiness.news/,"Messico: riciclato, prezzi, imbottigliatori",fase C
+bigmint.co,fonte-notizie,media,7,en,Asia-Pacifico,"parziale: titoli liberi, testo a pagamento",https://www.bigmint.co/,"prezzi indiani di balle, scaglie e rPET",fase C
+cehub.jp,fonte-notizie,media,10,en,,libero,https://cehub.jp/en/,"politica giapponese sul riciclato, in inglese",fase C
+businessmirror.com.ph,fonte-notizie,media,2,en,,libero,https://businessmirror.com.ph/,Filippine,fase C
+americanrecycler.com,fonte-notizie,media,3,en,Nord America,libero,https://americanrecycler.com/,Stati Uniti,fase C
+pandct.com,fonte-notizie,media,5,en,Europa,libero,https://www.pandct.com/,Process and Control Today: comunicati di macchine,fase C
+asiafoodbeverages.com,fonte-notizie,media,5,en,Asia-Pacifico,libero,https://asiafoodbeverages.com/,"comunicati di macchine, Asia",fase C
+bmmagazine.co.uk,fonte-notizie,bassa,9,en,,libero,https://bmmagazine.co.uk/,Regno Unito: dazio di salvaguardia,fase C
+foodaktuell.ch,fonte-notizie,media,3,de,,libero,https://www.foodaktuell.ch/,Svizzera,fase C
+thisdaylive.com,fonte-notizie,bassa,2,en,Medio Oriente e Africa,libero,https://www.thisdaylive.com/,Nigeria,fase C
+modernghana.com,fonte-notizie,bassa,10,en,Medio Oriente e Africa,libero,https://www.modernghana.com/,Ghana,fase C
+multibagg.ai,candidata,da-misurare,17,en,Asia-Pacifico,libero,https://multibagg.ai/,riassunti automatici di bilanci: usare solo come segnale e linkare la fonte originale,fase C
+indexbox.io,scartata,,,en,mondo,,,rumore: società di ricerche di mercato,fase C
+openpr.com,scartata,,,en,mondo,,,rumore: comunicati di società di ricerche di mercato,fase C
+wisevoter.com,scartata,,,en,mondo,,,rumore: pagine generate in automatico,fase C
+causeartist.com,scartata,,,en,mondo,,,rumore,fase C

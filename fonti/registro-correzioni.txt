@@ -1,0 +1,185 @@
+# dominio|ruolo|giudizio|sezione|accesso|nota   (campo vuoto = regola automatica)
+# --- strumenti e banche dati
+news.google.com|fonte-notizie|alta|0|libero|ricerche salvate come feed, in ogni lingua; canale 2 del piano
+google.com|fonte-notizie|alta|0||stesso strumento di news.google.com (indirizzi di ricerca)
+bing.com|fonte-notizie|alta|0|libero|rende con i nomi propri
+presseportal.de|candidata|da-misurare|0||feed per parola chiave vivi (Kunststoff, Verpackung)
+api.gdeltproject.org|candidata|bassa|0||richieste respinte o rallentate alla prova
+api.openalex.org|fonte-riferimento|alta|6||interrogazione mensile; lo stato «scartata» del grezzo è sbagliato
+openalex.org|fonte-riferimento|alta|6||come api.openalex.org
+ebi.ac.uk|fonte-riferimento|alta|15||Europe PMC: alta per salute e contaminanti, bassa per il processo
+api.crossref.org|citazione||6||
+api.semanticscholar.org|scartata|bassa|6||R07: inaffidabile senza chiave
+export.arxiv.org|scartata|bassa|6||R07: pochissimi lavori
+chemrxiv.org|scartata||6|verifica anti-robot|R07: preprint visibili tramite OpenAlex
+efts.sec.gov|candidata|da-misurare|17||ricerca a testo pieno SEC EDGAR: 2 documenti 2026
+comtrade.un.org|fonte-riferimento|media|9||banca dati commerciale gratuita
+trademap.org|fonte-riferimento|media|9||banca dati commerciale gratuita
+dataweb.usitc.gov|fonte-riferimento|media|9||banca dati commerciale gratuita
+freightos.com|fonte-riferimento|media|8||indice dei noli
+webgate.ec.europa.eu|fonte-riferimento|alta|15||RASFF: mai cercare «PET» da solo
+api.fda.gov|fonte-riferimento|alta|15||openFDA, richiami
+data.economie.gouv.fr|fonte-riferimento|alta|15||RappelConso, richiami francesi
+data.food.gov.uk|fonte-riferimento|media|15||allerte FSA (Regno Unito)
+lebensmittelwarnung.de|fonte-riferimento|media|15|bloccata agli script|richiami Germania
+emars.jrc.ec.europa.eu|candidata|da-misurare|19||banca dati incidenti UE: ricerca non riuscita
+infosis.uba.de|candidata|da-misurare|19||banca dati incidenti ZEMA: ricerca non riuscita
+aria.developpement-durable.gouv.fr|fonte-riferimento|media|19||banca dati incidenti ARIA, anche in inglese
+uspto.gov|fonte-riferimento|media|6||classi B29B 11 (preforme)
+epo.org|fonte-riferimento|media|6||avvisi solo per singolo fascicolo
+patents.google.com|fonte-riferimento|media|6||
+patentscope.wipo.int|candidata|da-misurare|6|bloccata agli script|feed di ricerca non funzionante alla prova
+juve-patent.com|candidata|da-misurare|6||feed vivo, notizie brevettuali
+# --- riprova nel navigatore (rapporto)
+icis.com|fonte-notizie|alta|7|bloccata agli script; si apre nel browser|biblioteca notizie leggibile; feed dichiarato ma vuoto
+argusmedia.com|fonte-notizie|alta|7|bloccata agli script; si apre nel browser|notizie gratuite leggibili
+spglobal.com|fonte-notizie|alta|7|bloccata agli script; articoli si aprono nel browser|elenco vuoto, singoli articoli leggibili
+ptonline.com|fonte-notizie|media|1|bloccata agli script; si apre nel browser|feed dichiarato, non interrogato
+plasticstoday.com|fonte-notizie|media|1|bloccata agli script; si apre nel browser|
+packworld.com|fonte-notizie|da-misurare|11|bloccata agli script; si apre nel browser|frequenza sul PET non misurata
+chemanalyst.com|fonte-notizie|bassa|7|bloccata agli script; si apre nel browser|nessun titolo PET in prima pagina
+plasticsnews.com|fonte-notizie|media-alta|1|bloccata agli script; titoli liberi, testo a pagamento|
+conai.org|fonte-notizie|da-misurare|3|bloccata agli script; si apre nel browser|feed dichiarato, non interrogato
+mark-up.it|fonte-notizie|da-misurare|11|bloccata agli script; si apre nel browser|feed dichiarato, non interrogato
+macplas.it|fonte-notizie|da-misurare|5|verifica anti-robot (solo una persona)|resta la rivista italiana delle macchine
+packagingspeaksgreen.com|fonte-notizie|da-misurare|3|verifica anti-robot (solo una persona)|
+packmedia.net|fonte-notizie|da-misurare|1|verifica anti-robot (solo una persona)|
+packagingsouthasia.com|fonte-notizie|da-misurare|1|verifica anti-robot (solo una persona)|
+ecodallecitta.it|fonte-notizie|alta|3|errore 504 alla riprova|R09 alta; da riprovare
+euractiv.com|candidata|da-misurare|10|si apre solo su richiesta del committente|
+politico.eu|candidata|da-misurare|10|bloccata agli script|non riprovata
+# --- vivi nel rapporto senza giudizio in tabella
+kaohooninternational.com|fonte-notizie|media|2||segue Indorama; lo stato «scartata» del grezzo è contraddetto dal rapporto
+targatocn.it|fonte-notizie|bassa|19||giornali locali: utili solo con filtro per nome
+youtube.com|fonte-notizie|alta|21||canali dei costruttori (Husky, SIPA) e di Petcore; @PETnology è un falso amico
+# --- rumore e falsi amici
+businessanalytiq.com|scartata|bassa|7||indice prezzi senza fonti dichiarate
+imarcgroup.com|scartata||7||rumore: società di ricerche di mercato
+intratec.us|scartata||7||rumore: società di ricerche di mercato
+price-watch.ai|scartata||7||rumore: pagine prezzi e tendenze
+procurementresource.com|scartata||7||rumore: pagine prezzi e tendenze
+giiresearch.com|scartata||7||rumore: società di ricerche di mercato
+fortunebusinessinsights.com|scartata||7||rumore: società di ricerche di mercato
+researchandmarkets.com|scartata||7||rumore: società di ricerche di mercato
+grandviewresearch.com|scartata||7||rumore: società di ricerche di mercato
+mordorintelligence.com|scartata||7||rumore: società di ricerche di mercato
+sphericalinsights.com|scartata||7||rumore: società di ricerche di mercato
+marketresearch.com|scartata||7||rumore: società di ricerche di mercato
+dataintelo.com|scartata||7||rumore: società di ricerche di mercato
+globenewswire.com|scartata||7||pagine fatte soprattutto di comunicati di ricerche di mercato
+unionplast.it|scartata||||falso amico: azienda di accessori per mobili
+petco.co.ke|scartata||||falso amico: pagina di scommesse
+arabbeverages.com|scartata||||falso amico: produttore di bevande, non rivista
+eppm.com|scartata||||morta: dominio in vendita
+pressco.com|scartata||||morta: unica voce del 2023
+saplastics.co.za|scartata||||ferma al 2018–2019
+petresin.org|scartata|bassa|||sito statico
+mineracqua.it|scartata|bassa|16||ferma al 30 gennaio 2026
+abipet.org.br|fonte-notizie|media|3||ultima notizia 3 novembre 2025: da ricontrollare; cifre in contrasto con Plásticos em Revista
+ioniqa.com|scartata||3||sala stampa ferma da mesi; il silenzio è un segnale
+revalyu.com|scartata||3||sala stampa ferma da mesi; il silenzio è un segnale
+curetechnology.com|scartata||3||sala stampa ferma da mesi; il silenzio è un segnale
+eucertplast.eu|scartata||18||ultimo articolo dell'11 dicembre 2023
+linkedin.com|scartata||19|bloccata agli script|nulla di verificabile
+at.linkedin.com|scartata||21||nulla di verificabile
+searcularity.substack.com|scartata||21||non specifica sul PET
+plasticwaves.substack.com|scartata||21||non specifica sul PET
+feed.businesswire.com|scartata||0||feed vuoto
+feeds.captivate.fm|scartata||21||podcast fermo a settembre 2025
+feeds.redcircle.com|scartata|bassa|21||podcast vivi ma senza PET nei titoli
+feeds.simplecast.com|scartata|bassa|21||podcast vivi ma senza PET nei titoli
+itunes.apple.com|citazione||21||
+# --- fiere e calendario (pagine fisse)
+k-expo.com|fonte-riferimento|media|21||K, Düsseldorf, 18–25 ottobre 2028
+drinktec.com|fonte-riferimento|media|21||drinktec, Monaco, 11–15 settembre 2028
+npe.org|fonte-riferimento|media|21||NPE, Orlando, 3–7 maggio 2027
+chinaplasonline.com|fonte-riferimento|media|21||Chinaplas, Shenzhen, 13–16 aprile 2027
+fakuma-messe.de|fonte-riferimento|media|21||
+interpack.com|fonte-riferimento|media|21||
+gulfoodmanufacturing.com|fonte-riferimento|media|21||
+propakasia.com|fonte-riferimento|media|21||
+anugafoodtec.com|fonte-riferimento|media|21||
+petnology-conference.com|fonte-riferimento|media|21||
+pmmi.org|fonte-riferimento|media|21||PACK EXPO
+thepackagingconference.com|fonte-riferimento|media|21||
+4spe.org|fonte-riferimento|media|21||conferenza SPE sul soffiaggio
+mecspe.com|fonte-riferimento|media|21||feed risponde
+ecomondo.com|fonte-riferimento|media|21||
+greenplast.org|fonte-riferimento|media|21||
+cibustec.it|fonte-riferimento|media|21||
+simei.it|fonte-riferimento|media|21||
+ilip.it|fonte-riferimento|bassa|21||Marca, Bologna
+machinesitalia.org|citazione||21||
+plastimagen.com.mx|fonte-riferimento|media|21||
+plasticobrasil.com.br|fonte-riferimento|media|21||
+arabplast.info|fonte-riferimento|media|21||
+targikielce.pl|fonte-riferimento|bassa|21||Plastpol
+equiplast.com|fonte-riferimento|bassa|21||
+# --- sindacati e vita di fabbrica
+filctemcgil.it|fonte-notizie|bassa|19||sindacato; feed vuoto; meglio Google News per nome
+femcacisl.it|fonte-notizie|bassa|19||sindacato; vivo, senza feed
+uiltec.it|fonte-notizie|bassa|19||sindacato
+flai.it|fonte-notizie|bassa|19||sindacato
+industriall-union.org|scartata||19||feed non funzionante
+dustsafetyscience.com|scartata||19||feed fermo
+# --- aziende e candidati da riprovare
+nisseiasb.co.jp|candidata|da-misurare|5|bloccata agli script|elenco notizie vuoto al robot: riprovare nel browser
+aokitech.co.jp|candidata|da-misurare|5||indirizzo provato in errore 404
+mht-ag.de|candidata|da-misurare|5||indirizzo provato in errore 404
+kunststoffe.de|candidata|da-misurare|1||indirizzo provato non esiste più
+agrintl.com|candidata|da-misurare|5||
+fenc.com|candidata|da-misurare|2|bloccata agli script|Far Eastern New Century
+sabic.com|candidata|da-misurare|2||non leggibile dal robot
+koksan.com|candidata|da-misurare|2||non leggibile dal robot
+amcor.com|candidata|da-misurare|2||elenco caricato solo con JavaScript
+logoplaste.com|candidata|da-misurare|2||sala stampa non verificata
+manjushreeindia.com|candidata|da-misurare|2||sala stampa non verificata
+smisolutions.com|candidata|da-misurare|5||sala stampa non verificata
+eastman.com|candidata|da-misurare|3||
+sanpellegrino-corporate.it|candidata|da-misurare|11||pagina notizie viva
+innovhub-ssi.it|candidata|da-misurare|15||feed vivo, contatto con alimenti
+plasticconsult.it|candidata|da-misurare|7||vitalità 2026 non verificata
+piuprezzi.it|candidata|da-misurare|7||listino Camera di commercio di Milano: copertura PET da verificare
+splash247.com|candidata|da-misurare|8||noli marittimi, feed vivo
+gcaptain.com|candidata|da-misurare|8||noli marittimi, feed vivo
+esgtoday.com|candidata|da-misurare|17||feed vivo e quotidiano, generalista
+eqs-news.com|candidata|da-misurare|17||
+antidumping.vn|candidata|da-misurare|9||
+livelaw.in|fonte-riferimento|media|9|parziale|fonte giuridica India
+egazette.gov.in|fonte-riferimento|media|9||gazzetta ufficiale India
+taxguru.in|fonte-riferimento|bassa|9||
+bis.gov.in|fonte-riferimento|media|18||
+unep.org|candidata|da-misurare|10|bloccata agli script|trattato ONU sulla plastica
+eping.wto.org|fonte-riferimento|media|9||notifiche OMC
+tetrapak.com|fonte-notizie|media|12||10 comunicati fra giugno e dicembre 2026
+danone.com|candidata|da-misurare|11||
+coca-colahellenic.com|candidata|da-misurare|11||
+cocacolaep.com|candidata|da-misurare|11|bloccata agli script|
+pepsico.com|candidata|da-misurare|11||indirizzo provato in errore 404
+nestle.com|candidata|da-misurare|11|bloccata agli script|
+suntory.com|candidata|da-misurare|11|bloccata agli script|
+news.keurigdrpepper.com|candidata|da-misurare|11||avvisi per posta
+morssinkhof-rymoplast.com|candidata|da-misurare|3||
+siadmi.com|candidata|da-misurare|5||compressori per PET
+sorema.it|fonte-notizie|media|3||
+global-recycling.info|scartata|bassa|3||feed vivo ma quasi zero PET
+retema.es|scartata|bassa|3||feed vivo ma quasi zero PET
+eco-business.com|scartata|bassa|3||feed vivo ma quasi zero PET
+plastictechnologies.com|citazione||4||stesso gruppo di pti-usa.com
+recyclingproductnews.com|fonte-notizie|media|3||fase C: 4 titoli sul PET via Google News; il feed da solo ne porta pochi
+fibre2fashion.com|fonte-notizie|alta|8||fase D: la fonte gratuita più regolare su PX, PTA, MEG e poliestere
+# --- controllo del 13 dicembre (dopo la fase D)
+excite.co.jp|citazione||||controllo: il giudizio «alta» di R10 era del Council for PET Bottle Recycling, citato sulla stessa riga
+competence.khs.com|||5||controllo: è la rivista di KHS, quindi macchine
+sustainableplastics.com|||3||controllo: rivista sulla plastica sostenibile, non di prezzi
+resource-cns.cnsmedia.com|||10||controllo: è il feed di Packaging Insights
+novapet.com|fonte-notizie|bassa|2|libero|controllo: produttore spagnolo di PET; sala stampa lenta (ultima voce gennaio 2026), le sue notizie arrivano da Alimarket
+siapi.it|fonte-notizie|bassa|5|libero|controllo: costruttore italiano di soffiatrici; sala stampa lenta (ultima voce aprile 2026)
+chemical-news.com|candidata|da-misurare|1|non provato|controllo: dal PC risponde (dal cloud no); ha un feed da provare, https://chemical-news.com/feed/
+getraenke-news.de|scartata||||controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+kunststofmagazine.nl|scartata||||controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+plastforum.se|scartata||||controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+whatpackaging.com|scartata||||controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+plasticosul.com.br|scartata||||controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+gr3n-recycling.com|scartata||||controllo: il sito dà errore anche dal PC il 13 dicembre (era già in errore il 12)
+alimarket.es|||||controllo: l'indirizzo /rss è solo un elenco; i feed veri sono https://www.alimarket.es/media/rss/envase.xml (imballaggio) e https://www.alimarket.es/media/rss/sectores/alimentacion-aguas-envasadas.xml (acque), da aggiungere alla prossima raccolta

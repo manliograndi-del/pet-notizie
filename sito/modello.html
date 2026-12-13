@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PET-Notizie</title>
+<meta name="claude:search" content="PET-Notizie è un aggregatore in italiano di notizie e riferimenti sul PET e sulle preforme nel mondo. Si leggono le notizie settimana per settimana, divise in sette temi, si filtrano per area del mondo e per paese e si consultano pagine fisse su prezzi, dazi, norme, riciclo e un elenco di fonti. Aspetto da giornale su carta chiara, con titoli in corsivo e schede colorate.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,700;0,6..96,900;1,6..96,700;1,6..96,900&family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Impianto: giornale su carta. Barra fissa, titoli Bodoni corsivo, etichette a macchina da scrivere,
+     un colore per ciascuno dei sette temi, blu bottiglia come accento. */
+  color-scheme: light;
+  --carta:#F1ECE0; --foglio:#FBF8EF; --inchiostro:#17140F; --inchiostro2:#5B5548; --riga:#CFC7B4;
+  --accento:#1B4FD1; --accento-scuro:#123A9E;
+  --t-fab:#DB5A40; --t-mer:#E9C55B; --t-ric:#9FCB97; --t-tec:#C8BFE0; --t-nor:#A7CCE3; --t-cli:#F1BD8A; --t-sal:#E8B0A6;
+  --titoli:'Bodoni Moda','Bodoni 72','Didot','Georgia',serif;
+  --testo:'Libre Franklin','Helvetica Neue',Arial,sans-serif;
+  --macchina:'Courier Prime','Courier New',monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--carta);color:var(--inchiostro);font-family:var(--testo);font-size:16px;line-height:1.5;
+  background-image:linear-gradient(rgba(23,20,15,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(23,20,15,.035) 1px,transparent 1px);background-size:24px 24px}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accento);outline-offset:2px}
+button{font:inherit;color:inherit;cursor:pointer}
+.dentro{max-width:1240px;margin:0 auto;padding:0 16px}
+
+/* barra in alto */
+.barra{position:sticky;top:0;z-index:20;background:var(--foglio);border-bottom:3px double var(--inchiostro)}
+.barra .dentro{display:flex;align-items:center;gap:14px;height:54px}
+.marchio{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:var(--titoli);font-style:italic;font-weight:900;font-size:21px;white-space:nowrap}
+.marchio svg{width:13px;height:26px;flex:none}
+.menu{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}
+.menu::-webkit-scrollbar{display:none}
+.menu a{text-decoration:none;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:8px 9px 6px;border-bottom:3px solid transparent;white-space:nowrap}
+.menu a.qui{color:var(--accento);border-bottom-color:var(--accento)}
+.lente{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:50%}
+.lente:hover{background:var(--carta)}
+
+/* testate di sezione */
+.occhiello{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6px}
+.occhiello b{background:var(--accento);color:#fff;padding:3px 9px;font-weight:700}
+h1,h2,h3{font-family:var(--titoli);margin:0;text-wrap:balance;line-height:1.05}
+h1{font-style:italic;font-weight:900;font-size:clamp(34px,6.2vw,62px);letter-spacing:-.01em}
+h2{font-weight:900;font-size:clamp(28px,4.4vw,44px)}
+.sotto-titolo{border-bottom:3px double var(--inchiostro);padding-bottom:12px;margin-bottom:22px}
+main{padding:36px 0 70px;min-height:70vh}
+section+section{margin-top:54px}
+
+/* apertura */
+.apertura{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px}
+.primo{background:var(--inchiostro);color:var(--foglio);padding:26px 28px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.primo .eti{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.primo .eti span:first-child::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--t-fab);margin-right:8px}
+.primo h3{font-style:italic;font-weight:900;font-size:clamp(26px,3.5vw,40px)}
+.primo h3 a{text-decoration:none}
+.primo h3 a:hover{text-decoration:underline}
+.primo p{margin:0;color:#DDD6C6;max-width:58ch}
+.mono{font-family:var(--macchina);font-size:13px;letter-spacing:.02em}
+.primo .altre{margin-top:auto;border-top:1px solid #4A453B;padding-top:12px;display:grid;gap:8px}
+.primo .altre a{text-decoration:none;display:flex;gap:10px;align-items:baseline}
+.primo .altre a:hover span:last-child{text-decoration:underline}
+.primo .altre .mono{color:#B9B2A2;flex:none}
+.tessere{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tessera{background:var(--foglio);border:1.5px solid var(--inchiostro);border-top:6px solid var(--c,var(--inchiostro));padding:12px 14px;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;min-width:0}
+.tessera:hover{box-shadow:4px 4px 0 var(--inchiostro);transform:translate(-2px,-2px)}
+.tessera strong{font-family:var(--titoli);font-weight:900;font-size:clamp(17px,1.9vw,22px);line-height:1.08;overflow-wrap:anywhere}
+.tessera span{font-family:var(--macchina);font-size:12.5px;color:var(--inchiostro2)}
+
+/* numero del giorno */
+.numeri{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.numero{background:var(--foglio);border:1.5px solid var(--inchiostro);padding:16px 18px;display:grid;gap:4px}
+.numero .val{font-family:var(--titoli);font-weight:900;font-size:46px;line-height:1;font-variant-numeric:tabular-nums}
+.numero .val small{font-family:var(--macchina);font-weight:400;font-size:13px;margin-left:8px}
+.var{display:inline-block;font-family:var(--macchina);font-weight:700;font-size:14px;padding:1px 8px;border:1.5px solid var(--inchiostro);border-radius:99px}
+.var.giu{background:var(--t-sal)} .var.su{background:var(--t-ric)}
+.numero a{font-size:13px}
+.avviso{font-size:13.5px;color:var(--inchiostro2);margin:10px 0 0;max-width:75ch}
+
+/* schede della settimana */
+.settimana{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 30px;align-items:start;padding:10px 6px}
+.scheda{position:relative;background:var(--c);border:1.5px solid var(--inchiostro);padding:24px 22px 22px;display:grid;gap:12px;min-width:0}
+.scheda:nth-child(3n+1){transform:rotate(-.7deg)} .scheda:nth-child(3n+2){transform:rotate(.5deg);margin-top:26px} .scheda:nth-child(3n){transform:rotate(-.3deg);margin-top:8px}
+.scheda.scura{background:var(--inchiostro);color:var(--foglio)}
+.scheda .conta{position:absolute;top:-14px;right:-10px;background:var(--inchiostro);color:var(--foglio);width:74px;height:74px;display:grid;place-content:center;text-align:center;font-family:var(--titoli);font-weight:900;font-size:36px;line-height:.9}
+.scheda.scura .conta{background:var(--accento)}
+.scheda .conta small{font-family:var(--macchina);font-weight:400;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase}
+.quando{display:flex;align-items:center;gap:10px;font-family:var(--macchina);font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding-right:66px}
+.foglietto{flex:none;width:40px;border:1.5px solid var(--inchiostro);background:var(--foglio);color:var(--inchiostro);text-align:center;font-family:var(--titoli);font-weight:900;font-size:19px;line-height:1.25}
+.foglietto i{display:block;background:var(--inchiostro);color:var(--foglio);font-family:var(--macchina);font-style:normal;font-weight:400;font-size:9.5px;letter-spacing:.12em;line-height:1.5}
+.scheda.scura .foglietto{border-color:var(--foglio)}
+.pillola{display:inline-block;justify-self:start;font-family:var(--macchina);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;border:1.5px solid currentColor;border-radius:99px;padding:2px 10px;text-decoration:none;white-space:nowrap}
+.scheda h3{font-style:italic;font-weight:900;font-size:clamp(21px,2.3vw,29px)}
+.scheda h3 a{text-decoration:none} .scheda h3 a:hover{text-decoration:underline}
+.scheda .riga{margin:0;font-size:14.5px}
+.scheda .piede{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.bottone{display:inline-block;background:var(--inchiostro);color:var(--foglio);border:1.5px solid var(--inchiostro);border-radius:99px;padding:7px 16px;font-family:var(--macchina);font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.scheda.scura .bottone{background:var(--foglio);color:var(--inchiostro)}
+.bottone:hover{background:var(--accento);border-color:var(--accento);color:#fff}
+.icona{width:58px;height:58px;flex:none}
+.centro{display:flex;justify-content:center;margin-top:36px}
+.passi{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--foglio);border:1.5px solid var(--inchiostro);padding:10px 12px;margin-bottom:16px;max-width:760px}
+.passi div{text-align:center;display:grid;min-width:0}
+.passi strong{font-family:var(--titoli);font-weight:900;font-size:clamp(18px,2.6vw,26px);line-height:1.1}
+.passi .mono{font-size:12px;color:var(--inchiostro2)}
+.bottone:disabled{opacity:.3;cursor:default;pointer-events:none}
+.bottone.chiaro{background:var(--foglio);color:var(--inchiostro)}
+.centro{flex-wrap:wrap;gap:14px}
+a.gettone{text-decoration:none;border-style:dashed}
+a.gettone.pieno{border-style:solid}
+a.gettone:hover{background:var(--inchiostro);color:var(--foglio)}
+a.gettone:hover i{color:#CFC7B4}
+.titoli{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:14.5px}
+.titoli a{text-decoration:none}
+.titoli a:hover{text-decoration:underline}
+.grande{font-family:var(--titoli);font-weight:700;font-size:19px;letter-spacing:0;text-transform:none;padding:13px 26px;transform:rotate(-1deg)}
+
+/* elenco notizie */
+.attrezzi{display:grid;gap:12px;margin-bottom:24px}
+.campo{display:flex;align-items:center;gap:10px;background:var(--foglio);border:1.5px solid var(--inchiostro);padding:0 14px;max-width:560px}
+.campo input{flex:1;min-width:0;border:0;background:transparent;font:inherit;padding:11px 0;color:inherit}
+.campo input:focus{outline:none}
+.campo:focus-within{outline:3px solid var(--accento);outline-offset:2px}
+.fila{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.fila>span{font-family:var(--macchina);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--inchiostro2);min-width:66px}
+.gettone{background:var(--foglio);border:1.5px solid var(--inchiostro);border-radius:99px;padding:4px 12px;font-size:13.5px;font-weight:600;display:inline-flex;gap:7px;align-items:center}
+.gettone i{font-family:var(--macchina);font-style:normal;font-weight:400;font-size:12px;color:var(--inchiostro2)}
+.gettone::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--c,transparent);border:1px solid var(--inchiostro);display:var(--pallino,none)}
+.gettone[aria-pressed="true"]{background:var(--inchiostro);color:var(--foglio)}
+.gettone[aria-pressed="true"] i{color:#CFC7B4}
+select{font:inherit;font-size:14px;background:var(--foglio);border:1.5px solid var(--inchiostro);border-radius:99px;padding:5px 12px;color:inherit;max-width:100%}
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:16px}
+.nota{background:var(--foglio);border:1.5px solid var(--inchiostro);border-top:6px solid var(--c);padding:14px 16px 14px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.nota .su{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:var(--macchina);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--inchiostro2)}
+.nota .su .pillola{color:var(--inchiostro);background:var(--c);border-color:var(--inchiostro)}
+.nota h3{font-weight:700;font-size:21px;line-height:1.12}
+.nota h3 a{text-decoration:none} .nota h3 a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.nota p{margin:0;font-size:14.5px;color:#2A261E}
+.testate{list-style:none;margin:auto 0 0;padding:9px 0 0;border-top:1px dashed var(--riga);display:flex;flex-wrap:wrap;gap:4px 12px;font-family:var(--macchina);font-size:13px}
+.testate a{text-decoration:underline;text-underline-offset:2px}
+.lg{font-size:10.5px;border:1px solid var(--inchiostro2);color:var(--inchiostro2);padding:0 4px;margin-left:3px;border-radius:3px;text-transform:uppercase;letter-spacing:.05em}
+.divisore{grid-column:1/-1;display:flex;align-items:center;gap:12px;font-family:var(--macchina);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;margin-top:14px}
+.divisore::after{content:"";flex:1;border-top:3px double var(--inchiostro)}
+.vuoto{grid-column:1/-1;background:var(--foglio);border:1.5px dashed var(--inchiostro);padding:22px;max-width:640px}
+
+/* scheda di una notizia e pagine fisse */
+.torna{display:inline-block;font-family:var(--macchina);font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:18px}
+.foglio{background:var(--foglio);border:1.5px solid var(--inchiostro);border-top:8px solid var(--c,var(--inchiostro));padding:26px clamp(16px,4vw,38px) 30px;max-width:900px}
+.foglio h1{font-size:clamp(30px,5vw,48px);margin:10px 0 12px}
+.foglio .attacco{font-size:18px;max-width:65ch;margin:0 0 20px}
+.elenco-fonti{list-style:none;margin:0;padding:0;border-top:3px double var(--inchiostro)}
+.elenco-fonti li{padding:11px 0;border-bottom:1px solid var(--riga);display:grid;gap:2px}
+.elenco-fonti a{font-weight:600;font-size:16.5px;text-underline-offset:3px}
+.elenco-fonti span{font-family:var(--macchina);font-size:12.5px;color:var(--inchiostro2)}
+.fatti{display:grid;gap:12px;margin:0 0 28px;max-width:900px}
+.fatto{background:var(--foglio);border:1.5px solid var(--inchiostro);border-left:8px solid var(--accento);padding:14px 18px}
+.fatto h3{font-size:21px;font-weight:700;margin-bottom:6px}
+.fatto p{margin:0 0 6px;max-width:70ch}
+.fatto small{font-family:var(--macchina);font-size:12.5px;color:var(--inchiostro2)}
+.glossario{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:0}
+.glossario div{background:var(--foglio);border:1.5px solid var(--inchiostro);padding:12px 16px}
+.glossario dt{font-family:var(--titoli);font-weight:900;font-size:21px}
+.glossario dd{margin:4px 0 0;font-size:14.5px}
+h2.minore{font-size:clamp(22px,3vw,30px);margin:34px 0 12px;border-bottom:3px double var(--inchiostro);padding-bottom:8px}
+.intro{font-size:18px;max-width:68ch;margin:0 0 22px}
+
+/* elenco delle fonti */
+.righe{background:var(--foglio);border:1.5px solid var(--inchiostro)}
+.rigaf{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--riga);text-decoration:none}
+.rigaf:last-child{border-bottom:0}
+.rigaf:hover{background:#F3EEDD}
+.voto{font-family:var(--macchina);font-size:11px;letter-spacing:.06em;text-transform:uppercase;text-align:center;border:1.5px solid var(--inchiostro);border-radius:99px;padding:2px 0}
+.voto.alta{background:var(--inchiostro);color:var(--foglio)} .voto.media-alta{background:var(--t-ric)} .voto.media{background:var(--t-mer)} .voto.bassa,.voto.media-bassa{background:transparent;color:var(--inchiostro2);border-color:var(--inchiostro2)} .voto.da-misurare{border-style:dashed}
+.rigaf b{font-weight:700;font-size:16px;overflow-wrap:anywhere}
+.rigaf em{display:block;font-style:normal;font-size:13.5px;color:var(--inchiostro2)}
+.cartellini{display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end;font-family:var(--macchina);font-size:11.5px;color:var(--inchiostro2)}
+.cartellini span{border:1px solid var(--riga);padding:0 6px;border-radius:3px;white-space:nowrap}
+.conteggio{font-family:var(--macchina);font-size:13px;margin:0 0 10px}
+
+footer{border-top:3px double var(--inchiostro);background:var(--foglio);padding:22px 0 30px;font-size:14px}
+footer .dentro{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+footer p{margin:0;max-width:70ch}
+
+@media (max-width:900px){
+  .apertura{grid-template-columns:1fr}
+  .settimana{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .scheda:nth-child(n){margin-top:0}
+}
+@media (max-width:600px){
+  main{padding-top:24px}
+  .tessere{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tessera{min-height:78px;padding:9px 11px}
+  .tessera:last-child{grid-column:1/-1;min-height:0}
+  .settimana{grid-template-columns:1fr;gap:26px;padding:8px 4px}
+  .scheda:nth-child(n){transform:none}
+  .griglia{grid-template-columns:1fr}
+  .rigaf{grid-template-columns:82px minmax(0,1fr)}
+  .cartellini{grid-column:2;justify-content:flex-start}
+  .fila>span{min-width:100%}
+  .primo{padding:20px 18px}
+  .passi .bottone{padding:7px 10px;font-size:11px;letter-spacing:.04em}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tessera:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="barra">
+  <div class="dentro">
+    <a class="marchio" href="#oggi" aria-label="PET-Notizie, pagina di oggi">
+      <svg viewBox="0 0 13 26" aria-hidden="true"><path d="M2 1h9v3H2zM1 5h11v2H1zM3 7h7v13.5a3.5 3.5 0 0 1-7 0z" fill="#1B4FD1" stroke="#17140F" stroke-width="1.2" stroke-linejoin="round"/></svg>
+      PET-Notizie
+    </a>
+    <nav class="menu" id="menu" aria-label="Sezioni">
+      <a href="#oggi" data-v="oggi">Oggi</a>
+      <a href="#notizie" data-v="notizie">Notizie</a>
+      <a href="#paesi" data-v="paesi">Paesi</a>
+      <a href="#archivio" data-v="archivio">Archivio</a>
+      <a href="#pagine" data-v="pagine">Pagine fisse</a>
+      <a href="#fonti" data-v="fonti">Fonti</a>
+    </nav>
+    <a class="lente" href="#cerca" aria-label="Cerca">
+      <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 13l5.5 5.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
+    </a>
+  </div>
+</header>
+<main><div class="dentro" id="vista"></div></main>
+<footer><div class="dentro">
+  <p><strong>PET-Notizie</strong> raccoglie in italiano le notizie sul PET e sulle preforme e porta alla fonte originale. Ogni riga dice solo quello che scrive la fonte.</p>
+  <p class="mono" id="piede"></p>
+</div></footer>
+
+<script id="dati" type="application/json">__DATI__</script>
+<script>
+(function(){
+"use strict";
+var D = JSON.parse(document.getElementById('dati').textContent);
+var TEMI = D.temi, AREE = {eu:'Europa', asia:'Asia e Oceania', nam:'Nord America', lat:'America Latina', mea:'Medio Oriente e Africa', mondo:'Più paesi'};
+function dove(n){return n.paese||AREE[n.area];}
+function chiave(p){return norm(p).replace(/[^a-z0-9]+/g,'-');}
+function paesi(L){var c={};L.forEach(function(n){if(n.paese)c[n.paese]=(c[n.paese]||0)+1;});return Object.keys(c).sort(function(a,b){return c[b]-c[a]||(a<b?-1:1);}).map(function(p){return [p,c[p]];});}
+var GIORNI = ['dom','lun','mar','mer','gio','ven','sab'], MESI = ['gen','feb','mar','apr','mag','giu','lug','ago','set','ott','nov','dic'];
+var MESI_L = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+var LINGUE = {en:'inglese',de:'tedesco',es:'spagnolo',fr:'francese',pt:'portoghese',zh:'cinese',ja:'giapponese',tr:'turco',nl:'olandese',ko:'coreano',ar:'arabo',ru:'russo'};
+var vista = document.getElementById('vista');
+
+function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function giorno(s){var p=s.split('-');return new Date(Date.UTC(+p[0],+p[1]-1,+p[2]));}
+function distanza(s){return Math.round((giorno(D.oggi)-giorno(s))/864e5);}
+function dataBreve(s){var d=giorno(s);return GIORNI[d.getUTCDay()]+' '+d.getUTCDate()+' '+MESI[d.getUTCMonth()];}
+function dataLunga(s){var d=giorno(s);return d.getUTCDate()+' '+MESI_L[d.getUTCMonth()]+' '+d.getUTCFullYear();}
+function fa(s){var n=distanza(s);return n<=0?'oggi':n===1?'ieri':n+' giorni fa';}
+function inSettimana(n){return distanza(n.data)<7;}
+function settDi(n){return Math.max(0,Math.floor(distanza(n.data)/7));}
+function fineSett(k){var d=giorno(D.oggi);d.setUTCDate(d.getUTCDate()-7*k);return d;}
+function iso(d){return d.toISOString().slice(0,10);}
+function etiSett(k){var b=fineSett(k),a=new Date(b.getTime());a.setUTCDate(a.getUTCDate()-6);
+  return a.getUTCMonth()===b.getUTCMonth()?a.getUTCDate()+'–'+b.getUTCDate()+' '+MESI_L[b.getUTCMonth()]:a.getUTCDate()+' '+MESI_L[a.getUTCMonth()]+' – '+b.getUTCDate()+' '+MESI_L[b.getUTCMonth()];}
+function quanteIn(k){return D.notizie.filter(function(n){return settDi(n)===k;}).length;}
+var ULTIMA=D.notizie.reduce(function(m,n){return Math.max(m,settDi(n));},0);
+function num(n){return String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
+function articoli(n){return n===1?'1 articolo':n+' articoli';}
+function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+function lingua(l){return l&&l!=='it'?'<span class="lg" title="in '+e(LINGUE[l]||l)+'">'+e(l)+'</span>':'';}
+function esterno(u){return 'href="'+e(u)+'" target="_blank" rel="noopener"';}
+function testate(n,max){
+  var visti={},nomi=[];n.fonti.forEach(function(f){if(!visti[f.nome]){visti[f.nome]=1;nomi.push(f);}});
+  var h=nomi.slice(0,max).map(function(f){return '<li><a '+esterno(f.url)+'>'+e(f.nome)+'</a>'+lingua(f.lingua)+'</li>';}).join('');
+  if(nomi.length>max)h+='<li><a href="#n-'+e(n.id)+'">e altre '+(nomi.length-max)+'</a></li>';
+  return h;
+}
+var ICONE = {
+ fab:'<path d="M6 50V26l12 8v-8l12 8v-8l12 8V10h8v40z" fill="#FBF8EF"/><path d="M14 50v-8h6v8M28 50v-8h6v8" fill="#E9C55B"/>',
+ mer:'<path d="M8 50V34h9v16zM23 50V24h9v26zM38 50V30h9v20z" fill="#FBF8EF"/><path d="M8 20l14-9 10 6 16-11" fill="none"/><path d="M41 6h8v8" fill="none"/>',
+ ric:'<path d="M22 6h14v6l5 8v26a4 4 0 0 1-4 4H21a4 4 0 0 1-4-4V20l5-8z" fill="#FBF8EF"/><path d="M23 33a7 7 0 0 1 12-3M35 37a7 7 0 0 1-12 3" fill="none"/><path d="M35 26v5h-5M23 44v-5h5" fill="none"/>',
+ tec:'<circle cx="29" cy="29" r="15" fill="#FBF8EF"/><circle cx="29" cy="29" r="5.5" fill="#E9C55B"/><path d="M29 8v7M29 43v7M8 29h7M43 29h7M14 14l5 5M39 39l5 5M44 14l-5 5M19 39l-5 5" fill="none" stroke-width="5"/>',
+ nor:'<path d="M13 6h24l9 9v37H13z" fill="#FBF8EF"/><path d="M37 6v9h9M20 24h19M20 31h19M20 38h11" fill="none"/><circle cx="38" cy="43" r="6" fill="#E9C55B"/>',
+ cli:'<path d="M12 12h12v6l4 7v23a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3V25l4-7z" fill="#FBF8EF"/><path d="M34 22h16v26a3 3 0 0 1-3 3H37a3 3 0 0 1-3-3z" fill="#E9C55B"/><path d="M34 28h16M8 32h20" fill="none"/>',
+ sal:'<path d="M29 5l19 7v14c0 13-8 21-19 26C18 47 10 39 10 26V12z" fill="#FBF8EF"/><path d="M29 18v20M19 28h20" fill="none" stroke-width="5"/>'
+};
+function icona(t){return '<svg class="icona" viewBox="0 0 58 58" aria-hidden="true" stroke="#17140F" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">'+ICONE[t]+'</svg>';}
+
+/* ---------- blocchi ---------- */
+function nota(n){
+  return '<article class="nota" style="--c:var(--t-'+n.tema+')">'+
+    '<div class="su"><span>'+dataBreve(n.data)+'</span><a class="pillola" href="#tema-'+n.tema+'">'+e(TEMI[n.tema].breve)+'</a><span>'+e(dove(n))+'</span></div>'+
+    '<h3><a '+esterno(n.fonti[0].url)+'>'+e(n.titolo)+'</a></h3>'+
+    '<p>'+e(n.riga)+'</p>'+
+    '<ul class="testate">'+testate(n,3)+'</ul></article>';
+}
+function scheda(n,i){
+  var d=giorno(n.data), scura=i%5===1;
+  return '<article class="scheda'+(scura?' scura':'')+'" style="--c:var(--t-'+n.tema+')">'+
+    '<div class="conta">'+n.fonti.length+'<small>'+(n.fonti.length===1?'articolo':'articoli')+'</small></div>'+
+    '<div class="quando"><span class="foglietto"><i>'+GIORNI[d.getUTCDay()]+'</i>'+d.getUTCDate()+'</span><span>'+e(dove(n))+'<br>'+fa(n.data)+'</span></div>'+
+    '<a class="pillola" href="#tema-'+n.tema+'">'+e(TEMI[n.tema].breve)+'</a>'+
+    '<h3><a href="#n-'+e(n.id)+'">'+e(n.titolo)+'</a></h3>'+
+    '<p class="riga">'+e(n.riga)+'</p>'+
+    '<ul class="testate" style="border-color:currentColor">'+testate(n,3)+'</ul>'+
+    '<div class="piede"><a class="bottone" href="#n-'+e(n.id)+'">Apri '+(n.fonti.length===1?"l'articolo":'i '+n.fonti.length+' articoli')+'</a>'+icona(n.tema)+'</div></article>';
+}
+function rigaFonte(f){
+  var c=[]; if(f.a)c.push(f.a==='mondo'?'tutto il mondo':f.a); if(f.l&&LINGUE[f.l])c.push(LINGUE[f.l]); else if(f.l==='multilingue')c.push('più lingue'); if(f.x)c.push(f.x); if(f.r==='r')c.push('riferimento');
+  return '<a class="rigaf" '+esterno(f.u)+'><span class="voto '+e(f.g)+'">'+e(f.g==='da-misurare'?'da provare':f.g)+'</span>'+
+    '<span><b>'+e(f.d)+'</b>'+(f.n?'<em>'+e(f.n)+'</em>':'')+'</span>'+
+    '<span class="cartellini">'+c.map(function(x){return '<span>'+e(x)+'</span>';}).join('')+'</span></a>';
+}
+function testata(occhiello, titolo, etichetta){
+  return '<div class="sotto-titolo"><p class="occhiello">'+(etichetta?'<b>'+e(etichetta)+'</b>':'')+'<span>'+e(occhiello)+'</span></p><h2>'+e(titolo)+'</h2></div>';
+}
+
+/* ---------- viste ---------- */
+function vOggi(){
+  var sett=D.notizie.filter(inSettimana), primo=sett.filter(function(n){return n.primo;})[0]||sett[0];
+  var perPeso=sett.slice().sort(function(a,b){return b.fonti.length-a.fonti.length||(a.data<b.data?1:-1);});
+  var viste={};viste[primo.area]=1;
+  var seconde=perPeso.filter(function(n){if(n===primo||viste[n.area])return false;viste[n.area]=1;return true;}).slice(0,2);
+  var perTema={}, perArea={}, schede=[primo].concat(perPeso.filter(function(n){return n!==primo;})).filter(function(n){
+    if((perTema[n.tema]||0)>=2||(perArea[n.area]||0)>=2)return false;perTema[n.tema]=(perTema[n.tema]||0)+1;perArea[n.area]=(perArea[n.area]||0)+1;return true;}).slice(0,6);
+  var h='<section><p class="occhiello"><b>PET-Notizie</b><span>PET e preforme · aggiornato il '+dataLunga(D.oggi)+'</span></p>'+
+    '<h1 class="sotto-titolo">Tutto quello che si muove intorno al PET</h1>'+
+    '<div class="apertura"><div class="primo">'+
+      '<div class="eti"><span>In primo piano</span><span>'+e(TEMI[primo.tema].breve)+'</span></div>'+
+      '<h3><a href="#n-'+e(primo.id)+'">'+e(primo.titolo)+'</a></h3><p>'+e(primo.riga)+'</p>'+
+      '<p class="mono">'+articoli(primo.fonti.length)+' · '+dataBreve(primo.data)+' · <a href="#n-'+e(primo.id)+'">apri →</a></p>'+
+      '<div class="altre">'+seconde.map(function(n){return '<a href="#n-'+e(n.id)+'"><span class="mono">'+e(dove(n))+'</span><span>'+e(n.titolo)+'</span></a>';}).join('')+'</div>'+
+    '</div><div class="tessere">';
+  Object.keys(TEMI).forEach(function(t){
+    var tot=D.notizie.filter(function(n){return n.tema===t;}).length, s=sett.filter(function(n){return n.tema===t;}).length;
+    h+='<a class="tessera" style="--c:var(--t-'+t+')" href="#tema-'+t+'"><strong>'+e(TEMI[t].breve)+'</strong><span>'+s+' questa settimana · '+tot+' in tutto</span></a>';
+  });
+  h+='<a class="tessera" href="#pagine"><strong>Pagine fisse</strong><span>'+D.pagine.length+' pagine</span></a>'+
+     '<a class="tessera" href="#fonti"><strong>Tutte le fonti</strong><span>'+num(D.fonti.length)+' siti</span></a></div></div></section>';
+
+  if(D.numeri.length){
+    h+='<section>'+testata('le ultime chiusure trovate','Il numero del giorno',String(D.numeri.length))+'<div class="numeri">'+
+      D.numeri.map(function(x){return '<div class="numero"><span class="occhiello" style="margin:0">'+e(x.nome)+' · '+e(x.dove)+'</span>'+
+        '<span class="val">'+e(x.valore)+'<small>'+e(x.unita)+'</small></span>'+
+        '<span><span class="var '+e(x.verso)+'">'+e(x.variazione)+'</span> <span class="mono">chiusura del '+dataLunga(x.data)+'</span></span>'+
+        '<a '+esterno(x.url)+'>Fonte: '+e(x.fonte)+' (in cinese)</a></div>';}).join('')+
+      '</div><p class="avviso">Sono prezzi di borsa cinesi, utili per capire la direzione. Non sono la quotazione italiana del PET, che nessuna fonte libera pubblica.</p></section>';
+  }
+  var g=sett.map(function(n){return n.data;}).sort();
+  h+='<section>'+testata('notizie dal '+giorno(g[0]).getUTCDate()+' al '+dataLunga(g[g.length-1]).replace(/ \d{4}$/,''),'La settimana del PET',String(sett.length))+
+     '<div class="settimana">'+schede.map(scheda).join('')+'</div>'+
+     '<div class="centro"><a class="bottone grande" href="#notizie">Tutte le '+sett.length+' notizie della settimana →</a>'+
+     (ULTIMA>0?'<a class="bottone grande chiaro" href="#settimana-'+iso(fineSett(1))+'">← Le settimane prima</a>':'')+'</div></section>';
+  h+='<section>'+testata('questa settimana, area per area','Il giro del mondo',String(paesi(sett).length)+' paesi')+'<div class="griglia">';
+  Object.keys(AREE).forEach(function(a){
+    var L=perPeso.filter(function(n){return n.area===a;});
+    h+='<div class="nota" style="--c:var(--inchiostro)"><div class="su"><span>'+L.length+(L.length===1?' notizia':' notizie')+' questa settimana</span></div><h3><a href="#area-'+a+'">'+e(AREE[a])+'</a></h3>'+
+      (L.length?'<ul class="titoli">'+L.slice(0,4).map(function(n){return '<li><a href="#n-'+e(n.id)+'">'+(n.paese?'<b>'+e(n.paese)+'.</b> ':'')+e(n.titolo)+'</a></li>';}).join('')+'</ul>':'<p>Nessuna notizia raccolta questa settimana.</p>')+
+      '<ul class="testate"><li><a href="#area-'+a+'">tutte le notizie di quest\'area →</a></li></ul></div>';
+  });
+  h+='</div><div class="centro"><a class="bottone" href="#paesi">Tutti i paesi →</a></div></section>';
+  return h;
+}
+
+var F = {sett:0, tema:'', area:'', paese:'', q:''};
+function elenco(){
+  var q=norm(F.q.trim());
+  return D.notizie.filter(function(n){
+    if(F.tema&&n.tema!==F.tema)return false;
+    if(F.area&&n.area!==F.area)return false;
+    if(F.paese&&n.paese!==F.paese)return false;
+    if(q){var t=norm(n.titolo+' '+n.riga+' '+n.fonti.map(function(f){return f.nome+' '+f.titolo;}).join(' '));
+      return q.split(/\s+/).every(function(p){return t.indexOf(p)>=0;});}
+    if(F.sett!=='tutte'&&settDi(n)!==F.sett)return false;
+    return true;
+  });
+}
+function gettone(gruppo,val,testo,conta,colore){
+  return '<button type="button" class="gettone" data-g="'+gruppo+'" data-val="'+e(val)+'" aria-pressed="'+(String(F[gruppo])===String(val))+'"'+(colore?' style="--c:var(--t-'+colore+');--pallino:inline-block"':'')+'>'+e(testo)+(conta!=null?' <i>'+conta+'</i>':'')+'</button>';
+}
+function contaCon(k,v){var t=F[k];F[k]=v;var n=elenco().length;F[k]=t;return n;}
+function passi(){
+  if(F.sett==='tutte')return '';
+  var k=F.sett;
+  return '<div class="passi">'+
+    '<button type="button" class="bottone" data-g="sett" data-val="'+(k+1)+'"'+(k>=ULTIMA?' disabled':'')+'>← Settimana prima</button>'+
+    '<div><strong>'+etiSett(k)+'</strong><span class="mono">'+(k===0?'questa settimana':k===1?'la settimana scorsa':k+' settimane fa')+' · '+quanteIn(k)+' notizie</span></div>'+
+    '<button type="button" class="bottone" data-g="sett" data-val="'+(k-1)+'"'+(k<=0?' disabled':'')+'>Settimana dopo →</button></div>';
+}
+function vNotizie(){
+  var titolo=F.tema?TEMI[F.tema].nome:F.paese?F.paese:F.area&&F.sett==='tutte'?AREE[F.area]:F.sett===0?'Notizie della settimana':F.sett==='tutte'?'Tutte le notizie':'Settimana '+etiSett(F.sett);
+  var occh=F.tema?TEMI[F.tema].dentro:'una riga in italiano e il link alla fonte';
+  var h=testata(occh,titolo)+passi()+'<div class="attrezzi">'+
+    '<label class="campo"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 13l5.5 5.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><input id="q-notizie" type="search" placeholder="Cerca in tutte le settimane: azienda, paese, parola" value="'+e(F.q)+'" autocomplete="off"></label>'+
+    '<div class="fila"><span>Periodo</span>'+gettone('sett',0,'Questa settimana',quanteIn(0))+(F.sett!=='tutte'&&F.sett>0?gettone('sett',F.sett,etiSett(F.sett),quanteIn(F.sett)):'')+gettone('sett','tutte','Tutte le settimane',D.notizie.length)+'<a class="gettone" href="#archivio">Elenco delle settimane</a></div>'+
+    '<div class="fila"><span>Tema</span>'+gettone('tema','','Tutti')+Object.keys(TEMI).map(function(t){return gettone('tema',t,TEMI[t].breve,contaCon('tema',t),t);}).join('')+'</div>'+
+    '<div class="fila"><span>Area</span>'+gettone('area','','Tutto il mondo')+Object.keys(AREE).map(function(a){return gettone('area',a,AREE[a],contaCon('area',a));}).join('')+'</div>'+
+    '<div class="fila"><span>Paese</span><select id="sel-paese" aria-label="Paese"><option value="">Tutti i paesi</option>'+(function(){var t=F.paese;F.paese='';var P=paesi(elenco());F.paese=t;return P;})().map(function(x){return '<option value="'+e(x[0])+'"'+(F.paese===x[0]?' selected':'')+'>'+e(x[0])+' ('+x[1]+')</option>';}).join('')+'</select></div>'+
+    '</div><div class="griglia" id="lista">'+lista()+'</div>';
+  return h;
+}
+function lista(){
+  var L=elenco(), h='', ora=-1, misto=F.sett==='tutte'||norm(F.q.trim())!=='';
+  if(!L.length)return '<p class="vuoto">Nessuna notizia con questi filtri. Prova a togliere un filtro, a cambiare settimana o a scegliere «Tutte le settimane».</p>';
+  L.forEach(function(n){
+    var k=settDi(n);
+    if(misto&&k!==ora){ora=k;h+='<div class="divisore">'+etiSett(k)+(k===0?' · questa settimana':'')+'</div>';}
+    h+=nota(n);
+  });
+  return h;
+}
+function vPaesi(){
+  var h=testata('da dove arrivano le notizie raccolte finora','Paesi',String(paesi(D.notizie).length));
+  Object.keys(AREE).forEach(function(a){
+    var L=D.notizie.filter(function(n){return n.area===a;}), P=paesi(L), senza=L.filter(function(n){return !n.paese;}).length;
+    h+='<h2 class="minore"><a href="#area-'+a+'" style="text-decoration:none">'+e(AREE[a])+'</a> <span class="mono">· '+L.length+(L.length===1?' notizia':' notizie')+'</span></h2><div class="fila">'+
+      P.map(function(x){return '<a class="gettone pieno" href="#paese-'+chiave(x[0])+'">'+e(x[0])+' <i>'+x[1]+'</i></a>';}).join('')+
+      (senza?'<a class="gettone" href="#area-'+a+'">'+(a==='mondo'?'notizie che toccano più paesi':'tutta l\'area')+' <i>'+(a==='mondo'?senza:L.length)+'</i></a>':'')+
+      (!L.length?'<span class="mono" style="min-width:0">ancora nessuna notizia</span>':'')+'</div>';
+  });
+  return h+'<p class="avviso" style="margin-top:28px">Il conto dice dove la raccolta è arrivata finora, non dove si produce più PET. I paesi con poche notizie sono quelli dove la ricerca va rinforzata.</p>';
+}
+function vArchivio(){
+  var h=testata('tre mesi di notizie, una settimana alla volta','Archivio',String(D.notizie.length))+'<div class="griglia">';
+  for(var k=0;k<=ULTIMA;k++){
+    var L=D.notizie.filter(function(n){return settDi(n)===k;}).sort(function(a,b){return b.fonti.length-a.fonti.length;});
+    h+='<a class="nota" style="--c:var(--'+(k===0?'accento':'inchiostro')+');text-decoration:none" href="#settimana-'+iso(fineSett(k))+'">'+
+      '<div class="su"><span>'+(k===0?'questa settimana':k===1?'la settimana scorsa':k+' settimane fa')+'</span></div>'+
+      '<h3>'+etiSett(k)+'</h3>'+
+      (L.length?'<p>'+L.slice(0,2).map(function(n){return e(n.titolo);}).join('<br>')+'</p>':'<p>Nessuna notizia raccolta.</p>')+
+      '<span class="mono" style="margin-top:auto">'+L.length+(L.length===1?' notizia':' notizie')+' →</span></a>';
+  }
+  return h+'</div>';
+}
+function vNotizia(id){
+  var n=D.notizie.filter(function(x){return x.id===id;})[0];
+  if(!n)return '<p class="vuoto">Questa notizia non c\'è. <a href="#notizie">Vai alle notizie</a>.</p>';
+  return '<a class="torna" href="#'+(inSettimana(n)?'notizie':'settimana-'+iso(fineSett(settDi(n))))+'">← '+(inSettimana(n)?'Notizie della settimana':'Settimana '+etiSett(settDi(n)))+'</a>'+
+    '<article class="foglio" style="--c:var(--t-'+n.tema+')"><div class="nota" style="border:0;padding:0;background:none;--c:var(--t-'+n.tema+')"><div class="su"><span>'+dataLunga(n.data)+'</span><a class="pillola" href="#tema-'+n.tema+'">'+e(TEMI[n.tema].breve)+'</a><span>'+e(dove(n))+'</span></div></div>'+
+    '<h1>'+e(n.titolo)+'</h1><p class="attacco">'+e(n.riga)+'</p>'+
+    '<p class="occhiello"><span>'+articoli(n.fonti.length)+' · il link porta alla fonte</span></p>'+
+    '<ul class="elenco-fonti">'+n.fonti.map(function(f){return '<li><a '+esterno(f.url)+'>'+e(f.titolo)+'</a><span>'+e(f.nome)+' · '+dataLunga(f.data)+(f.lingua&&f.lingua!=='it'?' · in '+e(LINGUE[f.lingua]||f.lingua):'')+'</span></li>';}).join('')+'</ul></article>';
+}
+function vPagine(){
+  return testata('informazioni e link che non scadono','Pagine fisse',String(D.pagine.length))+'<div class="griglia">'+
+    D.pagine.map(function(p){var n=fontiDi(p).length;return '<a class="nota" style="--c:var(--accento);text-decoration:none" href="#p-'+e(p.id)+'"><h3>'+e(p.titolo)+'</h3><p>'+e(p.sotto)+'</p><span class="mono" style="margin-top:auto">'+(p.glossario?p.glossario.length+' voci':n+' siti')+(p.fatti?' · '+p.fatti.length+(p.fatti.length===1?' regola verificata':' regole verificate'):'')+' →</span></a>';}).join('')+'</div>';
+}
+var ORD={'alta':0,'media-alta':1,'media':2,'da-misurare':3,'media-bassa':4,'bassa':5};
+function fontiDi(p){return D.fonti.filter(function(f){return p.sezioni.indexOf(f.s)>=0;}).sort(function(a,b){return ORD[a.g]-ORD[b.g]||(a.d<b.d?-1:1);});}
+function vPagina(id){
+  var p=D.pagine.filter(function(x){return x.id===id;})[0];
+  if(!p)return '<p class="vuoto">Questa pagina non c\'è. <a href="#pagine">Vai alle pagine fisse</a>.</p>';
+  var h='<a class="torna" href="#pagine">← Pagine fisse</a>'+testata(p.sotto,p.titolo)+'<p class="intro">'+e(p.intro)+'</p>';
+  if(p.fatti){h+='<div class="fatti">'+p.fatti.map(function(f){return '<div class="fatto"><h3>'+e(f.titolo)+'</h3><p>'+e(f.testo)+'</p><small>Fonte: <a '+esterno(f.url)+'>'+e(f.fonte)+'</a> · letta il '+dataLunga(f.letto)+'</small></div>';}).join('')+'</div>';}
+  if(p.glossario){h+='<dl class="glossario">'+p.glossario.map(function(g){return '<div><dt>'+e(g[0])+'</dt><dd>'+e(g[1])+'</dd></div>';}).join('')+'</dl>';}
+  var col=D.notizie.filter(function(n){
+    if(p.temi.indexOf(n.tema)<0)return false;
+    if(!p.parole)return true;
+    var t=norm(n.titolo+' '+n.riga);return p.parole.some(function(w){return t.indexOf(w)>=0;});
+  }).slice(0,6);
+  if(col.length){h+='<h2 class="minore">Ultime notizie collegate</h2><div class="griglia">'+col.map(nota).join('')+'</div>';}
+  var L=fontiDi(p);
+  if(L.length){
+    p.sezioni.forEach(function(s){
+      var G=L.filter(function(f){return f.s===s;});
+      if(G.length)h+='<h2 class="minore">'+e(D.sezioni[s])+' <span class="mono">· '+G.length+' siti</span></h2><div class="righe">'+G.map(rigaFonte).join('')+'</div>';
+    });
+  }
+  return h;
+}
+var E = {q:'', tipo:'', g:'', s:'', a:'', quante:80};
+function elencoFonti(){
+  var q=norm(E.q.trim());
+  return D.fonti.filter(function(f){
+    if(E.tipo&&f.r!==E.tipo)return false;
+    if(E.g==='buone'){if(f.g!=='alta'&&f.g!=='media-alta')return false;} else if(E.g&&f.g!==E.g)return false;
+    if(E.s&&String(f.s)!==E.s)return false;
+    if(E.a&&f.a!==E.a)return false;
+    if(q){var t=norm(f.d+' '+f.n+' '+D.sezioni[f.s]+' '+f.a);return q.split(/\s+/).every(function(p){return t.indexOf(p)>=0;});}
+    return true;
+  }).sort(function(a,b){return ORD[a.g]-ORD[b.g]||(a.d<b.d?-1:1);});
+}
+function gett2(k,val,testo){return '<button type="button" class="gettone" data-e="'+k+'" data-val="'+e(val)+'" aria-pressed="'+(E[k]===val)+'">'+e(testo)+'</button>';}
+function vFonti(){
+  var aree={};D.fonti.forEach(function(f){aree[f.a]=(aree[f.a]||0)+1;});
+  return testata('i siti da cui arrivano notizie e riferimenti, con un giudizio','Tutte le fonti',num(D.fonti.length))+'<div class="attrezzi">'+
+    '<label class="campo"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 13l5.5 5.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><input id="q-fonti" type="search" placeholder="Cerca un sito o un argomento" value="'+e(E.q)+'" autocomplete="off"></label>'+
+    '<div class="fila"><span>Tipo</span>'+gett2('tipo','','Tutte')+gett2('tipo','n','Notizie')+gett2('tipo','r','Riferimento')+'</div>'+
+    '<div class="fila"><span>Giudizio</span>'+gett2('g','','Tutti')+gett2('g','buone','Solo le migliori')+gett2('g','media','Media')+gett2('g','bassa','Bassa')+'</div>'+
+    '<div class="fila"><span>Argomento</span><select id="sel-s" aria-label="Argomento"><option value="">Tutti gli argomenti</option>'+Object.keys(D.sezioni).map(function(s){return '<option value="'+s+'"'+(E.s===s?' selected':'')+'>'+e(D.sezioni[s])+'</option>';}).join('')+'</select>'+
+    '<select id="sel-a" aria-label="Area"><option value="">Tutte le aree</option>'+Object.keys(aree).sort(function(a,b){return aree[b]-aree[a];}).map(function(a){return '<option value="'+e(a)+'"'+(E.a===a?' selected':'')+'>'+e(a)+' ('+aree[a]+')</option>';}).join('')+'</select></div>'+
+    '</div><div id="lista-fonti">'+listaFonti()+'</div>';
+}
+function listaFonti(){
+  var L=elencoFonti();
+  if(!L.length)return '<p class="vuoto">Nessun sito con questi filtri. Togli un filtro o cambia parola.</p>';
+  return '<p class="conteggio">'+num(L.length)+(L.length===1?' sito':' siti')+'</p><div class="righe">'+L.slice(0,E.quante).map(rigaFonte).join('')+'</div>'+
+    (L.length>E.quante?'<div class="centro"><button type="button" class="bottone" id="ancora">Mostra altri '+Math.min(80,L.length-E.quante)+'</button></div>':'');
+}
+var Q='';
+function vCerca(){
+  return testata('nelle notizie, nelle pagine fisse e nelle fonti','Cerca')+
+    '<div class="attrezzi"><label class="campo"><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M13 13l5.5 5.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><input id="q-tutto" type="search" placeholder="Per esempio: San Benedetto, cauzione, Indorama" value="'+e(Q)+'" autocomplete="off"></label></div><div id="esiti">'+esiti()+'</div>';
+}
+function esiti(){
+  var q=norm(Q.trim());
+  if(q.length<2)return '<p class="vuoto">Scrivi almeno due lettere.</p>';
+  var parti=q.split(/\s+/), ok=function(t){t=norm(t);return parti.every(function(p){return t.indexOf(p)>=0;});};
+  var N=D.notizie.filter(function(n){return ok(n.titolo+' '+n.riga+' '+n.fonti.map(function(f){return f.nome+' '+f.titolo;}).join(' '));});
+  var P=[];D.pagine.forEach(function(p){
+    if(ok(p.titolo+' '+p.sotto+' '+p.intro))P.push({id:p.id,t:p.titolo,r:p.sotto});
+    (p.fatti||[]).forEach(function(f){if(ok(f.titolo+' '+f.testo))P.push({id:p.id,t:f.titolo,r:f.testo});});
+    (p.glossario||[]).forEach(function(g){if(ok(g[0]+' '+g[1]))P.push({id:p.id,t:g[0],r:g[1]});});
+  });
+  var S=D.fonti.filter(function(f){return ok(f.d+' '+f.n);});
+  if(!N.length&&!P.length&&!S.length)return '<p class="vuoto">Niente per «'+e(Q)+'». Prova con una parola sola o con il nome in inglese.</p>';
+  var h='';
+  if(N.length)h+='<h2 class="minore">Notizie <span class="mono">· '+N.length+'</span></h2><div class="griglia">'+N.slice(0,30).map(nota).join('')+'</div>';
+  if(P.length)h+='<h2 class="minore">Pagine fisse <span class="mono">· '+P.length+'</span></h2><div class="griglia">'+P.slice(0,12).map(function(x){return '<a class="nota" style="--c:var(--accento);text-decoration:none" href="#p-'+e(x.id)+'"><h3>'+e(x.t)+'</h3><p>'+e(x.r)+'</p></a>';}).join('')+'</div>';
+  if(S.length)h+='<h2 class="minore">Fonti <span class="mono">· '+S.length+'</span></h2><div class="righe">'+S.slice(0,40).map(rigaFonte).join('')+'</div>';
+  return h;
+}
+
+/* ---------- strada ---------- */
+function mostra(){
+  var h=(location.hash||'#oggi').slice(1), menu='oggi', html;
+  if(h==='oggi'||h===''){html=vOggi();}
+  else if(h==='notizie'){F.tema='';F.area='';F.paese='';F.q='';F.sett=0;menu='notizie';html=vNotizie();}
+  else if(h==='paesi'){menu='paesi';html=vPaesi();}
+  else if(h.indexOf('area-')===0&&AREE[h.slice(5)]){F.tema='';F.area=h.slice(5);F.paese='';F.q='';F.sett='tutte';menu='paesi';html=vNotizie();}
+  else if(h.indexOf('paese-')===0){var pp=paesi(D.notizie).filter(function(x){return chiave(x[0])===h.slice(6);})[0];F.tema='';F.area='';F.paese=pp?pp[0]:'';F.q='';F.sett='tutte';menu='paesi';html=pp?vNotizie():vPaesi();}
+  else if(h==='archivio'){menu='archivio';html=vArchivio();}
+  else if(/^settimana-\d{4}-\d\d-\d\d$/.test(h)){F.tema='';F.area='';F.paese='';F.q='';F.sett=Math.min(ULTIMA,Math.max(0,Math.floor(distanza(h.slice(10))/7)));menu=F.sett===0?'notizie':'archivio';html=vNotizie();}
+  else if(h.indexOf('tema-')===0&&TEMI[h.slice(5)]){F.tema=h.slice(5);F.area='';F.paese='';F.q='';F.sett='tutte';menu='notizie';html=vNotizie();}
+  else if(h.indexOf('n-')===0){menu='notizie';html=vNotizia(h.slice(2));}
+  else if(h==='pagine'){menu='pagine';html=vPagine();}
+  else if(h.indexOf('p-')===0){menu='pagine';html=vPagina(h.slice(2));}
+  else if(h==='fonti'){menu='fonti';html=vFonti();}
+  else if(h==='cerca'){menu='';html=vCerca();}
+  else {html=vOggi();}
+  vista.innerHTML=html;
+  Array.prototype.forEach.call(document.querySelectorAll('#menu a'),function(a){var q=a.getAttribute('data-v')===menu;a.classList.toggle('qui',q);if(q){a.setAttribute('aria-current','page');}else{a.removeAttribute('aria-current');}});
+  window.scrollTo(0,0);
+  if(h==='cerca'){var c=document.getElementById('q-tutto');if(c)c.focus();}
+}
+vista.addEventListener('click',function(ev){
+  var b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.g){var v=b.dataset.val;if(b.dataset.g==='area')F.paese='';F[b.dataset.g]=b.dataset.g==='sett'&&v!=='tutte'?+v:v;vista.innerHTML=vNotizie();if(b.closest('.passi'))window.scrollTo(0,0);}
+  else if(b.dataset.e){E[b.dataset.e]=b.dataset.val;E.quante=80;vista.innerHTML=vFonti();}
+  else if(b.id==='ancora'){E.quante+=80;document.getElementById('lista-fonti').innerHTML=listaFonti();}
+});
+vista.addEventListener('input',function(ev){
+  var t=ev.target;
+  if(t.id==='q-notizie'){F.q=t.value;document.getElementById('lista').innerHTML=lista();}
+  else if(t.id==='q-fonti'){E.q=t.value;E.quante=80;document.getElementById('lista-fonti').innerHTML=listaFonti();}
+  else if(t.id==='q-tutto'){Q=t.value;document.getElementById('esiti').innerHTML=esiti();}
+});
+vista.addEventListener('change',function(ev){
+  var t=ev.target;
+  if(t.id==='sel-paese'){F.paese=t.value;vista.innerHTML=vNotizie();}
+  else if(t.id==='sel-s'){E.s=t.value;E.quante=80;document.getElementById('lista-fonti').innerHTML=listaFonti();}
+  else if(t.id==='sel-a'){E.a=t.value;E.quante=80;document.getElementById('lista-fonti').innerHTML=listaFonti();}
+});
+document.getElementById('piede').textContent='Aggiornato il '+dataLunga(D.oggi)+' · '+D.notizie.length+' notizie · '+num(D.fonti.length)+' fonti';
+window.addEventListener('hashchange',mostra);
+mostra();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,860 @@
+﻿dominio,ruolo,giudizio,origine_giudizio,sezione,area,lingua,accesso,feed,feed_esito,feed_voci_30g,feed_pet_30g,feed_ultimo,feed_provato_il,url_principale,citazioni,ricerche,note
+news.google.com,fonte-notizie,alta,rapporto,0 Strumenti di ricerca,mondo,multilingue,libero,https://news.google.com/rss/search?q=%22PET+preform%22+OR+%22PET+preforms%22+when:30d&hl=en-US&gl=US&ceid=US:en https://news.google.com/rss/search?q=%22bottle-grade+PET%22+OR+%22PET+resin%22+when:14d&hl=en-US&gl=US&ceid=US:en,vivo (migliore di 2 indirizzi),7,3,2026-12-09,2026-12-13,https://news.google.com/rss/search?q=%22PET+preform%22+OR+%22PET+preforms%22+when:30d&hl=en-US&gl=US&ceid=US:en,28,R12+rapporto,"ricerche salvate come feed, in ogni lingua; canale 2 del piano | giudizi: RAP alta"
+bing.com,fonte-notizie,alta,rapporto,0 Strumenti di ricerca,mondo,multilingue,libero,https://www.bing.com/news/search?q=%22PET+preform%22&format=rss&qft=sortbydate%3d%221%22 https://www.bing.com/news/search?q=%22preforme+in+PET%22&format=rss,vivo (migliore di 2 indirizzi),2,1,2026-12-04,2026-12-13,https://www.bing.com/news/search?q=%22PET+preform%22&format=rss&qft=sortbydate%3d%221%22,3,R12+rapporto,rende con i nomi propri | giudizi: RAP alta
+google.com,fonte-notizie,alta,rapporto,0 Strumenti di ricerca,mondo,multilingue,libero,,,,,,,https://www.google.com/alerts,1,R07+R12+rapporto,stesso strumento di news.google.com (indirizzi di ricerca) | giudizi: RAP alta
+petpla.net,fonte-notizie,alta,rapporto,1 Attualità,mondo,en,"parziale: titoli liberi, testo a pagamento",https://petpla.net/feed/,vivo,10,4,2026-12-11,2026-12-13,https://petpla.net/feed/,60,R02+R03+R05+R12+rapporto,giudizi: R02 alta; R03 alta; R05 alta; RAP alta
+plastech.pl,fonte-notizie,alta,rapporto,1 Attualità,Europa,en,libero,https://www.plastech.pl/en/news/rss https://www.plastech.pl/en/news/rssindex,vivo (migliore di 2 indirizzi),20,1,2026-12-11,2026-12-13,https://www.plastech.pl/en/news/tag/pet-preforms-126,50,R01+R02+R03+R04+R11+R12+rapporto,giudizi: R01 bassa; R02 media-alta; R03 alta; R04 media; R11 alta; RAP alta
+petnology.com,fonte-notizie,alta,rapporto,1 Attualità,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.petnology.com/online/news/category/preform-moulding,29,R01+R02+R03+R04+R09+R10+R11+R12+rapporto,giudizi: R02 alta; R03 bassa; R03 alta; RAP alta
+polimerica.it,fonte-notizie,alta,rapporto,1 Attualità,Italia,it,libero,https://www.polimerica.it/rss/rss.asp,vivo,10,1,2026-12-11,2026-12-13,https://www.polimerica.it/sottosezione.asp?id=114,17,R01+R09+rapporto,giudizi: R09 alta; RAP alta
+plastmagazine.it,fonte-notizie,alta,rapporto,1 Attualità,Italia,it,libero,https://www.plastmagazine.it/feed/,vivo,12,0,2026-12-11,2026-12-13,https://www.plastmagazine.it/nuovi-codici-doganali-ue-scaglie-pet/,11,R09+rapporto,giudizi: R09 alta; RAP alta
+plasticker.de,fonte-notizie,alta,R11,1 Attualità,area tedesca,de,libero,https://plasticker.de/rss/news.xml,errore HTTP 404,0,0,,2026-12-13,https://plasticker.de/preise/preise_monat_en.php,11,R04+R10+R11+rapporto,giudizi: R04 media; R11 alta
+alimarket.es,fonte-notizie,alta,R11,1 Attualità,Europa,es,libero,https://www.alimarket.es/rss,non è un feed (pagina HTML o XML rotto),0,0,,2026-12-13,https://www.alimarket.es/envase/noticia/435296/kkr-se-convierte-en-el-nuevo-accionista-mayoritario-de-logoplaste,10,R02+R03+R11+rapporto,"controllo: l'indirizzo /rss è solo un elenco; i feed veri sono https://www.alimarket.es/media/rss/envase.xml (imballaggio) e https://www.alimarket.es/media/rss/sectores/alimentacion-aguas-envasadas.xml (acque), da aggiungere alla prossima raccolta | giudizi: R02 media; R11 alta"
+elipso.org,fonte-notizie,alta,R11,1 Attualità,Europa,fr,libero,https://www.elipso.org/feed/,vivo,1,0,2026-11-23,2026-12-13,https://www.elipso.org/feed/,9,R02+R05+R11+rapporto,giudizi: R02 bassa; R05 bassa; R11 alta
+packaging-journal.de,fonte-notizie,alta,R11,1 Attualità,area tedesca,de,libero,https://packaging-journal.de/feed/,vivo,30,1,2026-12-11,2026-12-13,https://packaging-journal.de/baden-wuerttemberg-will-pfandpflicht-fuer-weitere-getraenke-lockern/,9,R11+rapporto,giudizi: R11 alta
+plasticosemrevista.com.br,fonte-notizie,alta,R11,1 Attualità,America Latina,pt,libero,https://plasticosemrevista.com.br/feed/,vivo,10,0,2026-12-11,2026-12-13,https://plasticosemrevista.com.br/pet-maior-recicladora-da-california-encerra-producao/,8,R11+rapporto,giudizi: R11 alta
+federazionegommaplastica.it,fonte-notizie,alta,rapporto,1 Attualità,Italia,it,libero,https://www.federazionegommaplastica.it/feed/,vivo,9,0,2026-12-11,2026-12-13,https://www.federazionegommaplastica.it/feed/,7,R09+rapporto,giudizi: R09 alta; RAP alta
+packagingnews.com.au,fonte-notizie,alta,R10,1 Attualità,Asia-Pacifico,en,libero,,,,,,,https://www.packagingnews.com.au/search?q=PET,5,R10+rapporto,giudizi: R10 alta
+euwid-verpackung.de,fonte-notizie,alta,R11,1 Attualità,area tedesca,de,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.euwid-verpackung.de/news/unternehmen/kunststoffverpackungen-logoplaste-wechselt-den-eigentuemer/,3,R11,giudizi: R11 alta
+plastipak.com,fonte-notizie,alta,rapporto,2 Fabbriche nel mondo,mondo,en,libero,https://www.plastipak.com/feed/,vivo,3,1,2026-12-04,2026-12-13,https://www.plastipak.com/plastipak-opens-pet-material-center-in-verbania-italy/,14,R02+R05+R09+rapporto,giudizi: R02 alta; R05 media; RAP alta
+blog.alpla.com,fonte-notizie,alta,rapporto,2 Fabbriche nel mondo,mondo,en,libero,https://blog.alpla.com/en/rss.xml https://blog.alpla.com/en/taxonomy/term/6/feed,vivo (migliore di 2 indirizzi),2,0,2026-12-04,2026-12-13,https://blog.alpla.com/en/press-release/newsroom/alpla-strengthens-presence-turkiye-new-plants-izmir-and-adana,13,R02+R05+R08+rapporto,giudizi: R02 alta; R05 media; RAP alta
+resource-recycling.com,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,mondo,en,"parziale: titoli liberi, testo a pagamento",https://resource-recycling.com/feed/ https://resource-recycling.com/plastics/feed/,vivo (migliore di 2 indirizzi),10,1,2026-12-11,2026-12-13,https://resource-recycling.com/plastics/,45,R01+R02+R04+R05+R06+R08+rapporto,giudizi: R01 alta; R04 alta; R05 alta; R06 alta; RAP alta
+petcore-europe.org,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,mondo,en,libero,https://www.petcore-europe.org/?format=feed&type=rss https://www.petcore-europe.org/news-events.feed?type=rss,vivo (migliore di 2 indirizzi),1,1,2026-12-02,2026-12-13,https://www.petcore-europe.org/news-events.html,31,R01+R03+R05+R06+R09+R12+rapporto,giudizi: R01 media; R05 alta; R06 alta; RAP alta
+forum-pet.de,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,area tedesca,de,libero,https://www.forum-pet.de/feed/,vivo,3,3,2026-12-08,2026-12-13,https://www.forum-pet.de/rpet-anteil-in-pet-getraenkeflaschen-steigt/,14,R02+R05+R11+rapporto,giudizi: R02 media; R05 alta; R11 alta; RAP alta
+euwid-recycling.com,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.euwid-recycling.com/news/policy/,13,R05+R06+rapporto,giudizi: R05 alta; R06 alta; RAP alta
+recyclingtoday.com,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,mondo,en,libero,https://www.recyclingtoday.com/rss/,vivo,20,0,2026-12-11,2026-12-13,https://www.recyclingtoday.com/indorama-ventures-debuts-pet-bottles-made-with-bio-paraxylene,9,R01+R05+R09+rapporto,giudizi: R05 alta; RAP alta
+napcor.com,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://napcor.com/news/,9,R02+R05+R11+rapporto,giudizi: R05 alta; R11 alta; RAP alta
+container-recycling.org,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,mondo,en,libero,https://www.container-recycling.org/feed/,vivo,3,0,2026-12-09,2026-12-13,https://www.container-recycling.org/feed/,9,R05+R06+R11+rapporto,giudizi: R05 alta; R06 media; R11 media-alta; RAP alta
+petbottle-rec.gr.jp,fonte-notizie,alta,R10,3 Ambiente e riciclo,Asia-Pacifico,en,libero,,,,,,,https://www.petbottle-rec.gr.jp/english/,8,R05+R10+rapporto,giudizi: R10 alta
+reloopplatform.org,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.reloopplatform.org/news/,8,R05+R06+R08+rapporto,giudizi: R05 alta; R06 media; R08 alta; RAP alta
+buonrendere.it,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,Italia,it,libero,https://buonrendere.it/feed/,vivo,3,0,2026-11-25,2026-12-13,https://buonrendere.it/feed/,6,R09+rapporto,giudizi: R09 alta; RAP alta
+wastedive.com,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,mondo,en,libero,https://www.wastedive.com/feeds/news/,vivo,10,1,2026-12-11,2026-12-13,https://www.wastedive.com/news/pet-recycling-content-closures-production-ahead-demand-curve/812685,6,R05+rapporto,giudizi: R05 alta; RAP alta
+ippr.it,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,Italia,it,libero,https://www.ippr.it/feed/,vivo,2,0,2026-11-30,2026-12-13,https://www.ippr.it/feed/,5,R09+rapporto,giudizi: R09 media-alta; RAP alta
+euwid-recycling.de,fonte-notizie,alta,R05,3 Ambiente e riciclo,area tedesca,de,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.euwid-recycling.de/maerkte/pet-neuware-deutschland/,5,R04+R05+R11,giudizi: R04 media; R05 alta; R11 media
+ecodallecitta.it,fonte-notizie,alta,R09,3 Ambiente e riciclo,Italia,it,errore 504 alla riprova,,,,,,,https://www.ecodallecitta.it/wp-content/uploads/2026/06/REPORT_Assorimap-dati-2025.pdf,3,R04+R09,R09 alta; da riprovare | giudizi: R09 alta
+sustainableplastics.com,fonte-notizie,alta,R04,3 Ambiente e riciclo,mondo,en,bloccata agli script,,,,,,,https://www.sustainableplastics.com/news/resin-prices,2,R04+R05,"controllo: rivista sulla plastica sostenibile, non di prezzi | giudizi: R04 alta; R05 media-alta"
+assorimap.it,fonte-notizie,alta,rapporto,3 Ambiente e riciclo,Italia,it,libero,,,,,,,https://www.assorimap.it/,1,R09+rapporto,giudizi: R09 alta; RAP alta
+pti-usa.com,fonte-notizie,alta,rapporto,4 Tecnologia di produzione,mondo,en,libero,https://www.pti-usa.com/feed/,vivo,1,0,2026-11-17,2026-12-13,https://www.pti-usa.com/feed/,1,R12+rapporto,giudizi: R12 alta; RAP alta
+bmt-ni.com,fonte-notizie,alta,R12,4 Tecnologia di produzione,mondo,en,libero,https://www.bmt-ni.com/feed/,errore HTTP 404,0,0,,2026-12-13,https://www.bmt-ni.com/feed/,1,R12,giudizi: R12 alta
+husky.co,fonte-notizie,alta,rapporto,5 Macchine e sistemi,mondo,en,bloccata agli script,,,,,,,https://www.husky.co/en/about-us/news/,15,R03+R12+rapporto,giudizi: R03 alta; R12 alta; RAP alta
+plasticsmachinerymanufacturing.com,fonte-notizie,alta,rapporto,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.plasticsmachinerymanufacturing.com/blow-molding,15,R03+rapporto,giudizi: R03 alta; RAP alta
+sipasolutions.com,fonte-notizie,alta,rapporto,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.sipasolutions.com/en/news,12,R03+R05+R09+rapporto,giudizi: R03 alta; R09 alta; RAP alta
+sidel.com,fonte-notizie,alta,rapporto,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.sidel.com/about/media/press-releases/,10,R03+R10+rapporto,giudizi: R03 alta; RAP alta
+sacmi.com,fonte-notizie,alta,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://sacmi.com/en-us/closures-preforms-containers/news,9,R03+R04+R09,giudizi: R03 alta; R09 media
+khs.com,fonte-notizie,alta,rapporto,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.khs.com/en/company/news/press-releases/detail/khs-stretch-blow-molding-technology-established-on-the-market-continuously-optimized,6,R02+R03+rapporto,giudizi: R03 alta; RAP alta
+blog.sipa.it,fonte-notizie,alta,R03,5 Macchine e sistemi,Italia,it,libero,,,,,,,https://blog.sipa.it/,1,R03,giudizi: R03 alta
+competence.khs.com,fonte-notizie,alta,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://competence.khs.com/en/012014-striving-for-success/pet-round-table/,1,R02+R03,"controllo: è la rivista di KHS, quindi macchine | giudizi: R03 alta"
+eurekalert.org,fonte-notizie,alta,rapporto,6 Ricerca e brevetti,mondo,en,libero,,,,,,,https://www.eurekalert.org/news-releases/1121061,12,R07+rapporto,giudizi: R07 alta; RAP alta
+onlinelibrary.wiley.com,fonte-notizie,alta,rapporto,6 Ricerca e brevetti,mondo,en,libero,https://onlinelibrary.wiley.com/feed/10991522/most-recent https://onlinelibrary.wiley.com/feed/15482634/most-recent,vivo (migliore di 2 indirizzi),60,3,2026-12-12,2026-12-13,https://onlinelibrary.wiley.com/feed/15482634/most-recent,3,R07+rapporto,giudizi: R07 alta; R07 media; RAP alta
+spglobal.com,fonte-notizie,alta,R04,7 Mercato e prezzi,mondo,en,bloccata agli script; articoli si aprono nel browser,,,,,,,https://www.spglobal.com/energy/en/news-research/latest-news/chemicals,25,R01+R04+R06+R08+R10+R11+rapporto,"elenco vuoto, singoli articoli leggibili | giudizi: R04 alta"
+polymerupdate.com,fonte-notizie,alta,rapporto,7 Mercato e prezzi,Asia-Pacifico,en,libero,https://www.polymerupdate.com/rss,errore HTTP 404,0,0,,2026-12-13,https://www.polymerupdate.com/,24,R01+R04+R05+R10+rapporto,giudizi: R01 alta; R04 media; R10 alta; RAP alta
+chemorbis.com,fonte-notizie,alta,rapporto,7 Mercato e prezzi,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.chemorbis.com/en/plastics-news/,24,R01+R04+R11+rapporto,giudizi: R01 media-alta; R04 alta; R11 alta; RAP alta
+ccfgroup.com,fonte-notizie,alta,rapporto,7 Mercato e prezzi,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.ccfgroup.com/,24,R01+R04+R10+rapporto,giudizi: R01 alta; R04 alta; R10 alta; RAP alta
+argusmedia.com,fonte-notizie,alta,R04,7 Mercato e prezzi,mondo,en,bloccata agli script; si apre nel browser,,,,,,,https://www.argusmedia.com/en/news-and-insights/latest-market-news,18,R01+R04+R06+R08+R10+rapporto,notizie gratuite leggibili | giudizi: R04 alta
+kiweb.de,fonte-notizie,alta,R11,7 Mercato e prezzi,area tedesca,de,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.kiweb.de/,13,R04+R05+R11,giudizi: R04 media; R11 alta
+icis.com,fonte-notizie,alta,R04,7 Mercato e prezzi,mondo,en,bloccata agli script; si apre nel browser,,,,,,,https://www.icis.com/explore/commodities/chemicals/polyethylene-terephthalate/,13,R01+R04+rapporto,biblioteca notizie leggibile; feed dichiarato ma vuoto | giudizi: R04 alta
+oilchem.net,fonte-notizie,alta,R10,7 Mercato e prezzi,Asia-Pacifico,zh,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.oilchem.net/26-1211-08-a957c0f3e01305d4.html,7,R10+rapporto,giudizi: R10 alta
+plast.sci99.com,fonte-notizie,alta,R10,7 Mercato e prezzi,Asia-Pacifico,zh,"parziale: titoli liberi, testo a pagamento",,,,,,,https://plast.sci99.com/info/1_45606_46045908_1.html,7,R10+rapporto,giudizi: R10 alta
+fiber.oilchem.net,fonte-notizie,alta,R10,7 Mercato e prezzi,Asia-Pacifico,zh,"parziale: titoli liberi, testo a pagamento",,,,,,,https://fiber.oilchem.net/fiber/polyesterbottle.shtml,5,R10+rapporto,giudizi: R10 alta
+cnc.ccfgroup.com,fonte-notizie,alta,R10,7 Mercato e prezzi,Asia-Pacifico,zh,"parziale: titoli liberi, testo a pagamento",,,,,,,https://cnc.ccfgroup.com/informs/pet-bottle-chip.html,3,R10+rapporto,giudizi: R10 alta
+sci99.com,fonte-notizie,alta,R10,7 Mercato e prezzi,Asia-Pacifico,zh,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.sci99.com/,2,R10+rapporto,giudizi: R10 alta
+fibre2fashion.com,fonte-notizie,alta,fase D (Claude),8 Materie prime e geopolitica,mondo,en,libero,,,,,,,https://www.fibre2fashion.com/news/textile-news/polyester,2,R01+R04,"fase D: la fonte gratuita più regolare su PX, PTA, MEG e poliestere"
+globaltradealert.org,fonte-notizie,alta,rapporto,9 Frontiera commerciale,mondo,en,libero,,,,,,,https://globaltradealert.org/activity-tracker,7,R01+R04+rapporto,giudizi: R04 alta; RAP alta
+gov.uk,fonte-notizie,alta,R04,9 Frontiera commerciale,Europa,en,libero,,,,,,,https://www.gov.uk/government/news/tra-opens-new-safeguard-investigation-into-pet,6,R04+R06+R12+rapporto,giudizi: R04 alta
+squirepattonboggs.com,fonte-notizie,alta,R04,9 Frontiera commerciale,mondo,en,libero,,,,,,,https://www.squirepattonboggs.com/insights/publications/eu-pet-safeguard-investigation/,5,R01+R04+rapporto,giudizi: R04 alta
+gtai.de,fonte-notizie,alta,rapporto,9 Frontiera commerciale,area tedesca,de,libero,,,,,,,https://www.gtai.de/de/trade/eu/zoll/antidumping-pet-vietnam-1900214,3,R04+rapporto,giudizi: R04 alta; RAP alta
+environment.ec.europa.eu,fonte-notizie,alta,R06,10 Norme e politiche,Europa,en,libero,https://environment.ec.europa.eu/node/92/rss_en,vivo,30,0,2026-12-11,2026-12-13,https://environment.ec.europa.eu/topics/plastics/single-use-plastics_en,14,R06+R12+rapporto,giudizi: R06 media; R06 alta
+europen-packaging.eu,fonte-notizie,alta,rapporto,10 Norme e politiche,Europa,en,libero,,,,,,,https://www.europen-packaging.eu/news/ppwr-update-on-secondary-legislation/,13,R06+rapporto,giudizi: R06 alta; RAP alta
+packaginglaw.com,fonte-notizie,alta,rapporto,10 Norme e politiche,mondo,en,libero,,,,,,,https://www.packaginglaw.com/news/eu-commission-launches-public-consultation-bio-based-plastic-packaging-under-ppwr,11,R06+rapporto,giudizi: R06 alta; RAP alta
+packagingeurope.com,fonte-notizie,alta,rapporto,11 Clienti a valle,mondo,en,libero,https://www.packagingeurope.com/latest/rss https://www.packagingeurope.com/latest/rss/,vivo (migliore di 2 indirizzi),15,0,2026-12-11,2026-12-13,https://www.packagingeurope.com/european-pet-market-strained-as-supply-tightens-and-costs-surge/,56,R01+R02+R03+R04+R05+R06+R08+R11+rapporto,giudizi: R02 media; R03 media; R04 alta; R05 media; R06 alta; R08 alta; RAP alta
+beveragedaily.com,fonte-notizie,alta,rapporto,11 Clienti a valle,mondo,en,libero,https://www.beveragedaily.com/arc/outboundfeeds/rss/,vivo,20,0,2026-12-11,2026-12-13,https://www.beveragedaily.com/arc/outboundfeeds/rss/,7,R02+R08+rapporto,giudizi: R02 bassa; R08 alta; RAP alta
+alcircle.com,fonte-notizie,alta,fase D (Claude),12 Materiali concorrenti,mondo,en,libero,,,,,,,https://www.alcircle.com/,0,R14-R20,lattine e alluminio
+faerch.com,fonte-notizie,alta,rapporto,13 Altri usi del PET,mondo,en,libero,,,,,,,https://www.faerch.com/en/news,1,R05+rapporto,giudizi: R05 alta; RAP alta
+breakfreefromplastic.org,fonte-notizie,alta,rapporto,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://www.breakfreefromplastic.org/2026/12/09/global-supermarket-audits-reveal-how-food-retailers-contribute-to-plastic-pollution/,5,R08+rapporto,giudizi: R08 alta; RAP alta
+beuc.eu,fonte-notizie,alta,rapporto,14 Opinione pubblica e cause,Europa,en,libero,https://www.beuc.eu/rss/publications/News,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-07-31,2026-12-13,https://www.beuc.eu/news/major-step-against-plastic-bottle-greenwashing-french-court-condemns-volvic,4,R08+rapporto,giudizi: R08 alta; RAP alta
+foodpackagingforum.org,fonte-notizie,alta,rapporto,15 Salute e richiami,mondo,en,libero,https://www.foodpackagingforum.org/news/feed/,vivo,10,0,2026-12-09,2026-12-13,https://foodpackagingforum.org/news,16,R06+R08+R10+rapporto,giudizi: R06 alta; R08 media-alta; RAP alta
+eurofins.com,fonte-notizie,alta,R06,15 Salute e richiami,mondo,en,bloccata agli script,,,,,,,https://www.eurofins.com/consumer-product-testing/media-centre/news/chemicals-monthly-bulletin-june-2026/,3,R06,giudizi: R06 alta
+naturalmineralwaterseurope.org,fonte-notizie,alta,rapporto,16 Consumi e stagione,mondo,en,libero,,,,,,,https://naturalmineralwaterseurope.org/news/,11,R06+R08+rapporto,giudizi: R06 alta; R08 alta; RAP alta
+beverfood.com,fonte-notizie,alta,rapporto,16 Consumi e stagione,Italia,it,libero,https://www.beverfood.com/feed/,vivo,48,0,2026-12-12,2026-12-13,https://www.beverfood.com/annuario-acquitalia-2026-27-numeri-aziende-scenari-acque-minerali/,9,R09+rapporto,giudizi: R09 alta; RAP alta
+packagingdive.com,fonte-notizie,alta,rapporto,17 Finanza e proprietà,mondo,en,libero,https://www.packagingdive.com/feeds/news/,vivo,10,1,2026-12-11,2026-12-13,https://www.packagingdive.com/feeds/news/,24,R02+R04+R05+R06+R08+rapporto,giudizi: R02 media; R04 alta; R05 alta; R06 media; R08 alta; RAP alta
+alpek.com,fonte-notizie,alta,rapporto,17 Finanza e proprietà,mondo,en,libero,https://www.alpek.com/feed/,vivo,3,0,2026-11-25,2026-12-13,https://alpek.com/investor-center,18,R01+R04+rapporto,giudizi: R01 media; R04 alta; RAP alta
+indoramaventures.com,fonte-notizie,alta,rapporto,17 Finanza e proprietà,mondo,en,libero,,,,,,,https://www.indoramaventures.com/en/updates/press-releases,11,R01+R04+R10+rapporto,giudizi: R01 bassa; R01 media; R04 alta; RAP alta
+beta.indoramaventures.com,fonte-notizie,alta,rapporto,17 Finanza e proprietà,mondo,en,libero,,,,,,,https://beta.indoramaventures.com/news/earnings-releases/indorama-ventures-reports-63-rise-in-nine-month-2026-ebitda-reaffirms-2028-targets,9,R01+R04+rapporto,giudizi: R01 media; R04 alta; RAP alta
+cetie.org,fonte-notizie,alta,rapporto,18 Standard tecnici,mondo,en,libero,,,,,,,https://www.cetie.org/en/packaging-standards-working-groups-&-publications_4_202.html,7,R02+R06+rapporto,giudizi: R06 alta; RAP alta
+epbp.org,fonte-notizie,alta,R05,18 Standard tecnici,mondo,en,libero,,,,,,,https://www.epbp.org/,1,R05,giudizi: R05 alta
+youtube.com,fonte-notizie,alta,rapporto,"21 Fiere, eventi e formati",mondo,multilingue,libero,https://www.youtube.com/feeds/videos.xml?channel_id=UC-0NPv_yqWRa4hJVNXHFXcw https://www.youtube.com/feeds/videos.xml?channel_id=UC0E6Z5NkN2EXeNEhzLyC2Kg,vivo (migliore di 2 indirizzi),1,0,2026-11-24,2026-12-13,https://www.youtube.com/feeds/videos.xml?channel_id=UCXIkr0SRTnZO4_QpZozvCCA,24,R12+rapporto,"canali dei costruttori (Husky, SIPA) e di Petcore; @PETnology è un falso amico | giudizi: R12 alta; R12 media-alta; R12 media; R12 media-bassa; R12 bassa; RAP alta"
+podomatic.com,fonte-notizie,alta,rapporto,"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.podomatic.com/podcasts/icisnews-europe/episodes/2026-11-16T03_56_30-08_00,3,R12+rapporto,giudizi: R12 alta; RAP alta
+icisnews-europe.podomatic.com,fonte-notizie,alta,rapporto,"21 Fiere, eventi e formati",mondo,en,libero,https://icisnews-europe.podomatic.com/rss2.xml,vivo,9,1,2026-12-07,2026-12-13,https://icisnews-europe.podomatic.com/rss2.xml,1,R12+rapporto,giudizi: R12 alta; RAP alta
+plasticsnews.com,fonte-notizie,media-alta,R05,1 Attualità,mondo,en,"bloccata agli script; titoli liberi, testo a pagamento",https://www.plasticsnews.com/rss,errore HTTP 403,0,0,,2026-12-13,https://www.plasticsnews.com/news/machinery,19,R01+R02+R03+R04+R05+R10+rapporto,giudizi: R04 alta; R05 media-alta
+packaging-gateway.com,fonte-notizie,media-alta,rapporto,1 Attualità,mondo,en,bloccata agli script,https://www.packaging-gateway.com/feed/,errore HTTP 403,0,0,,2026-12-13,https://www.packaging-gateway.com/feed/,10,R02+R06+R08+R10+rapporto,giudizi: R02 media-alta; R08 media; RAP media-alta
+plastonline.org,fonte-notizie,media-alta,rapporto,1 Attualità,Italia,it,bloccata agli script,https://www.plastonline.org/feed/,vivo,10,1,2026-12-10,2026-12-13,https://plastonline.org/,8,R03+R09+rapporto,giudizi: R09 media-alta; RAP media-alta
+packagingmea.com,fonte-notizie,media-alta,R02,1 Attualità,mondo,en,"parziale: titoli liberi, testo a pagamento",https://www.packagingmea.com/feed/,vivo,10,1,2026-12-11,2026-12-13,https://www.packagingmea.com/uganda-breaks-ground-on-ugx-29-billion-packaging-plant-to-reduce-import-dependence/,6,R02+R11+rapporto,giudizi: R02 media-alta; R11 media
+plastix.it,fonte-notizie,media-alta,rapporto,1 Attualità,Italia,it,libero,https://www.plastix.it/feed/,vivo,10,1,2026-12-11,2026-12-13,https://www.plastix.it/,5,R09+rapporto,giudizi: R09 media-alta; RAP media-alta
+interempresas.net,fonte-notizie,media-alta,R11,1 Attualità,America Latina,es,libero,,,,,,,https://www.interempresas.net/Plastico/672170-Tecnicas-Reunidas-realizara-ingenieria-conceptual-planta-reciclaje-quimico-PET-Alemania.html,5,R11,giudizi: R11 media-alta
+arandanet.com.br,fonte-notizie,media-alta,R11,1 Attualità,America Latina,pt,libero,,,,,,,https://www.arandanet.com.br/revista/pi/noticia/14092-PETtalk-2027-segue-com-inscricoes-abertas.html,5,R11,giudizi: R11 media-alta
+reteambiente.it,fonte-notizie,media-alta,rapporto,1 Attualità,Italia,it,libero,https://www.reteambiente.it/rss/news.xml,vivo,20,0,2026-12-11,2026-12-13,http://www.reteambiente.it/news/65214/imballaggi-restyling-nazionale-al-via/,4,R09+rapporto,giudizi: R09 media-alta; RAP media-alta
+kunststoffweb.de,fonte-notizie,media-alta,rapporto,1 Attualità,area tedesca,de,"parziale: titoli liberi, testo a pagamento",https://www.kunststoffweb.de/rss/?f=kunststoffweb_ticker_tag,vivo,7,0,2026-12-11,2026-12-13,https://www.kunststoffweb.de/,4,R02+rapporto,giudizi: R02 media-alta; RAP media-alta
+plastinfo.ru,fonte-notizie,media-alta,R11,1 Attualità,Russia,ru,libero,https://plastinfo.ru/news.xml,vivo,10,0,2026-12-10,2026-12-13,https://plastinfo.ru/information/news/,4,R11+rapporto,giudizi: R11 media-alta
+ambienteplastico.com,fonte-notizie,media-alta,R11,1 Attualità,America Latina,es,libero,,,,,,,https://ambienteplastico.com/piovan-genesys-hertz-secado-pet-rpet-radiofrecuencia/,4,R11+rapporto,giudizi: R11 media-alta
+mexicobusiness.news,fonte-notizie,media-alta,fase C (Claude),1 Attualità,America Latina,en,libero,,,,,,,https://mexicobusiness.news/,0,R13,"Messico: riciclato, prezzi, imbottigliatori"
+renewable-carbon.eu,fonte-notizie,media-alta,rapporto,3 Ambiente e riciclo,Europa,en,libero,https://renewable-carbon.eu/news/feed/,vivo,10,0,2026-12-11,2026-12-13,https://renewable-carbon.eu/news/unist-uses-light-and-heat-to-turn-waste-pet-bottles-into-chemical-feedstock/,14,R01+R05+rapporto,giudizi: R01 media; R05 media-alta; RAP media-alta
+petrecycling.ch,fonte-notizie,media-alta,R11,3 Ambiente e riciclo,area tedesca,multilingue,libero,,,,,,,https://petrecycling.ch/aktuelles/neue-branchenvereinbarung-sichert-qualitaet-des-schweizer-recycling-pet/,7,R05+R11+rapporto,giudizi: R11 media-alta
+riciclanews.it,fonte-notizie,media-alta,rapporto,3 Ambiente e riciclo,Italia,it,libero,https://www.riciclanews.it/feed,vivo,10,0,2026-12-11,2026-12-13,https://www.riciclanews.it/primopiano/imballaggi-arera-indaga-sulla-copertura-dei-costi-della-differenziata_48459.html,4,R09+rapporto,giudizi: R09 media; RAP media-alta
+bvse.de,fonte-notizie,media-alta,R05,3 Ambiente e riciclo,area tedesca,de,libero,https://www.bvse.de/gut-informiert-kunststoffrecycling/nachrichten-recycling.feed?type=rss,vivo,2,0,2026-11-27,2026-12-13,https://www.bvse.de/gut-informiert-kunststoffrecycling/nachrichten-recycling/13307-eu-kommission-leitet-schutzmassnahmenuntersuchung-zu-pet-importen-ein.html,3,R05,giudizi: R05 media-alta
+starlinger.com,fonte-notizie,media-alta,rapporto,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.starlinger.com/en/news/,1,R05+rapporto,giudizi: R05 media-alta; RAP media-alta
+sunsirs.com,fonte-notizie,media-alta,rapporto,7 Mercato e prezzi,Asia-Pacifico,en,libero,https://www.sunsirs.com/rss,errore HTTP 404,0,0,,2026-12-13,https://www.sunsirs.com/uk/detail_news-30724.html,37,R01+R04+R10+rapporto,giudizi: R01 media; R04 media; R10 alta; RAP media-alta
+futures.stockstar.com,fonte-notizie,media-alta,fase D (Claude),7 Mercato e prezzi,Asia-Pacifico,zh,libero,,,,,,,https://futures.stockstar.com/,0,R14-R20,"chiusura giornaliera dei future cinesi su PET per bottiglie, PTA e glicole"
+opis.com,fonte-notizie,media-alta,rapporto,8 Materie prime e geopolitica,mondo,en,libero,,,,,,,https://www.opis.com/resources/energy-market-news-from-opis/chinas-polyester-industry-faces-margin-erosion-as-supply-chain-volatility-hits/,12,R01+R10+rapporto,giudizi: R01 media-alta; RAP media-alta
+packaginginsights.com,fonte-notizie,media-alta,R06,10 Norme e politiche,mondo,en,libero,,,,,,,https://www.packaginginsights.com/news.html,21,R05+R06+R08+R10+R11+R12+rapporto,giudizi: R05 media; R06 media-alta; R08 media
+resource-cns.cnsmedia.com,fonte-notizie,media-alta,R06,10 Norme e politiche,mondo,en,libero,https://resource-cns.cnsmedia.com/rss/pinews.xml,vivo,50,0,2026-12-11,2026-12-13,https://resource-cns.cnsmedia.com/rss/pinews.xml,4,R02+R05+R06+R08,controllo: è il feed di Packaging Insights | giudizi: R02 bassa; R05 media; R06 media-alta; R08 media
+containerrecycling.app.neoncrm.com,fonte-notizie,media-alta,R11,10 Norme e politiche,mondo,en,libero,,,,,,,https://containerrecycling.app.neoncrm.com/forms/weekly-headlines-sign-up,2,R06+R11,giudizi: R06 media; R11 media-alta
+duh.de,fonte-notizie,media-alta,rapporto,12 Materiali concorrenti,area tedesca,de,libero,,,,,,,https://www.duh.de/presse/pressemitteilungen/pressemitteilung/gesetzliche-mehrwegquote-fuer-getraenke-weit-verfehlt-deutsche-umwelthilfe-fordert-schnelle-unterstuet/,4,R08+rapporto,giudizi: R08 media-alta; RAP media-alta
+packagingnews.co.uk,fonte-notizie,media-alta,rapporto,13 Altri usi del PET,Europa,en,libero,https://www.packagingnews.co.uk/feed https://www.packagingnews.co.uk/news/feed,vivo (migliore di 2 indirizzi),10,1,2026-12-11,2026-12-13,https://www.packagingnews.co.uk/top-story/drs-trays-who-gets-the-good-plastic-11-12-2026,13,R02+R08+rapporto,giudizi: R02 media-alta; R08 media-alta; RAP media-alta
+ciel.org,fonte-notizie,media-alta,fase D (Claude),14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://www.ciel.org/,0,R14-R20,trattato ONU sulla plastica
+bottledwater.org,fonte-notizie,media-alta,rapporto,16 Consumi e stagione,mondo,en,libero,,,,,,,https://bottledwater.org/nr/bottled-water-continues-to-rank-the-highest-among-americans-most-preferred-beverages/,4,R08+rapporto,giudizi: R08 media-alta; RAP media-alta
+bebeez.it,fonte-notizie,media-alta,rapporto,17 Finanza e proprietà,Italia,it,"parziale: titoli liberi, testo a pagamento",https://bebeez.it/feed/,vivo,200,0,2026-12-13,2026-12-13,https://bebeez.it/private-equity/il-sesto-fondo-di-igi-investimenti-vende-il-74-di-nuovaplast-al-gigante-brasiliano-valgroup/,6,R09+rapporto,giudizi: R09 media; RAP media-alta
+ilsole24ore.com,fonte-notizie,media-alta,rapporto,17 Finanza e proprietà,Italia,it,"parziale: titoli liberi, testo a pagamento",https://www.ilsole24ore.com/rss/economia--industria.xml,vivo,37,0,2026-12-12,2026-12-13,https://www.ilsole24ore.com/,3,R08+R09+rapporto,giudizi: R09 media-alta; RAP media-alta
+plasticsrecycling.org,fonte-notizie,media-alta,rapporto,18 Standard tecnici,mondo,en,libero,,,,,,,https://plasticsrecycling.org/resources/apr-expands-pcr-certification-program-to-verify-recycled-content-in-plastic-products/,4,R05+rapporto,giudizi: R05 media-alta; RAP media-alta
+recyclass.eu,fonte-notizie,media-alta,rapporto,18 Standard tecnici,Europa,en,libero,,,,,,,https://recyclass.eu/news/,2,R05+rapporto,giudizi: R05 media-alta; RAP media-alta
+indianchemicalnews.com,fonte-notizie,media,R01+R04+R10,1 Attualità,Asia-Pacifico,en,libero,https://www.indianchemicalnews.com/feed,vivo,50,0,2026-12-13,2026-12-13,https://www.indianchemicalnews.com/regulatory/eu-weighs-safeguard-measures-as-import-pressure-hits-pet-chemicals-industry-32602,14,R01+R04+R10+rapporto,giudizi: R01 media; R04 media; R10 media
+k-zeitung.de,fonte-notizie,media,R03+R11,1 Attualità,area tedesca,de,libero,https://k-zeitung.de/rss.xml https://www.k-zeitung.de/feed/,vivo (migliore di 2 indirizzi),30,0,2026-12-12,2026-12-13,https://k-zeitung.de/rss.xml,14,R03+R05+R11,giudizi: R03 media; R11 media
+ptonline.com,fonte-notizie,media,R04,1 Attualità,mondo,en,bloccata agli script; si apre nel browser,https://www.ptonline.com/rss/news,vivo,7,1,2026-12-11,2026-12-13,https://www.ptonline.com/news/higher-output-machines-debut-for-hdpe-caps-pet-preforms,13,R02+R03+R04+R05+R12+rapporto,"feed dichiarato, non interrogato | giudizi: R02 bassa; R04 media; R05 bassa"
+plasticstoday.com,fonte-notizie,media,R02+R04,1 Attualità,mondo,en,bloccata agli script; si apre nel browser,https://www.plasticstoday.com/rss.xml,vivo,50,0,2026-12-11,2026-12-13,https://www.plasticstoday.com/rss.xml,13,R01+R02+R03+R04+R05+R09+rapporto,giudizi: R02 media; R03 bassa; R04 media
+wkaiglobal.com,fonte-notizie,media,R10,1 Attualità,Asia-Pacifico,zh,libero,,,,,,,https://wkaiglobal.com/blogs/india-confirms-continuation-of-anti-dumping-duties-on-chinese-pet-resin-after-first-sunset-review,8,R01+R06+R10,giudizi: R10 media
+adsalecprj.com,fonte-notizie,media,R03+R10,1 Attualità,Asia-Pacifico,zh,libero,https://www.adsalecprj.com/en/rss,errore HTTP 404,0,0,,2026-12-13,https://www.adsalecprj.com/en/,8,R03+R10,giudizi: R03 media; R10 media
+canplastics.com,fonte-notizie,media,R11,1 Attualità,mondo,en,"parziale: titoli liberi, testo a pagamento",https://www.canplastics.com/feed/,vivo,29,0,2026-12-11,2026-12-13,https://www.canplastics.com/,7,R03+R11,giudizi: R03 bassa; R11 media
+embalagemmarca.com.br,fonte-notizie,media,R02+R11,1 Attualità,America Latina,pt,libero,https://embalagemmarca.com.br/feed/,vivo,10,1,2026-12-07,2026-12-13,https://embalagemmarca.com.br/cargill-azeites-garrafa-pet/,7,R02+R11,giudizi: R02 media; R11 media
+ssnp.co.jp,fonte-notizie,media,R10,1 Attualità,Asia-Pacifico,ja,"parziale: titoli liberi, testo a pagamento",https://www.ssnp.co.jp/beverage/feed/,vivo,19,2,2026-12-11,2026-12-13,https://www.ssnp.co.jp/beverage/713349/,6,R10+rapporto,giudizi: R10 media
+ctee.com.tw,fonte-notizie,media,R10,1 Attualità,Asia-Pacifico,zh,bloccata agli script,,,,,,,https://www.ctee.com.tw/news/20260722701683-430503,5,R10,giudizi: R10 media
+alimentibevande.it,fonte-notizie,media,R09,1 Attualità,Italia,it,libero,https://www.alimentibevande.it/feed/,vivo,5,0,2026-12-11,2026-12-13,https://www.alimentibevande.it/imbottigliamento/impianti/latteria-sociale-valtellina-sceglie-una-stiro-soffiatrice-rotativa-di-smi-per-le-sue-bottiglie-in-pet/,5,R09,giudizi: R09 media
+mundoplast.com,fonte-notizie,media,R11,1 Attualità,America Latina,es,libero,https://mundoplast.com/feed/,vivo,50,5,2026-12-11,2026-12-13,https://mundoplast.com/feed/,5,R11,giudizi: R11 media
+rupec.ru,fonte-notizie,media,R11,1 Attualità,Russia,ru,libero,,,,,,,https://rupec.ru/news/58135/,5,R11,giudizi: R11 media
+vietnamnews.vn,fonte-notizie,media,R10,1 Attualità,Asia-Pacifico,en,libero,https://vietnamnews.vn/rss/economy.rss,vivo,20,0,2026-12-13,2026-12-13,https://vietnamnews.vn/economy/1802291/epr-scheme-boosts-incentives-for-plastic-recycling.html,4,R10,giudizi: R10 media
+en.antaranews.com,fonte-notizie,media,R10,1 Attualità,Asia-Pacifico,en,libero,https://en.antaranews.com/rss/news.xml,vivo,50,0,2026-12-13,2026-12-13,https://en.antaranews.com/news/426009/indonesia-steps-up-packaging-recycling-to-advance-green-industry,4,R10+rapporto,giudizi: R10 media
+hkbs.co.kr,fonte-notizie,media,R10,1 Attualità,Asia-Pacifico,ko,libero,https://www.hkbs.co.kr/rss/allArticle.xml,vivo,50,0,2026-12-13,2026-12-13,https://www.hkbs.co.kr/news/articleView.html?idxno=820427,4,R10+rapporto,giudizi: R10 media
+italiaimballaggio.it,fonte-notizie,media,R09,1 Attualità,Italia,it,bloccata agli script,https://www.italiaimballaggio.it/rss.xml,vivo,40,0,2026-12-11,2026-12-13,https://www.italiaimballaggio.it/,4,R09,giudizi: R09 media
+renewablematter.eu,fonte-notizie,media,R09,1 Attualità,Italia,en,libero,,,,,,,https://www.renewablematter.eu/,4,R09,giudizi: R09 media
+plastik-ambalaj.com,fonte-notizie,media,R11,1 Attualità,Turchia,tr,libero,,,,,,,https://www.plastik-ambalaj.com/tr/26-guncel-haberler/4634-alpla-dan-tuerkiye-ye-30-milyon-euroluk-iki-yeni-fabrika-yat-r-m,4,R11+rapporto,giudizi: R11 media
+foodbusinessmea.com,fonte-notizie,media,R11,1 Attualità,altro,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.foodbusinessmea.com/sadafco-invests-us6-9m-in-high-speed-production-line/,4,R11,giudizi: R11 media
+thansettakij.com,fonte-notizie,media,R10,1 Attualità,Asia-Pacifico,th,libero,,,,,,,https://www.thansettakij.com/sustainable/environment/667558,3,R10,giudizi: R10 media
+thepackman.in,fonte-notizie,media,R02,1 Attualità,Asia-Pacifico,en,libero,https://thepackman.in/feed/,vivo,10,1,2026-12-10,2026-12-13,https://thepackman.in/manjushree-technopack-showcases-scale-innovation-and-rebranding-vision-at-plastindia-2026/,3,R02,giudizi: R02 media
+packagingmag.co.za,fonte-notizie,media,R11,1 Attualità,Medio Oriente e Africa,en,libero,https://www.packagingmag.co.za/feed/,vivo,5,0,2026-12-07,2026-12-13,https://www.packagingmag.co.za/feed/,3,R02+R11,giudizi: R02 bassa; R11 media
+interplast.pt,fonte-notizie,media,R11,1 Attualità,Europa,pt,libero,,,,,,,https://www.interplast.pt/Artigos/672363-Tecnicas-Reunidas-vai-desenvolver-unidade-para-reciclar-70-mil-toneladas-de-PET-por-ano.html,3,R11,giudizi: R11 media
+plasticsinfo.co.za,fonte-notizie,media,R11,1 Attualità,Medio Oriente e Africa,en,libero,,,,,,,https://plasticsinfo.co.za/2026/11/17/plastics-sa-agm-highlights-industry-resilience-and-priorities-for-growth/,3,R11,giudizi: R11 media
+paiscircular.cl,fonte-notizie,media,R11,1 Attualità,America Latina,es,libero,,,,,,,https://www.paiscircular.cl/reutilizacion/debate-por-modificaciones-a-la-ley-chao-bolsas-plasticas-deja-en-evidencia-las-debilidades-del-modelo-reutilizable/,3,R11,giudizi: R11 media
+istitutoimballaggio.org,fonte-notizie,media,R09,1 Attualità,Italia,it,libero,https://istitutoimballaggio.org/feed/,errore HTTP 502,0,0,,2026-12-13,https://istitutoimballaggio.org/Categoria/notizie/,2,R09,giudizi: R09 media
+verpakkingsmanagement.nl,fonte-notizie,media,R11,1 Attualità,Europa,nl,libero,,,,,,,https://www.verpakkingsmanagement.nl/duurzame-verpakkingen/drankenkartons-mogelijk-zwaarder-belast-als-zuivelproducenten-statiegeld-ontwijken,2,R11,giudizi: R11 media
+plastics.ru,fonte-notizie,media,R11,1 Attualità,Russia,ru,libero,,,,,,,https://plastics.ru/publications/news/ruplastika-2027-gotovitsya-vstrechat-gostey-na-vdnkh-ekspo/,2,R11,giudizi: R11 media
+engarrafadormoderno.com.br,fonte-notizie,media,R11,1 Attualità,America Latina,pt,libero,,,,,,,https://engarrafadormoderno.com.br/mundo/valgroup-redireciona-investimentos-para-acelerar-crescimento-estrategico-na-europa,2,R11,giudizi: R11 media
+unipack.ru,fonte-notizie,media,R11,1 Attualità,Russia,ru,libero,,,,,,,https://www.unipack.ru/,1,R11,giudizi: R11 media
+eepurl.com,fonte-notizie,media,R11,1 Attualità,altro,en,"parziale: titoli liberi, testo a pagamento",,,,,,,http://eepurl.com/HuyXT,1,R11,giudizi: R11 media
+kaohooninternational.com,fonte-notizie,media,R01+R04+R10,2 Fabbriche nel mondo,mondo,en,libero,https://www.kaohooninternational.com/feed,vivo,10,0,2026-12-12,2026-12-13,https://www.kaohooninternational.com/markets/578251,17,R01+R04+R10+rapporto,segue Indorama; lo stato «scartata» del grezzo è contraddetto dal rapporto | giudizi: R01 media; R04 media; R10 media
+pactgroup.com,fonte-notizie,media,R10,2 Fabbriche nel mondo,Asia-Pacifico,en,libero,https://pactgroup.com/feed/ https://pactgroup.com/news/feed/,fermo (nessuna voce negli ultimi 30 giorni) (migliore di 2 indirizzi),0,0,2026-10-20,2026-12-13,https://pactgroup.com/news/,9,R02+R10+rapporto,giudizi: R10 media
+retalgroup.com,fonte-notizie,media,R02,2 Fabbriche nel mondo,mondo,en,libero,https://www.retalgroup.com/feed/,vivo,1,0,2026-12-09,2026-12-13,https://www.retalgroup.com/retal-pa-marks-ten-years-of-us-manufacturing-alongside-pack-expo-participation/,7,R02+rapporto,giudizi: R02 media
+resilux.com,fonte-notizie,media,R02,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.resilux.com/en/about-us/news,5,R02,giudizi: R02 media
+petainer.com,fonte-notizie,media,R02,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.petainer.com/insights,4,R02,giudizi: R02 media
+valgroupco.com,fonte-notizie,media,R02,2 Fabbriche nel mondo,mondo,en,libero,https://www.valgroupco.com/en/feed/,vivo,5,0,2026-12-07,2026-12-13,https://www.valgroupco.com/en/,4,R02,giudizi: R02 media
+niagarawater.com,fonte-notizie,media,R02,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.niagarawater.com/newsroom,3,R02,giudizi: R02 media
+honchuan.com,fonte-notizie,media,R02,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.honchuan.com/en/news,3,R02,giudizi: R02 media
+sgt-pet.com,fonte-notizie,media,R02,2 Fabbriche nel mondo,mondo,en,bloccata agli script,,,,,,,https://www.sgt-pet.com/actualites/,2,R02,giudizi: R02 media
+cen.acs.org,fonte-notizie,media,R07,2 Fabbriche nel mondo,mondo,en,bloccata agli script,,,,,,,https://cen.acs.org/business/petrochemicals.html,2,R01+R07,giudizi: R07 media
+businessmirror.com.ph,fonte-notizie,media,fase C (Claude),2 Fabbriche nel mondo,Asia-Pacifico,en,libero,,,,,,,https://businessmirror.com.ph/,0,R13,Filippine
+corepla.it,fonte-notizie,media,rapporto,3 Ambiente e riciclo,Italia,it,libero,https://www.corepla.it/feed/,vivo,3,0,2026-12-01,2026-12-13,https://www.corepla.it/news-ed-eventi/,6,R09+rapporto,giudizi: R09 media; RAP media
+abipet.org.br,fonte-notizie,media,R11,3 Ambiente e riciclo,America Latina,pt,libero,https://abipet.org.br/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2025-11-03,2026-12-13,https://abipet.org.br/noticias/,6,R05+R11+rapporto,ultima notizia 3 novembre 2025: da ricontrollare; cifre in contrasto con Plásticos em Revista | giudizi: R11 media
+recyclinginternational.com,fonte-notizie,media,R05,3 Ambiente e riciclo,mondo,en,bloccata agli script,,,,,,,https://recyclinginternational.com/commodities/plastics-recycling/brussels-investigates-threatening-pet-imports/65419/,6,R05,giudizi: R05 media
+amut.it,fonte-notizie,media,R09,3 Ambiente e riciclo,Italia,it,libero,https://www.amut.it/en/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-11-02,2026-12-13,https://www.amut.it/en/news/,5,R05+R09,giudizi: R05 bassa; R09 media
+petco.co.za,fonte-notizie,media,R11,3 Ambiente e riciclo,Medio Oriente e Africa,en,libero,,,,,,,https://petco.co.za/consumers/newsletter-signup/,5,R05+R11+rapporto,giudizi: R11 media
+jcpra.or.jp,fonte-notizie,media,R10,3 Ambiente e riciclo,Asia-Pacifico,ja,libero,,,,,,,https://www.jcpra.or.jp/,4,R10+rapporto,giudizi: R10 media
+coripet.it,fonte-notizie,media,rapporto,3 Ambiente e riciclo,Italia,it,libero,https://coripet.it/feed/,vivo,1,1,2026-11-18,2026-12-13,https://coripet.it/,4,R09+rapporto,giudizi: RAP media
+jeplan.co.jp,fonte-notizie,media,R05,3 Ambiente e riciclo,Asia-Pacifico,ja,libero,https://www.jeplan.co.jp/en/feed/,vivo,2,0,2026-12-09,2026-12-13,https://www.jeplan.co.jp/en/2026/09/14/21319/,4,R05,giudizi: R05 media
+returosgr.ro,fonte-notizie,media,R05+R11,3 Ambiente e riciclo,Europa,ro,libero,https://returosgr.ro/rss.xml,vivo,6,0,2026-12-11,2026-12-13,https://returosgr.ro/noutati,4,R05+R11,giudizi: R05 media; R11 media
+bottlebill.org,fonte-notizie,media,R05+R11,3 Ambiente e riciclo,mondo,en,libero,https://www.bottlebill.org/feed/,vivo,1,0,2026-12-10,2026-12-13,https://www.bottlebill.org/feed/,4,R05+R11,giudizi: R05 media; R11 media
+waste360.com,fonte-notizie,media,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.waste360.com/rss.xml,vivo,50,0,2026-12-11,2026-12-13,https://www.waste360.com/industry-insights/eastman-wins-reinstated-375-million-doe-award-for-methanolysis-recycling,3,R05,giudizi: R05 media
+citeo.com,fonte-notizie,media,R05,3 Ambiente e riciclo,Europa,fr,libero,https://www.citeo.com/feed/,vivo,3,0,2026-12-01,2026-12-13,https://www.citeo.com/le-mag/pet-opaque-comment-une-filiere-a-releve-le-defi-du-recyclage-en-boucle-fermee/,3,R05+rapporto,giudizi: R05 media
+ecoembes.com,fonte-notizie,media,R05,3 Ambiente e riciclo,America Latina,es,libero,https://www.ecoembes.com/rss.xml,vivo,10,2,2026-12-11,2026-12-13,https://www.ecoembes.com/es/bases-convocatoria-pet-rsu-enero-2027,3,R05+rapporto,giudizi: R05 media
+tomra.com,fonte-notizie,media,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.tomra.com/news-and-media/news,2,R05+R06,giudizi: R05 media
+closedlooppartners.com,fonte-notizie,media,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.closedlooppartners.com/feed/,vivo,4,1,2026-12-08,2026-12-13,https://www.closedlooppartners.com/newsroom/,2,R05,giudizi: R05 media
+exchangeforchange.co.uk,fonte-notizie,media,R05,3 Ambiente e riciclo,Europa,en,libero,,,,,,,https://exchangeforchange.co.uk/news,2,R05,giudizi: R05 media
+plasticsrecyclers.eu,fonte-notizie,media,R05,3 Ambiente e riciclo,Europa,en,libero,,,,,,,https://www.plasticsrecyclers.eu/news/,2,R05+R06,giudizi: R05 media
+sorema.it,fonte-notizie,media,R09,3 Ambiente e riciclo,Italia,it,libero,,,,,,,https://sorema.it/en/news-events,2,R05+R09,giudizi: R09 media
+aliplastspa.com,fonte-notizie,media,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.aliplastspa.com/en/news,1,R05,giudizi: R05 media
+carbios.com,fonte-notizie,media,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.carbios.com/en/news/,1,R05,giudizi: R05 media
+recyclingproductnews.com,fonte-notizie,media,fase C (Claude),3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.recyclingproductnews.com/,1,R05,fase C: 4 titoli sul PET via Google News; il feed da solo ne porta pochi
+americanrecycler.com,fonte-notizie,media,fase C (Claude),3 Ambiente e riciclo,Nord America,en,libero,,,,,,,https://americanrecycler.com/,0,R13,Stati Uniti
+foodaktuell.ch,fonte-notizie,media,fase C (Claude),3 Ambiente e riciclo,area tedesca,de,libero,,,,,,,https://www.foodaktuell.ch/,0,R13,Svizzera
+airbestpractices.com,fonte-notizie,media,rapporto,4 Tecnologia di produzione,mondo,en,libero,https://www.airbestpractices.com/rss.xml,vivo,14,0,2026-12-09,2026-12-13,https://www.airbestpractices.com/rss.xml,2,R12+rapporto,giudizi: RAP media
+krones.com,fonte-notizie,media,R03+R04,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.krones.com/en/company/press/press-releases.php,10,R03+R04,giudizi: R03 media; R04 media
+otto-hofstetter.swiss,fonte-notizie,media,R03,5 Macchine e sistemi,area tedesca,en,libero,,,,,,,https://www.otto-hofstetter.swiss/,6,R03,giudizi: R03 media
+newamstar.com,fonte-notizie,media,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.newamstar.com/news/,5,R03,giudizi: R03 media
+amaplast.org,fonte-notizie,media,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.amaplast.org/,5,R03+R09,giudizi: R03 media
+netstal.com,fonte-notizie,media,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.netstal.com/,4,R03,giudizi: R03 media
+smigroup.it,fonte-notizie,media,R03+R09,5 Macchine e sistemi,Italia,it,libero,,,,,,,https://www.smigroup.it/en/news,4,R03+R09,giudizi: R03 media; R09 media
+intravis.com,fonte-notizie,media,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.intravis.com/en/blog,3,R03,giudizi: R03 media
+magazines.amiplastics.com,fonte-notizie,media,R05,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://magazines.amiplastics.com/injection-world,3,R03+R05,giudizi: R03 bassa; R05 media
+pandct.com,fonte-notizie,media,fase C (Claude),5 Macchine e sistemi,Europa,en,libero,,,,,,,https://www.pandct.com/,0,R13,Process and Control Today: comunicati di macchine
+asiafoodbeverages.com,fonte-notizie,media,fase C (Claude),5 Macchine e sistemi,Asia-Pacifico,en,libero,,,,,,,https://asiafoodbeverages.com/,0,R13,"comunicati di macchine, Asia"
+phys.org,fonte-notizie,media,rapporto,6 Ricerca e brevetti,mondo,en,libero,https://phys.org/feeds/,non è un feed (pagina HTML o XML rotto),0,0,,2026-12-13,https://phys.org/tags/polyethylene+terephthalate/,12,R07+rapporto,giudizi: R07 bassa; R07 media; RAP media
+rss.sciencedirect.com,fonte-notizie,media,R07,6 Ricerca e brevetti,mondo,en,libero,https://rss.sciencedirect.com/publication/science/00323861 https://rss.sciencedirect.com/publication/science/01413910,voci senza data (migliore di 2 indirizzi),0,0,,2026-12-13,https://rss.sciencedirect.com/publication/science/01413910,6,R07,giudizi: R07 media; R07 media-bassa; R07 bassa
+bottle.org,fonte-notizie,media,rapporto,6 Ricerca e brevetti,mondo,en,libero,,,,,,,https://www.bottle.org/news.html,4,R07+rapporto,giudizi: R07 media; R07 bassa; RAP media
+rdworldonline.com,fonte-notizie,media,R07,6 Ricerca e brevetti,mondo,en,libero,,,,,,,https://www.rdworldonline.com/presenting-the-2026-rd-100-awards-winners/,1,R07,giudizi: R07 media
+plasteurope.com,fonte-notizie,media,R01+R04,7 Mercato e prezzi,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.plasteurope.com/,10,R01+R04+R05,giudizi: R01 media; R04 media
+chemxplore.com,fonte-notizie,media,R01,7 Mercato e prezzi,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://chemxplore.com/news,5,R01,giudizi: R01 media
+100ppi.com,fonte-notizie,media,R10,7 Mercato e prezzi,Asia-Pacifico,zh,libero,,,,,,,https://www.100ppi.com/news/list-15--798-1.html,4,R10,giudizi: R10 media
+pieweb.plasteurope.com,fonte-notizie,media,R04,7 Mercato e prezzi,mondo,en,libero,,,,,,,https://pieweb.plasteurope.com/,4,R04,giudizi: R04 media
+barchart.com,fonte-notizie,media,R04,7 Mercato e prezzi,mondo,en,libero,,,,,,,https://www.barchart.com/story/news/36996853/composecure-completes-business-combination-with-husky-technologies-and-rebrands-corporate-entity-to-gpgi-inc,3,R03+R04,giudizi: R04 media
+in.tradingview.com,fonte-notizie,media,R04,7 Mercato e prezzi,mondo,en,libero,,,,,,,https://in.tradingview.com/symbols/ZCE-PR1%21,3,R04,giudizi: R04 media
+english.czce.com.cn,fonte-notizie,media,R04,7 Mercato e prezzi,Asia-Pacifico,en,libero,,,,,,,http://english.czce.com.cn/,2,R04,giudizi: R04 media
+bigmint.co,fonte-notizie,media,fase C (Claude),7 Mercato e prezzi,Asia-Pacifico,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.bigmint.co/,0,R13,"prezzi indiani di balle, scaglie e rPET"
+hydrocarbonprocessing.com,fonte-notizie,media,rapporto,8 Materie prime e geopolitica,mondo,en,"parziale: titoli liberi, testo a pagamento",https://www.hydrocarbonprocessing.com/rss-list https://www.hydrocarbonprocessing.com/rss?feed=news,voci senza data (migliore di 2 indirizzi),0,0,,2026-12-13,https://hydrocarbonprocessing.com/news/2026/04/thyssenkrupp-uhde-to-build-a-low-emission-polyester-plant-for-koksan-in-turkey/,17,R01+R05+R10+rapporto,giudizi: R01 media; RAP media
+polyestertime.com,fonte-notizie,media,rapporto,8 Materie prime e geopolitica,mondo,en,"parziale: titoli liberi, testo a pagamento",https://www.polyestertime.com/feed/,vivo,9,1,2026-12-13,2026-12-13,https://www.polyestertime.com/,16,R01+R04+R12+rapporto,giudizi: R01 media; R04 media; RAP media
+czapp.com,fonte-notizie,media,R01,8 Materie prime e geopolitica,mondo,en,libero,,,,,,,https://www.czapp.com/analyst-insights/czapp-explains-global-pet-resin-capacity-and-projects/,8,R01+R12+rapporto,giudizi: R01 media
+chemengonline.com,fonte-notizie,media,R01,8 Materie prime e geopolitica,mondo,en,libero,,,,,,,https://www.chemengonline.com/clariant-unveils-new-titanium-based-catalysts-for-improved-pet-recycling,6,R01,giudizi: R01 media
+environmentalintegrity.org,fonte-notizie,media,R01,8 Materie prime e geopolitica,mondo,en,libero,,,,,,,https://environmentalintegrity.org/get-data/plastics-plants-inventory/,3,R01+rapporto,giudizi: R01 media
+drewry.co.uk,fonte-notizie,media,rapporto,8 Materie prime e geopolitica,Europa,en,libero,,,,,,,https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry,2,R04+rapporto,giudizi: RAP media
+eia.gov,fonte-notizie,media,rapporto,8 Materie prime e geopolitica,Nord America,en,libero,https://www.eia.gov/rss/todayinenergy.xml,vivo,14,0,2026-12-09,2026-12-13,https://www.eia.gov/outlooks/steo/,2,R04+rapporto,giudizi: RAP media
+globalenergymonitor.org,fonte-notizie,media,R01,8 Materie prime e geopolitica,mondo,en,libero,,,,,,,https://globalenergymonitor.org/projects/global-chemicals-inventory,2,R01,giudizi: R01 media
+policy.trade.ec.europa.eu,fonte-notizie,media,R04+R06,9 Frontiera commerciale,Europa,en,libero,https://policy.trade.ec.europa.eu/node/2/rss_en,vivo,10,0,2026-12-09,2026-12-13,https://policy.trade.ec.europa.eu/node/2/rss_en,11,R04+R06,giudizi: R04 media; R06 media
+wto.org,fonte-notizie,media,R04,9 Frontiera commerciale,mondo,en,libero,https://www.wto.org/english/res_e/webcas_e/rss_e.htm,non è un feed (pagina HTML o XML rotto),0,0,,2026-12-13,https://www.wto.org/english/news_e/news26_e/safe_eec_06nov26_542_e.htm,5,R01+R04+R06,giudizi: R04 media
+elceo.com,fonte-notizie,media,R04,9 Frontiera commerciale,America Latina,es,libero,,,,,,,https://elceo.com/economia/malasia-y-vietnam-bajo-la-lupa-en-mexico-por-dumping-de-pet/,4,R04,giudizi: R04 media
+plasticseurope.org,fonte-notizie,media,R06,10 Norme e politiche,mondo,en,libero,https://plasticseurope.org/feed/,vivo,4,0,2026-12-11,2026-12-13,https://plasticseurope.org/media/,11,R05+R06+R09,giudizi: R05 bassa; R06 media
+endseurope.com,fonte-notizie,media,rapporto,10 Norme e politiche,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.endseurope.com/,9,R06+rapporto,giudizi: R06 media; RAP media
+letsrecycle.com,fonte-notizie,media,R06,10 Norme e politiche,mondo,en,libero,,,,,,,https://www.letsrecycle.com/news/,8,R04+R05+R06,giudizi: R05 bassa; R06 media
+bkv-gmbh.de,fonte-notizie,media,R06,10 Norme e politiche,area tedesca,de,libero,,,,,,,https://www.bkv-gmbh.de/news-reader-4/eu-commission-launches-consultation-on-three-legislative-acts-relating-to-the-ppwr.html,5,R06+rapporto,giudizi: R06 media
+cehub.jp,fonte-notizie,media,fase C (Claude),10 Norme e politiche,Asia-Pacifico,en,libero,,,,,,,https://cehub.jp/en/,0,R13,"politica giapponese sul riciclato, in inglese"
+bevindustry.com,fonte-notizie,media,R08,11 Clienti a valle,mondo,en,libero,,,,,,,https://www.bevindustry.com/articles/98500-2026-state-of-the-beverage-industry-bottled-water-category-goes-beyond-hydration,9,R02+R03+R08+R12+rapporto,giudizi: R08 media
+foodbev.com,fonte-notizie,media,R08,11 Clienti a valle,mondo,en,libero,,,,,,,https://www.foodbev.com/news/life-water-launches-paper-based-bottle-in-sustainable-packaging-breakthrough,5,R08+R12,giudizi: R08 media
+foodnavigator.com,fonte-notizie,media,R08,11 Clienti a valle,mondo,en,libero,,,,,,,https://www.foodnavigator.com/Sectors/Beverage,4,R08,giudizi: R08 media
+coca-colacompany.com,fonte-notizie,media,R08,11 Clienti a valle,mondo,en,libero,,,,,,,https://www.coca-colacompany.com/media-center/how-the-coca-cola-company-is-scaling-refillable-bottles-globally,2,R08,giudizi: R08 media
+trellis.net,fonte-notizie,media,R08,11 Clienti a valle,mondo,en,libero,,,,,,,https://trellis.net/article/pact-including-coca-cola-nestle-moves-2025-plastic-reduction-goals-2030/,2,R08,giudizi: R08 media
+newsroom.avantium.com,fonte-notizie,media,rapporto,12 Materiali concorrenti,mondo,en,libero,,,,,,,https://newsroom.avantium.com/,3,R08+rapporto,giudizi: R08 media; RAP media
+tetrapak.com,fonte-notizie,media,fase A (Claude),12 Materiali concorrenti,mondo,en,libero,,,,,,,https://www.tetrapak.com/about-tetra-pak/news-and-events/newsarchive,3,R08,10 comunicati fra giugno e dicembre 2026
+metalpackagingeurope.org,fonte-notizie,media,rapporto,12 Materiali concorrenti,mondo,en,libero,,,,,,,https://www.metalpackagingeurope.org/news/europe-recycles-record-volumes-of-aluminium-beverage-cans-as-recycling-rate-reaches-76-5/,2,R08+rapporto,giudizi: R08 media; RAP media
+avantium.com,fonte-notizie,media,rapporto,12 Materiali concorrenti,mondo,en,libero,,,,,,,https://www.avantium.com/technologies/ray,1,R01+R08+rapporto,giudizi: R08 media; RAP media
+canmaker.com,fonte-notizie,media,R08,12 Materiali concorrenti,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.canmaker.com/online/news/,1,R08,giudizi: R08 media
+zerowasteeurope.eu,fonte-notizie,media,R06+R08,14 Opinione pubblica e cause,Europa,en,libero,https://zerowasteeurope.eu/feed/,vivo,5,0,2026-12-09,2026-12-13,https://zerowasteeurope.eu/press-release/single-use-plastic-directive-id-vote-sets-dangerous-precedent-for-greenwashing-around-recycled-content/,7,R05+R06+R08,giudizi: R05 bassa; R06 media; R08 media
+plasticslitigationtracker.org,fonte-notizie,media,rapporto,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://plasticslitigationtracker.org/,4,R08+R12+rapporto,giudizi: R08 media; RAP media
+ilfattoalimentare.it,fonte-notizie,media,R09,14 Opinione pubblica e cause,Italia,it,libero,https://ilfattoalimentare.it/feed,vivo,10,0,2026-12-11,2026-12-13,https://ilfattoalimentare.it,3,R09+rapporto,giudizi: R09 media
+clientearth.org,fonte-notizie,media,R08,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://www.clientearth.org/latest/press-office/nestle-poland-sued-for-greenwashing/,2,R08,giudizi: R08 media
+truthinadvertising.org,fonte-notizie,media,R08,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://truthinadvertising.org/articles/catrends-100-recyclable-water-bottles/,2,R08,giudizi: R08 media
+asyousow.org,fonte-notizie,media,R08,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://www.asyousow.org/press-releases/2026/10/1/pepsico-and-procter-amp-gamble-join-initiative-to-replace-nonrecyclable-flexible-plastic-packaging-following-engagement-with-as-you-sow,2,R08,giudizi: R08 media
+beyondplastics.org,fonte-notizie,media,R08,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://www.beyondplastics.org/press-releases,2,R08,giudizi: R08 media
+plasticpollutioncoalition.org,fonte-notizie,media,R08,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://www.plasticpollutioncoalition.org/blog,2,R08,giudizi: R08 media
+upstreamsolutions.org,fonte-notizie,media,R08,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://upstreamsolutions.org/blog,1,R08,giudizi: R08 media
+efsa.europa.eu,fonte-notizie,media,R06,15 Salute e richiami,Europa,en,libero,https://www.efsa.europa.eu/en/press/rss https://www.efsa.europa.eu/en/publications/rss,vivo (migliore di 2 indirizzi),6,0,2026-12-10,2026-12-13,https://www.efsa.europa.eu/en/topics/topic/plastics-and-plastic-recycling,8,R06+R14,giudizi: R06 media
+ehn.org,fonte-notizie,media,R08,15 Salute e richiami,mondo,en,libero,,,,,,,https://www.ehn.org/plastic-pollution,1,R08,giudizi: R08 media
+unesda.eu,fonte-notizie,media,R06+R08,16 Consumi e stagione,Europa,en,libero,,,,,,,https://unesda.eu/newsroom/press-releases/,6,R06+R08,giudizi: R06 media; R08 media
+euromonitor.com,fonte-notizie,media,R08,16 Consumi e stagione,mondo,en,libero,,,,,,,https://www.euromonitor.com/article/top-trends-shaping-pet-bottle-packaging-demand,5,R08,giudizi: R08 media
+assobibe.it,fonte-notizie,media,R09,16 Consumi e stagione,Italia,it,libero,https://www.assobibe.it/feed/,vivo,2,0,2026-11-24,2026-12-13,https://www.assobibe.it/feed/,3,R09,giudizi: R09 media
+raboresearch-beverages.libsyn.com,fonte-notizie,media,R12,16 Consumi e stagione,mondo,en,libero,https://raboresearch-beverages.libsyn.com/rss,vivo,2,0,2026-12-11,2026-12-13,https://raboresearch-beverages.libsyn.com/rss,2,R12,giudizi: R12 media
+americanbeverage.org,fonte-notizie,media,R08,16 Consumi e stagione,mondo,en,libero,,,,,,,https://www.americanbeverage.org/press-releases/american-beverage-statement-on-the-dismissal-of-baltimore-lawsuit-against-beverage-companies,2,R08,giudizi: R08 media
+beveragemarketing.com,fonte-notizie,media,R08,16 Consumi e stagione,mondo,en,libero,,,,,,,https://www.beveragemarketing.com/news-detail.asp?id=825,2,R08,giudizi: R08 media
+nielseniq.com,fonte-notizie,media,R08,16 Consumi e stagione,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://nielseniq.com/global/en/insights/analysis/2026/warm-weather-and-football-lift-drinks-sales-to-2026-high/,2,R08+rapporto,giudizi: R08 media
+thegrocer.co.uk,fonte-notizie,media,fase D (Claude),16 Consumi e stagione,Europa,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.thegrocer.co.uk/,0,R14-R20,vendite di acqua e bibite nel Regno Unito
+esgdive.com,fonte-notizie,media,R08,17 Finanza e proprietà,mondo,en,libero,https://www.esgdive.com/feeds/news/,vivo,10,0,2026-12-11,2026-12-13,https://www.esgdive.com/news/danone-joins-nestle-coca-cola-revises-recycling-labels-after-eu-greenwashing-complaint/872771/,4,R08+rapporto,giudizi: R08 media
+go.plantemoran.com,fonte-notizie,media,R04,17 Finanza e proprietà,mondo,en,libero,,,,,,,https://go.plantemoran.com/rs/946-CTY-601/images/PMCF_Monthly_Newsletter_Packaging_2026_03.pdf?version=0,1,R04,giudizi: R04 media
+investmentbanking.deloitte.com,fonte-notizie,media,R04,17 Finanza e proprietà,mondo,en,libero,,,,,,,https://www.investmentbanking.deloitte.com/content/dam/assets-zone6/xa/en/docs/industries/dcf-2026-q1-packaging-report-final-v2.pdf,1,R04,giudizi: R04 media
+bain.com,fonte-notizie,media,R04,17 Finanza e proprietà,mondo,en,libero,,,,,,,https://www.bain.com/insights/m-and-a-bigger-but-fewer-deals-paper-and-packaging-report-2026/,1,R04,giudizi: R04 media
+bericap.com,fonte-notizie,media,R02,18 Standard tecnici,mondo,en,bloccata agli script,,,,,,,https://bericap.com/2026/04/09/bericap-acquires-embankment-plastics-in-ireland/,2,R02,giudizi: R02 media
+rss.buzzsprout.com,fonte-notizie,media,R12,"21 Fiere, eventi e formati",mondo,en,libero,https://rss.buzzsprout.com/1757887.rss https://rss.buzzsprout.com/2288746.rss,vivo (migliore di 2 indirizzi),5,0,2026-12-13,2026-12-13,https://rss.buzzsprout.com/2517806.rss,7,R12,giudizi: R12 media; R12 bassa
+media.rss.com,fonte-notizie,media,R12,"21 Fiere, eventi e formati",mondo,en,libero,https://media.rss.com/redefining-plastics-with-justin-riney/feed.xml https://media.rss.com/resource-recycling-podcast/feed.xml,vivo (migliore di 2 indirizzi),3,0,2026-12-09,2026-12-13,https://media.rss.com/redefining-plastics-with-justin-riney/feed.xml,2,R12,giudizi: R12 media; R12 bassa
+rss.com,fonte-notizie,media,R12,"21 Fiere, eventi e formati",mondo,en,libero,https://rss.com/podcasts/redefining-plastics-with-justin-riney/3212459 https://rss.com/podcasts/redefining-plastics-with-justin-riney/3212459/,non è un feed (pagina HTML o XML rotto) (migliore di 2 indirizzi),0,0,,2026-12-13,https://rss.com/podcasts/redefining-plastics-with-justin-riney/3212459/,2,R08+R12,giudizi: R12 media; R12 bassa
+rss.libsyn.com,fonte-notizie,media,R12,"21 Fiere, eventi e formati",mondo,en,libero,https://rss.libsyn.com/shows/428439/destinations/3568014.xml,vivo,2,0,2026-12-08,2026-12-13,https://rss.libsyn.com/shows/428439/destinations/3568014.xml,1,R12,giudizi: R12 media
+buzzsprout.com,fonte-notizie,media,R12,"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.buzzsprout.com/2464494/episodes,1,R12,giudizi: R12 media; R12 bassa
+worldstar.org,fonte-notizie,media,R02,"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://worldstar.org/winners/,1,R02,giudizi: R02 media
+proplast.it,fonte-notizie,media-bassa,R09,1 Attualità,Italia,it,libero,https://www.proplast.it/feed/,vivo,1,0,2026-11-25,2026-12-13,https://www.proplast.it/feed/,3,R09,giudizi: R09 media-bassa
+repi.com,fonte-notizie,media-bassa,R09,1 Attualità,Italia,it,libero,,,,,,,https://www.repi.com/,1,R09,giudizi: R09 media-bassa
+piovan.com,fonte-notizie,media-bassa,R09,5 Macchine e sistemi,mondo,en,libero,https://www.piovan.com/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-10-29,2026-12-13,https://www.piovan.com/en/news,5,R03+R09,giudizi: R03 bassa; R09 media-bassa
+moretto.com,fonte-notizie,media-bassa,R09,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.moretto.com/en/news,4,R03+R09,giudizi: R03 bassa; R09 media-bassa
+feeds.soundcloud.com,fonte-notizie,media-bassa,R12,"21 Fiere, eventi e formati",mondo,en,libero,https://feeds.soundcloud.com/users/soundcloud:users:836182786/sounds.rss,vivo,2,0,2026-11-30,2026-12-13,https://feeds.soundcloud.com/users/soundcloud:users:836182786/sounds.rss,1,R12,giudizi: R12 media-bassa
+mpma.org.my,fonte-notizie,bassa,R10,1 Attualità,Asia-Pacifico,en,libero,,,,,,,https://mpma.org.my/,7,R10,giudizi: R10 bassa
+neue-verpackung.de,fonte-notizie,bassa,R02+R11,1 Attualità,area tedesca,de,libero,,,,,,,https://www.neue-verpackung.de/,7,R02+R11,giudizi: R02 bassa; R11 bassa
+vegannews.co.kr,fonte-notizie,bassa,R10,1 Attualità,Asia-Pacifico,ko,libero,,,,,,,https://www.vegannews.co.kr/news/article.html?no=386168,5,R10,giudizi: R10 bassa
+plastico.com,fonte-notizie,bassa,R02+R05,1 Attualità,America Latina,es,bloccata agli script,https://www.plastico.com/rss,vivo,11,1,2026-12-11,2026-12-13,https://www.plastico.com/rss,5,R02+R05+R11,giudizi: R02 bassa; R05 bassa
+gpcachem.org,fonte-notizie,bassa,R11,1 Attualità,altro,en,libero,,,,,,,https://www.gpcachem.org/news/,5,R01+R11,giudizi: R11 bassa
+paceindia.org.in,fonte-notizie,bassa,R10,1 Attualità,Asia-Pacifico,en,libero,,,,,,,https://paceindia.org.in/,4,R10,giudizi: R10 bassa
+packnews.se,fonte-notizie,bassa,R11,1 Attualità,Europa,sv,libero,https://packnews.se/feed/,vivo,10,0,2026-12-11,2026-12-13,https://packnews.se/feed/,4,R11,giudizi: R11 bassa
+plastindia.org,fonte-notizie,bassa,R10,1 Attualità,Asia-Pacifico,en,libero,,,,,,,https://www.plastindia.org/,3,R10,giudizi: R10 bassa
+insidewaste.com.au,fonte-notizie,bassa,R10,1 Attualità,Asia-Pacifico,en,libero,,,,,,,https://www.insidewaste.com.au/,3,R10,giudizi: R10 bassa
+ecoce.mx,fonte-notizie,bassa,R11,1 Attualità,America Latina,es,libero,https://ecoce.mx/feed/,vivo,4,0,2026-12-02,2026-12-13,https://ecoce.mx/feed/,3,R05+R11,giudizi: R11 bassa
+packonline.nl,fonte-notizie,bassa,R11,1 Attualità,Europa,nl,libero,https://www.packonline.nl/feed,vivo,10,0,2026-12-10,2026-12-13,https://www.packonline.nl/feed,3,R11,giudizi: R11 bassa
+anep-pet.com,fonte-notizie,bassa,R11,1 Attualità,altro,en,libero,,,,,,,https://anep-pet.com/noticias/decision-de-ejecucion-ue-2023-2683-proyecto-de-derogacion/,3,R11,giudizi: R11 bassa
+foodweb.it,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,https://www.foodweb.it/feed/,vivo,10,0,2026-12-11,2026-12-13,https://www.foodweb.it/2022/11/bottiglie-in-plastica-riciclata-coca-cola-hbc-inaugura-il-polo-di-gaglianico/,2,R09,giudizi: R09 bassa
+lanfranchigroup.com,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,https://www.lanfranchigroup.com/feed/,non raggiungibile: RemoteDisconnected,0,0,,2026-12-13,https://www.lanfranchigroup.com/news/,2,R09,giudizi: R09 bassa
+gdoweek.it,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,https://www.gdoweek.it/feed/,vivo,30,0,2026-12-11,2026-12-13,https://www.gdoweek.it/feed/,2,R09,giudizi: R09 bassa
+fondazionesvilupposostenibile.org,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,,,,,,,https://www.fondazionesvilupposostenibile.org/presentato-rapporto-riciclo-in-italia-2026/,2,R09,giudizi: R09 bassa
+assobioplastiche.org,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,https://assobioplastiche.org/feed,vivo,3,0,2026-12-10,2026-12-13,https://assobioplastiche.org/,2,R09,giudizi: R09 bassa
+packagingherald.cz,fonte-notizie,bassa,R11,1 Attualità,Europa,cs,libero,https://www.packagingherald.cz/feed/,vivo,10,1,2026-12-09,2026-12-13,https://www.packagingherald.cz/feed/,2,R11,giudizi: R11 bassa
+turkchem.net,fonte-notizie,bassa,R11,1 Attualità,Turchia,tr,libero,,,,,,,https://www.turkchem.net/tr/sektorel-rapor/kuresel-gorunum-petrokimyada-2026-toparlanma-degil-ayrisma-yili,2,R11,giudizi: R11 bassa
+frigel.com,fonte-notizie,bassa,R09,1 Attualità,Italia,en,libero,,,,,,,https://www.frigel.com/,1,R09,giudizi: R09 bassa
+gamma-meccanica.it,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,,,,,,,https://www.gamma-meccanica.it/,1,R09,giudizi: R09 bassa
+antaresvisiongroup.com,fonte-notizie,bassa,R09,1 Attualità,Italia,en,libero,,,,,,,https://antaresvisiongroup.com/beverage/it/,1,R09,giudizi: R09 bassa
+e-gazette.it,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,https://www.e-gazette.it/feed/,vivo,10,0,2026-12-11,2026-12-13,https://www.e-gazette.it/feed/,1,R09,giudizi: R09 bassa
+alimentando.info,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,https://www.alimentando.info/feed/,vivo,6,0,2026-12-12,2026-12-13,https://www.alimentando.info/feed/,1,R09,giudizi: R09 bassa
+recoverweb.it,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,https://www.recoverweb.it/feed/,vivo,10,0,2026-12-10,2026-12-13,https://www.recoverweb.it/feed/,1,R09,giudizi: R09 bassa
+compacknews.news,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,,,,,,,https://www.compacknews.news/it/,1,R09,giudizi: R09 bassa
+comunivirtuosi.org,fonte-notizie,bassa,R09,1 Attualità,Italia,it,libero,https://comunivirtuosi.org/feed/,vivo,10,0,2026-12-11,2026-12-13,https://comunivirtuosi.org/feed/,1,R09,giudizi: R09 bassa
+polyoakpackaging.co.za,fonte-notizie,bassa,R02,2 Fabbriche nel mondo,Medio Oriente e Africa,en,libero,https://polyoakpackaging.co.za/feed/,vivo,2,0,2026-11-25,2026-12-13,https://polyoakpackaging.co.za/,5,R02,giudizi: R02 bassa
+novapet.com,fonte-notizie,bassa,controllo (Claude),2 Fabbriche nel mondo,mondo,en,libero,https://novapet.com/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-01-27,2026-12-13,https://www.novapet.com/en/news/,5,R01+R02,"controllo: produttore spagnolo di PET; sala stampa lenta (ultima voce gennaio 2026), le sue notizie arrivano da Alimarket"
+envases.mx,fonte-notizie,bassa,R02,2 Fabbriche nel mondo,America Latina,es,libero,,,,,,,https://www.envases.mx/en/cases/brazil-pet-recycling-plant/,4,R02,giudizi: R02 bassa
+neogroup.eu,fonte-notizie,bassa,R01,2 Fabbriche nel mondo,Europa,en,libero,,,,,,,https://www.neogroup.eu/news/,4,R01,giudizi: R01 bassa
+process-worldwide.com,fonte-notizie,bassa,R01,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.process-worldwide.com/,4,R01,giudizi: R01 bassa
+ten.com,fonte-notizie,bassa,R01,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.ten.com/en/media/press-releases,4,R01,giudizi: R01 bassa
+mundoexpopack.com,fonte-notizie,bassa,R02,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.mundoexpopack.com/,1,R02,giudizi: R02 bassa
+iopp.org,fonte-notizie,bassa,R02,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.iopp.org/,1,R02,giudizi: R02 bassa
+canadianpackaging.com,fonte-notizie,bassa,R02,2 Fabbriche nel mondo,mondo,en,libero,,,,,,,https://www.canadianpackaging.com/general/amcor-wins-two-ameristar-awards-for-innovative-sustainable-packaging-188257/,1,R02,giudizi: R02 bassa
+thisdaylive.com,fonte-notizie,bassa,fase C (Claude),2 Fabbriche nel mondo,Medio Oriente e Africa,en,libero,,,,,,,https://www.thisdaylive.com/,0,R13,Nigeria
+recycling-magazine.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.recycling-magazine.com/rss.xml,vivo,21,0,2026-12-11,2026-12-13,https://www.recycling-magazine.com/26589/global-pet-market-starts-with-fragile-demand-and-heavy-reliance-on-seasonal-triggers,6,R04+R05+R09+R10+R11,giudizi: R05 bassa
+eu-recycling.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://eu-recycling.com/feed,vivo,15,0,2026-12-07,2026-12-13,https://eu-recycling.com/Archive/51626,4,R05,giudizi: R05 bassa
+herbold.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.herbold.com/en/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-05-26,2026-12-13,https://www.herbold.com/en/herbold-meckesheim-delivers-second-pet-washing-line-to-doga-pe,3,R05,giudizi: R05 bassa
+residuosprofesional.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,America Latina,es,libero,https://www.residuosprofesional.com/feed/,vivo,10,1,2026-12-11,2026-12-13,https://www.residuosprofesional.com/tecnicas-disenara-planta-reciclaje-quimico-alemania/,3,R05,giudizi: R05 bassa
+waste-management-world.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://waste-management-world.com/rss.xml,vivo,23,0,2026-12-10,2026-12-13,https://waste-management-world.com/resource-use/enzymatic-recycling-enzymes-with-an-appetite-for-plastic/,3,R05,giudizi: R05 bassa
+danskretursystem.dk,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,da,libero,https://danskretursystem.dk/feed/,vivo,2,0,2026-11-25,2026-12-13,https://danskretursystem.dk/presse/nul-gebyrer-i-2027-for-flasker-og-daaser-i-pant-og-retursystemet/,3,R05+R08,giudizi: R05 bassa
+recoup.org,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.recoup.org/feed/,vivo,2,0,2026-11-24,2026-12-13,https://www.recoup.org/feed/,3,R05,giudizi: R05 bassa
+recyclingportal.eu,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,en,libero,https://recyclingportal.eu/feed,vivo,15,0,2026-12-11,2026-12-13,https://recyclingportal.eu/archive/98085,3,R05,giudizi: R05 bassa
+320grad.de,fonte-notizie,bassa,R05,3 Ambiente e riciclo,area tedesca,de,libero,https://320grad.de/feed/,vivo,10,0,2026-12-10,2026-12-13,https://320grad.de/2026/10/01/basf-mischt-recycling-pet-in-technische-kunststoffe/,3,R05,giudizi: R05 bassa
+circularonline.co.uk,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,en,libero,https://www.circularonline.co.uk/feed/,vivo,18,0,2026-12-11,2026-12-13,https://www.circularonline.co.uk/news/larac-calls-for-urgent-review-into-impact-of-drs-on-councils/,3,R05,giudizi: R05 bassa
+gneuss.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.gneuss.com/en/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-11-12,2026-12-13,https://www.gneuss.com/en/news/,2,R05,giudizi: R05 bassa
+pellencst.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.pellencst.com/feed/,vivo,1,0,2026-12-10,2026-12-13,https://www.pellencst.com/feed/,2,R05,giudizi: R05 bassa
+luigibandera.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.luigibandera.com/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-09-16,2026-12-13,https://www.luigibandera.com/feed/,2,R05,giudizi: R05 bassa
+circulatecapital.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.circulatecapital.com/feed/,vivo,2,0,2026-12-08,2026-12-13,https://www.circulatecapital.com/feed/,2,R05,giudizi: R05 bassa
+garbo.it,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Italia,it,libero,https://www.garbo.it/en/news/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-11-03,2026-12-13,https://www.garbo.it/en/news/feed/,2,R05,giudizi: R05 bassa
+chemicalrecyclingeurope.eu,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,en,libero,https://chemicalrecyclingeurope.eu/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-10-14,2026-12-13,https://chemicalrecyclingeurope.eu/news/,2,R05,giudizi: R05 bassa
+verpact.nl,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,nl,libero,https://www.verpact.nl/rss.xml,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-09-24,2026-12-13,https://www.verpact.nl/rss.xml,2,R05,giudizi: R05 bassa
+kunststoffverpackungen.de,fonte-notizie,bassa,R05,3 Ambiente e riciclo,area tedesca,de,libero,https://kunststoffverpackungen.de/feed/,vivo,1,0,2026-11-13,2026-12-13,https://kunststoffverpackungen.de/feed/,2,R05,giudizi: R05 bassa
+plasticsengineering.org,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://www.plasticsengineering.org/feed/,vivo,10,2,2026-12-11,2026-12-13,https://www.plasticsengineering.org/feed/,2,R05,giudizi: R05 bassa
+resourcemedia.eco,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://resourcemedia.eco/,2,R05,giudizi: R05 bassa
+erema.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.erema.com/en/erema_news/,1,R05,giudizi: R05 bassa
+coperion.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.coperion.com/en/news-media/newsroom,1,R05,giudizi: R05 bassa
+kreyenborg.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.kreyenborg.com/en/,1,R05,giudizi: R05 bassa
+prezero.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://prezero.com/en/news-stories/press,1,R05,giudizi: R05 bassa
+depoly.co,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.depoly.co/news,1,R05,giudizi: R05 bassa
+axens.net,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.axens.net/resources-events/news,1,R05,giudizi: R05 bassa
+re-turn.ie,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,en,libero,,,,,,,https://re-turn.ie/news-hub/,1,R05,giudizi: R05 bassa
+valorplast.com,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,,,,,,,https://www.valorplast.com/actualites/,1,R05,giudizi: R05 bassa
+oprl.org.uk,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,en,libero,https://oprl.org.uk/feed/,vivo,6,0,2026-12-04,2026-12-13,https://oprl.org.uk/feed/,1,R05,giudizi: R05 bassa
+recyclingpartnership.org,fonte-notizie,bassa,R05,3 Ambiente e riciclo,mondo,en,libero,https://recyclingpartnership.org/feed/,vivo,10,0,2026-12-01,2026-12-13,https://recyclingpartnership.org/feed/,1,R05,giudizi: R05 bassa
+infinitum.no,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,no,libero,,,,,,,https://infinitum.no/en/news/,1,R05,giudizi: R05 bassa
+palpa.fi,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Europa,fi,libero,,,,,,,https://www.palpa.fi/english/,1,R05,giudizi: R05 bassa
+calrecycle.ca.gov,fonte-notizie,bassa,R05,3 Ambiente e riciclo,Nord America,en,libero,https://calrecycle.ca.gov/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-11-09,2026-12-13,https://calrecycle.ca.gov/feed/,1,R05,giudizi: R05 bassa
+plastxnow.de,fonte-notizie,bassa,R03+R11,5 Macchine e sistemi,area tedesca,de,libero,,,,,,,https://www.plastxnow.de/,5,R03+R11,giudizi: R03 bassa; R11 bassa
+plasticsiq.com,fonte-notizie,bassa,R03,5 Macchine e sistemi,mondo,en,libero,https://www.plasticsiq.com/rss/,vivo,15,0,2026-12-11,2026-12-13,https://www.plasticsiq.com/,4,R03+R05,giudizi: R03 bassa
+siapi.it,fonte-notizie,bassa,R09,5 Macchine e sistemi,Italia,it,libero,https://www.siapi.it/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-04-22,2026-12-13,https://www.siapi.it/,2,R09,controllo: costruttore italiano di soffiatrici; sala stampa lenta (ultima voce aprile 2026) | giudizi: R09 bassa
+tech-long.com,fonte-notizie,bassa,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.tech-long.com/news/,2,R03,giudizi: R03 bassa
+motan-group.com,fonte-notizie,bassa,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.motan-group.com/en/news/press-releases/,2,R03,giudizi: R03 bassa
+imdvista.ch,fonte-notizie,bassa,R03,5 Macchine e sistemi,area tedesca,en,libero,,,,,,,https://www.imdvista.ch/en/news/,2,R03,giudizi: R03 bassa
+vdma.eu,fonte-notizie,bassa,R03,5 Macchine e sistemi,Europa,en,libero,,,,,,,https://www.vdma.eu/en/plastics-rubber-machinery,2,R03,giudizi: R03 bassa
+plasticsindustry.org,fonte-notizie,bassa,R03,5 Macchine e sistemi,mondo,en,libero,,,,,,,https://www.plasticsindustry.org/newsroom/,2,R03,giudizi: R03 bassa
+port.ac.uk,fonte-notizie,bassa,R07,6 Ricerca e brevetti,Europa,en,libero,,,,,,,https://www.port.ac.uk/news-events-and-blogs/news/plastic-eating-fusion-enzyme-improves-polyester-textile-recycling,4,R07,giudizi: R07 bassa
+ivv.fraunhofer.de,fonte-notizie,bassa,R07,6 Ricerca e brevetti,area tedesca,de,libero,,,,,,,https://www.ivv.fraunhofer.de/en/press.html,2,R07,giudizi: R07 bassa
+mdpi.com,fonte-notizie,bassa,R07,6 Ricerca e brevetti,mondo,en,libero,https://www.mdpi.com/rss/journal/polymers,vivo,100,4,2026-12-13,2026-12-13,https://www.mdpi.com/rss/journal/polymers,1,R07,giudizi: R07 bassa
+link.springer.com,fonte-notizie,bassa,R07,6 Ricerca e brevetti,mondo,en,libero,https://link.springer.com/search.rss?facet-journal-id=10924&channel-name=Journal+of+Polymers+and+the+Environment,non è un feed (pagina HTML o XML rotto),0,0,,2026-12-13,https://link.springer.com/search.rss?facet-journal-id=10924&channel-name=Journal+of+Polymers+and+the+Environment,1,R07,giudizi: R07 bassa
+tandfonline.com,fonte-notizie,bassa,R07,6 Ricerca e brevetti,mondo,en,libero,https://www.tandfonline.com/feed/rss/tfac20,vivo,15,0,2026-12-10,2026-12-13,https://www.tandfonline.com/feed/rss/tfac20,1,R07,giudizi: R07 bassa
+nature.com,fonte-notizie,bassa,R07,6 Ricerca e brevetti,mondo,en,libero,https://www.nature.com/ncomms.rss,vivo,8,0,2026-12-13,2026-12-13,https://www.nature.com/ncomms.rss,1,R07,giudizi: R07 bassa
+chemanalyst.com,fonte-notizie,bassa,fase A (Claude),7 Mercato e prezzi,mondo,en,bloccata agli script; si apre nel browser,,,,,,,https://www.chemanalyst.com/NewsAndDeals/NewsHome,5,R01+R04+R10+rapporto,nessun titolo PET in prima pagina
+woodmac.com,fonte-notizie,bassa,R04,7 Mercato e prezzi,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.woodmac.com/siteassets/product-pages/oc-pdfs/metaxylene-and-pia-product-summary.pdf,2,R01+R04,giudizi: R04 bassa
+blogs.duanemorris.com,fonte-notizie,bassa,R04,9 Frontiera commerciale,mondo,en,libero,https://blogs.duanemorris.com/duanemorrisandselvam/feed/,vivo,1,0,2026-11-30,2026-12-13,https://blogs.duanemorris.com/duanemorrisandselvam/?p=816,6,R04+rapporto,giudizi: R04 bassa
+bmmagazine.co.uk,fonte-notizie,bassa,fase C (Claude),9 Frontiera commerciale,Europa,en,libero,,,,,,,https://bmmagazine.co.uk/,0,R13,Regno Unito: dazio di salvaguardia
+cms.law,fonte-notizie,bassa,R06,10 Norme e politiche,mondo,en,libero,,,,,,,https://cms.law/en/int/expert-guides/cms-implementation-tracker-for-the-empco-directive,2,R06,giudizi: R06 bassa
+modernghana.com,fonte-notizie,bassa,fase C (Claude),10 Norme e politiche,Medio Oriente e Africa,en,libero,,,,,,,https://www.modernghana.com/,0,R13,Ghana
+just-drinks.com,fonte-notizie,bassa,R08,11 Clienti a valle,mondo,en,libero,,,,,,,https://www.just-drinks.com/news/pepsico-shelves-north-america-integration-plan/,4,R08+R12,giudizi: R08 bassa
+sustainablebrands.com,fonte-notizie,bassa,R08,11 Clienti a valle,mondo,en,libero,,,,,,,https://sustainablebrands.com/,2,R08,giudizi: R08 bassa
+dairyreporter.com,fonte-notizie,bassa,R08,11 Clienti a valle,mondo,en,libero,,,,,,,https://www.dairyreporter.com/Processing-Packaging,1,R08,giudizi: R08 bassa
+ball.com,fonte-notizie,bassa,R08,12 Materiali concorrenti,mondo,en,bloccata agli script,,,,,,,https://www.ball.com/getattachment/bfddd3a9-4afd-4d84-85b8-caec0b7fc5fd/EU-Regional-report-excerpt-of-Ball-Comparative-LCA-report.pdf,2,R08,giudizi: R08 bassa
+cancentral.com,fonte-notizie,bassa,R08,12 Materiali concorrenti,mondo,en,libero,,,,,,,https://www.cancentral.com/media/news/,1,R08,giudizi: R08 bassa
+glass-international.com,fonte-notizie,bassa,R08,12 Materiali concorrenti,mondo,en,libero,,,,,,,https://www.glass-international.com/news,1,R08,giudizi: R08 bassa
+feve.org,fonte-notizie,bassa,R08,12 Materiali concorrenti,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://feve.org/news/,1,R08,giudizi: R08 bassa
+innovationintextiles.com,fonte-notizie,bassa,R08,13 Altri usi del PET,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.innovationintextiles.com/technical-textiles-industry-faces-bottle-wars,2,R08,giudizi: R08 bassa
+textileexchange.org,fonte-notizie,bassa,R08,13 Altri usi del PET,mondo,en,bloccata agli script,https://textileexchange.org/feed/,errore HTTP 403,0,0,,2026-12-13,https://textileexchange.org/news/,2,R08+R12,giudizi: R08 bassa
+reju.com,fonte-notizie,bassa,R05,13 Altri usi del PET,mondo,en,libero,,,,,,,https://www.reju.com/news,1,R05,giudizi: R05 bassa
+syre.com,fonte-notizie,bassa,R05,13 Altri usi del PET,mondo,en,libero,,,,,,,https://www.syre.com/news,1,R05,giudizi: R05 bassa
+ambercycle.com,fonte-notizie,bassa,R05,13 Altri usi del PET,mondo,en,libero,,,,,,,https://www.ambercycle.com/newsroom,1,R05,giudizi: R05 bassa
+news.mongabay.com,fonte-notizie,bassa,R08,14 Opinione pubblica e cause,mondo,en,libero,https://news.mongabay.com/feed/?s&type=post&topic=plastic,errore HTTP 403,0,0,,2026-12-13,https://news.mongabay.com/2026/06/with-plastic-treaty-in-limbo-mongabay-speaks-to-top-negotiator-julio-cordano/,4,R06+R08,giudizi: R08 bassa
+changingmarkets.org,fonte-notizie,bassa,R08,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://changingmarkets.org/press-releases/fashion-and-textile-industries-call-for-binding-regulation-to-address-sleeping-giant-of-microplastic-pollution/,2,R08,giudizi: R08 bassa
+greenpeace.org,fonte-notizie,bassa,R08,14 Opinione pubblica e cause,mondo,en,libero,https://www.greenpeace.org/international/feed/,vivo,10,0,2026-12-11,2026-12-13,https://www.greenpeace.org/international/feed/,2,R08+R09,giudizi: R08 bassa
+ilsalvagente.it,fonte-notizie,bassa,R09,14 Opinione pubblica e cause,Italia,it,libero,https://ilsalvagente.it/feed/,vivo,12,0,2026-12-13,2026-12-13,https://ilsalvagente.it/feed/,1,R09,giudizi: R09 bassa
+oceana.org,fonte-notizie,bassa,R08,14 Opinione pubblica e cause,mondo,en,libero,,,,,,,https://oceana.org/press-releases/,1,R08,giudizi: R08 bassa
+quartr.com,fonte-notizie,bassa,R04,17 Finanza e proprietà,mondo,en,libero,,,,,,,https://quartr.com/events/indorama-ventures-public-company-limited-ivl-q3-2026_FP2QtPDR,4,R04,giudizi: R04 bassa
+iscc-system.org,fonte-notizie,bassa,R05,18 Standard tecnici,mondo,en,libero,https://www.iscc-system.org/feed/,vivo,3,0,2026-11-30,2026-12-13,https://www.iscc-system.org/feed/,3,R05+R12,giudizi: R05 bassa
+isbt.com,fonte-notizie,bassa,R06,18 Standard tecnici,mondo,en,libero,,,,,,,https://www.isbt.com/resources/isbt-threadspecs,2,R02+R06,giudizi: R06 bassa
+corvaglia.com,fonte-notizie,bassa,R02,18 Standard tecnici,mondo,en,libero,https://www.corvaglia.com/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-02-03,2026-12-13,https://www.corvaglia.com/news/,2,R02,giudizi: R02 bassa
+unitedcaps.com,fonte-notizie,bassa,R02,18 Standard tecnici,mondo,en,libero,,,,,,,https://www.unitedcaps.com/company/news/news,1,R02,giudizi: R02 bassa
+uiltec.it,fonte-notizie,bassa,fase A (Claude),19 Vita di fabbrica,Italia,it,libero,https://uiltec.it/feed/,vivo,9,0,2026-12-11,2026-12-13,https://uiltec.it/feed/,2,R09,sindacato
+filctemcgil.it,fonte-notizie,bassa,fase A (Claude),19 Vita di fabbrica,Italia,it,libero,https://www.filctemcgil.it/feed/,errore HTTP 404,0,0,,2026-12-13,https://www.filctemcgil.it/,2,R09+R12,sindacato; feed vuoto; meglio Google News per nome
+targatocn.it,fonte-notizie,bassa,fase A (Claude),19 Vita di fabbrica,Italia,it,libero,,,,,,,https://www.targatocn.it,1,R09+rapporto,giornali locali: utili solo con filtro per nome
+femcacisl.it,fonte-notizie,bassa,fase A (Claude),19 Vita di fabbrica,Italia,it,libero,,,,,,,https://femcacisl.it/,1,R09,"sindacato; vivo, senza feed"
+flai.it,fonte-notizie,bassa,fase A (Claude),19 Vita di fabbrica,Italia,it,libero,,,,,,,https://www.flai.it/,1,R09,sindacato
+feeds.transistor.fm,fonte-notizie,bassa,R12,"21 Fiere, eventi e formati",mondo,en,libero,https://feeds.transistor.fm/the-chemical-show,vivo,4,0,2026-12-08,2026-12-13,https://feeds.transistor.fm/the-chemical-show,1,R12,giudizi: R12 bassa
+packaging-people.podigee.io,fonte-notizie,bassa,R12,"21 Fiere, eventi e formati",mondo,en,libero,https://packaging-people.podigee.io/feed/mp3,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-10-29,2026-12-13,https://packaging-people.podigee.io/feed/mp3,1,R12,giudizi: R12 bassa
+foodbevawards.com,fonte-notizie,bassa,R02,"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.foodbevawards.com/,1,R02,giudizi: R02 bassa
+pentawards.com,fonte-notizie,bassa,R02,"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://pentawards.com/live/en/page/home,1,R02,giudizi: R02 bassa
+packagingsouthasia.com,fonte-notizie,da-misurare,,1 Attualità,Asia-Pacifico,en,verifica anti-robot (solo una persona),https://packagingsouthasia.com/feed/,errore HTTP 403,0,0,,2026-12-13,https://packagingsouthasia.com/?p=113967,3,R10,
+packmedia.net,fonte-notizie,da-misurare,,1 Attualità,Italia,it,verifica anti-robot (solo una persona),,,,,,,https://www.packmedia.net/,1,R09,
+conai.org,fonte-notizie,da-misurare,,3 Ambiente e riciclo,Italia,it,bloccata agli script; si apre nel browser,,,,,,,https://www.conai.org/,3,R09+rapporto,"feed dichiarato, non interrogato"
+packagingspeaksgreen.com,fonte-notizie,da-misurare,,3 Ambiente e riciclo,Italia,it,verifica anti-robot (solo una persona),,,,,,,https://www.packagingspeaksgreen.com/,1,R09,
+macplas.it,fonte-notizie,da-misurare,,5 Macchine e sistemi,Italia,it,verifica anti-robot (solo una persona),,,,,,,https://www.macplas.it/en/,3,R03+R09,resta la rivista italiana delle macchine
+packworld.com,fonte-notizie,da-misurare,,11 Clienti a valle,mondo,en,bloccata agli script; si apre nel browser,https://www.packworld.com/__rss/all-published-content.xml,vivo,25,0,2026-12-11,2026-12-13,https://www.packworld.com/rigid/filling-capping-closing/article/22921127/cristalia-implements-pet-bottle-with-integral-handle,4,R02+R08+rapporto,frequenza sul PET non misurata
+mark-up.it,fonte-notizie,da-misurare,,11 Clienti a valle,Italia,it,bloccata agli script; si apre nel browser,,,,,,,https://www.mark-up.it/,1,R09+rapporto,"feed dichiarato, non interrogato"
+api.openalex.org,fonte-riferimento,alta,rapporto,6 Ricerca e brevetti,mondo,en,libero,,,,,,,https://api.openalex.org/works?filter=title_and_abstract.search:(preform%20OR%20preforms,18,R07+rapporto,interrogazione mensile; lo stato «scartata» del grezzo è sbagliato | giudizi: R07 alta; RAP alta
+openalex.org,fonte-riferimento,alta,rapporto,6 Ricerca e brevetti,mondo,en,libero,,,,,,,https://openalex.org/settings/api,1,R07+rapporto,come api.openalex.org | giudizi: R07 alta; RAP alta
+trade.gov,fonte-riferimento,alta,rapporto,9 Frontiera commerciale,Nord America,en,libero,,,,,,,https://www.trade.gov/european-union-initiates-safeguard-investigation-global-imports-certain-polyethylene-terephthalate,7,R04+rapporto,giudizi: R04 alta; RAP alta
+public-file.trade-remedies.service.gov.uk,fonte-riferimento,alta,R04,9 Frontiera commerciale,Europa,en,libero,,,,,,,https://public-file.trade-remedies.service.gov.uk/case/sg0094,7,R04+rapporto,giudizi: R04 alta
+eur-lex.europa.eu,fonte-riferimento,alta,R04,10 Norme e politiche,Europa,en,libero,,,,,,,https://eur-lex.europa.eu/eli/C/2026/5775,14,R01+R04+R06+R12+R14+rapporto,giudizi: R04 alta
+green-forum.ec.europa.eu,fonte-riferimento,alta,rapporto,10 Norme e politiche,Europa,en,libero,,,,,,,https://green-forum.ec.europa.eu/packaging-and-packaging-waste-regulation-implementation_en,6,R06+rapporto,giudizi: R06 alta; RAP alta
+technical-barriers-trade.ec.europa.eu,fonte-riferimento,alta,R06,10 Norme e politiche,Europa,en,libero,,,,,,,https://technical-barriers-trade.ec.europa.eu/en/notification/39326,3,R06+rapporto,giudizi: R06 alta
+ec.europa.eu,fonte-riferimento,alta,rapporto,10 Norme e politiche,Europa,en,libero,,,,,,,https://ec.europa.eu/eurostat/comext/newxtweb/,2,R04+R06+R12+rapporto,giudizi: R04 media; R06 alta; R06 media; RAP alta
+oeil.europarl.europa.eu,fonte-riferimento,alta,rapporto,10 Norme e politiche,Europa,en,libero,,,,,,,https://oeil.europarl.europa.eu/oeil/en/search,2,R06+rapporto,giudizi: R06 alta; RAP alta
+ebi.ac.uk,fonte-riferimento,alta,rapporto,15 Salute e richiami,Europa,en,libero,,,,,,,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22polyethylene%20terephthalate%22%20AND%20FIRST_PDATE:%5B2026-11-01%20TO%202026-11-30%5D&format=json&pageSize=16&resultType=lite,7,R07+rapporto,"Europe PMC: alta per salute e contaminanti, bassa per il processo | giudizi: RAP alta"
+webgate.ec.europa.eu,fonte-riferimento,alta,rapporto,15 Salute e richiami,Europa,en,libero,,,,,,,https://webgate.ec.europa.eu/rasff-window/screen/search,3,R12+rapporto,RASFF: mai cercare «PET» da solo | giudizi: RAP alta
+hfpappexternal.fda.gov,fonte-riferimento,alta,rapporto,15 Salute e richiami,Nord America,en,libero,,,,,,,https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=RecycledPlastics,3,R06+rapporto,giudizi: R06 media-alta; RAP alta
+api.fda.gov,fonte-riferimento,alta,rapporto,15 Salute e richiami,Nord America,en,libero,,,,,,,https://api.fda.gov/food/enforcement.json?search=report_date:[20260101+TO+20261231,2,R12+rapporto,"openFDA, richiami | giudizi: RAP alta"
+data.economie.gouv.fr,fonte-riferimento,alta,rapporto,15 Salute e richiami,Europa,fr,libero,,,,,,,https://data.economie.gouv.fr/explore/dataset/rappelconso-v2-gtin-espaces/,2,R12+rapporto,"RappelConso, richiami francesi | giudizi: RAP alta"
+food.ec.europa.eu,fonte-riferimento,alta,rapporto,15 Salute e richiami,Europa,en,libero,,,,,,,https://food.ec.europa.eu/food-safety/chemical-safety/food-contact-materials/plastic-recycling_en,2,R06+rapporto,giudizi: R06 alta; RAP alta
+fda.gov,fonte-riferimento,alta,rapporto,15 Salute e richiami,Nord America,en,libero,,,,,,,https://www.fda.gov/food/packaging-food-contact-substances-fcs/recycled-plastics-food-packaging,1,R06+R12+rapporto,giudizi: R06 media-alta; RAP alta
+cordis.europa.eu,fonte-riferimento,media,rapporto,6 Ricerca e brevetti,Europa,en,libero,,,,,,,https://cordis.europa.eu/search?q=contenttype%3D%27project%27%20AND%20%27polyethylene%20terephthalate%27&p=1&num=10&srt=/project/contentUpdateDate:decreasing&format=json,3,R07+rapporto,giudizi: R07 media; RAP media
+api.nsf.gov,fonte-riferimento,media,rapporto,6 Ricerca e brevetti,Nord America,en,libero,,,,,,,"https://api.nsf.gov/services/v1/awards.json?keyword=%22polyethylene+terephthalate%22&dateStart=01/01/2026&printFields=id,title,date,startDate,awardeeName,fundsObligatedAmt&rpp=25",2,R07+rapporto,giudizi: R07 bassa; RAP media
+uspto.gov,fonte-riferimento,media,fase A (Claude),6 Ricerca e brevetti,Nord America,en,libero,,,,,,,https://www.uspto.gov/web/patents/classification/cpc/html/cpc-B29B.html,2,R07+rapporto,classi B29B 11 (preforme)
+epo.org,fonte-riferimento,media,fase A (Claude),6 Ricerca e brevetti,mondo,en,libero,,,,,,,https://epo.org/en/searching-for-patents/helpful-resources/patent-knowledge-news/monitoring-services-european-patent,2,R07+rapporto,avvisi solo per singolo fascicolo
+patents.google.com,fonte-riferimento,media,fase A (Claude),6 Ricerca e brevetti,mondo,en,libero,,,,,,,https://patents.google.com/patent/GB1536466A/enExample,1,R07,
+freightos.com,fonte-riferimento,media,fase A (Claude),8 Materie prime e geopolitica,mondo,en,libero,,,,,,,https://www.freightos.com/enterprise/terminal/freightos-baltic-index-global-container-pricing-index/,1,R04,indice dei noli
+livelaw.in,fonte-riferimento,media,fase A (Claude),9 Frontiera commerciale,Asia-Pacifico,en,parziale,,,,,,,https://www.livelaw.in/tax-cases/customs-india-continues-imposition-of-anti-dumping-duty-on-pet-resin-imports-from-china-516277,5,R04+R10,fonte giuridica India
+ticaret.gov.tr,fonte-riferimento,media,R04,9 Frontiera commerciale,Turchia,tr,libero,,,,,,,https://ticaret.gov.tr/ithalat/ticaret-politikasi-savunma-araclari/korunma-onlemleri/yururlukteki-onlemler/teblig-no-2026-4-pet-resin-tum-ulkeler,3,R04+rapporto,giudizi: R04 media
+cbsa-asfc.gc.ca,fonte-riferimento,media,R04,9 Frontiera commerciale,Nord America,en,libero,,,,,,,https://www.cbsa-asfc.gc.ca/sima-lmsi/i-e/petr22025/petr22025-fd-eng.html,3,R04,giudizi: R04 media
+usitc.gov,fonte-riferimento,media,R04,9 Frontiera commerciale,Nord America,en,bloccata agli script,,,,,,,https://usitc.gov/publications/701_731/pub5298.pdf,3,R01+R04,giudizi: R04 media
+notifications.wto.org,fonte-riferimento,media,R04,9 Frontiera commerciale,mondo,en,libero,,,,,,,https://notifications.wto.org/,2,R04,giudizi: R04 media
+dgtr.gov.in,fonte-riferimento,media,R04,9 Frontiera commerciale,Asia-Pacifico,en,libero,,,,,,,https://www.dgtr.gov.in/en,2,R04,giudizi: R04 media
+egazette.gov.in,fonte-riferimento,media,fase A (Claude),9 Frontiera commerciale,Asia-Pacifico,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://egazette.gov.in/WriteReadData/2026/270460.pdf,2,R04+R10,gazzetta ufficiale India
+eping.wto.org,fonte-riferimento,media,fase A (Claude),9 Frontiera commerciale,mondo,en,libero,,,,,,,https://eping.wto.org/,2,R06,notifiche OMC
+govinfo.gov,fonte-riferimento,media,R04,9 Frontiera commerciale,Nord America,en,bloccata agli script,,,,,,,https://www.govinfo.gov/content/pkg/FR-2026-05-18/html/2026-09828.htm,1,R04,giudizi: R04 media
+comtrade.un.org,fonte-riferimento,media,fase A (Claude),9 Frontiera commerciale,mondo,en,libero,,,,,,,https://comtrade.un.org/,1,R04,banca dati commerciale gratuita
+trademap.org,fonte-riferimento,media,fase A (Claude),9 Frontiera commerciale,mondo,en,libero,,,,,,,https://www.trademap.org/Index.aspx,1,R04,banca dati commerciale gratuita
+dataweb.usitc.gov,fonte-riferimento,media,fase A (Claude),9 Frontiera commerciale,Nord America,en,libero,,,,,,,https://dataweb.usitc.gov/,1,R04,banca dati commerciale gratuita
+data.food.gov.uk,fonte-riferimento,media,fase A (Claude),15 Salute e richiami,Europa,en,libero,,,,,,,https://data.food.gov.uk/food-alerts/id?search=plastic&_limit=8&_sort=-created,2,R12,allerte FSA (Regno Unito)
+lebensmittelwarnung.de,fonte-riferimento,media,fase A (Claude),15 Salute e richiami,area tedesca,de,bloccata agli script,https://www.lebensmittelwarnung.de/bvl-lmw-de/opensaga/feed/alle/alle_bundeslaender.rss,errore HTTP 404,0,0,,2026-12-13,https://www.lebensmittelwarnung.de/bvl-lmw-de/opensaga/feed/alle/alle_bundeslaender.rss,1,R12,richiami Germania
+connect.efsa.europa.eu,fonte-riferimento,media,R06,15 Salute e richiami,Europa,en,libero,,,,,,,https://connect.efsa.europa.eu/RM/SubscriptionCenter,1,R06,giudizi: R06 media
+salute.gov.it,fonte-riferimento,media,fase D (Claude),15 Salute e richiami,Italia,it,libero,,,,,,,https://www.salute.gov.it/new/it/avvisi/avvisi-e-richiami-di-prodotti-alimentari/,0,R14-R20,avvisi e richiami di prodotti alimentari; pagina fissa da controllare
+bis.gov.in,fonte-riferimento,media,fase A (Claude),18 Standard tecnici,Asia-Pacifico,en,libero,,,,,,,https://www.bis.gov.in/?p=1697,1,R10,
+aria.developpement-durable.gouv.fr,fonte-riferimento,media,fase A (Claude),19 Vita di fabbrica,Europa,fr,libero,,,,,,,https://aria.developpement-durable.gouv.fr/fiche_detaillee/17777_en/?lang=en,1,R12,"banca dati incidenti ARIA, anche in inglese"
+assolombarda.it,fonte-riferimento,media,fase D (Claude),19 Vita di fabbrica,Italia,it,libero,,,,,,,https://www.assolombarda.it/servizi/assistenza-sindacale/informazioni/rinnovo-ccnl-per-l2019industria-della-gomma-plastica-e-cavi-elettrici-ed-affini-26-1-2023-2013-ipotesi-di-accordo-10-12-2025,0,R14-R20,contratto nazionale gomma-plastica 2026-2028; pagina fissa
+chinaplasonline.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",Asia-Pacifico,en,libero,,,,,,,https://www.chinaplasonline.com/CPS/press/market-news-detail/eng/6936,5,R03+R10+rapporto,"Chinaplas, Shenzhen, 13–16 aprile 2027 | giudizi: R10 bassa"
+k-expo.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.k-expo.com/,3,R03+rapporto,"K, Düsseldorf, 18–25 ottobre 2028"
+mecspe.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",Italia,it,libero,https://mecspe.com/feed/,vivo,3,0,2026-12-01,2026-12-13,https://mecspe.com/,2,R09,feed risponde
+fakuma-messe.de,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",area tedesca,de,libero,,,,,,,https://www.fakuma-messe.de/en/news-stories/,2,R03,
+interpack.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.interpack.com/en/Media_News/interpack_Magazin,2,R03,
+gulfoodmanufacturing.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://gulfoodmanufacturing.com/news-insights/,2,R03,
+propakasia.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://propakasia.com/ppka/2027/en/about.asp,2,R03+R10,
+anugafoodtec.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.anugafoodtec.com/,2,R03+R11,
+petnology-conference.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.petnology-conference.com/,2,R03,
+ecomondo.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",Italia,it,libero,,,,,,,https://www.ecomondo.com/,1,R09,
+greenplast.org,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",Italia,it,libero,,,,,,,https://www.greenplast.org/,1,R09,
+cibustec.it,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",Italia,it,libero,,,,,,,https://www.cibustec.it/,1,R09,
+simei.it,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",Italia,it,libero,,,,,,,https://www.simei.it/,1,R09,
+drinktec.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://drinktec.com/en/,1,R03+rapporto,"drinktec, Monaco, 11–15 settembre 2028"
+npe.org,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.npe.org/,1,R03+rapporto,"NPE, Orlando, 3–7 maggio 2027"
+pmmi.org,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.pmmi.org/news/anuga-foodtec-and-pmmi-extend-strategic-partnership---connecting-the-industry-in-europe-and-north-america,1,R03,PACK EXPO
+thepackagingconference.com,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.thepackagingconference.com/,1,R03,
+4spe.org,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",mondo,en,libero,,,,,,,https://www.4spe.org/Events,1,R03,conferenza SPE sul soffiaggio
+plasticobrasil.com.br,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",America Latina,pt,libero,,,,,,,https://www.plasticobrasil.com.br/en.html,1,R11,
+arabplast.info,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",altro,en,libero,,,,,,,https://www.arabplast.info/,1,R11,
+plastimagen.com.mx,fonte-riferimento,media,fase A (Claude),"21 Fiere, eventi e formati",America Latina,es,libero,,,,,,,https://plastimagen.com.mx/summit/Guadalajara/en,1,R11,
+nrel.gov,fonte-riferimento,bassa,R07,6 Ricerca e brevetti,Nord America,en,libero,,,,,,,https://www.nrel.gov/grid/news/program/2025/plastics-recycling-with-enzymes-takes-a-leap-forward,1,R07,giudizi: R07 bassa
+taxguru.in,fonte-riferimento,bassa,fase A (Claude),9 Frontiera commerciale,Asia-Pacifico,en,libero,,,,,,,https://taxguru.in/?p=1052591,1,R10,
+ilip.it,fonte-riferimento,bassa,fase A (Claude),"21 Fiere, eventi e formati",Italia,it,libero,,,,,,,https://www.ilip.it/fiere-ed-eventi/marca-bologna-italia-13-14-gennaio-2027/,1,R09,"Marca, Bologna"
+targikielce.pl,fonte-riferimento,bassa,fase A (Claude),"21 Fiere, eventi e formati",Europa,pl,libero,,,,,,,https://www.targikielce.pl/en/plastpol,1,R11,Plastpol
+equiplast.com,fonte-riferimento,bassa,fase A (Claude),"21 Fiere, eventi e formati",America Latina,es,libero,,,,,,,https://www.equiplast.com/en/press-release/eurosurfas_s036/equiplast-2026-to-drive-the-circularity-of-plastics-and-rubber/,1,R11,
+enb.iisd.org,candidata,alta,R06 (presunto),10 Norme e politiche,mondo,en,bloccata agli script,,,,,,,https://enb.iisd.org/plastic-pollution-marine-environment-negotiating-committee-inc5.3-07Feb2026,2,R06,giudizi: R06 alta
+sdg.iisd.org,candidata,alta,R06 (presunto),10 Norme e politiche,mondo,en,bloccata agli script,,,,,,,https://sdg.iisd.org/news/plastic-pollution-talks-chair-urges-flexibility-pragmatism-ahead-of-inc-54/,2,R06,giudizi: R06 alta
+erp-recycling.org,candidata,media-alta,R06 (presunto),10 Norme e politiche,mondo,en,non provato,,,,,,,https://erp-recycling.org/news-and-events/2026/08/supd-recycled-content-calculation-for-pet-bottles/,7,R06,giudizi: R06 media-alta
+sgs.com,candidata,media,R06 (presunto),15 Salute e richiami,mondo,en,bloccata agli script,,,,,,,https://www.sgs.com/en/news/2026/02/safeguards-02026-eu-updates-positive-list-for-food-contact-plastics,6,R06+R10,giudizi: R06 media
+api.gdeltproject.org,candidata,bassa,fase A (Claude),0 Strumenti di ricerca,mondo,en,non provato,,,,,,,https://api.gdeltproject.org/api/v2/doc/doc?query=(%22PET%20preform%22%20OR%20%22PET%20preforms%22,1,R12,richieste respinte o rallentate alla prova
+presseportal.de,candidata,da-misurare,,0 Strumenti di ricerca,area tedesca,de,non provato,https://www.presseportal.de/rss/st/Kunststoff.rss2 https://www.presseportal.de/rss/st/PET.rss2,vivo (migliore di 2 indirizzi),5,0,2026-12-09,2026-12-13,https://www.presseportal.de/rss/st/Kunststoff.rss2,3,R12,"feed per parola chiave vivi (Kunststoff, Verpackung)"
+chemlocus.co.kr,candidata,da-misurare,,1 Attualità,Asia-Pacifico,ko,non provato,,,,,,,https://www.chemlocus.co.kr/,4,R10,
+environment.govt.nz,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://environment.govt.nz/what-government-is-doing/areas-of-work/waste/container-return-scheme/,3,R10,
+vietnamplus.vn,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.vietnamplus.vn/tao-luc-day-cho-cong-nghiep-tai-che-chinh-sach-can-ro-rang-du-manh-de-but-pha-post1147978.vnp,2,R10,
+thesaigontimes.vn,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://thesaigontimes.vn/saigontimes/tang-cuong-hop-tac-tai-sinh-nhua-giam-carbon-tang-gia-tri-xanh/,2,R10,
+katadata.co.id,candidata,da-misurare,,1 Attualità,Asia-Pacifico,id,non provato,,,,,,,https://katadata.co.id/ekonomi-hijau/ekonomi-sirkular/6a2bf658f2a9e/industri-daur-ulang-kekurangan-sampah-proyek-pltsa-dan-bbm-bisa-tambah-tekanan,2,R10,
+philstar.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.philstar.com/other-sections/supplements/2026/04/16/2521156/bottle-bottle-building-circular-packaging-philippines,2,R10,
+logi-today.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,ja,non provato,,,,,,,https://www.logi-today.com/904760,2,R10,
+udn.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://udn.com/news/story/7266/9232098,2,R10,
+wa.gov.au,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.wa.gov.au/service/building-utilities-and-essential-services/waste-management/container-deposit-scheme,2,R10,
+epa.nsw.gov.au,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.epa.nsw.gov.au/cds-expansion,2,R10,
+kunststoffe.de,candidata,da-misurare,,1 Attualità,area tedesca,de,non provato,,,,,,,https://www.kunststoffe.de/,2,R03+R11,indirizzo provato non esiste più
+lebensmittelpraxis.de,candidata,da-misurare,,1 Attualità,area tedesca,de,non provato,,,,,,,https://lebensmittelpraxis.de/handel-aktuell/49970-getraenkeverpackungen-recyclinganteil-in-pet-flaschen-steigt-auf-58-prozent.html,2,R11,
+schwarz-produktion.com,candidata,da-misurare,,1 Attualità,area tedesca,de,non provato,,,,,,,https://schwarz-produktion.com/en/responsibility/environment/pet-recycling-loop,2,R11,
+lsa-conso.fr,candidata,da-misurare,,1 Attualità,Europa,fr,non provato,,,,,,,"https://www.lsa-conso.fr/emballages-de-carrefour-a-pyrex-les-initiatives-pour-passer-concretement-a-la-consigne-se-multiplient,465298",2,R11,
+bankier.pl,candidata,da-misurare,,1 Attualità,Europa,pl,non provato,,,,,,,https://www.bankier.pl/wiadomosc/System-kaucyjny-w-Polsce-Cele-ambitne-a-na-horyzoncie-zmiany-9087491.html,2,R11,
+maldita.es,candidata,da-misurare,,1 Attualità,Europa,es,non provato,,,,,,,https://maldita.es/desinfo/20260506/noviembre-2026-nuevo-sistema-retorno-envases-recargo-aplicaria/,2,R11,
+ekonomim.com,candidata,da-misurare,,1 Attualità,Turchia,tr,non provato,,,,,,,https://www.ekonomim.com/ekonomi/doa-sokak-aralarina-tasiniyor-bakkal-ve-bufeler-sise-toplayacak-haberi-906611,2,R11,
+ntv.com.tr,candidata,da-misurare,,1 Attualità,Turchia,tr,non provato,,,,,,,https://www.ntv.com.tr/ntvpara/1-sise-1-tl-bugun-devreye-girdi-1730890,2,R11,
+dailysabah.com,candidata,da-misurare,,1 Attualità,altro,en,non provato,,,,,,,https://www.dailysabah.com/business/economy/turkish-polyester-maker-sasa-plans-to-invest-25b-in-adana-projects,2,R11,
+marketing.rbc.ru,candidata,da-misurare,,1 Attualità,Russia,ru,"parziale: titoli liberi, testo a pagamento",,,,,,,https://marketing.rbc.ru/articles/16750/,2,R11,
+new-retail.ru,candidata,da-misurare,,1 Attualità,Russia,ru,non provato,,,,,,,https://new-retail.ru/novosti/retail/stoimost_pet_tary_i_upakovki_v_rossii_vyrosla_na_30_50/,2,R11,
+smart-lab.ru,candidata,da-misurare,,1 Attualità,Russia,ru,non provato,,,,,,,https://smart-lab.ru/my/PREFEX/,2,R11,
+engineeringnews.co.za,candidata,da-misurare,,1 Attualità,Medio Oriente e Africa,en,non provato,,,,,,,https://www.engineeringnews.co.za/article/pet-plastic-recycling-plant-opens-in-cape-town-2025-10-24,2,R11,
+zawya.com,candidata,da-misurare,,1 Attualità,altro,en,non provato,,,,,,,https://www.zawya.com/en/economy/north-africa/egypt-sczone-nile-plastic-recycling-seal-deal-for-new-pet-recycling-facility-in-sokhna-industrial-zone-nktka848,2,R11,
+arabnews.pk,candidata,da-misurare,,1 Attualità,Medio Oriente e Africa,en,non provato,,,,,,,https://www.arabnews.pk/node/2567270/business-economy,2,R11,
+mexicoindustry.com,candidata,da-misurare,,1 Attualità,altro,en,non provato,,,,,,,https://mexicoindustry.com/noticia/petstar-recicla-13-millones-de-botellas-al-dia-en-mexico-con-la-planta-mas-grande-del-mundo,2,R11,
+politica.expansion.mx,candidata,da-misurare,,1 Attualità,America Latina,es,non provato,,,,,,,https://politica.expansion.mx/mexico/2026/11/07/la-nueva-ley-que-le-da-una-segunda-vida-a-basura-en-mexico,2,R11,
+ccfei.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,zh,non provato,,,,,,,https://www.ccfei.com/,1,R10,
+chinabeverage.org,candidata,da-misurare,,1 Attualità,Asia-Pacifico,zh,non provato,,,,,,,https://www.chinabeverage.org/,1,R10,
+chemindigest.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://chemindigest.com/association-of-pet-recyclers-apr-bharat-assures-adequate-food-grade-r-pet-supply-for-2026-27-mandate/,1,R10,
+thedailybrief.zerodha.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://thedailybrief.zerodha.com/p/indias-beverage-industry-faces-a,1,R10,
+thaipublica.org,candidata,da-misurare,,1 Attualità,Asia-Pacifico,th,non provato,,,,,,,https://thaipublica.org/2026/08/thaiplastic-recycle-group-no-objection-letter-us-fda/,1,R10,
+bangkokbiznews.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,th,non provato,,,,,,,https://www.bangkokbiznews.com/biz2u/262511,1,R10,
+nationthailand.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.nationthailand.com/sustaination/40070969,1,R10,
+en.vneconomy.vn,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://en.vneconomy.vn/coordinated-action-for-the-recycling-industry-to-develop.htm,1,R10,
+lestari.kompas.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,id,non provato,,,,,,,https://lestari.kompas.com/read/2025/11/29/104800086/nihil-insentif-ri-tak-bisa-adopsi-epr-model-eropa?page=all,1,R10,
+mb.com.ph,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://mb.com.ph/2026/04/27/from-collection-to-recycling-how-coca-cola-helps-support-activities-across-the-value-chain-in-the-philippines,1,R10,
+sunstar.com.ph,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.sunstar.com.ph/cebu/ph-logs-surplus-plastics-under-epr-law,1,R10,
+thestar.com.my,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://thestar.com.my/business/business-news/2023/10/10/petchem-plans-advanced-chemical-recycling-plant,1,R10,
+mida.gov.my,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.mida.gov.my/?p=222796,1,R10,
+bangkokpost.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.bangkokpost.com/search/result?q=Indorama+PET,1,R10,
+env.go.jp,candidata,da-misurare,,1 Attualità,Asia-Pacifico,ja,non provato,,,,,,,https://www.env.go.jp/content/000430044.pdf,1,R10,
+korea.kr,candidata,da-misurare,,1 Attualità,Asia-Pacifico,ko,non provato,,,,,,,https://www.korea.kr/news/policyNewsView.do?newsId=148958511,1,R10,
+gvm.com.tw,candidata,da-misurare,,1 Attualità,Asia-Pacifico,zh,non provato,,,,,,,https://www.gvm.com.tw/tags/遠東新世紀,1,R10,
+cw.com.tw,candidata,da-misurare,,1 Attualità,Asia-Pacifico,zh,non provato,,,,,,,https://www.cw.com.tw/article/5126514,1,R10,
+reccessary.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.reccessary.com/zh-tw/news/taiwan-first-rpet-bottle-drinks,1,R10,
+chemicaldaily.co.jp,candidata,da-misurare,,1 Attualità,Asia-Pacifico,ja,non provato,,,,,,,https://www.chemicaldaily.co.jp/?s=PET%E3%83%9C%E3%83%88%E3%83%AB,1,R10,
+chemical-news.com,candidata,da-misurare,,1 Attualità,Asia-Pacifico,ja,non provato,,,,,,,https://www.chemical-news.com/,1,R10,"controllo: dal PC risponde (dal cloud no); ha un feed da provare, https://chemical-news.com/feed/"
+nsw.gov.au,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.nsw.gov.au/ministerial-releases/states-join-forces-to-expand-container-deposit-schemes-to-accept-wine-and-spirits,1,R10,
+sustainabilitymatters.net.au,candidata,da-misurare,,1 Attualità,Asia-Pacifico,en,non provato,,,,,,,https://www.sustainabilitymatters.net.au/content/waste/news/victorian-pet-recycling-plant-now-operational-747458207,1,R10,
+lebensmittelzeitung.net,candidata,da-misurare,,1 Attualità,altro,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.lebensmittelzeitung.net/suche/?q=PET-Flaschen,1,R11,
+about-drinks.com,candidata,da-misurare,,1 Attualità,area tedesca,de,non provato,,,,,,,https://www.about-drinks.com/studie-zu-pet-getraenkeflaschen-recycling-in-deutschland-uebertrifft-eu-vorgaben-deutlich/,1,R11,
+meininger.de,candidata,da-misurare,,1 Attualità,area tedesca,de,non provato,,,,,,,https://www.meininger.de/getraenke/leergut,1,R11,
+gruppe.schwarz,candidata,da-misurare,,1 Attualità,area tedesca,de,non provato,,,,,,,https://gruppe.schwarz/en/press/archive/2026/the-companies-of-schwarz-group-successfully-conclude-their-joint-plastic-strategy,1,R11,
+bmluk.gv.at,candidata,da-misurare,,1 Attualità,area tedesca,de,non provato,,,,,,,https://www.bmluk.gv.at/themen/abfall-und-kreislaufwirtschaft/abfallsammlung-behandlung-und-verbringung/verpackungen/einweg/ein-jahr-einwegpfand.html,1,R11,
+plastiques-caoutchoucs.com,candidata,da-misurare,,1 Attualità,Europa,fr,bloccata agli script,,,,,,,https://www.plastiques-caoutchoucs.com/,1,R11,
+kommersant.ru,candidata,da-misurare,,1 Attualità,Russia,ru,non provato,,,,,,,https://www.kommersant.ru/doc/8512607,1,R11,
+bizcommunity.com,candidata,da-misurare,,1 Attualità,altro,en,non provato,,,,,,,https://www.bizcommunity.com/article/first-for-africa-r300m-pet-recycling-plant-to-add-15000-tons-capacity-annually-critical-for-export-oriented-industries-368578a,1,R11,
+english.aawsat.com,candidata,da-misurare,,1 Attualità,altro,en,non provato,,,,,,,https://english.aawsat.com/business/5051524-saudi-arabia-plans-recycle-export-pet-flakes,1,R11,
+vanguardngr.com,candidata,da-misurare,,1 Attualità,altro,en,non provato,,,,,,,https://www.vanguardngr.com/?p=2840739,1,R11,
+meed.com,candidata,da-misurare,,1 Attualità,altro,en,non provato,,,,,,,https://www.meed.com/ibn-rushd-moves-on-yanbu-plastics-expansion-tender-2/,1,R11,
+plastico.com.br,candidata,da-misurare,,1 Attualità,America Latina,pt,bloccata agli script,,,,,,,https://www.plastico.com.br/reciclagem-facil-de-pet-atrai-aplicacoes-adicionais/,1,R11,
+pt-mexico.com,candidata,da-misurare,,1 Attualità,altro,en,bloccata agli script,,,,,,,https://www.pt-mexico.com/,1,R11,
+mundoplastico.net,candidata,da-misurare,,1 Attualità,altro,en,non provato,,,,,,,https://www.mundoplastico.net/,1,R11,
+movimentoeconomico.com.br,candidata,da-misurare,,1 Attualità,America Latina,pt,non provato,,,,,,,https://movimentoeconomico.com.br/economia/industria-empresas/2026/04/07/setor-de-pet-equilibra-crescimento-mesmo-com-atividade-mais-fraca/,1,R11,
+fenc.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,bloccata agli script,,,,,,,https://www.fenc.com/,3,R01+R10,Far Eastern New Century
+ringcontainer.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,https://ringcontainer.com/feed/,vivo,1,0,2026-12-10,2026-12-13,https://ringcontainer.com/newsroom/,2,R02,
+pretiumpkg.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,https://www.pretiumpkg.com/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-09-03,2026-12-13,https://www.pretiumpkg.com/news-and-events/,2,R02,
+visy.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,,,,,,,https://www.visy.com/newsroom,2,R02,
+mpact.co.za,candidata,da-misurare,,2 Fabbriche nel mondo,Medio Oriente e Africa,en,non provato,https://www.mpact.co.za/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-08-24,2026-12-13,https://www.mpact.co.za/,2,R02,
+grahampackaging.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,https://www.grahampackaging.com/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-07-31,2026-12-13,https://www.grahampackaging.com/insights/,2,R02,
+amcor.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,,,,,,,https://www.amcor.com/news,2,R02,elenco caricato solo con JavaScript
+logoplaste.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,,,,,,,https://www.logoplaste.com/community/blog/,1,R02,sala stampa non verificata
+manjushreeindia.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,,,,,,,https://www.manjushreeindia.com/news-media/,1,R02,sala stampa non verificata
+sabic.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,,,,,,,https://www.sabic.com/en/news,1,R01,non leggibile dal robot
+koksan.com,candidata,da-misurare,,2 Fabbriche nel mondo,mondo,en,non provato,,,,,,,https://www.koksan.com/en/news,1,R01,non leggibile dal robot
+morssinkhof-rymoplast.com,candidata,da-misurare,,3 Ambiente e riciclo,mondo,en,non provato,https://morssinkhof-rymoplast.com/en/news/,non è un feed (pagina HTML o XML rotto),0,0,,2026-12-13,https://morssinkhof-rymoplast.com/en/news/,1,R05,
+eastman.com,candidata,da-misurare,,3 Ambiente e riciclo,mondo,en,non provato,,,,,,,https://www.eastman.com/en/media-center,1,R05,
+nisseiasb.co.jp,candidata,da-misurare,,5 Macchine e sistemi,Asia-Pacifico,en,bloccata agli script,,,,,,,https://www.nisseiasb.co.jp/en/news/,2,R03,elenco notizie vuoto al robot: riprovare nel browser
+mht-ag.de,candidata,da-misurare,,5 Macchine e sistemi,area tedesca,de,non provato,,,,,,,https://www.mht-ag.de/en/news,2,R03,indirizzo provato in errore 404
+aokitech.co.jp,candidata,da-misurare,,5 Macchine e sistemi,Asia-Pacifico,en,non provato,,,,,,,https://www.aokitech.co.jp/en/news/,2,R03,indirizzo provato in errore 404
+agrintl.com,candidata,da-misurare,,5 Macchine e sistemi,mondo,en,non provato,,,,,,,https://www.agrintl.com/news/,2,R03,
+siadmi.com,candidata,da-misurare,,5 Macchine e sistemi,Italia,it,non provato,,,,,,,https://www.siadmi.com/,1,R09,compressori per PET
+smisolutions.com,candidata,da-misurare,,5 Macchine e sistemi,mondo,en,non provato,,,,,,,https://smisolutions.com/noticias/,1,R02,sala stampa non verificata
+patentscope.wipo.int,candidata,da-misurare,,6 Ricerca e brevetti,mondo,en,bloccata agli script,https://patentscope.wipo.int/search/rss.jsf?query=FP%3A%28preform+AND+%22polyethylene+terephthalate%22%29&office=&rss=true&sortOption=Pub+Date+Desc,errore HTTP 404,0,0,,2026-12-13,https://patentscope.wipo.int/search/rss.jsf?query=FP%3A%28preform+AND+%22polyethylene+terephthalate%22%29&office=&rss=true&sortOption=Pub+Date+Desc,2,R07,feed di ricerca non funzionante alla prova
+juve-patent.com,candidata,da-misurare,,6 Ricerca e brevetti,mondo,en,non provato,https://www.juve-patent.com/feed/,vivo,10,0,2026-12-11,2026-12-13,https://www.juve-patent.com/feed/,1,R12,"feed vivo, notizie brevettuali"
+news.10jqka.com.cn,candidata,da-misurare,,7 Mercato e prezzi,Asia-Pacifico,zh,non provato,,,,,,,https://news.10jqka.com.cn/20260722/c678335738.shtml,4,R10,
+piuprezzi.it,candidata,da-misurare,,7 Mercato e prezzi,Italia,it,non provato,,,,,,,https://www.piuprezzi.it/,4,R04+R09,listino Camera di commercio di Milano: copertura PET da verificare
+cls.cn,candidata,da-misurare,,7 Mercato e prezzi,Asia-Pacifico,zh,non provato,,,,,,,https://www.cls.cn/detail/2355076,1,R10,
+cs.com.cn,candidata,da-misurare,,7 Mercato e prezzi,Asia-Pacifico,zh,non provato,,,,,,,https://www.cs.com.cn/zzqh2020/2026/07/22/detail_2026072210026150.html,1,R10,
+notice.10jqka.com.cn,candidata,da-misurare,,7 Mercato e prezzi,Asia-Pacifico,zh,non provato,,,,,,,https://notice.10jqka.com.cn/api/original/e22f2fbcb281e527.pdf,1,R10,
+plasticconsult.it,candidata,da-misurare,,7 Mercato e prezzi,Italia,it,non provato,,,,,,,https://plasticconsult.it/,1,R09,vitalità 2026 non verificata
+fastmarkets.com,candidata,da-misurare,,7 Mercato e prezzi,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.fastmarkets.com/commodity-prices/polyester-polymer-bottle-grade-del-north-america-dollar-lb-fp-pet-0001/,1,R04,
+splash247.com,candidata,da-misurare,,8 Materie prime e geopolitica,mondo,en,non provato,https://splash247.com/feed/,vivo,10,0,2026-12-11,2026-12-13,https://splash247.com/feed/,1,R12,"noli marittimi, feed vivo"
+gcaptain.com,candidata,da-misurare,,8 Materie prime e geopolitica,mondo,en,non provato,https://gcaptain.com/feed/,vivo,12,0,2026-12-13,2026-12-13,https://gcaptain.com/feed/,1,R12,"noli marittimi, feed vivo"
+trungtamwto.vn,candidata,da-misurare,,9 Frontiera commerciale,Asia-Pacifico,vi,non provato,,,,,,,https://trungtamwto.vn/chuyen-de/33234-vuong-quoc-anh-khoi-xuong-dieu-tra-tu-ve-doi-voi-san-pham-polyethylene-terephthalate-pet-nhap-khau,2,R10,
+mlex.com,candidata,da-misurare,,9 Frontiera commerciale,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.mlex.com/mlex/articles/2493651,1,R04,
+antidumping.vn,candidata,da-misurare,,9 Frontiera commerciale,Asia-Pacifico,vi,non provato,,,,,,,https://antidumping.vn/eu-ends-anti-dumping-investigation-into-viet-nam-pet-imports-n30208.html,1,R04,
+unep.org,candidata,da-misurare,,10 Norme e politiche,mondo,en,bloccata agli script,,,,,,,https://www.unep.org/index.php/news-and-stories/press-release/talks-global-plastic-pollution-treaty-adjourn-without-consensus,3,R06,trattato ONU sulla plastica
+technical-regulation-information-system.ec.europa.eu,candidata,da-misurare,,10 Norme e politiche,Europa,en,bloccata agli script,,,,,,,https://technical-regulation-information-system.ec.europa.eu/,2,R06,
+euractiv.com,candidata,da-misurare,,10 Norme e politiche,mondo,en,si apre solo su richiesta del committente,,,,,,,https://www.euractiv.com/,1,R06,
+politico.eu,candidata,da-misurare,,10 Norme e politiche,Europa,en,bloccata agli script,,,,,,,https://www.politico.eu/,1,R06,non riprovata
+danone.com,candidata,da-misurare,,11 Clienti a valle,mondo,en,non provato,,,,,,,https://www.danone.com/group/sustainability/nature/circular-packaging-system.html,3,R08,
+packagingstrategies.com,candidata,da-misurare,,11 Clienti a valle,mondo,en,non provato,,,,,,,https://www.packagingstrategies.com/articles/105902-amcor-may-divest-some-units-eyes-options-for-north-american-beverage-unit,2,R02,
+coca-colahellenic.com,candidata,da-misurare,,11 Clienti a valle,mondo,en,non provato,,,,,,,https://www.coca-colahellenic.com/en/a-more-sustainable-future/mission-2025/world-without-waste,2,R08,
+sanpellegrino-corporate.it,candidata,da-misurare,,11 Clienti a valle,Italia,it,non provato,,,,,,,https://www.sanpellegrino-corporate.it/news-media,1,R09,pagina notizie viva
+cocacolaep.com,candidata,da-misurare,,11 Clienti a valle,mondo,en,bloccata agli script,,,,,,,https://www.cocacolaep.com/media/news/,1,R08,
+pepsico.com,candidata,da-misurare,,11 Clienti a valle,mondo,en,non provato,,,,,,,https://www.pepsico.com/newsroom/press-releases,1,R08,indirizzo provato in errore 404
+nestle.com,candidata,da-misurare,,11 Clienti a valle,mondo,en,bloccata agli script,,,,,,,https://www.nestle.com/media/news,1,R08,
+news.keurigdrpepper.com,candidata,da-misurare,,11 Clienti a valle,mondo,en,non provato,,,,,,,https://news.keurigdrpepper.com/,1,R08,avvisi per posta
+suntory.com,candidata,da-misurare,,11 Clienti a valle,mondo,en,bloccata agli script,,,,,,,https://www.suntory.com/news/index.html,1,R08,
+innovhub-ssi.it,candidata,da-misurare,,15 Salute e richiami,Italia,it,non provato,https://www.innovhub-ssi.it/rss.xml,vivo,1,0,2026-12-02,2026-12-13,https://www.innovhub-ssi.it/rss.xml,1,R09,"feed vivo, contatto con alimenti"
+australianbeverages.org,candidata,da-misurare,,16 Consumi e stagione,Asia-Pacifico,en,non provato,,,,,,,https://www.australianbeverages.org/cds-continues-to-be-the-strongest-epr-in-australia/,2,R10,
+efts.sec.gov,candidata,da-misurare,,17 Finanza e proprietà,Nord America,en,non provato,,,,,,,https://efts.sec.gov/LATEST/search-index?q=%22PET%20preforms%22&dateRange=custom&startdt=2026-01-01&enddt=2026-12-12,2,R12,ricerca a testo pieno SEC EDGAR: 2 documenti 2026
+esgtoday.com,candidata,da-misurare,,17 Finanza e proprietà,mondo,en,non provato,https://www.esgtoday.com/feed/,vivo,10,0,2026-12-13,2026-12-13,https://www.esgtoday.com/feed/,1,R12,"feed vivo e quotidiano, generalista"
+eqs-news.com,candidata,da-misurare,,17 Finanza e proprietà,mondo,en,non provato,https://www.eqs-news.com/feed/,non è un feed (pagina HTML o XML rotto),0,0,,2026-12-13,https://www.eqs-news.com/feed/,1,R12,
+multibagg.ai,candidata,da-misurare,,17 Finanza e proprietà,Asia-Pacifico,en,libero,,,,,,,https://multibagg.ai/,0,R13,riassunti automatici di bilanci: usare solo come segnale e linkare la fonte originale
+emars.jrc.ec.europa.eu,candidata,da-misurare,,19 Vita di fabbrica,Europa,en,non provato,,,,,,,https://emars.jrc.ec.europa.eu/en/emars/accident/search,1,R12,banca dati incidenti UE: ricerca non riuscita
+infosis.uba.de,candidata,da-misurare,,19 Vita di fabbrica,area tedesca,de,non provato,,,,,,,https://www.infosis.uba.de/index.php/de/zema/index.html,1,R12,banca dati incidenti ZEMA: ricerca non riuscita
+verpackung.org,candidata,da-misurare,,"21 Fiere, eventi e formati",mondo,en,non provato,https://verpackung.org/feed/,vivo,6,0,2026-12-07,2026-12-13,https://verpackung.org/feed/,1,R02,
+prime.packagingmea.com,candidata,da-misurare,,"21 Fiere, eventi e formati",mondo,en,bloccata agli script,,,,,,,https://prime.packagingmea.com/,1,R02,
+doi.org,citazione,,,,mondo,en,,,,,,,,https://doi.org/10.1007/s00170-026-19430-6,9,R07,
+showsbee.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.showsbee.com/fairs/99479-TOKYO-PACK-2028.html,6,R10+R11,
+youtu.be,citazione,,,,Europa,multilingue,,,,,,,,https://youtu.be/HEeZgH3AIhg,6,R12,
+excite.co.jp,citazione,,,,Asia-Pacifico,ja,,,,,,,,https://www.excite.co.jp/news/article/Ssnp_713349/,3,R10,"controllo: il giudizio «alta» di R10 era del Council for PET Bottle Recycling, citato sulla stessa riga | giudizi: R10 alta"
+tradefairdates.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.tradefairdates.com/KOPLAS-M6270/Goyang+.html,3,R10+R11,
+ipsoa.it,citazione,,,,Italia,it,,,,,,,,https://www.ipsoa.it/documents/quotidiano/2026/11/18/plastic-tax-sugar-tax-slittano-1-luglio-2027,3,R06+R09+rapporto,
+prnewswire.com,citazione,,,,mondo,en,,https://www.prnewswire.com/rss/heavy-industry-manufacturing-latest-news/chemical-list.rss https://www.prnewswire.com/rss/news-releases-list.rss,vivo (migliore di 2 indirizzi),20,0,2026-12-11,2026-12-13,https://www.prnewswire.com/apac/news-releases/far-eastern-new-century-perluas-pendidikan-ekonomi-kitaran-seluruh-dunia-majukan-impak-kelestarian-302750969.html,3,R01+R12,
+businesstoday.in,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.businesstoday.in/latest/corporate/story/centre-scraps-14-bis-quality-control-norms-big-relief-for-chemical-plastics-textile-sectors-502118-2025-11-13,3,R04,
+equipolymers.com,citazione,,,,mondo,en,,,,,,,,https://www.equipolymers.com/,3,R01,
+api.crossref.org,citazione,,,,mondo,en,,,,,,,,"https://api.crossref.org/works?query.bibliographic=PET+preform+injection+stretch+blow+molding&filter=from-pub-date:2026-01-01&rows=15&select=title,DOI,container-title,issued,type",3,R07,
+news.osu.edu,citazione,,,,mondo,en,,,,,,,,https://news.osu.edu/some-bottled-water-worse-than-tap-for-microplastics-study-shows/,3,R07+R08,
+recyclage-recuperation.fr,citazione,,,,Europa,fr,,https://www.recyclage-recuperation.fr/feed/,vivo,10,0,2026-12-11,2026-12-13,https://www.recyclage-recuperation.fr/legislation-reglementation/bouteilles-plastiques-elipso-veut-relancer-le-chantier-de-la-consigne/,3,R05,
+pet.ccfgroup.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://pet.ccfgroup.com/2025/disp.php?id=2932,2,R10,
+ilnordest.it,citazione,,,,Italia,it,,,,,,,,https://www.ilnordest.it/economia/imprese/san-benedetto-scorze-licenziamenti-ritirati-accordo-n5toj73p,2,R09+rapporto,
+adnkronos.com,citazione,,,,Italia,it,,,,,,,,https://www.adnkronos.com,2,R09,
+italiaoggi.it,citazione,,,,Italia,it,,,,,,,,https://www.italiaoggi.it/economia-e-politica/attualita/dallitalia-allalbania-sipa-esporta-la-sua-tecnologia-per-raddoppiare-lacqua-qafshtama-jbqw50xh,2,R09,
+pmi.it,citazione,,,,Italia,it,bloccata agli script,,,,,,,https://www.pmi.it/economia/green-economy/503406/ecomondo-novita-imprese.html,2,R09+rapporto,
+plastictechnologies.com,citazione,,,,mondo,en,,,,,,,,https://www.plastictechnologies.com/pretemp-a-better-read-on-pet-preform-temperature/,2,R12,stesso gruppo di pti-usa.com
+bbc.com,citazione,,,,mondo,en,,,,,,,,https://www.bbc.com/news/articles/c36dzpykk0wo,2,R12+rapporto,
+api.ted.europa.eu,citazione,,,,Europa,en,,,,,,,,https://api.ted.europa.eu/v3/notices/search,2,R12,
+industry.eea.europa.eu,citazione,,,,Europa,en,bloccata agli script,,,,,,,https://industry.eea.europa.eu/,2,R12,
+itunes.apple.com,citazione,,,,mondo,en,,,,,,,,https://itunes.apple.com/search?term=plastics&media=podcast&limit=25,2,R12,
+food-safety.com,citazione,,,,mondo,en,,,,,,,,https://www.food-safety.com/articles/11988-eu-tightens-recycled-food-packaging-requirements-authorizes-four-new-food-contact-substances,2,R06,
+epthinktank.eu,citazione,,,,Europa,en,,,,,,,,https://epthinktank.eu/2026/03/03/food-contact-materials-in-the-eu-state-of-play/,2,R06,
+bmv.com.mx,citazione,,,,America Latina,es,,,,,,,,https://www.bmv.com.mx/en/issuers/relevantevents/ALPEK-5057-CGEN_CAPIT,2,R01,
+ineos.com,citazione,,,,mondo,en,,,,,,,,https://www.ineos.com/news/ineos-aromatics-to-propose-mothballing-one-of-its-pta-plants-in-geel-belgium,2,R01,
+chemanager-online.com,citazione,,,,mondo,en,,,,,,,,https://chemanager-online.com/en/news/thyssenkrupp-uhde-builds-low-emission-polyester-plant,2,R01+R11,
+amp.milenio.com,citazione,,,,America Latina,es,,,,,,,,https://amp.milenio.com/negocios/la-petroquimica-alpek-reducira-sus-inversiones-en-2026,2,R01+R11,
+resourcewise.com,citazione,,,,mondo,en,,,,,,,,https://www.resourcewise.com/blog/pet-and-raw-materials-2025-review-and-2026-outlook?hsLang=en,2,R01,
+quebec.ca,citazione,,,,Europa,fr,,,,,,,,https://www.quebec.ca/nouvelles/actualites/details/elargissement-de-la-consigne-ajustements-au-systeme-de-la-consigne-pour-un-deploiement-efficace-et-durable-73303,2,R11,
+lapresse.ca,citazione,,,,Europa,fr,,,,,,,,https://www.lapresse.ca/xtra/2026-06-11/consignaction/consigner-simplement-grace-a-un-reseau-modernise-et-performant.php,2,R11,
+protegez-vous.ca,citazione,,,,Europa,fr,,,,,,,,https://www.protegez-vous.ca/nouvelles/argent/10-cents-par-contenant-plastique-depose-a-la-consigne,2,R11,
+cfib-fcei.ca,citazione,,,,Nord America,en,,,,,,,,https://www.cfib-fcei.ca/fr/medias/réforme-de-la-consigne-arrêter-maintenant-avant-de-frapper-un-mur,2,R11,
+areadevelopment.com,citazione,,,,altro,en,,,,,,,,https://www.areadevelopment.com/newsitems/12-16-2024/petainer-manufacturing-usa-mt-pleasant-tennessee.shtml,2,R11,
+pubs.acs.org,citazione,,,,mondo,en,bloccata agli script,https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=ascecg,errore HTTP 403,0,0,,2026-12-13,https://pubs.acs.org/action/showFeed?type=axatoc&feed=rss&jc=ascecg,2,R07,
+feeds.rsc.org,citazione,,,,mondo,en,,https://feeds.rsc.org/rss/gc,non raggiungibile: URLError,0,0,,2026-12-13,https://feeds.rsc.org/rss/gc,2,R07,
+thesis.unipd.it,citazione,,,,Italia,it,,,,,,,,https://thesis.unipd.it/handle/20.500.12608/109464,2,R07+R09,
+en.ilsole24ore.com,citazione,,,,mondo,en,,,,,,,,https://en.ilsole24ore.com/art/mineral-water-consumption-continues-to-rise-but-the-premium-segment-is-declining-AJkisi0,2,R08+R09,
+chinanews.com.cn,citazione,,,,Asia-Pacifico,zh,,,,,,,,https://www.chinanews.com.cn/cj/2024/12-27/10343310.shtml,1,R10,
+finance.eastmoney.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://finance.eastmoney.com/a/202607133803211928.html,1,R10,
+goodreturns.in,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.goodreturns.in/news/india-mandates-40-percent-recycled-pet-in-food-grade-packaging-011-1500183.html,1,R10,
+ianslive.in,citazione,,,,Asia-Pacifico,en,,,,,,,,https://ianslive.in/recycled-content-rule-in-food-packaging-to-boost-indias-circular-economy--20260401151841,1,R10,
+worldtradescanner.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://worldtradescanner.com/12-ADD-19.06.2026.htm,1,R10,
+trends.directindustry.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://trends.directindustry.com/boretech/project-156103-1185738.html,1,R10,
+jetro.go.jp,citazione,,,,Asia-Pacifico,ja,,,,,,,,https://www.jetro.go.jp/ext_images/agriportal/platform/th/ip_435/pdf/20250331_01_1.pdf,1,R10,
+moit.gov.vn,citazione,,,,Asia-Pacifico,vi,,,,,,,,https://moit.gov.vn/bao-ve-moi-truong/doanh-nghiep-va-bai-toan-tai-che-nhua-tu-thach-thuc-den-dong-luc-kinh-te-tuan-hoan.html,1,R10,
+nguoiquansat.vn,citazione,,,,Asia-Pacifico,vi,,,,,,,,https://nguoiquansat.vn/eu-ra-quy-dinh-moi-ve-bao-bi-doanh-nghiep-viet-doi-mat-thach-thuc-nhua-tai-che-308933.html,1,R10,
+plasticsmartcities.wwf.id,citazione,,,,Asia-Pacifico,id,bloccata agli script,,,,,,,https://plasticsmartcities.wwf.id/storage/user_uploads/9bbb1a4f398155875a796ffab629b1ff.pdf,1,R10,
+newswav.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://newswav.com/article/food-grade-pet-recycling-facility-to-open-first-bottle-to-bottle-plant-in-v-A2605_386UnO,1,R10,
+api.argusmedia.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://api.argusmedia.com/articles/2857243,1,R10,
+uanalyze.com.tw,citazione,,,,Asia-Pacifico,zh,,,,,,,,https://uanalyze.com.tw/articles/7867958083,1,R10,
+news.ltn.com.tw,citazione,,,,Asia-Pacifico,zh,,,,,,,,https://news.ltn.com.tw/news/life/breakingnews/5049799,1,R10,
+n.yam.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://n.yam.com/Article/20250604696454,1,R10,
+cefc.com.au,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.cefc.com.au/where-we-invest/case-studies/one-billion-pet-bottles-recycled-into-a-second-life/,1,R10,
+documents.parliament.qld.gov.au,citazione,,,,Asia-Pacifico,en,,,,,,,,https://documents.parliament.qld.gov.au/com/HEIC-AF26/IIQCRS-F8B7/submissions/00000071.pdf,1,R10,
+bills.parliament.nz,citazione,,,,Asia-Pacifico,en,,,,,,,,https://bills.parliament.nz/download/ProposedMembersBill/960556a6-5616-46e3-9af5-08dea6414740,1,R10,
+neventum.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.neventum.com/tradeshows/koplas,1,R10,
+gea.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.gea.com/ar/events/drinktec-india/,1,R10,
+potatopro.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.potatopro.com/zh-hans/potato-conferences-tradeshows/propak-vietnam-2027,1,R10,
+wokeey.com,citazione,,,,Asia-Pacifico,en,,,,,,,,https://www.wokeey.com/events/chinaplas-2027/,1,R10,
+lastampa.it,citazione,,,,Italia,it,,,,,,,,https://www.lastampa.it,1,R09,
+verbaniamilleventi.org,citazione,,,,Italia,it,,,,,,,,https://www.verbaniamilleventi.org,1,R09,
+ifap.it,citazione,,,,Italia,it,,,,,,,,https://ifap.it/,1,R09,
+avvenire.it,citazione,,,,Italia,it,,,,,,,,https://www.avvenire.it/san-benedetto-annuncia-120-licenziamenti-su-1001-dipendenti_115560,1,R09,
+quifinanza.it,citazione,,,,Italia,it,,,,,,,,https://quifinanza.it/lavoro/san-benedetto-licenziamenti-2026/1023882/,1,R09,
+greenme.it,citazione,,,,Italia,it,,,,,,,,https://www.greenme.it,1,R09,
+corriere.it,citazione,,,,Italia,it,,,,,,,,https://www.corriere.it,1,R09,
+ecodibergamo.it,citazione,,,,Italia,it,,,,,,,,https://www.ecodibergamo.it,1,R09,
+santanna.it,citazione,,,,Italia,it,,https://www.santanna.it/feed/,vivo,5,0,2026-12-09,2026-12-13,https://www.santanna.it/feed/,1,R09,
+industriaitaliana.it,citazione,,,,Italia,it,,,,,,,,https://www.industriaitaliana.it/aliplast-gruppo-hera-gurit-italia-pet-riciclato/,1,R09,
+trevisotoday.it,citazione,,,,Italia,it,,,,,,,,https://www.trevisotoday.it,1,R09,
+ilgazzettino.it,citazione,,,,Italia,it,,,,,,,,https://www.ilgazzettino.it,1,R09,
+ucima.it,citazione,,,,Italia,it,,,,,,,,https://www.ucima.it/,1,R09,
+repubblica.it,citazione,,,,Italia,it,,,,,,,,https://www.repubblica.it,1,R09,
+cuneodice.it,citazione,,,,Italia,it,,,,,,,,https://www.cuneodice.it,1,R09,
+bresciatoday.it,citazione,,,,Italia,it,,,,,,,,https://www.bresciatoday.it,1,R09,
+machinesitalia.org,citazione,,,,Italia,en,,,,,,,,https://machinesitalia.org/event/ipack-ima-2028,1,R09,
+iris.cnr.it,citazione,,,,Italia,it,,,,,,,,https://iris.cnr.it/handle/20.500.14243/569502,1,R09,
+politesi.polimi.it,citazione,,,,Italia,it,,,,,,,,https://www.politesi.polimi.it/handle/10589/248197,1,R09,
+fedoa.unina.it,citazione,,,,Italia,it,,,,,,,,https://www.fedoa.unina.it/15989/,1,R09,
+amslaurea.unibo.it,citazione,,,,Italia,it,,,,,,,,https://amslaurea.unibo.it/id/eprint/33059/,1,R09,
+ilpost.it,citazione,,,,Italia,it,,,,,,,,https://www.ilpost.it/2026/11/10/san-benedetto-licenziamenti-aumento-costi-adozione-ai/,1,R12+rapporto,
+rainews.it,citazione,,,,Italia,it,,,,,,,,https://www.rainews.it/tgr/veneto/video/2026/11/san-benedetto-lavoratori-scorze-pronti-sciopero-contro-piano-licenziamenti-9162cd42-85ba-4bd0-8e9d-5d51d44e50e1.html,1,R12,
+vipiu.it,citazione,,,,Italia,it,,,,,,,,https://www.vipiu.it/leggi/san-benedetto-a-scorze-accordo-firmato/,1,R12,
+bernama.com,citazione,,,,mondo,en,,,,,,,,https://www.bernama.com/tv/news.php?id=2619026,1,R12,
+khaosodenglish.com,citazione,,,,mondo,en,,,,,,,,https://www.khaosodenglish.com/news/2026/05/31/fire-guts-plastic-packaging-factory-in-samut-sakhon/,1,R12,
+corriereadriatico.it,citazione,,,,Italia,it,,,,,,,,https://www.corriereadriatico.it/lifestyle/acqua_san_zaccaria_richiamo_lotto_pseudomonas_aeruginosa-9852491.html,1,R12,
+bsigroup.com,citazione,,,,mondo,en,,,,,,,,https://www.bsigroup.com/it-IT/insights-and-media/insights/blogs/plastic-pellet-ue-regulation-ocs-europe-certification/,1,R12,
+dqsglobal.com,citazione,,,,mondo,en,,,,,,,,https://www.dqsglobal.com/en/explore/blog/new-eu-regulation-on-preventing-plastic-pellet-loss-how-ocs-certification-supports-compliance,1,R12,
+mirror.co.uk,citazione,,,,Europa,en,,,,,,,,https://www.mirror.co.uk/news/uk-news/river-tyne-plastic-pellets-spill-37521817,1,R12,
+eubusiness.com,citazione,,,,mondo,en,,,,,,,,https://www.eubusiness.com/environment/coca-cola-nestle-danone-agree-to-modify-plastic-bottle-recycling-claims/,1,R12,
+cdt.ch,citazione,,,,area tedesca,de,,,,,,,,https://www.cdt.ch/news/lacqua-naturale-valser-scarseggia-in-svizzera-coca-cola-riduce-la-produzione-per-proteggere-la-sorgente-445522,1,R12+rapporto,
+thehindu.com,citazione,,,,mondo,en,,,,,,,,https://www.thehindu.com/news/national/maharashtra/why-maharashtra-has-tightened-regulations-on-packaged-drinking-water-and-mineral-water-explained/article71775797.ece,1,R12,
+rna.gov.it,citazione,,,,Italia,it,,,,,,,,https://www.rna.gov.it/RegistroNazionaleTrasparenza/faces/pages/TrasparenzaAiuto.jspx,1,R12,
+mjspackaging.com,citazione,,,,mondo,en,,,,,,,,https://www.mjspackaging.com/resources/podcasts/,1,R12,
+0087de08-7362-4b5e-8003-da9327241d28.libsyn.com,citazione,,,,mondo,en,,,,,,,,https://0087de08-7362-4b5e-8003-da9327241d28.libsyn.com/what-is-the-outlook-for-recycled-pet-in-2026,1,R12,
+paulsontraining.com,citazione,,,,mondo,en,,,,,,,,https://paulsontraining.com/pet-isbm,1,R12,
+packagingschool.com,citazione,,,,mondo,en,,,,,,,,https://packagingschool.com/courses/isbt-pet-preforms-and-bottles,1,R12,
+scribd.com,citazione,,,,mondo,en,,,,,,,,https://www.scribd.com/doc/25287337/PET-Troubleshooting,1,R12,
+industrial-production-worldwide.com,citazione,,,,mondo,en,,,,,,,,https://www.industrial-production-worldwide.com/special-interpack-2026/final-report-127000-trade-visitors-attend-interpack-2026,1,R03,
+hybrid-machine-moss.sacmi.com,citazione,,,,mondo,en,,,,,,,,https://hybrid-machine-moss.sacmi.com/en-US/closures-preforms-containers/news/2026/sacmi-@-fispal-tecnologia-2026,1,R03,
+fool.com,citazione,,,,mondo,en,,,,,,,,https://www.fool.com/earnings/call-transcripts/2026/03/12/gpgi-gpgi-q4-2025-earnings-call-transcript/,1,R03,
+citt-tcce.gc.ca,citazione,,,,Nord America,en,,,,,,,,https://citt-tcce.gc.ca/en/news/tribunal-finds-injury-polyethylene-terephthalate-china-and-pakistan,1,R04,
+chemicals.gov.in,citazione,,,,Asia-Pacifico,en,,,,,,,,https://chemicals.gov.in/petrochemicals-quality-control-orders,1,R04,
+vtz.mx,citazione,,,,America Latina,es,,,,,,,,https://vtz.mx/wp-content/uploads/2026/04/VTZ-Antidumping-PET-Vietnam-y-Malasia.pdf,1,R04,
+motir.go.kr,citazione,,,,Asia-Pacifico,ko,,,,,,,,https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/171519/view?pageIndex=70,1,R04,
+riotimesonline.com,citazione,,,,mondo,en,,,,,,,,https://www.riotimesonline.com/alpek-earnings-outlook-third-quarter-2026/,1,R04,
+finviz.com,citazione,,,,mondo,en,,,,,,,,https://finviz.com/news/415940/amcor-reports-solid-results-for-quarter-ended-september-30-2026,1,R04,
+wboc.com,citazione,,,,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.wboc.com/online_features/press_releases/innovations-in-pet-preforms-market-applications-and-growth-forecast-to-2032/article_9192af4b-bdff-5328-b7c6-e3078b23dc20.html,1,R04,
+patreon.com,citazione,,,,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://www.patreon.com/David774/posts/pet-preforms-162461261,1,R04,
+lw.com,citazione,,,,mondo,en,,,,,,,,https://www.lw.com/en/insights/european-packaging-and-packaging-waste-regulation-summary-of-provisions-and-new-guidance,1,R06,
+view.argusmedia.com,citazione,,,,mondo,en,,,,,,,,https://view.argusmedia.com/rs/584-BUW-606/images/CHE-Insight-Paper-Role-of-PPWR-in-Europes-Plastic-Industry.pdf?version=0,1,R06,
+whitecase.com,citazione,,,,mondo,en,,,,,,,,https://www.whitecase.com/insight-alert/application-packaging-and-packaging-waste-regulation-ppwr-further-practical-guidance,1,R06,
+ul.com,citazione,,,,mondo,en,,,,,,,,https://www.ul.com/news/eu-updates-rules-recycled-plastic-food-contact-materials,1,R06,
+circulareconomy.europa.eu,citazione,,,,Europa,en,,,,,,,,https://circulareconomy.europa.eu/platform/fr/node/9536,1,R06,
+mayerbrown.com,citazione,,,,mondo,en,,,,,,,,https://www.mayerbrown.com/en/insights/publications/2026/10/the-eu-directive-on-empowering-consumers-for-the-green-transition-two-years-on-what-it-requires-and-where-the-member-states-stand,1,R06,
+lewissilkin.com,citazione,,,,mondo,en,,,,,,,,https://www.lewissilkin.com/insights/2026/11/07/the-green-claims-directive-is-dead-but-what-will-be-the-net-effect-of-zero-toler-102o8n1?page=631,1,R06,
+commission.europa.eu,citazione,,,,Europa,en,,,,,,,,https://commission.europa.eu/news-and-media/news/new-eu-law-better-protect-water-enters-force-2026-05-13_en?prefLang=pl,1,R06,
+cegid.com,citazione,,,,mondo,en,,,,,,,,https://www.cegid.com/ib/es/blog/impuesto-al-plastico/,1,R06,
+euroweeklynews.com,citazione,,,,mondo,en,,,,,,,,https://euroweeklynews.com/2026/04/21/spain-to-introduce-bottle-return-for-money-system-from-november-2026/,1,R06,
+taxscape.deloitte.com,citazione,,,,mondo,en,,,,,,,,https://taxscape.deloitte.com/uk-budget/budget-2026/measures-budget-2026/plastic-packaging-tax.aspx,1,R06,
+brodies.com,citazione,,,,mondo,en,,,,,,,,https://brodies.com/insights/environmental-social-and-governance/towards-a-uk-deposit-return-scheme-uk-government-reaffirms-its-commitment-to-an-october-2027-launch/,1,R06,
+hklaw.com,citazione,,,,mondo,en,,,,,,,,https://www.hklaw.com/en/insights/publications/2026/04/are-you-ready-to-report-your-packaging-data-next-month,1,R06,
+americanbar.org,citazione,,,,mondo,en,,,,,,,,https://www.americanbar.org/groups/environment_energy_resources/resources/trends/2026-july-aug/producers-pay-for-packaging,1,R06,
+omm.com,citazione,,,,mondo,en,,,,,,,,https://www.omm.com/insights/alerts-publications/2026-plastics-epr-packaging-rules-update-what-sb-54-sb-343-state-reporting-deadlines-prc-laws-the-eu-ppwr-mean-for-producers-retailers/,1,R06,
+sustainabilityservices.eurofins.com,citazione,,,,mondo,en,,,,,,,,https://sustainabilityservices.eurofins.com/news/recycled-regulations-overview-2026-for-consumer-products,1,R06,
+economiacircular.mma.gob.cl,citazione,,,,America Latina,es,,,,,,,,https://economiacircular.mma.gob.cl/wp-content/uploads/2026/01/Reglamento-PUSU.pdf,1,R06,
+anla.gov.co,citazione,,,,mondo,en,,,,,,,,https://www.anla.gov.co/wanla/notificaciones/images/05-respuesta-derecho-peticion/310826-20262300998961-anonimo.pdf,1,R06,
+cencenelec.eu,citazione,,,,Europa,en,,,,,,,,https://www.cencenelec.eu/news-events/news/2026/en-in-the-spotlight/2026-06-24-en-18120-on-recyclable-plastic-packaging/,1,R06+rapporto,
+ecostandard.org,citazione,,,,mondo,en,,,,,,,,https://ecostandard.org/wp-content/uploads/2026/08/2026-08-05_ECOS_Packaging-recyclability-performance-grades.pdf,1,R06,
+business-standard.com,citazione,,,,mondo,en,,,,,,,,https://business-standard.com/amp/content/b2b-plastics-polymers/reliance-industries-opens-650-kta-pet-resin-plant-in-dahej-115041300446_1.html,1,R01,
+sasa.com.tr,citazione,,,,Turchia,tr,,,,,,,,https://www.sasa.com.tr/en/media/news,1,R01,
+lottechem.com,citazione,,,,mondo,en,,,,,,,,https://www.lottechem.com/en/media/news.do,1,R01,
+bloomberg.com,citazione,,,,mondo,en,,,,,,,,https://www.bloomberg.com/news/articles/2026-04-01/plastic-bottle-makers-get-pinched-by-war-driven-forces-majeures,1,R01,
+chemweek.com,citazione,,,,mondo,en,,,,,,,,https://chemweek.com/,1,R01,
+thyssenkrupp-uhde.com,citazione,,,,mondo,en,,,,,,,,https://www.thyssenkrupp-uhde.com/en/media/press-releases,1,R01,
+foodnavigator-usa.com,citazione,,,,mondo,en,,,,,,,,https://www.foodnavigator-usa.com/Article/2026/03/16/iran-conflict-plastic-packaging-price-rise-for-food-and-drink/,1,R01,
+polymeric.polimerica.it,citazione,,,,Italia,en,,,,,,,,https://polymeric.polimerica.it/articolo.asp?id=809,1,R01,
+infobae.com,citazione,,,,America Latina,es,,,,,,,,https://www.infobae.com/economia/2026/02/25/crisis-en-la-industria-otra-multinacional-se-achica-y-cierra-una-planta-en-la-argentina/,1,R01,
+clariant.com,citazione,,,,mondo,en,,,,,,,,https://www.clariant.com/Business-Units/Additives-and-Adsorbents/Performance-Additives/Packaging/Catalysts-Polyester,1,R01,
+sustainablefinance.ox.ac.uk,citazione,,,,Europa,en,,,,,,,,https://sustainablefinance.ox.ac.uk/research/spatial-finance/geoasset-databases/petrochemical-2/,1,R01,
+constructionboxscore.com,citazione,,,,mondo,en,,,,,,,,"https://www.constructionboxscore.com/project-news/reliance-commissions-new-india-pet,-pta-plants.aspx",1,R01,
+industrialinfo.com,citazione,,,,mondo,en,,,,,,,,https://www.industrialinfo.com/ai/intelligence/petrochemical-plants/,1,R01,
+globaldata.com,citazione,,,,mondo,en,,,,,,,,https://www.globaldata.com/marketplace/dataset/petrochemicals/,1,R01,
+orf.at,citazione,,,,area tedesca,de,,,,,,,,https://orf.at/stories/3399834/,1,R11,
+karekod.org,citazione,,,,Turchia,tr,,,,,,,,https://www.karekod.org/blog/depozito-iade-ucretleri-sise-basina-kac-tl-verilecek/,1,R11,
+haberturk.com,citazione,,,,Turchia,tr,,,,,,,,https://www.haberturk.com/isletmeler-icin-depozito-sistemine-kayit-sureci-basladi-3883153-ekonomi,1,R11,
+dealroom.co,citazione,,,,altro,en,,,,,,,,https://dealroom.co/news/173432-polysmart-lands-29-8m-fcmb-loan-for-nigerian-rpet-plant/,1,R11,
+folhape.com.br,citazione,,,,America Latina,pt,,,,,,,,https://www.folhape.com.br/economia/em-dois-anos-pais-aumenta-reciclagem-de-embalagens-pet-em-14/399829/,1,R11,
+milenio.com,citazione,,,,America Latina,es,,,,,,,,https://www.milenio.com/negocios/mexico-lidera-reciclaje-pet-lanza-resina-circular-global,1,R01+R11,
+tn.gov,citazione,,,,Nord America,en,,,,,,,,https://www.tn.gov/ecd/news/2024/12/4/governor-lee--commissioner-mcwhorter-announce-petainer-manufacturing-usa--inc--to-expand-manufacturing-operations-to-maury-county.html,1,R11,
+statesboroherald.com,citazione,,,,altro,en,,,,,,,,https://www.statesboroherald.com/local/recycling-company-revalyu-resources-launches-bulloch-county-factory-build/,1,R11,
+expomap.ru,citazione,,,,Russia,ru,,,,,,,,https://expomap.ru/news/ruplastica-2027-pereezzhaet-na-vdnh-chto-izmenitsya-na-vystavke-plastmass-i-kauchukov/,1,R11,
+eventseye.com,citazione,,,,altro,en,,,,,,,,https://www.eventseye.com/fairs/f-propak-mena-30634-1.html,1,R11,
+messen.de,citazione,,,,area tedesca,de,,,,,,,,https://www.messen.de/de/8559/nuernberg/fachpack/info,1,R11,
+retail.ru,citazione,,,,Russia,ru,,,,,,,,https://www.retail.ru/events/vystavka-rosplast-2027-s-28-sentyabrya-2027-do-30-sentyabrya-2027/,1,R11,
+gccbusinessnews.com,citazione,,,,altro,en,,,,,,,,https://www.gccbusinessnews.com/tag/gulfood-manufacturing-2027/,1,R11,
+connectamericas.com,citazione,,,,America Latina,es,,,,,,,,https://connectamericas.com/node/590697,1,R11,
+exposale.net,citazione,,,,altro,en,,,,,,,,https://exposale.net/en/exhibition/andina-pack,1,R11,
+foreks.com,citazione,,,,Turchia,tr,,,,,,,,https://www.foreks.com/haber/detay/6afaeee44b185239144630ed/FRKS/tr/plast-eurasia-2026-2-5-aralik-tarihlerinde-istanbul-da-gerceklesecek-16-11-26/,1,R11,
+cronica.com.mx,citazione,,,,America Latina,es,,,,,,,,https://www.cronica.com.mx/metropoli/2026/10/27/plastimagen-2026-reunira-a-mas-de-740-expositores-y-29-mil-visitantes-en-la-cdmx/,1,R11,
+timeshighereducation.com,citazione,,,,mondo,en,,,,,,,,https://www.timeshighereducation.com/research/kyungpook-national-university-knu/novel-approach-mapping-and-engineering-enzymes-enhanced-plastic-recycling,1,R07,
+icm.csic.es,citazione,,,,Europa,es,,,,,,,,https://www.icm.csic.es/en/news/molecular-hurdles-hindering-total-recycling-plastic-bottles-unveiled,1,R07,
+ilgiorno.it,citazione,,,,Italia,it,,,,,,,,https://www.ilgiorno.it/varese/cronaca/plastica-bottigliette-studio-universita-insubria-ye7z06yc,1,R07,
+poseidonplastics.com,citazione,,,,mondo,en,,,,,,,,https://poseidonplastics.com/poseidon-plastics-advances-demonstration-facility-plans-following-u-s-relocation/,1,R05,
+kfgo.com,citazione,,,,mondo,en,,,,,,,,https://kfgo.com/?p=1328621,1,R08,
+gulfnews.com,citazione,,,,mondo,en,,,,,,,,https://gulfnews.com/business/retail/coca-cola-pepsico-feel-pressure-as-shoppers-cut-back-on-spending-1.500441618,1,R08,
+coca-cola.com,citazione,,,,mondo,en,,,,,,,,https://www.coca-cola.com/eu/en/media-center/next-generation-of-multipack-without-plastic-film-pilot-launches,1,R08,
+bevnet.com,citazione,,,,mondo,en,bloccata agli script,,,,,,,https://www.bevnet.com/news/packaging,1,R08,
+edie.net,citazione,,,,mondo,en,bloccata agli script,,,,,,,https://www.edie.net/category/resources-waste/,1,R08,
+brandaudit.breakfreefromplastic.org,citazione,,,,mondo,en,,,,,,,,https://brandaudit.breakfreefromplastic.org,1,R08,
+cbc.ca,citazione,,,,Nord America,en,,,,,,,,https://www.cbc.ca/lite/story/1.7632441,1,R08,
+jam-news.net,citazione,,,,mondo,en,,,,,,,,https://jam-news.net/plastic-bottles-to-be-banned-in-food-service-under-new-law-in-georgia/,1,R08,
+cambridge.org,citazione,,,,mondo,en,,,,,,,,https://www.cambridge.org/engage/chemrxiv/article-details/694cb7faafb3b1111829f8fb,1,R08,
+theshelbyreport.com,citazione,,,,mondo,en,,,,,,,,https://theshelbyreport.com/2026/05/16/bottled-water-names-no-1-packaged-beverage-for-10th-straight-year/,1,R08,
+retaildetail.eu,citazione,,,,Europa,en,,,,,,,,https://www.retaildetail.eu/news/food/heat-wave-also-drives-spas-water-sales-to-record-levels/,1,R08,
+newsable.asianetnews.com,citazione,,,,mondo,en,,,,,,,,https://newsable.asianetnews.com/amp/business/hot-summer-to-boost-soft-drink-bottlers-revenue-growth-to-15-crisil-articleshow-7mg3ug7,1,R08,
+vinetur.com,citazione,,,,America Latina,es,,,,,,,,https://www.vinetur.com/en/20260928107960/germanys-nonalcoholic-drink-sales-rose-nearly-21-in-a-hot-summer.html,1,R08,
+voi.id,citazione,,,,Asia-Pacifico,id,,,,,,,,https://voi.id/en/amp/573635,1,R08,
+finance.yahoo.com,citazione,,,,mondo,en,,,,,,,,https://finance.yahoo.com/news/war-sugar-pepsico-coca-cola-153700371.html,1,R08,
+zenithglobal.com,citazione,,,,mondo,en,,,,,,,,https://www.zenithglobal.com/news,1,R08,
+feed.podbean.com,scartata,media-bassa,R12,,mondo,en,,https://feed.podbean.com/argusmedia/feed.xml https://feed.podbean.com/chemicalprocessingsafety/feed.xml,vivo (migliore di 2 indirizzi),25,0,2026-12-11,2026-12-13,https://feed.podbean.com/argusmedia/feed.xml,4,R12,giudizi: R12 media-bassa; R12 bassa
+nlr.gov,scartata,bassa,R07,,Nord America,en,,,,,,,,https://www.nlr.gov/news,6,R07,giudizi: R07 bassa
+anchor.fm,scartata,bassa,R12,,mondo,en,,https://anchor.fm/s/10844c560/podcast/rss https://anchor.fm/s/108af5ed4/podcast/rss,vivo (migliore di 2 indirizzi),1,0,2026-12-01,2026-12-13,https://anchor.fm/s/77d13630/podcast/rss,5,R12,giudizi: R12 bassa
+plasticsconverters.eu,scartata,bassa,R02+R05,,Europa,en,,https://www.plasticsconverters.eu/blog-feed.xml,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-10-01,2026-12-13,https://www.plasticsconverters.eu/news,5,R02+R05+R06,giudizi: R02 bassa; R05 bassa
+wasteminz.org.nz,scartata,bassa,R10,,Asia-Pacifico,en,,https://www.wasteminz.org.nz/news/rss.xml,vivo,2,0,2026-12-07,2026-12-13,https://www.wasteminz.org.nz/news,3,R10,giudizi: R10 bassa
+euromap.org,scartata,bassa,R03,,mondo,en,,,,,,,,https://www.euromap.org/,3,R03,giudizi: R03 bassa
+businessanalytiq.com,scartata,bassa,R04,,mondo,en,,,,,,,,https://businessanalytiq.com/procurementanalytics/index/pet-price-index/,3,R04+rapporto,indice prezzi senza fonti dichiarate | giudizi: R04 bassa
+sciencedaily.com,scartata,bassa,R07,,mondo,en,,,,,,,,https://www.sciencedaily.com/news/earth_climate/recycling_and_waste/,3,R07,giudizi: R07 bassa
+mineracqua.it,scartata,bassa,R09,,Italia,it,,https://www.mineracqua.it/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-01-30,2026-12-13,https://www.mineracqua.it/,2,R09+rapporto,ferma al 30 gennaio 2026 | giudizi: R09 bassa
+smart-molding.com,scartata,bassa,R03,,mondo,en,,,,,,,,https://smart-molding.com/news/,2,R03,giudizi: R03 bassa
+petresin.org,scartata,bassa,R01,,mondo,en,,,,,,,,https://www.petresin.org/,2,R01+rapporto,sito statico | giudizi: R01 bassa
+api.semanticscholar.org,scartata,bassa,fase A (Claude),,mondo,en,,,,,,,,https://api.semanticscholar.org/graph/v1/paper/search/bulk?query=%22polyethylene+terephthalate%22&publicationDateOrYear=2026-11-01:2026-11-30&fields=title,2,R07,R07: inaffidabile senza chiave
+export.arxiv.org,scartata,bassa,fase A (Claude),,mondo,en,,,,,,,,https://export.arxiv.org/api/query?search_query=all:%22polyethylene+terephthalate%22&sortBy=submittedDate&sortOrder=descending&max_results=12,2,R07,R07: pochissimi lavori
+global-recycling.info,scartata,bassa,fase A (Claude),,mondo,en,,https://global-recycling.info/feed,vivo,3,0,2026-12-09,2026-12-13,https://global-recycling.info/feed,2,R05,feed vivo ma quasi zero PET
+retema.es,scartata,bassa,fase A (Claude),,Europa,es,,https://www.retema.es/rss.xml,vivo,10,0,2026-12-11,2026-12-13,https://www.retema.es/rss.xml,2,R05,feed vivo ma quasi zero PET
+eco-business.com,scartata,bassa,fase A (Claude),,mondo,en,,https://www.eco-business.com/feeds/all/,vivo,40,0,2026-12-11,2026-12-13,https://www.eco-business.com/feeds/all/,2,R05,feed vivo ma quasi zero PET
+feeds.redcircle.com,scartata,bassa,fase A (Claude),,mondo,en,,https://feeds.redcircle.com/4dc4a873-b67a-4429-ab58-7506a523320a,fermo (nessuna voce negli ultimi 30 giorni),0,0,2026-09-11,2026-12-13,https://feeds.redcircle.com/4dc4a873-b67a-4429-ab58-7506a523320a,1,R12,podcast vivi ma senza PET nei titoli
+feeds.simplecast.com,scartata,bassa,fase A (Claude),,mondo,en,,https://feeds.simplecast.com/A_3pA_aW,vivo,4,0,2026-12-08,2026-12-13,https://feeds.simplecast.com/A_3pA_aW,1,R12,podcast vivi ma senza PET nei titoli
+pagev.org,scartata,bassa,R11,,Turchia,tr,,,,,,,,https://www.pagev.org/,1,R11,giudizi: R11 bassa
+fbcaglobal.com,scartata,bassa,R08,,mondo,en,,,,,,,,https://www.fbcaglobal.com/news/,1,R08,giudizi: R08 bassa
+orbichem.com,scartata,,,,mondo,en,,,,,,,,https://www.orbichem.com/blog,3,R04,
+marketresearch.com,scartata,,,,mondo,en,bloccata agli script,,,,,,,https://www.marketresearch.com/APO-Research-Inc-v4273/Global-PET-Preforms-Forecast-43679775,3,R02+R03+R04,rumore: società di ricerche di mercato
+mordorintelligence.com,scartata,,,,mondo,en,,,,,,,,https://www.mordorintelligence.com/industry-reports/antimony-free-polyesters-market,3,R01+R02+R04,rumore: società di ricerche di mercato
+thefoodtech.com,scartata,,,,altro,en,,,,,,,,https://thefoodtech.com/packaging-y-procesamiento/necesario-reciclar-mayor-porcentaje-de-pet/,3,R02+R11,
+gov.pl,scartata,,,,Europa,pl,,,,,,,,https://www.gov.pl/web/climate/16-billion-packaging-items-collected-after-just-six-months-of-the-deposit-refund-system-being-in-operation,3,R06+R11,
+thejakartapost.com,scartata,,,,Asia-Pacifico,en,bloccata agli script; a pagamento,,,,,,,https://www.thejakartapost.com/business/2026/07/13/ri-to-require-plastic-packaged-goods-makers-fund-waste-management,2,R10,
+dustsafetyscience.com,scartata,,,,mondo,en,,https://dustsafetyscience.com/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2025-04-08,2026-12-13,https://dustsafetyscience.com/feed/,2,R12,feed fermo
+linkedin.com,scartata,,,,mondo,en,bloccata agli script,,,,,,,https://www.linkedin.com/jobs/search?keywords=%22PET%20preform%22,2,R12,nulla di verificabile
+globenewswire.com,scartata,,,,mondo,en,bloccata agli script,https://www.globenewswire.com/RssFeed/keyword/PET,errore HTTP 403,0,0,,2026-12-13,https://www.globenewswire.com/search/tag/pet%2520preforms%2520market,2,R12,pagine fatte soprattutto di comunicati di ricerche di mercato
+pressco.com,scartata,,,,mondo,en,,,,,,,,https://www.pressco.com/news/,2,R03+rapporto,morta: unica voce del 2023
+mrchub.com,scartata,,,,mondo,en,,,,,,,,https://www.mrchub.com/news,2,R01+R04+R11,
+imarcgroup.com,scartata,,,,mondo,en,,,,,,,,https://www.imarcgroup.com/pet-resin-price-trend,2,R04,rumore: società di ricerche di mercato
+giiresearch.com,scartata,,,,mondo,en,,,,,,,,https://www.giiresearch.com/report/ires2096660-pet-preform-market-global-forecast.html,2,R04,rumore: società di ricerche di mercato
+usinenouvelle.com,scartata,,,,Europa,fr,,,,,,,,https://www.usinenouvelle.com/emballage/emballages-boissons/emballages-de-paria-a-star-voue-aux-gemonies-comment-le-pet-opaque-des-bouteilles-de-lait-a-sauve-sa-peau.RZZ63IIIKVEZXBYWGHDDQH2UWU.html,2,R11,
+chemrxiv.org,scartata,,,,mondo,en,verifica anti-robot,,,,,,,https://chemrxiv.org/engage/chemrxiv/public-api/v1/items?term=polyethylene%20terephthalate&limit=5&sort=PUBLISHED_DATE_DESC,2,R07,R07: preprint visibili tramite OpenAlex
+ccf.com.cn,scartata,,,,Asia-Pacifico,zh,bloccata agli script,,,,,,,https://www.ccf.com.cn/,1,R01+R10,
+21cp.com,scartata,,,,Asia-Pacifico,zh,bloccata agli script,,,,,,,https://www.21cp.com/,1,R10,
+mysteel.net,scartata,,,,Asia-Pacifico,en,,,,,,,,https://www.mysteel.net/,1,R10,
+whatpackaging.com,scartata,,,,Asia-Pacifico,en,,,,,,,,https://www.whatpackaging.com/search?q=PET,1,R10,controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+inabottle.it,scartata,,,,Italia,it,,,,,,,,https://www.inabottle.it/,1,R09,
+unionplast.it,scartata,,,,Italia,it,,,,,,,,https://unionplast.it/,1,R09+rapporto,falso amico: azienda di accessori per mobili
+industriall-union.org,scartata,,,,mondo,en,,https://www.industriall-union.org/rss.xml,non è un feed (pagina HTML o XML rotto),0,0,,2026-12-13,https://www.industriall-union.org/rss.xml,1,R12,feed non funzionante
+ecovadis.com,scartata,,,,mondo,en,,https://ecovadis.com/feed/,vivo,1,0,2026-11-26,2026-12-13,https://ecovadis.com/feed/,1,R12,
+brcgs.com,scartata,,,,mondo,en,,https://www.brcgs.com/rss,errore HTTP 404,0,0,,2026-12-13,https://www.brcgs.com/rss,1,R12,
+feeds.captivate.fm,scartata,,,,mondo,en,,https://feeds.captivate.fm/fdb-podcast/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2025-09-10,2026-12-13,https://feeds.captivate.fm/fdb-podcast/,1,R12,podcast fermo a settembre 2025
+at.linkedin.com,scartata,,,,mondo,en,,,,,,,,https://at.linkedin.com/in/christian-hehle,1,R12,nulla di verificabile
+searcularity.substack.com,scartata,,,,mondo,en,,,,,,,,https://searcularity.substack.com,1,R12,non specifica sul PET
+plasticwaves.substack.com,scartata,,,,mondo,en,,,,,,,,https://plasticwaves.substack.com,1,R12,non specifica sul PET
+feed.businesswire.com,scartata,,,,mondo,en,,https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRWQ==,feed vuoto,0,0,,2026-12-13,https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeEFpRWQ==,1,R12,feed vuoto
+eppm.com,scartata,,,,mondo,en,,,,,,,,https://www.eppm.com/,1,R03+rapporto,morta: dominio in vendita
+theplasticsexchange.com,scartata,,,,mondo,en,,,,,,,,https://www.theplasticsexchange.com/Research/WeeklyReview.aspx,1,R04,
+intratec.us,scartata,,,,Nord America,en,,,,,,,,https://www.intratec.us/solutions/primary-commodity-prices/commodity/polyethylene-terephthalate-prices,1,R04,rumore: società di ricerche di mercato
+stratego-st.com,scartata,,,,mondo,en,,,,,,,,https://www.stratego-st.com/?p=38651,1,R04,
+fortunebusinessinsights.com,scartata,,,,mondo,en,,,,,,,,https://www.fortunebusinessinsights.com/pet-preforms-market-107255,1,R04+rapporto,rumore: società di ricerche di mercato
+researchandmarkets.com,scartata,,,,mondo,en,,,,,,,,https://www.researchandmarkets.com/reports/5030445/pet-preforms-global-strategic-business-report,1,R04+rapporto,rumore: società di ricerche di mercato
+procurementresource.com,scartata,,,,mondo,en,,,,,,,,https://www.procurementresource.com/resource-center/pet-price-trends,1,R04,rumore: pagine prezzi e tendenze
+price-watch.ai,scartata,,,,mondo,en,,,,,,,,https://www.price-watch.ai/polyethylene-terephthalate-prices/,1,R04,rumore: pagine prezzi e tendenze
+product.enhesa.com,scartata,,,,mondo,en,"parziale: titoli liberi, testo a pagamento",,,,,,,https://product.enhesa.com/news,1,R06,
+sustainablepackaging.org,scartata,,,,mondo,en,bloccata agli script,,,,,,,https://sustainablepackaging.org/2026/06/22/packaging-policy-news/,1,R06,
+sphericalinsights.com,scartata,,,,mondo,en,,,,,,,,https://www.sphericalinsights.com/blogs/top-20-companies-global-pet-preform-market-in-2026-2035-spherical-insights-analysis,1,R02,rumore: società di ricerche di mercato
+gualaclosures.com,scartata,,,,mondo,en,,,,,,,,https://www.gualaclosures.com/media/news,1,R02,
+getraenke-news.de,scartata,,,,area tedesca,de,,,,,,,,https://www.getraenke-news.de/,1,R11,controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+recyclingmagazin.de,scartata,,,,area tedesca,de,,,,,,,,https://www.recyclingmagazin.de/,1,R11,
+wko.at,scartata,,,,area tedesca,de,,,,,,,,https://www.wko.at/netzwerke/infopoint-pet,1,R11,
+kunststofmagazine.nl,scartata,,,,Europa,nl,,,,,,,,https://www.kunststofmagazine.nl/,1,R11,controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+plastforum.se,scartata,,,,Europa,sv,,,,,,,,https://www.plastforum.se/,1,R11,controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+ambalaj.org.tr,scartata,,,,Turchia,tr,,,,,,,,https://www.ambalaj.org.tr/tr/haberler.html,1,R11,
+arabbeverages.com,scartata,,,,altro,en,,,,,,,,https://www.arabbeverages.com/,1,R11+rapporto,"falso amico: produttore di bevande, non rivista"
+saplastics.co.za,scartata,,,,Medio Oriente e Africa,en,,,,,,,,https://www.saplastics.co.za/,1,R11+rapporto,ferma al 2018–2019
+petco.co.ke,scartata,,,,Medio Oriente e Africa,en,,,,,,,,https://www.petco.co.ke/,1,R11+rapporto,falso amico: pagina di scommesse
+fbranigeria.ng,scartata,,,,Medio Oriente e Africa,en,,,,,,,,https://fbranigeria.ng/,1,R11,
+plasticosul.com.br,scartata,,,,America Latina,pt,,,,,,,,https://www.plasticosul.com.br/,1,R11,controllo: non raggiungibile nemmeno dal PC il 13 dicembre
+ngr-world.com,scartata,,,,mondo,en,,,,,,,,https://ngr-world.com/news/,1,R05,
+extrupet.com,scartata,,,,mondo,en,,https://extrupet.com/feed/,fermo (nessuna voce negli ultimi 30 giorni),0,0,2021-07-20,2026-12-13,https://extrupet.com/feed/,1,R05,
+ioniqa.com,scartata,,,,mondo,en,,,,,,,,https://ioniqa.com/news/,1,R05+rapporto,sala stampa ferma da mesi; il silenzio è un segnale
+revalyu.com,scartata,,,,mondo,en,,,,,,,,https://www.revalyu.com/news/,1,R05+rapporto,sala stampa ferma da mesi; il silenzio è un segnale
+curetechnology.com,scartata,,,,mondo,en,,,,,,,,https://curetechnology.com/news/,1,R05+rapporto,sala stampa ferma da mesi; il silenzio è un segnale
+gr3n-recycling.com,scartata,,,,mondo,en,,,,,,,,https://gr3n-recycling.com/news,1,R05,controllo: il sito dà errore anche dal PC il 13 dicembre (era già in errore il 12)
+epochbiodesign.com,scartata,,,,mondo,en,,,,,,,,https://www.epochbiodesign.com/news,1,R05,
+kaucyjny.pl,scartata,,,,Europa,pl,,,,,,,,https://kaucyjny.pl/,1,R05,
+sdrportugal.pt,scartata,,,,Europa,pt,,,,,,,,https://www.sdrportugal.pt/,1,R05,
+eucertplast.eu,scartata,,,,Europa,en,,,,,,,,https://www.eucertplast.eu/post/recyclass-eucertplast-join-forces-to-strengthen-plastics-recycling-pr,1,R05,ultimo articolo dell'11 dicembre 2023
+nongfuspring.com,scartata,,,,Asia-Pacifico,zh,,,,,,,,https://www.nongfuspring.com/en/news/,1,R08,
+grist.org,scartata,,,,mondo,en,,,,,,,,https://grist.org/tag/plastic/,1,R08,
+dataintelo.com,scartata,,,,mondo,en,,,,,,,,https://dataintelo.com/report/bopet-films-market,1,R08,rumore: società di ricerche di mercato
+grandviewresearch.com,scartata,,,,mondo,en,,,,,,,,https://www.grandviewresearch.com/industry-analysis/bottled-water-market,1,R08,rumore: società di ricerche di mercato
+indexbox.io,scartata,,,,mondo,en,,,,,,,,,0,R13,rumore: società di ricerche di mercato
+openpr.com,scartata,,,,mondo,en,,,,,,,,,0,R13,rumore: comunicati di società di ricerche di mercato
+wisevoter.com,scartata,,,,mondo,en,,,,,,,,,0,R13,rumore: pagine generate in automatico
+causeartist.com,scartata,,,,mondo,en,,,,,,,,,0,R13,rumore
