@@ -192,6 +192,12 @@ footer p{margin:0;max-width:70ch}
   .scheda:nth-child(n){margin-top:0}
 }
 @media (max-width:600px){
+  /* telefono: il menu sta tutto in vista su due righe; scorrendo resta fermo solo il menu */
+  .barra{top:-46px}
+  .barra .dentro{flex-wrap:wrap;height:auto;gap:0}
+  .marchio{flex:1;height:46px}
+  .menu{order:3;flex:0 0 100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;overflow:visible;border-top:1px solid var(--inchiostro)}
+  .menu a{text-align:center;font-size:12px;letter-spacing:.06em;padding:8px 2px 5px}
   main{padding-top:24px}
   .tessere{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
   .tessera{min-height:78px;padding:9px 11px}
