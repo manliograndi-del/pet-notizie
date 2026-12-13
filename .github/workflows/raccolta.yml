@@ -1,0 +1,41 @@
+# Ogni mattina raccoglie i titoli nuovi da tutte le fonti e li salva in dati/giorno/.
+# Gira qui perché dai server di GitHub la rete è aperta. Le notizie le scrive poi Claude leggendo quei titoli.
+name: Raccolta del mattino
+
+on:
+  schedule:
+    - cron: '40 3 * * *'        # 3:40 UTC: le 4:40 in Italia d'inverno, le 5:40 d'estate
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/raccolta.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: raccolta
+  cancel-in-progress: false
+
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Raccoglie i titoli nuovi
+        run: python script/raccolta_giorno.py .
+      - name: Ricava i link originali dai link di Google News (al massimo 60 per volta)
+        continue-on-error: true
+        run: python script/risolvi_link.py .
+      - name: Salva nel repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati/giorno dati/visti.txt dati/link-originali.json
+          git diff --cached --quiet || git commit -m "Raccolta del mattino $(TZ=Europe/Rome date +%F)"
+          git pull --rebase origin main
+          git push origin HEAD:main
