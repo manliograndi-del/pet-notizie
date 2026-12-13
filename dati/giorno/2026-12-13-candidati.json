@@ -1,0 +1,78 @@
+{
+ "giorno": "2026-12-13",
+ "dal": "2026-12-10",
+ "raccolto_alle": "2026-12-13T19:36Z",
+ "esiti": {
+  "ricerche": 116,
+  "ricerche_riuscite": 116,
+  "ricerche_senza_titoli": 52,
+  "ricerche_fallite": 0,
+  "motivi_ricerche_fallite": [],
+  "feed": 153,
+  "feed_riusciti": 144,
+  "feed_falliti": [
+   "foodweb.it",
+   "indianchemicalnews.com",
+   "k-zeitung.de",
+   "k-zeitung.de",
+   "packagingnews.co.uk",
+   "packagingnews.co.uk",
+   "recoverweb.it",
+   "uiltec.it",
+   "vietnamnews.vn"
+  ],
+  "aziende_lette": 12,
+  "aziende_errore": "",
+  "titoli_letti": 1012,
+  "titoli_nuovi": 93,
+  "candidati": 3
+ },
+ "numeri": [],
+ "candidati": [
+  {
+   "canale": "google-news",
+   "origine": "rPET bottles",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "designworldonline.com",
+   "fonte_nome": "Design World",
+   "data": "2026-12-13",
+   "titolo": "Coca-Cola bottler installs aseptic PET line for in-house production - Design World",
+   "sommario": "Coca-Cola bottler installs aseptic PET line for in-house production Design World",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa2pueWFjMkZQUnJIWHNiSGNvXzRYTHFVRWZvUWhNRC12WmJqSmhYVGtqdVU4UDhkcjVLSXdPeWZ0dklLOFZ1Q1psTmZjZ3AwWEE0WngwNjc0dDd3T3FnVFE4d2pIdFZQVHhZNUh0NDRuSDM1WUV1VXNXeTJPYURZQUxiWDdveUxfOWdTSjVhWnNNbFZMWXhYQQ?oc=5",
+   "forte": 1,
+   "nome": 0,
+   "n": 0
+  },
+  {
+   "canale": "google-news",
+   "origine": "ขวด PET โรงงาน OR รีไซเคิล OR ลงทุน",
+   "nazione": "Thailandia",
+   "tema": "industria",
+   "fonte_dominio": "primo.co.th",
+   "fonte_nome": "Primo Service Solutions",
+   "data": "2026-12-11",
+   "titolo": "PRIMO GO GREEN เดินหน้าแยกขยะเปลี่ยนขวดพลาสติกให้เป็นบุญ ส่งต่อคุณค่าคืนสู่สังคม สร้างการเติบโตอย่างยั่งยืน - Primo Service Solutions",
+   "sommario": "PRIMO GO GREEN เดินหน้าแยกขยะเปลี่ยนขวดพลาสติกให้เป็นบุญ ส่งต่อคุณค่าคืนสู่สังคม สร้างการเติบโตอย่างยั่งยืน Primo Service Solutions",
+   "link": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPM1pSSFhtZGlXQldDZVcweUg2eGRDQ3BONndidDAydVpIOTY1LUV6YXZacVZ5WjFKeGpqU1hZR1ZvYTFMSE9YUldZQW90NjZqSEVkYmU4U3lyYU9ndHJLUjZtSDNKVFY5dWwzazlEMXdsU1BKbFdxSGJja0dNM3M3OHNZTGNKdUwzYzBMUTdiLWNOV2ZkNUZ5cWN0c0hTdGVCNWtGZEt1Wk9ONE9xRDlLb3JiTmFFbktHZEVpTTV0Yk8wTGxHVEw0TXBsZHV2ZnVNWWdxQ0JYcEJ6VTRhQk4zOTRUV0pJQlFQdVlvcWkyaENrdUFfSE05M3JoNWZRcEc3SlhGOGJNUUxMY29STWtiWUVOTnV1NnFlMnMzRlExczhHUXA2aXhiN1pmZ0NQb2pjMG0waGVLNm56b3pCVFZkVnBSQm9aaG9RMGVHQjVwLVdKNEtwVkhzZ2E4RGprSHpleEtsNS1CT0FSa1IwVTBVSE9TdVJfeVlJb0s2VEJEVjFNZ2NZR3F2X05xcVNOT0poUUE?oc=5",
+   "forte": 1,
+   "nome": 0,
+   "n": 1
+  },
+  {
+   "canale": "google-news",
+   "origine": "PETボトル 水平リサイクル OR ボトルtoボトル",
+   "nazione": "Giappone",
+   "tema": "riciclo",
+   "fonte_dominio": "news.yahoo.co.jp",
+   "fonte_nome": "Yahoo!ニュース",
+   "data": "2026-12-10",
+   "titolo": "「都市油田」のペットボトルは経済安保にも 再ボトル化の国産技術 (朝日新聞) - Yahoo!ニュース",
+   "sommario": "「都市油田」のペットボトルは経済安保にも 再ボトル化の国産技術 (朝日新聞) Yahoo!ニュース",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUGp3YzFFVEtaQ0daSHhQaHQ2c0doR085MmNReTEtRDVibmNBYVBTYkFfd0xmTGJ5Sm85Z3dKNEFxY0NaSUN1WmpManNVWDMzYlNhdzkwUFBjeWNYX0Rya2N4ZWN0c1JBSGlRVlZpelhhb0cxcmpMNzNBLTQydi15WC1iZDBxTVJzTHM2X2pB?oc=5",
+   "forte": 1,
+   "nome": 0,
+   "n": 2
+  }
+ ]
+}
