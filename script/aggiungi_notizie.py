@@ -12,6 +12,7 @@ Legge:
      "nota": "una riga su com'è andata la giornata"}
   «fonti» sono i numeri «n» dei candidati dello stesso giorno; "2026-12-13:4" indica il candidato 4 di un altro giorno.
   «aggiunte» attacca fonti nuove a una notizia che c'è già. «primo»: true mette la notizia in primo piano.
+  «paese» può restare vuoto solo quando l'area è «mondo» (notizia che riguarda più paesi o un paese non detto).
 Controlla tutto prima di scrivere (temi, aree, date, fonti che esistono, id non doppi), aggiorna dati/notizie.json
 e dati/numeri.json (le chiusure più recenti trovate nei titoli), poi lancia costruisci_sito.py.
 Rilanciarlo sullo stesso giorno non raddoppia niente. Con --prova controlla e non scrive.
@@ -73,8 +74,10 @@ def main():
     nuove = cambiate = 0
 
     for s in scritte.get('notizie', []):
-        for campo in ('data', 'tema', 'area', 'paese', 'slug', 'titolo', 'riga', 'fonti'):
+        for campo in ('data', 'tema', 'area', 'slug', 'titolo', 'riga', 'fonti'):
             assert s.get(campo), 'notizia senza %s: %r' % (campo, s.get('slug'))
+        s.setdefault('paese', '')
+        assert s['paese'] or s['area'] == 'mondo', 'manca il paese (può restare vuoto solo con area «mondo»): ' + s['slug']
         assert s['tema'] in TEMI and s['area'] in AREE, 'tema o area sconosciuti: ' + s['slug']
         assert re.fullmatch(r'[a-z0-9]+(-[a-z0-9]+)*', s['slug']), 'slug non valido: ' + s['slug']
         d = dt.date.fromisoformat(s['data'])
