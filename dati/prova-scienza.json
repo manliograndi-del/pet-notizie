@@ -2,492 +2,6 @@
  "giorno": "2026-12-14",
  "dal": "2026-09-14",
  "fonti": {
-  "OpenAlex": {
-   "tutto": {
-    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
-   },
-   "riciclo chimico": {
-    "conta": 203,
-    "esempi": [
-     {
-      "t": "Kinetically controlled proton removal via bio-inspired hybrid bilayer membrane functionalized electrode for ethylene glycol oxidation to generate C2 products",
-      "d": "2027-01-01",
-      "tipo": "article",
-      "riv": "Faraday Discussions",
-      "doi": "https://doi.org/10.1039/d6fd00077k",
-      "riassunto": true,
-      "paesi": [
-       "HK"
-      ]
-     },
-     {
-      "t": "Separation-free upcycling of waste polyethylene terephthalate into rigid polyurethane foams enabled by MgAl layered double hydroxide",
-      "d": "2027-01-01",
-      "tipo": "article",
-      "riv": "Journal of Materials Chemistry A",
-      "doi": "https://doi.org/10.1039/d6ta09422h",
-      "riassunto": true,
-      "paesi": [
-       "CN"
-      ]
-     },
-     {
-      "t": "Unveiling the molecular-level mechanism of water-induced deactivation in TBD-catalyzed PET glycolysis",
-      "d": "2026-12-12",
-      "tipo": "article",
-      "riv": "Waste Management",
-      "doi": "https://doi.org/10.1016/j.wasman.2026.116032",
-      "riassunto": false,
-      "paesi": [
-       "CN"
-      ]
-     },
-     {
-      "t": "Conversions of Polyesters through Transesterification with Alcohols Using Cp′TiCl3 Catalysts: Efficient Conversions of Textile Wastes to Monomers and Polymers",
-      "d": "2026-12-12",
-      "tipo": "article",
-      "riv": "JACS Au",
-      "doi": "https://doi.org/10.1021/jacsau.6c01540",
-      "riassunto": true,
-      "paesi": [
-       "JP"
-      ]
-     },
-     {
-      "t": "ISOLATION OF BIS(2-HYDROXYETHYL) TEREPHTHALATE AND TEREPHTHALATE DERIVATIVES FROM SECONDARY POLYETHYLENETEREPHTHALATE ALCOHOLYSIS PRODUCTS USING DIFFERENT GLYCO",
-      "d": "2026-12-12",
-      "tipo": "article",
-      "riv": "Technical science and innovation",
-      "doi": "https://doi.org/10.59048/2181-1180.1916",
-      "riassunto": true,
-      "paesi": [
-       "UZ"
-      ]
-     },
-     {
-      "t": "Upcycling polyethylene terephthalate into Cu-MOF-derived carbon catalyst for enhanced peroxymonosulfate activation in water purification",
-      "d": "2026-12-11",
-      "tipo": "article",
-      "riv": "Journal of Water Process Engineering",
-      "doi": "https://doi.org/10.1016/j.jwpe.2026.111389",
-      "riassunto": false,
-      "paesi": [
-       "CN"
-      ]
-     },
-     {
-      "t": "Microbial approaches to microplastic degradation: a critical review of evidence, mechanisms, and translational challenges",
-      "d": "2026-12-11",
-      "tipo": "article",
-      "riv": "Journal of Hazardous Materials Advances",
-      "doi": "https://doi.org/10.1016/j.hazadv.2026.101866",
-      "riassunto": true,
-      "paesi": [
-       "BD"
-      ]
-     },
-     {
-      "t": "Synthesis of plate-like Mg8Sc2(OH)20CO3 layered double hydroxide and its derived catalyst for upcycling waste PET",
-      "d": "2026-12-10",
-      "tipo": "article",
-      "riv": "Fuel",
-      "doi": "https://doi.org/10.1016/j.fuel.2026.142682",
-      "riassunto": false,
-      "paesi": [
-       "CN"
-      ]
-     },
-     {
-      "t": "The Role of Ideonella sakaiensis in PET Biodegradation and Its Potential for Aquatic Plastic Pollution Mitigation",
-      "d": "2026-12-10",
-      "tipo": "article",
-      "riv": "Microbiology Research",
-      "doi": "https://doi.org/10.3390/microbiolres17120253",
-      "riassunto": true,
-      "paesi": [
-       "TR"
-      ]
-     },
-     {
-      "t": "Enzymatic Hydrolysis of High‐Crystallinity Polyethylene Terephthalate by Solvent‐Precipitation",
-      "d": "2026-12-10",
-      "tipo": "article",
-      "riv": "ChemSusChem",
-      "doi": "https://doi.org/10.1002/cssc.71278",
-      "riassunto": true,
-      "paesi": [
-       "DE",
-       "DK"
-      ]
-     },
-     {
-      "t": "Synthesis, characterization, thermal analysis, DFT studies, molecular docking, and biological evaluation of new binuclear Ni(I), Cu(II), Zn(II), and Fe(III) com",
-      "d": "2026-12-09",
-      "tipo": "article",
-      "riv": "Journal of Molecular Structure",
-      "doi": "https://doi.org/10.1016/j.molstruc.2026.148343",
-      "riassunto": false,
-      "paesi": [
-       "EG",
-       "SA"
-      ]
-     },
-     {
-      "t": "Analysis of chemical recycling processes of insulating nonwoven materials made from polyethylene terephthalate",
-      "d": "2026-12-07",
-      "tipo": "dissertation",
-      "riv": "University of Maribor digital library (University of Maribor)",
-      "doi": null,
-      "riassunto": true,
-      "paesi": []
-     }
-    ]
-   },
-   "enzimi": {
-    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
-   },
-   "riciclo meccanico e rPET": {
-    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
-   },
-   "bottiglie e preforme": {
-    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
-   },
-   "contatto con alimenti": {
-    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
-   },
-   "barriera e proprieta": {
-    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
-   },
-   "concorrenti (PEF, bio-PET)": {
-    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
-   },
-   "riviste": [
-    [
-     "Zenodo (CERN European Organization for Nuclear Research)",
-     44
-    ],
-    [
-     "Polymers",
-     21
-    ],
-    [
-     "Chemical Engineering Journal",
-     19
-    ],
-    [
-     "Research Square",
-     19
-    ],
-    [
-     "Scientific Reports",
-     18
-    ],
-    [
-     "Elsevier eBooks",
-     18
-    ],
-    [
-     "Journal of environmental chemical engineering",
-     17
-    ],
-    [
-     "ACS Sustainable Chemistry & Engineering",
-     13
-    ],
-    [
-     "ChemRxiv",
-     13
-    ],
-    [
-     "Polymer Degradation and Stability",
-     12
-    ],
-    [
-     "Journal of Hazardous Materials",
-     11
-    ],
-    [
-     "Waste Management",
-     10
-    ],
-    [
-     "Environmental Pollution",
-     9
-    ],
-    [
-     "Microplastics",
-     9
-    ],
-    [
-     "Environmental Science & Technology",
-     8
-    ],
-    [
-     "Angewandte Chemie International Edition",
-     8
-    ],
-    [
-     "Applied Catalysis B: Environmental",
-     7
-    ],
-    [
-     "Materials",
-     7
-    ],
-    [
-     "RSC Advances",
-     7
-    ],
-    [
-     "Microplastics and Nanoplastics",
-     7
-    ],
-    [
-     "Journal of Hazardous Materials Advances",
-     7
-    ],
-    [
-     "bioRxiv (Cold Spring Harbor Laboratory)",
-     7
-    ],
-    [
-     "Separation and Purification Technology",
-     7
-    ],
-    [
-     "Environmental Science and Pollution Research",
-     7
-    ],
-    [
-     "Water",
-     6
-    ],
-    [
-     "Microchemical Journal",
-     6
-    ],
-    [
-     "Polymer",
-     6
-    ],
-    [
-     "Angewandte Chemie",
-     6
-    ],
-    [
-     "ACS Omega",
-     6
-    ],
-    [
-     "Talanta",
-     5
-    ],
-    [
-     "Polymer Composites",
-     5
-    ],
-    [
-     "Fuel",
-     5
-    ],
-    [
-     "Analytical Chemistry",
-     5
-    ],
-    [
-     "ChemSusChem",
-     5
-    ],
-    [
-     "Regional Studies in Marine Science",
-     5
-    ],
-    [
-     "Materials Today Communications",
-     5
-    ],
-    [
-     "Chemical Engineering Science",
-     5
-    ],
-    [
-     "Processes",
-     5
-    ],
-    [
-     "Applied Sciences",
-     5
-    ],
-    [
-     "ACS Applied Polymer Materials",
-     5
-    ]
-   ],
-   "tipi": "HTTPError: HTTP Error 429: Too Many Requests",
-   "paesi": [
-    [
-     "China",
-     345
-    ],
-    [
-     "India",
-     126
-    ],
-    [
-     "United States",
-     91
-    ],
-    [
-     "South Korea",
-     64
-    ],
-    [
-     "Indonesia",
-     53
-    ],
-    [
-     "Turkey",
-     43
-    ],
-    [
-     "United Kingdom",
-     41
-    ],
-    [
-     "Brazil",
-     37
-    ],
-    [
-     "Japan",
-     36
-    ],
-    [
-     "Nigeria",
-     35
-    ],
-    [
-     "Spain",
-     34
-    ],
-    [
-     "Germany",
-     32
-    ],
-    [
-     "France",
-     30
-    ],
-    [
-     "Italy",
-     30
-    ],
-    [
-     "Malaysia",
-     30
-    ],
-    [
-     "Canada",
-     29
-    ],
-    [
-     "Russia",
-     28
-    ],
-    [
-     "Saudi Arabia",
-     27
-    ],
-    [
-     "Australia",
-     26
-    ],
-    [
-     "Mexico",
-     23
-    ],
-    [
-     "Thailand",
-     19
-    ],
-    [
-     "Pakistan",
-     16
-    ],
-    [
-     "Taiwan",
-     16
-    ],
-    [
-     "Hong Kong",
-     15
-    ],
-    [
-     "Poland",
-     15
-    ],
-    [
-     "Iran",
-     14
-    ],
-    [
-     "Czechia",
-     13
-    ],
-    [
-     "Portugal",
-     13
-    ],
-    [
-     "Bangladesh",
-     12
-    ],
-    [
-     "Algeria",
-     10
-    ],
-    [
-     "Ethiopia",
-     10
-    ],
-    [
-     "Greece",
-     10
-    ],
-    [
-     "Kazakhstan",
-     10
-    ],
-    [
-     "Sweden",
-     10
-    ],
-    [
-     "Singapore",
-     10
-    ],
-    [
-     "Denmark",
-     9
-    ],
-    [
-     "Egypt",
-     9
-    ],
-    [
-     "Iraq",
-     9
-    ],
-    [
-     "Romania",
-     9
-    ],
-    [
-     "Belgium",
-     8
-    ]
-   ],
-   "ultimi 7 giorni": "HTTPError: HTTP Error 429: Too Many Requests"
-  },
   "Crossref": {
    "articoli": {
     "totale dichiarato": 1108,
@@ -705,7 +219,81 @@
     ]
    },
    "preprint": {
-    "errore": "TimeoutError: The read operation timed out"
+    "conta": 31,
+    "esempi": [
+     {
+      "t": "Comparative Evaluation of Recycled Polyethylene Terephthalate and High-Density Polyethylene in Hot-Mix Asphalt Mixtures",
+      "riv": "Research Square",
+      "d": "2026-12-11",
+      "doi": "10.21203/rs.3.rs-10974869/v1"
+     },
+     {
+      "t": "Atmospheric microplastics in Wonju, South Korea, vary in mass concentration and polymer composition",
+      "riv": "Research Square",
+      "d": "2026-12-10",
+      "doi": "10.21203/rs.3.rs-11891413/v1"
+     },
+     {
+      "t": "Life cycle impacts and plastic pollution of packaged drinking water formats in Lagos State Nigeria",
+      "riv": "Research Square",
+      "d": "2026-12-08",
+      "doi": "10.21203/rs.3.rs-11989747/v1"
+     },
+     {
+      "t": "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes",
+      "riv": "bioRxiv",
+      "d": "2026-12-03",
+      "doi": "10.64898/2026.12.01.769756"
+     },
+     {
+      "t": "Polymer-resolved Placental Micro- and Nanoplastics Associate with Preterm Delivery",
+      "riv": "Research Square",
+      "d": "2026-12-01",
+      "doi": "10.21203/rs.3.rs-5903715/v2"
+     },
+     {
+      "t": "Flame retardant poly(ionic liquid) coating for polyethylene terephthalate fabrics: Improving anti-dripping performance with silica-containing flame retardant",
+      "riv": "Research Square",
+      "d": "2026-11-19",
+      "doi": "10.21203/rs.3.rs-11286132/v1"
+     },
+     {
+      "t": "Microplastics reshape lipid mediator responses in human iPSC-derived cardiomyocytes: polymer- and photo-oxidative aging-dependent effects",
+      "riv": "Research Square",
+      "d": "2026-11-17",
+      "doi": "10.21203/rs.3.rs-11409504/v1"
+     },
+     {
+      "t": "A case of TPA-tience: insights and roadblocks in terephthalic acid upcycling with Saccharomyces cerevisiae​",
+      "riv": "Access Microbiology",
+      "d": "2026-11-12",
+      "doi": "10.1099/acmi.0.001291.v2"
+     },
+     {
+      "t": "Multiaxial Mechanical and Environmental Characterization of Compression‑Molded Sustainable Polyester Composites Reinforced with Virgin and Recycled Non‑Woven Te",
+      "riv": "Research Square",
+      "d": "2026-11-09",
+      "doi": "10.21203/rs.3.rs-11440417/v1"
+     },
+     {
+      "t": "Effects of three different microplastics on wheat growth and nitrogen utilization",
+      "riv": "Research Square",
+      "d": "2026-11-06",
+      "doi": "10.21203/rs.3.rs-11329089/v1"
+     },
+     {
+      "t": "Sex-specific Cognitive Effects of Environmentally Relevant Microplastic Exposure in the Western Mosquitofish",
+      "riv": "Research Square",
+      "d": "2026-11-01",
+      "doi": "10.21203/rs.3.rs-11234110/v1"
+     },
+     {
+      "t": "Stabilization of Lateritic Soil Using PET Bottle Shreds and Periwinkle Shell Ash for Subgrade Layer of Road Pavement",
+      "riv": "Research Square",
+      "d": "2026-11-01",
+      "doi": "10.21203/rs.3.rs-11031985/v1"
+     }
+    ]
    }
   },
   "arXiv": {
@@ -735,33 +323,36 @@
    "esempi PET": [
     [
      "Valorization of Waste Water Bottles and Discarded Date Palm Leaves as Waste-Derived Polymer Composites for Thermal Insulation and Sound Absorption",
-     "2026-12-13"
+     "2026-12-13",
+     "https://www.mdpi.com/2073-4360/18/24/3164"
     ],
     [
-     "Machinability of MEX-Printed Carbon Fiber-Reinforced PET Composites in an Additive&amp;ndash;Subtractive Manufacturing Route: A Comparative Study of Dry and Compressed-Ai",
-     "2026-12-12"
+     "Machinability of MEX-Printed Carbon Fiber-Reinforced PET Composites in an Additive&amp;ndash;Subtractive Manufacturing Route: A Comparative Study of Dry and Compressed-Air-Assisted Turning",
+     "2026-12-12",
+     "https://www.mdpi.com/2073-4360/18/24/3158"
     ],
     [
      "Low-Impact Wool Coloration Through DES-Assisted Madder Dyeing and Plasma&amp;ndash;Chitosan Surface Modification",
-     "2026-12-11"
+     "2026-12-11",
+     "https://www.mdpi.com/2073-4360/18/24/3149"
     ],
     [
      "Bio-Based PLA/PBAT Hot-Melt Adhesive Film for Selective Separation of Textile-Foam Laminates",
-     "2026-12-11"
+     "2026-12-11",
+     "https://www.mdpi.com/2073-4360/18/24/3144"
     ],
     [
      "Valorization of Plastic Waste in Lignocellulosic Particleboards: Materials, Performance, Challenges, and Future Perspectives",
-     "2026-12-07"
+     "2026-12-07",
+     "https://www.mdpi.com/2073-4360/18/23/3087"
     ],
     [
      "A Recoverable Iron-Based Metal&amp;ndash;Organic Framework/Polyethylene Terephthalate Geotextile Composite for Batch Adsorption of Pb(II) and Cd(II)",
-     "2026-12-06"
+     "2026-12-06",
+     "https://www.mdpi.com/2073-4360/18/23/3085"
     ]
    ],
-   "prima voce": [
-    "Development of Hybrid Nanodevices Based on Chitosan/Hyaluronic Acid/Folic Acid&amp;mdash;Carbon Dots for Therapeutic Applications in Pulmonary Infections",
-    "2026-12-14"
-   ]
+   "tutte": []
   },
   "riviste / Recycling (MDPI)": {
    "voci": 100,
@@ -769,41 +360,46 @@
    "esempi PET": [
     [
      "Early-Age Physical and Mechanical Performance of Cement Mortars Containing PET Bottle and Polyethylene Bag Waste",
-     "2026-12-12"
+     "2026-12-12",
+     "https://www.mdpi.com/2313-4321/11/12/228"
     ],
     [
      "Candidate Surrogate Markers for Screening Recycled Polyolefins: Associations Between Printing Ink-Related Migrants and Ames-MPFTM Test Outcomes in Strain TA98 (+S9)",
-     "2026-12-08"
+     "2026-12-08",
+     "https://www.mdpi.com/2313-4321/11/12/222"
     ],
     [
      "Post-Design Integration of Recycled PET into Hot Mix Asphalt: Preserved Binder Dosage and a Stiffness Gain Independent of Binder Content",
-     "2026-11-26"
+     "2026-11-26",
+     "https://www.mdpi.com/2313-4321/11/12/214"
     ],
     [
      "Thermal Processing Window Evaluation of an Uncompatibilized PET/HDPE Blend for Sustainable Applications: A Factorial Mechanical Characterization",
-     "2026-10-15"
+     "2026-10-15",
+     "https://www.mdpi.com/2313-4321/11/10/186"
     ],
     [
      "Property Recovery in Thermo-Mechanically Recycled Polyester Textiles via Virgin Material Addition and PBO Chain Extension",
-     "2026-10-08"
+     "2026-10-08",
+     "https://www.mdpi.com/2313-4321/11/10/180"
     ],
     [
      "The Energy and Environmental Tradeoffs of Upcycling Waste Plastics via 3D Printing",
-     "2026-09-25"
+     "2026-09-25",
+     "https://www.mdpi.com/2313-4321/11/10/170"
     ],
     [
      "Integrating Sustainable Recycling Practices into Mechanical&amp;ndash;Electrical and Industrial Engineering Education Programs: Sustainable PET Bottle Recycling",
-     "2026-08-19"
+     "2026-08-19",
+     "https://www.mdpi.com/2313-4321/11/8/152"
     ],
     [
      "Improving the Performance of Recycled Multilayer PET Through Reactive Compatibilization Strategies",
-     "2026-08-07"
+     "2026-08-07",
+     "https://www.mdpi.com/2313-4321/11/8/143"
     ]
    ],
-   "prima voce": [
-    "Polyphenol Recovery from Liquid and Solid Olive Mill Wastewater and Pomace: A Comprehensive Review of Pathways to Circular Bio-Economy and Sustainability",
-    "2026-12-12"
-   ]
+   "tutte": []
   },
   "riviste / Polymer Degradation and Stability": {
    "voci": 37,
@@ -811,17 +407,16 @@
    "esempi PET": [
     [
      "A closed loop recycling strategy: Selective upcycling of waste PET/cotton fabrics into a core-shell MOF-based flame-retardant toward recyclable and fire-safe PET",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0141391026007238?dgcid=rss_sd_all"
     ],
     [
      "A thermostable cutinase <em>Sc</em>Cut with a distinct scissor-like substrate-binding cleft enables high-efficiency PET depolymerization",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0141391026007202?dgcid=rss_sd_all"
     ]
    ],
-   "prima voce": [
-    "Solvent-driven morphological changes on cellulose acetate membrane with controllable structure via non-solvent induced phase separation",
-    ""
-   ]
+   "tutte": []
   },
   "riviste / Waste Management": {
    "voci": 85,
@@ -829,52 +424,49 @@
    "esempi PET": [
     [
      "Unveiling the molecular-level mechanism of water-induced deactivation in TBD-catalyzed PET glycolysis",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0956053X26007026?dgcid=rss_sd_all"
     ],
     [
      "Shear-controlled separation of PET/HDPE blend wastes for high-purity PET recovery in mechanical recycling",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0956053X2600677X?dgcid=rss_sd_all"
     ],
     [
      "Macroporous resins for BHET decolorization via synergistic adsorption and photocatalysis in PET chemical recycling",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0956053X26006690?dgcid=rss_sd_all"
     ],
     [
      "The role of rubber and label disruptors in the re-processing of polyester from PET-rich textile Wastes",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0956053X26006537?dgcid=rss_sd_all"
     ]
    ],
-   "prima voce": [
-    "Waste management towards a post-fossil society – an environmental perspective",
-    ""
-   ]
+   "tutte": []
   },
   "riviste / Resources, Conservation and Recycling": {
    "voci": 47,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "Interprovincial agricultural trade drives intensifying polarization of ecological resource pressure in China",
-    ""
-   ]
+   "tutte": []
   },
   "riviste / Food Packaging and Shelf Life": {
    "voci": 67,
    "con PET": 2,
    "esempi PET": [
     [
-     "Biodegradable poly(butylene adipate-co-terephthalate)/thermoplastic starch–zinc oxide active sachets for moisture management, carbon dioxide generation, and microbial gro",
-     ""
+     "Biodegradable poly(butylene adipate-co-terephthalate)/thermoplastic starch–zinc oxide active sachets for moisture management, carbon dioxide generation, and microbial growth control in chilled chicken",
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S2214289426002012?dgcid=rss_sd_all"
     ],
     [
-     "Multifunctional MIP-202 via postsynthetic halamination enhances interfacial, crystallization, and antibacterial properties of poly(lactic acid)/poly(butylene adipate-co-t",
-     ""
+     "Multifunctional MIP-202 via postsynthetic halamination enhances interfacial, crystallization, and antibacterial properties of poly(lactic acid)/poly(butylene adipate-co-terephthalate) blends for activ",
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S2214289426001869?dgcid=rss_sd_all"
     ]
    ],
-   "prima voce": [
-    "Novel activated cellulosic bilayer composite as a scaffold for developing direct-contact food spoilage monitoring devices",
-    ""
-   ]
+   "tutte": []
   },
   "riviste / Polymer (Elsevier)": {
    "voci": 100,
@@ -882,25 +474,26 @@
    "esempi PET": [
     [
      "Surface-initiated PET-RAFT fabrication of P(DEMMP-<em>b</em>-POSS) nanocoatings on polyester fabrics for flame retardancy, melt-dripping resistance, and smoke suppression",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0032386126016691?dgcid=rss_sd_all"
     ],
     [
-     "Polydopamine-mediated anchoring of metal ions on graphitic carbon nitride: The interfacial synergy for enhancing the flame retardancy of poly (butylene adipate-Co-terepht",
-     ""
+     "Polydopamine-mediated anchoring of metal ions on graphitic carbon nitride: The interfacial synergy for enhancing the flame retardancy of poly (butylene adipate-Co-terephthalate)",
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0032386126016368?dgcid=rss_sd_all"
     ],
     [
      "Poly(ethylene terephthalate): Solid-state polymerization and the role of cyclization",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0032386126016095?dgcid=rss_sd_all"
     ],
     [
      "Drawing-induced interfacial voids regulate selective blue-light scattering and blue undertone in in-situ polymerized polyethylene terephthalate/carbon black fibers",
-     ""
+     "",
+     "https://www.sciencedirect.com/science/article/pii/S0032386126015788?dgcid=rss_sd_all"
     ]
    ],
-   "prima voce": [
-    "Thermal, viscometric, and tribological behaviors of synthetic lubricants from 5-<em>n</em>-hexyl-2-norbornene oligomers: The role of molecular weight",
-    ""
-   ]
+   "tutte": []
   },
   "riviste / Packaging Technology and Science": {
    "voci": 26,
@@ -908,39 +501,38 @@
    "esempi PET": [
     [
      "Starch/PBAT Composite Films With Hybrid Silicates: Structure–Property Relationships and Application in Cherry Modified‐Atmosphere Packaging",
-     "Mon, 07 Dec 2026 08:25:10"
+     "Mon, 07 Dec 2026 08:25:10",
+     "https://onlinelibrary.wiley.com/doi/10.1002/pts.70113?af=R"
     ],
     [
      "Extrusion Blow‐Moulded Oregano Essential Oil/Poly(butylene adipate‐co‐terephthalate) Functional Films for Citrus Preservation",
-     "Sun, 01 Nov 2026 21:31:33"
+     "Sun, 01 Nov 2026 21:31:33",
+     "https://onlinelibrary.wiley.com/doi/10.1002/pts.70120?af=R"
     ]
    ],
-   "prima voce": [
-    "Corrigendum to ‘Amidated Pectin/Gelatin‐Based Films Containing Black Rice Anthocyanins and Their Coating Preservation Effect on Seriola aureovittata Fillets’",
-    "Wed, 09 Dec 2026 17:09:34"
-   ]
+   "tutte": []
   },
   "riviste / Journal of Applied Polymer Science": {
    "voci": 108,
    "con PET": 3,
    "esempi PET": [
     [
-     "Effect of Poly(Trimethylene Terephthalate) In Situ Fibrillation and Selective Localization of β‐Nucleating Agent on the Microcellular Foaming Behavior and Mechanical Prop",
-     "Mon, 07 Dec 2026 21:57:00"
+     "Effect of Poly(Trimethylene Terephthalate) In Situ Fibrillation and Selective Localization of β‐Nucleating Agent on the Microcellular Foaming Behavior and Mechanical Properties of Long‐Chain Branched ",
+     "Mon, 07 Dec 2026 21:57:00",
+     "https://onlinelibrary.wiley.com/doi/10.1002/app.71918?af=R"
     ],
     [
      "Stable Helical Crimp Formation in PET/PA6 Bicomponent Filaments via Hygrothermally Enhanced Shrinkage Mismatch",
-     "Mon, 07 Dec 2026 06:38:11"
+     "Mon, 07 Dec 2026 06:38:11",
+     "https://onlinelibrary.wiley.com/doi/10.1002/app.71689?af=R"
     ],
     [
      "Sustainable Low‐Temperature Dyeing of Polyester Enabled by Deep Eutectic Solvent Pretreatment",
-     "Mon, 07 Dec 2026 06:38:11"
+     "Mon, 07 Dec 2026 06:38:11",
+     "https://onlinelibrary.wiley.com/doi/10.1002/app.71688?af=R"
     ]
    ],
-   "prima voce": [
-    "Room‐Temperature‐Curable Flexible Epoxy Resins With Improved Cryogenic and γ‐Irradiation Stability",
-    "Fri, 11 Dec 2026 20:07:06"
-   ]
+   "tutte": []
   },
   "riviste / Polymer Engineering and Science": {
    "voci": 120,
@@ -948,50 +540,62 @@
    "esempi PET": [
     [
      "Multi‐Scale Structure and Property Regulation of Large‐Diameter PET Monofilaments via Drawing Ratio Distribution at Different Stages",
-     "Fri, 11 Dec 2026 05:46:01"
+     "Fri, 11 Dec 2026 05:46:01",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.71098?af=R"
     ],
     [
      "Conversion of Post‐Consumer PET Into PBAT‐Based Reactive Blends for Sustainable Film Applications",
-     "Wed, 09 Dec 2026 03:18:05"
+     "Wed, 09 Dec 2026 03:18:05",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.71074?af=R"
     ],
     [
      "Preparation and Characterization of Poly(Butylene Adipate‐Co‐Terephthalate)‐Based Biocomposites Filled With Hemp Flour for a Sustainable Production",
-     "Wed, 09 Dec 2026 03:04:16"
+     "Wed, 09 Dec 2026 03:04:16",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.71079?af=R"
     ],
     [
      "Enhancing the Mechanical and Tribological Performance of 3D‐Printed Recycled PET via Salt Remelting Process",
-     "Tue, 01 Dec 2026 23:32:26"
+     "Tue, 01 Dec 2026 23:32:26",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.71058?af=R"
     ],
     [
      "Design, Preparation, and Properties of Toughened, Flame Retardant, and Weather Resistant Polylactic Acid/PBAT Composites Based on Bio‐Derived Functional Auxiliaries",
-     "Sun, 22 Nov 2026 22:52:21"
+     "Sun, 22 Nov 2026 22:52:21",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.71045?af=R"
     ],
     [
      "Impact of Dye and Auxiliary Structures on Vapor Decolorization and Closed‐Loop Recycling of Waste PET Textiles",
-     "Sun, 01 Nov 2026 00:00:00"
+     "Sun, 01 Nov 2026 00:00:00",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70719?af=R"
     ],
     [
      "Polybutylene Adipate Terephthalate Meltblown Nonwoven With Annular Meltblown Die: Processability and Structure–Property Relationship",
-     "Sun, 01 Nov 2026 00:00:00"
+     "Sun, 01 Nov 2026 00:00:00",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70823?af=R"
     ],
     [
      "Screening and Design of the rPET Nucleating Agents Based on Organic Carboxylate Disodium Salt: Crystallization and Mechanical Properties",
-     "Sun, 01 Nov 2026 00:00:00"
+     "Sun, 01 Nov 2026 00:00:00",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70828?af=R"
+    ],
+    [
+     "Strong Interfacial Adhesion Enables High‐Performance Transparent PMMA Composites Reinforced With Electrospun PETG Nanofibers",
+     "Sun, 01 Nov 2026 00:00:00",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70844?af=R"
+    ],
+    [
+     "Tailoring Aliphatic–Aromatic PBAT Copolyesters for Melt‐Blown Biodegradable Nonwovens",
+     "Sun, 01 Nov 2026 00:00:00",
+     "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70874?af=R"
     ]
    ],
-   "prima voce": [
-    "Tailoring the Size and Composition of Core‐Shell Rubber for Poly(Methyl Methacrylate)‐Based Composites With Balanced Transparency and Toughness",
-    "Sat, 12 Dec 2026 03:16:31"
-   ]
+   "tutte": []
   },
   "riviste / EFSA Journal": {
    "voci": 14,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "Plain language summary of the European Union One Health 2025 Zoonoses Report",
-    "Thu, 10 Dec 2026 19:19:13"
-   ]
+   "tutte": []
   },
   "riviste / ACS Sustainable Chemistry and Engineering": {
    "errore": "HTTPError: HTTP Error 403: Forbidden"
@@ -1000,19 +604,13 @@
    "voci": 4,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "Unveiling surface evolution of vanadium nitride during ammonia synthesis at atmospheric pressure",
-    "Fri, 11 Dec 2026 00:00:00"
-   ]
+   "tutte": []
   },
   "riviste / Food Additives and Contaminants A": {
    "voci": 51,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "Aggregate risk assessment of bisphenols A, S, and F among the general Korean population",
-    "2026-10-06T01:22:40Z"
-   ]
+   "tutte": []
   },
   "riviste / Nature (cerca)": {
    "errore": "HTTPError: HTTP Error 404: Not Found"
@@ -1026,46 +624,173 @@
    "esempi PET": [
     [
      "New approach boosts plastic-eating enzyme's activity nearly tenfold",
-     "Tue, 10 Nov 2026 16:00:26"
+     "Tue, 10 Nov 2026 16:00:26",
+     "https://phys.org/news/2026-11-approach-boosts-plastic-enzyme-tenfold.html"
     ],
     [
      "Lab-aged microplastics enable tests of interactions with contaminants",
-     "Thu, 29 Oct 2026 22:20:01"
+     "Thu, 29 Oct 2026 22:20:01",
+     "https://phys.org/news/2026-10-lab-aged-microplastics-enable-interactions.html"
     ],
     [
      "Microplastics fall across rural Switzerland, adding over 200 tons yearly to land and water",
-     "Fri, 11 Sep 2026 17:00:01"
+     "Fri, 11 Sep 2026 17:00:01",
+     "https://phys.org/news/2026-09-microplastics-fall-rural-switzerland-adding.html"
     ],
     [
      "Engineered yeasts help turn PET plastic and crop waste into protein-rich cookies",
-     "Mon, 24 Aug 2026 05:00:07"
+     "Mon, 24 Aug 2026 05:00:07",
+     "https://phys.org/news/2026-08-yeasts-pet-plastic-crop-protein.html"
     ],
     [
      "Innovative recycling method can convert waste PET into high-quality raw materials and clean hydrogen",
-     "Fri, 20 Mar 2026 13:30:04"
+     "Fri, 20 Mar 2026 13:30:04",
+     "https://phys.org/news/2026-03-recycling-method-pet-high-quality.html"
     ],
     [
      "'Plastic-eating' fusion enzyme improves polyester textile recycling",
-     "Fri, 20 Mar 2026 13:20:01"
+     "Fri, 20 Mar 2026 13:20:01",
+     "https://phys.org/news/2026-03-plastic-fusion-enzyme-polyester-textile.html"
     ],
     [
      "Selective PET recycling: Iron catalyst and alcohols convert bottles and textiles into valuable compounds",
-     "Sat, 15 Nov 2025 11:10:03"
+     "Sat, 15 Nov 2025 11:10:03",
+     "https://phys.org/news/2025-11-pet-recycling-iron-catalyst-alcohols.html"
     ]
    ],
-   "prima voce": [
-    "Chemists find that bond-breaking reactions have a surprising preference for loops",
-    "Wed, 02 Dec 2026 18:20:06"
+   "tutte": [
+    [
+     "Chemists find that bond-breaking reactions have a surprising preference for loops",
+     "Wed, 02 Dec 2026 18:20:06",
+     "https://phys.org/news/2026-12-chemists-bond-reactions-loops.html"
+    ],
+    [
+     "New approach boosts plastic-eating enzyme's activity nearly tenfold",
+     "Tue, 10 Nov 2026 16:00:26",
+     "https://phys.org/news/2026-11-approach-boosts-plastic-enzyme-tenfold.html"
+    ],
+    [
+     "Landfill leachate tests reveal divergent fates of biodegradable plastics",
+     "Tue, 10 Nov 2026 13:40:01",
+     "https://phys.org/news/2026-11-landfill-leachate-reveal-divergent-fates.html"
+    ],
+    [
+     "Lab-aged microplastics enable tests of interactions with contaminants",
+     "Thu, 29 Oct 2026 22:20:01",
+     "https://phys.org/news/2026-10-lab-aged-microplastics-enable-interactions.html"
+    ],
+    [
+     "Everyday Mylar turned into a promising insulator for lunar habitats",
+     "Fri, 23 Oct 2026 15:20:01",
+     "https://phys.org/news/2026-10-everyday-mylar-insulator-lunar-habitats.html"
+    ],
+    [
+     "Microplastics in sediment could trace decades of human activity worldwide",
+     "Thu, 22 Oct 2026 16:20:19",
+     "https://phys.org/news/2026-10-microplastics-sediment-decades-human-worldwide.html"
+    ],
+    [
+     "Enzymes could unlock biological recycling of difficult plastic waste",
+     "Wed, 07 Oct 2026 15:40:06",
+     "https://phys.org/news/2026-10-enzymes-biological-recycling-difficult-plastic.html"
+    ],
+    [
+     "Tiny atomic tweak makes plastic-eating enzymes more powerful",
+     "Fri, 18 Sep 2026 09:40:10",
+     "https://phys.org/news/2026-09-tiny-atomic-tweak-plastic-enzymes.html"
+    ],
+    [
+     "Microplastics fall across rural Switzerland, adding over 200 tons yearly to land and water",
+     "Fri, 11 Sep 2026 17:00:01",
+     "https://phys.org/news/2026-09-microplastics-fall-rural-switzerland-adding.html"
+    ],
+    [
+     "Engineered yeasts help turn PET plastic and crop waste into protein-rich cookies",
+     "Mon, 24 Aug 2026 05:00:07",
+     "https://phys.org/news/2026-08-yeasts-pet-plastic-crop-protein.html"
+    ],
+    [
+     "Swarms of tiny robots remove microplastics from soil and water",
+     "Sat, 08 Aug 2026 08:40:01",
+     "https://phys.org/news/2026-08-swarms-tiny-robots-microplastics-soil.html"
+    ],
+    [
+     "New process turns mixed plastic waste directly into hydrogen fuel without sorting",
+     "Wed, 15 Jul 2026 10:50:03",
+     "https://phys.org/news/2026-07-plastic-hydrogen-fuel.html"
+    ],
+    [
+     "Nanoplastics found in Antarctic soils for first time, suggesting long-range atmospheric transport",
+     "Wed, 08 Jul 2026 12:30:01",
+     "https://phys.org/news/2026-07-nanoplastics-antarctic-soils-range-atmospheric.html"
+    ],
+    [
+     "Engineered bacterial spores reveal new protein targets for enzymes and vaccines",
+     "Sun, 21 Jun 2026 17:00:03",
+     "https://phys.org/news/2026-06-bacterial-spores-reveal-protein-enzymes.html"
+    ],
+    [
+     "Hemp-based thermoplastic offers a greener alternative to plastic packaging",
+     "Thu, 30 Apr 2026 11:00:01",
+     "https://phys.org/news/2026-04-hemp-based-thermoplastic-greener-alternative.html"
+    ],
+    [
+     "Your 'recycled polyester' leggings are not as sustainable as you think",
+     "Tue, 28 Apr 2026 10:40:01",
+     "https://phys.org/news/2026-04-recycled-polyester-leggings-sustainable.html"
+    ],
+    [
+     "Could glass be dethroned as wine's top packaging? Researchers unbox consumer perceptions of wine packaging",
+     "Thu, 23 Apr 2026 07:00:03",
+     "https://phys.org/news/2026-04-glass-dethroned-wine-packaging-unbox.html"
+    ],
+    [
+     "Flat optics move toward market with 300-per-second metalens production",
+     "Sat, 18 Apr 2026 08:00:04",
+     "https://phys.org/news/2026-04-flat-optics-metalens-production.html"
+    ],
+    [
+     "Prolonged exposure to microplastics disrupts the metabolism of Mediterranean octocorals, finds study",
+     "Mon, 23 Mar 2026 17:00:17",
+     "https://phys.org/news/2026-03-prolonged-exposure-microplastics-disrupts-metabolism.html"
+    ],
+    [
+     "Innovative recycling method can convert waste PET into high-quality raw materials and clean hydrogen",
+     "Fri, 20 Mar 2026 13:30:04",
+     "https://phys.org/news/2026-03-recycling-method-pet-high-quality.html"
+    ],
+    [
+     "'Plastic-eating' fusion enzyme improves polyester textile recycling",
+     "Fri, 20 Mar 2026 13:20:01",
+     "https://phys.org/news/2026-03-plastic-fusion-enzyme-polyester-textile.html"
+    ],
+    [
+     "Plastic bottles transformed into Parkinson's drug using bacteria",
+     "Mon, 16 Mar 2026 06:00:03",
+     "https://phys.org/news/2026-03-plastic-bottles-parkinson-drug-bacteria.html"
+    ],
+    [
+     "Microbial assembly line makes plastic upcycling programmable",
+     "Wed, 04 Mar 2026 18:20:03",
+     "https://phys.org/news/2026-03-microbial-line-plastic-upcycling-programmable.html"
+    ],
+    [
+     "Most plastic waste is contaminated. Our new 'nano' recycling tech embraces this messy reality",
+     "Wed, 04 Mar 2026 12:40:02",
+     "https://phys.org/news/2026-03-plastic-contaminated-nano-recycling-tech.html"
+    ],
+    [
+     "Microplastics and nanoplastics in urban air originate mainly from tire abrasion, research reveals",
+     "Mon, 02 Mar 2026 15:20:02",
+     "https://phys.org/news/2026-03-microplastics-nanoplastics-urban-air-abrasion.html"
+    ]
    ]
   },
   "notizie di scienza / Phys.org polimeri": {
    "voci": 30,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
-    "Sat, 12 Dec 2026 18:30:01"
-   ]
+   "tutte": []
   },
   "notizie di scienza / EurekAlert chimica": {
    "errore": "HTTPError: HTTP Error 404: Not Found"
@@ -1074,10 +799,7 @@
    "voci": 60,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "A popular superfood could help fight vitamin B12 deficiency",
-    "Thu, 10 Dec 2026 06:35:19"
-   ]
+   "tutte": []
   },
   "notizie di scienza / Chemistry World": {
    "errore": "non è un feed (not well-formed (invalid token): line 16, column 102), 84533 byte, inizio: \r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\t<meta charset=\"utf-8\">\r\n<link rel="
@@ -1088,13 +810,11 @@
    "esempi PET": [
     [
      "Business Watch: US reinstates grant for Eastman PET recycling plant, and more",
-     "03 Nov 2026 19:30:09 +000"
+     "03 Nov 2026 19:30:09 +000",
+     "https://cen.acs.org/business/business-watch-us-grant-eastman-pet-recycling-evonik-rejects-basf/104/web/2026/11?sc=230901_cenrssfeed_eng_latestnewsrss_cen"
     ]
    ],
-   "prima voce": [
-    "‘Biochemistry’ names next editor in chief",
-    "11 Dec 2026 23:00:02 +000"
-   ]
+   "tutte": []
   },
   "notizie di scienza / GN: PETase / enzyme": {
    "voci": 8,
@@ -1102,42 +822,209 @@
    "esempi PET": [
     [
      "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization - Nature",
-     "Tue, 03 Nov 2026 08:00:00"
+     "Tue, 03 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vdmhCMDU0T3lwV3lmOWZwcm5XMzFsa053a1E1MVZaWllYd0drQlRQWjIzckMxYmlIQkVDQjlIdjlBeTlKeFVHSG1qcW54NmZtNmtzTm5tTGxfa1RIM2RN?oc=5"
     ]
    ],
-   "prima voce": [
-    "New approach boosts plastic-eating enzyme's activity nearly tenfold - Phys.org",
-    "Tue, 10 Nov 2026 08:00:00"
+   "tutte": [
+    [
+     "New approach boosts plastic-eating enzyme's activity nearly tenfold - Phys.org",
+     "Tue, 10 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxd21zYWI2S1d1ZzUzclh6bHE3VFJrNnZsbExnanZMRFpmTnFEYk1ZM1lFOG5QdDRtM1E4ckM5Y3lLRGNlTlgxdWRvT3VNY2lrbWFnOXhiZ3FkLTNsMmZDaHRYS0FZTzlyWldlbW44UXZQNlFqUHAzNkZuQW5lZw?oc=5"
+    ],
+    [
+     "A Bizarre Plastic-Eating Enzyme Has a Second Talent That Worries Scientists - ZME Science",
+     "Wed, 21 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZlo1dDlRUlBwZlNJcjBmUVR5Q3hOSUtwVFFKeHlHUlB0R3R0amlneGxVcmMzTGFJWEZub2NKUHJoeXV6V0xtY2tWMU9LMGl4QTZoYnB0WlhRcTlCMnphb2ZlV1dUdG8yVWhoZE9qTE9GM1VrUWxqc3Zzek5RaldycmpBSXpSandWOFpHLXh3WFotaEJpYVp5bjNlYlk4T2haY1otTWZ1aWUzVHVHVTI3cFBLWUxpdGlBWWtlMk53YXppdw?oc=5"
+    ],
+    [
+     "Scientists Discover a Powerful Plastic-Eating Enzyme Hiding in an Ordinary Compost Heap - SciTechDaily",
+     "Thu, 12 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM2JyN1dRRmRtTEw5cGNtaVNWX2FaVUozZ2Y5eGRZbGNBRlJad2JZT2VyUGM5QWNGLWxYUFdabFlGOENuR2NwZ0VDMVJnU1BSSWZoVTFVMkJVUmZodGRuNlpoa3ZScFFuejZ0OG5YczdQWU9qdmloRmIzb2UzRzFZcjY2cnBFSTFEZWJUVG9Bb0t6M1BZdUd0OHRwLUpsVE90bGhnYjJFMDYtUVpKZTlERk8tZw?oc=5"
+    ],
+    [
+     "Scientists supercharge plastic-eating enzyme with tiny one-atom change - Interesting Engineering",
+     "Mon, 21 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUl4V05ieVpFSm8tYTUxMDRJWkFaWWVldjhXZ2prU1dyTFpKT3licDF3cGI0QWg0eElCTTNqT2diZjBESmhQTk93emRveTdXNTdWVXpiR0pPQlgySURfRHRBNGZWQmgzXzBvMmJVOU1IVlJSWnVFQm42N0dUUGY2N0FEZTJFSUdjbUczUVEyTUdRTEk?oc=5"
+    ],
+    [
+     "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization - Nature",
+     "Tue, 03 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vdmhCMDU0T3lwV3lmOWZwcm5XMzFsa053a1E1MVZaWllYd0drQlRQWjIzckMxYmlIQkVDQjlIdjlBeTlKeFVHSG1qcW54NmZtNmtzTm5tTGxfa1RIM2RN?oc=5"
+    ],
+    [
+     "Silvi Lybbert on turning plastic trash into bioplastic treasure - Wyss Institute at Harvard",
+     "Thu, 29 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHNCRm51bXY1b3VpRHZ6dno0dkRlUXRQWkh0QW5iN3ZyT05XaV9MVVBQenY5dWpsWjV6bE1laDBfNktkNjlMRnFoTTZ6NC1lV0V4aVNseWozNzVYZUJVaFhJTU5mb1dQaDlDLVk0b1RMay1zLWMwUWc5a2dEeHYtQWYxZEFNcUJHa3lHWWpRR2tTUWdRVFhmVXlvNFdtNlUtR3N5b1hwdEN0Z1ZBLTJxR2V5RQ?oc=5"
+    ],
+    [
+     "Tiny atomic tweak makes plastic-eating enzymes more powerful - The Australian National University",
+     "Wed, 16 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQRF80Wm5Kd05jY1B2dW94dVhrWnNCR1B1ZWluY3Nla2ZoQm9rdjNDVXZEc0cyQTZ5RTlNOVNYTElsX1VkU1BFaGpfa1BOLWM0RHVWWUlPR2FrOE5SdGlsT0otVThEOHU1bThYcW00OV9fMU05REx3bWkzeWVsRkpac2ZBb3owVXFxVDVRX1hkWXNCSFhvQlNqMjhybFZqdw?oc=5"
+    ],
+    [
+     "MHETase Market Size, Share, trends & Growth, 2034 - Fortune Business Insights",
+     "Mon, 05 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MRWR1TzVaczJ5OFVwVlJUc3JGdzFjYUpsbEsxbnA1eWZmTXQ1SjNaOTRUY0MzTEZ5S0ZERnZ0RkhxLVl0aUdkYnR0NktKaTNyZzF3YlNhV1VHUmM3SGM4TzI5c1hqSW5Qa3VYamtR?oc=5"
+    ]
    ]
   },
   "notizie di scienza / GN: researchers PET": {
-   "voci": 45,
+   "voci": 47,
    "con PET": 5,
    "esempi PET": [
     [
      "Contamination tolerant poly(ethylene terephthalate) composites from recycled feedstocks and cellulosic waste - Nature",
-     "Thu, 22 Oct 2026 07:00:00"
+     "Thu, 22 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NZTNyN3F6NHlBZThIWWVFcEJNLTdqMTltZVhUaXlGWkJRcnhBbDBIWkZ6MFJzUkptVW9nLUhrd1NkX1RHMkFYUmJ0VGZxdDlvcTZIS2lyZm5qVFNkUWg0?oc=5"
     ],
     [
      "Polyethylene Terephthalate Market Size, Share, Trends 2036 - Future Market Insights",
-     "Fri, 06 Nov 2026 08:00:00"
+     "Fri, 06 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlVXRjg3YzRrUE50Zi1yQUpLNkU5NEZucmtna1pvWnhkb0NZX0RSYldqUHpqRVBjZXFKTnEwRnlYbnhRTWk0ZGNDSjF0NjQ4YXdGcHFHYWVndl9nb256aDFIbUFLN1pHdUYtVzlyaTR6U0xJdFlGQkJOMlR4Z1A5WHJjWkY?oc=5"
     ],
     [
      "Chemically Treated PET Microplastics Alter Soil Responses and Reduce Maize Biomass - Bioengineer.org",
-     "Sat, 28 Nov 2026 08:00:00"
+     "Sat, 28 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXZKY0Y3QkJGZExPV0VtMUtpUG16Sy1XVkRpVC1MTUs3R2gwcFNhRE1Wd0N0dUdYZjZoSVAybE9MdjNhd0syRXRCSXhhaElmVkhsc09IZ3JJX1dCSGl5Q0VHaDF4SEpkWnBmdjF6S05oaUIxTF9QOVQwYjVLNDVmZUMyUDFDWi1KbzJTOU9WVmxrcDN6UjBQWXFkeEZFdld4dDROOHR2V0pXTzQ?oc=5"
     ],
     [
      "Decentralized PET Bottle Recycling Averages 51.9% Filament Yield in Feasibility Study - Bioengineer.org",
-     "Wed, 09 Dec 2026 07:56:37"
+     "Wed, 09 Dec 2026 07:56:37",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTi1IX3ZEcktpaXpHNGpESVBzVTV4OWRCQWs3a2dtWUpGUWVuZ0hKYmgta1pmWFBBV3pzbExUTDl1SEpRelVTQ2UtTm80SnJtcDd3SV9RMzlBd1I0M0RJRlNXZjJUMHVIOXZ6QWJXTkVYSHJpdkVTYldfS1hLOHg1VzJsVlp0Y3dSdUNFam5oN2JzNzVtZ3VIY25ZRGhGVXBvdG0xVjhSVVA5YWpzN3c?oc=5"
     ],
     [
      "Polyethylene Terephthalate (PET) Blow Moulder Market Forecast Emphasizes Industry Expansion Through 2030 - openPR.com",
-     "Fri, 27 Nov 2026 12:43:17"
+     "Fri, 27 Nov 2026 12:43:17",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkFPci1IQ2JQWUVaOHlyT2VfRXRSYjJNYTdhM2tYMUNHS2JRU3NZU0RBWWRCc3NiWHU4NURkT192TVE5UkFwUVRaSGpiQ3FlUGROd1NuenkxcDFERzVRRHhlMGY3UFY1bzhkWlpaWTN0TkhoTkJOMnQ0NzZweDV1NlZyVnc1bFFyMkRkeHhNdEFORkZNVWFPcVJfcw?oc=5"
     ]
    ],
-   "prima voce": [
-    "Contamination tolerant poly(ethylene terephthalate) composites from recycled feedstocks and cellulosic waste - Nature",
-    "Thu, 22 Oct 2026 07:00:00"
+   "tutte": [
+    [
+     "Contamination tolerant poly(ethylene terephthalate) composites from recycled feedstocks and cellulosic waste - Nature",
+     "Thu, 22 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NZTNyN3F6NHlBZThIWWVFcEJNLTdqMTltZVhUaXlGWkJRcnhBbDBIWkZ6MFJzUkptVW9nLUhrd1NkX1RHMkFYUmJ0VGZxdDlvcTZIS2lyZm5qVFNkUWg0?oc=5"
+    ],
+    [
+     "Microplastics and human health - Los Angeles Times - eNewspaper",
+     "Wed, 14 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdU5uRHMzYkZtWHRZMVJYNWVwc2NRRnVERnJUdjRZSFROdm5TT2ZQZXNvVS1aN0htOXJ5OXdFZk16dVBrSlltNjRhMEpyTzE4R1IxMENLd0xtSkxlTEVHRW1QOThPQ0FUR1NQWmhvUXd1V1RqQU5fWVJvYTJnUERFZVpmS0pZc2lDR1JTVjZEUFZuVDNURFU1bFQ2RU4zYk1IU1E?oc=5"
+    ],
+    [
+     "Recycle Bowl returns to University of Michigan - Recycling Today",
+     "Fri, 23 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcU0yZU1jSENRVFJCZE5zRTRZbG15Y1NmX1o2aEpjYk9BTXZMY0J5V3FJZEFNMG1KalB4LWlnZnRZajRBQ0JaYW1SZ2Y5bkpzbmo2dFVsWm80UDBPMHJIMFpVUk4tVkhGSTVKQm1sS0pPZGhrUmxPeXVMQTcyM0JFRE1UYzlWVkk1V0M0?oc=5"
+    ],
+    [
+     "New research shows how microplastics and water interactions could lead to cell damage - New Hampshire Union Leader",
+     "Sun, 18 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjBQZ19JeHpLOFMxR3JPdUJUdDdLTjNxMWVoUWhGTnV0ZlZybHlhMjVkOFlhMlhqR1hiV0dtdGUyenR4aTJUVGhWRWFfT2JrSW0ya2dpY2lEMXlJXzAzc2lOcllXbElqcjZKei1zNU5UWTdGbjU3RnFTZVc2X2w0bU1TWGRVRTg0YnZleDBqWWF4TS1rS2Q4U3lTUnEzdVBqRDY4cUpMVXY3V21qNldNaW1OMms4R2JkTnNHNC1UbDROSnBfNkVzSlQ3MEtiMEtnbDlXeVU1QQ?oc=5"
+    ],
+    [
+     "Microplastics Have Been Linked With Myriad Human Health Problems. Scientists May Have Finally Figured Out How They Harm the Body - Smithsonian Magazine",
+     "Fri, 16 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMijAJBVV95cUxNN0VBRFFLUDZqYTE3cWpiazVQTUxYMTBLOFR3ZjdSX0NvbWRRTUQ1dHdhYWtsNW9tQmJsNEd3enRtSTZDcEhMeXZxS1BfRXQxdTV6dWtWQlB0RmRSZEFrQmNCSklNak1PejE2S0V5VndfMmp4T2xOM2dIZlJFQ3llUWNzbC1xaDdRVDZVMVJIR3ZYNGRuQnI1Umt2XzZZNWlFSG5VVENHbm1Rdmc2eFBDVm5YUDdXemNyWEdpTmhFa3h2UDVRX0RHWGFDMVc3a0ZVdXJRWHc0RnZSV3BRSGdySkxudGluUHNGSlI2RENtZHZvQkVhb2RFQ0xzWFhLX3FneU1VUXlER1RMbW84?oc=5"
+    ],
+    [
+     "NASA-backed scientists turn plastic waste into edible cookies - The Stute",
+     "Fri, 09 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxObXNjaGVxaVZ6Z0VLekt5V2pzV1lNYURuMnlwTGdJQXE2SE5TeXNlX3dDLTE1aG1zTUEzXzA3S0hrWjZka280SmhFSF9JcjlkU010eG1KeUt0azIzbmdtV3ZXclpsOThHR2o3NmNib2NDRWUwMWMweDFITjh4NE8zXzlmc25YOWM5c1luNkhFVnZNNzNBbWRwNzZ3?oc=5"
+    ],
+    [
+     "Polyethylene Terephthalate Market Size, Share, Trends 2036 - Future Market Insights",
+     "Fri, 06 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSlVXRjg3YzRrUE50Zi1yQUpLNkU5NEZucmtna1pvWnhkb0NZX0RSYldqUHpqRVBjZXFKTnEwRnlYbnhRTWk0ZGNDSjF0NjQ4YXdGcHFHYWVndl9nb256aDFIbUFLN1pHdUYtVzlyaTR6U0xJdFlGQkJOMlR4Z1A5WHJjWkY?oc=5"
+    ],
+    [
+     "Tiny atomic tweak makes plastic-eating enzymes more powerful - The Australian National University",
+     "Wed, 16 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxQRF80Wm5Kd05jY1B2dW94dVhrWnNCR1B1ZWluY3Nla2ZoQm9rdjNDVXZEc0cyQTZ5RTlNOVNYTElsX1VkU1BFaGpfa1BOLWM0RHVWWUlPR2FrOE5SdGlsT0otVThEOHU1bThYcW00OV9fMU05REx3bWkzeWVsRkpac2ZBb3owVXFxVDVRX1hkWXNCSFhvQlNqMjhybFZqdw?oc=5"
+    ],
+    [
+     "Microplastics pollute nearly two-thirds of corals in Malaysia’s marine protected area, study finds - Mongabay",
+     "Wed, 04 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ3JSbXpPcW04RkpsSld3dktkNFlXNWZIS0xYN09hY0drd2p3ams3dnZ0MGIxVDFBWXBYTWFrUm5xUVdhZERhRlFpcGFIVTdhV3MxcmxyV3pVa21ibVdVQ3lzMkJOSVV4WWxfNHlKVHJqSzJxbkYzd2xObFY4N2tZdlNsWnozM0ZkbXBuaWJTREpaS3lmSXdKS2dITmo0WUNjRl9Xd3ZXUkRpSjZCbjVySDRMTFBkX3pyZEdtYmZLLU9fWVlnbWlOOXlka9IB0AFBVV95cUxQUlRvLTNyOXhkWFZVRHdBcEZyOERqb09aZUhmZk9GVkp2STNtMk04eXQyT2gyR3BWX2xtcF9EZU1TcnlBZ2FSTFBkNmEzZzM5ZnRkanRIZENhc3o0d2NHa3BxMFlESmJsVm4wVUhZc0Q3TXBxd3h4MVAzTkpfY2NmVG5QR2Z5U3RPTHIzdloxWUZ1V01pekZkajU2MnlFUHZ0dFdtN0hJeEQ0aUh2Nzl3T1EtOG1FRERsY0Z6MG1UQmRtX3hEcURmaUh4cGpHT3FZ?oc=5"
+    ],
+    [
+     "Spatiotemporal patterns, loads, and risks of microplastics in subtropical coastal stormwater system - EurekAlert!",
+     "Sat, 19 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZSjYxQXJTZjFnZ0hYdUZaNm9OeTNaNG5GSV9zaVZEeVJLc2JoQWpuWDY2NmhHSlN0eURSQ2VzS2dKdF95NzFnOTk2a3Q4RFl3b2xfazBIUHpPRTF0?oc=5"
+    ],
+    [
+     "Evaluating How Oxidized Microplastics Interact with Copper in Aquatic Environments - AZoCleantech",
+     "Sun, 01 Nov 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85QnFNQjlUazdObXJaN25MUF9lSjdEZURCM1BoMjBzbmxOVUVjZlZERFVKRjVjVkNaejFLcjI1UXBuUDhIQk1xN01KeDFmeXpIeHFWeko2ZGJFZGl2eEtZbw?oc=5"
+    ],
+    [
+     "Machine Learning Improves LIBS Classification of Real Plastic Waste Under Variable Laser Conditions - AZoM",
+     "Mon, 28 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQNjNDOGtPd1VVVTViS25OTUdPeTF5TGZXRktCUFFpdHlNZWlpYUNrcHZVT1RtT2xPRU5vc2M4c0FRM3M4N0FXOGx3V3hyYmF1ZWFkMlR3?oc=5"
+    ],
+    [
+     "Chemically Treated PET Microplastics Alter Soil Responses and Reduce Maize Biomass - Bioengineer.org",
+     "Sat, 28 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXZKY0Y3QkJGZExPV0VtMUtpUG16Sy1XVkRpVC1MTUs3R2gwcFNhRE1Wd0N0dUdYZjZoSVAybE9MdjNhd0syRXRCSXhhaElmVkhsc09IZ3JJX1dCSGl5Q0VHaDF4SEpkWnBmdjF6S05oaUIxTF9QOVQwYjVLNDVmZUMyUDFDWi1KbzJTOU9WVmxrcDN6UjBQWXFkeEZFdld4dDROOHR2V0pXTzQ?oc=5"
+    ],
+    [
+     "Microplastics Are Not Chemically Inert After All, Producing Cell-Damaging Hydroxyl Radicals in Plain Water, Lab Study Finds - Nature World News",
+     "Fri, 16 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQXVfbnJKbUFPZF95TFJJaXpOcWEzQjBHTExNUk1qcXJYeFUxU0d0UTNBdVpZUUhwdFBFM01QNXNrd0R3ZXUyMHJJc2Q1RlFSaDE4bnlRLWJ3TVpULVprRjludjEyblRWcGs1aWVxUW1ObnlwUFZ4Y0RLTFZmTlJmVFpfMjlmdEFFVDV3Vk5EbmpsVU5MU1dua25OdGlCclZ4NDZlN3kxb3RnUzF0R3oxakc5Z0JXSDIwNlM1RThkbTFaVl9Eb29TY21iTWFiTWJGWEs5UUp0cW5zWExlRDVrRTYwd1pYZF9hNjJqVg?oc=5"
+    ],
+    [
+     "Scientists supercharge plastic-eating enzyme with tiny one-atom change - Interesting Engineering",
+     "Mon, 21 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbUl4V05ieVpFSm8tYTUxMDRJWkFaWWVldjhXZ2prU1dyTFpKT3licDF3cGI0QWg0eElCTTNqT2diZjBESmhQTk93emRveTdXNTdWVXpiR0pPQlgySURfRHRBNGZWQmgzXzBvMmJVOU1IVlJSWnVFQm42N0dUUGY2N0FEZTJFSUdjbUczUVEyTUdRTEk?oc=5"
+    ],
+    [
+     "Scientists Examine the Connection Between Microplastics and Colorectal Cancer - GreaterGood",
+     "Thu, 19 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVE5nN3ZKa2FJMHZXMzF4RHpVcUlOQVV4cV9MaW1TQUZhdXVqLVA2bm9KVjFoLW5mb3l5ZXF0X2FFeGd5YTlmY1JraWwwdnZKNU5GeDBGcGY5XzBwRzN0LVUxaXRSN25pb1M2RTEyVEZHYWJ4ZGNiUjRQMlFUZWNhTEphOEViWVcwamxKbTJWN1VKb1NzRmk3Rm1IaHZGZnQyRGZJTjZR?oc=5"
+    ],
+    [
+     "Polymer and Shallow Grooves Guide Carbon Nanotubes Into Ordered Composites - AZoM",
+     "Fri, 11 Dec 2026 10:41:00",
+     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DV2FucWVfX3hKWjRDWVNkNEZ5dFFtUU1ZMFBlVnJWNWlwSmdqRWtXWnFIYWJuc0JEWDdHRDBORWVUT2RBaG5TOUVCU28zWEtCTmdIbGNn?oc=5"
+    ],
+    [
+     "Decentralized PET Bottle Recycling Averages 51.9% Filament Yield in Feasibility Study - Bioengineer.org",
+     "Wed, 09 Dec 2026 07:56:37",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTi1IX3ZEcktpaXpHNGpESVBzVTV4OWRCQWs3a2dtWUpGUWVuZ0hKYmgta1pmWFBBV3pzbExUTDl1SEpRelVTQ2UtTm80SnJtcDd3SV9RMzlBd1I0M0RJRlNXZjJUMHVIOXZ6QWJXTkVYSHJpdkVTYldfS1hLOHg1VzJsVlp0Y3dSdUNFam5oN2JzNzVtZ3VIY25ZRGhGVXBvdG0xVjhSVVA5YWpzN3c?oc=5"
+    ],
+    [
+     "Engineered Yeast Turns Plastic Bottle Waste into Protein Cookie Ingredients, but Taste Tests Still Await Approval - Nature World News",
+     "Thu, 17 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRHBhVEhON3VNT0tvREpxSmUzTmN6ejVybUdJZTR3dGh5RldDWFV2YnpDR1FzQ0ZRZ0U4WEY2VEZ0WU9ySFoyMlNNQkVGNnBsWmNXQW5fMklZaDMwdUNJRFMwS3F5V1hPNnJLTjF3ay01YTBCWG1qV3B4NGV4Z0Joek1MWVgyX0tkS1lhQTJ1cThsblpIZkJqV2dCYUlUckFJTXV0WXVhdWd4RElFSUpLaGViaUhfM2pXVWJxUmRVQzdaNzFfdkRCS0Z0SXpia3ZBOTVPdU1UWDRHT2ZiNGxvWUlpdGpWbWZvd3c?oc=5"
+    ],
+    [
+     "Stroke Pilot Finds No Significant Difference in Blood Microplastic Counts - Bioengineer.org",
+     "Sat, 12 Dec 2026 09:18:42",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDRoWW5vUnc2UGR3QjExZjFGMXJSNEJpMXVSaTIxbDB5NGpFYkZ2dlg0aGJfeUpLVFhKR3VNTmNtN3hFZ29JbFRQbkVMbFpqVVFEME81WTYwSXhhSWFIZjJqaV9fdWN0MHptQmJOY3VLOHhaQXphZnpKRURWUndmVEl0d2VGdzNMRlZEYW9VQUt5UjcyMmU5N0NrYXY1Nzg?oc=5"
+    ],
+    [
+     "Scientists Turn Plastic Waste Into Protein-Rich Cookies - SciTechDaily",
+     "Fri, 18 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSkU3N1oybzFqX2hSUjRXVHY2am9NbjFoM2I5QUxEM2NLUTkxakJOblBuUTVfTWpjaE9YRmE2U3hGZzBVeDhFR3I0R0U3Z1VJaF9wb0hMSm5lTkR2ckQwUHZyVWMyZW5mTE9TV0xNNEV6ZUxka3l0eWJGRGstaWk5RTNGY2hfWFNu?oc=5"
+    ],
+    [
+     "Can Recyclable Packaging Replace Conventional Plastic in Poultry Products? - aviNews",
+     "Mon, 02 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWJrUDdQS0l1d0toUXR5aC1HdWZGWnJhNl93QmoxaDZJZWZITUc5Rmo0TXlQOF80eTJVaDd2VXlubnBoRGhYd2tLYnhOSlA0ZnFMZkJXUld4VGFiaFVUS3hMeW9DZ1paV1hCRGo2Q3F2ZFZjNEtrQXhnV2hXamlPMUNmVlRTcW16TXU3N1l4RE8wR2NjNnJMWTFBQk9tUQ?oc=5"
+    ],
+    [
+     "Researchers Measured the Air Around Polyester Clothing and Found More Plastic - https://the-ethos.co/",
+     "Sat, 31 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPV1N0alFlVS13eTlmOFFTNzdBbzlkdWUyZk03czJMZS1rM2dXNkJQc3cwdU0wclJfRjd2RE1uck5RMWxKWlZGXzVqM0hlWXBjUlo1OGc4MkhvZkgtaTZFZml6cTI1cURCSjRjSFZxQW1zYmxUamJSSnJ3eXlSTGg0RQ?oc=5"
+    ],
+    [
+     "This cookie started as a plastic bottle — and it might feed astronauts - The Weather Channel",
+     "Mon, 21 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmYyb2poYmFNTTZfbDZobk5rRlNLbTRzRTJydmx1Yk1OdHl5U1JBQVIwckFuRC0xSnpGQnNuRTRVMVlyaFVYeERaQVA2R3NjdU1maHMwZ1lWUTZWOFRXSnFDYk5NWERwQTRPLV9DV29mNENhMkJmU2pJYjNaYmszMktHMExlY2NRTWliaDBXR1RROGt6eHhkRlBjM2k2SXFKa0txSnJmWGh5S3M?oc=5"
+    ],
+    [
+     "Low-cost 3D-printed filter removes up to 90% of microplastics from water - Tech Xplore",
+     "Tue, 29 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMickFVX3lxTE80ZURURGRaUGJpZDlIc3NPdTU4VGo0d0FtMlYyXzFwU0lBa0JVUC0wWEY3d1VqTVFkWkJhMk1Td05fNmp0bFZzVzRsTDRrSUlMNG1Hc0hFNkloN01SZUdGSllnM3UzRlZucW1lV1VlYWs0QQ?oc=5"
+    ]
    ]
   },
   "notizie di scienza / GN: PET chemical recycling study": {
@@ -1146,47 +1033,579 @@
    "esempi PET": [
     [
      "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization - Nature",
-     "Tue, 03 Nov 2026 08:00:00"
+     "Tue, 03 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vdmhCMDU0T3lwV3lmOWZwcm5XMzFsa053a1E1MVZaWllYd0drQlRQWjIzckMxYmlIQkVDQjlIdjlBeTlKeFVHSG1qcW54NmZtNmtzTm5tTGxfa1RIM2RN?oc=5"
     ],
     [
      "ZyEn improves performance of PET-degrading enzymes - Recycling Today",
-     "Fri, 06 Nov 2026 08:00:00"
+     "Fri, 06 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclpUWWpfX3ozVVhabzR2NTVIMmw5cGJlLW9mU1VfczR4cF96d0dfUkQxVXVDbnptOGdiT21FVzh2ZkFlS24wV2tjRGlsRXIyNzIyYk5jR1JlMlBXZE9ESkVsRjkwY1FoVWhXRV9RdmluelBFcERQT3JzeC1qeEVRLUJZWlhtanhaT2xIOU9oZ05nckxt?oc=5"
     ],
     [
      "Niagara to test enzymatic PET recycling at former rPlanet Earth plant - Plastics News",
-     "Thu, 15 Oct 2026 07:00:00"
+     "Thu, 15 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1lNeUowZnY0S2RLYl8tV1dDVWg1el9zck00ckRTY1FqblZkOVhpWVFNTVcxV1BMYXF3MHZqVXlEd0tiUGZvdE14VFhGUmItR215LUU5eFhZckJRckpmUEZuQ0h1V3Ria2t3SWFDZGZuWkFfRE51M1NQbEpLdmpYWndWczY4TWVwYmJjRVZVR2R3OHJDdXl0TDB6X2oxU0VBcUxN?oc=5"
     ]
    ],
-   "prima voce": [
-    "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization - Nature",
-    "Tue, 03 Nov 2026 08:00:00"
+   "tutte": [
+    [
+     "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization - Nature",
+     "Tue, 03 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vdmhCMDU0T3lwV3lmOWZwcm5XMzFsa053a1E1MVZaWllYd0drQlRQWjIzckMxYmlIQkVDQjlIdjlBeTlKeFVHSG1qcW54NmZtNmtzTm5tTGxfa1RIM2RN?oc=5"
+    ],
+    [
+     "ZyEn improves performance of PET-degrading enzymes - Recycling Today",
+     "Fri, 06 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclpUWWpfX3ozVVhabzR2NTVIMmw5cGJlLW9mU1VfczR4cF96d0dfUkQxVXVDbnptOGdiT21FVzh2ZkFlS24wV2tjRGlsRXIyNzIyYk5jR1JlMlBXZE9ESkVsRjkwY1FoVWhXRV9RdmluelBFcERQT3JzeC1qeEVRLUJZWlhtanhaT2xIOU9oZ05nckxt?oc=5"
+    ],
+    [
+     "Enzymes could unlock biological recycling of difficult plastic waste - Phys.org",
+     "Wed, 07 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkRackt1QWRfMEN5TFFQVUNFX09JelhrTGhnTkxsM3M0TE5UZlRLTUxfLXZNN0NSdkVLajFmdGJEZ1FfRjFjM09fSHdObDhFdGFSc0RQVWo5UXdDXzBJYjBFbFNCZjdOT0ctZFd4ZEhjV3ZDTU1KbzVJdHdnRFVmZGZ6UDY5eEI4?oc=5"
+    ],
+    [
+     "Enzymatic recycling of PE and PP lacks evidence, researchers warn - Packaging Insights",
+     "Mon, 19 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMWY3SlR1RUVYaHBndmhlcjlHeHB6Y2hhbnJfN1hCbTFhQmpZbXFORy1ibUdoUnVWMDNaTnF0bjFBMy15WGFTNHBFRmI3S3FfS0RGM05yUlA3WGZ2YkZ2a2MzNk9XUFVPaE94NG5mak9pdnphMGRQX0g2RjZvMFVpMnpkSHdHN0tjWVY0RklsQ2VkUQ?oc=5"
+    ],
+    [
+     "Niagara to test enzymatic PET recycling at former rPlanet Earth plant - Plastics News",
+     "Thu, 15 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc1lNeUowZnY0S2RLYl8tV1dDVWg1el9zck00ckRTY1FqblZkOVhpWVFNTVcxV1BMYXF3MHZqVXlEd0tiUGZvdE14VFhGUmItR215LUU5eFhZckJRckpmUEZuQ0h1V3Ria2t3SWFDZGZuWkFfRE51M1NQbEpLdmpYWndWczY4TWVwYmJjRVZVR2R3OHJDdXl0TDB6X2oxU0VBcUxN?oc=5"
+    ],
+    [
+     "Advanced Recycling of Plastic Packaging Market Report, 2033 - Grand View Research",
+     "Thu, 24 Sep 2026 05:22:04",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSXJiREJQZWJrRW5tYnBwNUFLdjgxYUFpQ09fUXNoRjBrcVNldWRjcm9ucTlVbFp3bkNyc3JUSG9OWk45UjVsekdWSC1lMzV0QWxFdFpFU1doaGdybGt1eUtmdVplUHhVM3pKb1B0TWhlY1IyX2c0VWowVnRFTGptLV9OcVF3U2dodDc1UC1rLWFueG5GdW04VmFCMGZVS1V2VllmN3Y3cmU?oc=5"
+    ],
+    [
+     "MHETase Market Size, Share, trends & Growth, 2034 - Fortune Business Insights",
+     "Mon, 05 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MRWR1TzVaczJ5OFVwVlJUc3JGdzFjYUpsbEsxbnA1eWZmTXQ1SjNaOTRUY0MzTEZ5S0ZERnZ0RkhxLVl0aUdkYnR0NktKaTNyZzF3YlNhV1VHUmM3SGM4TzI5c1hqSW5Qa3VYamtR?oc=5"
+    ]
    ]
   },
   "notizie di scienza / GN: PET bottle study": {
    "voci": 6,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "Upcycling Plastic into Nutritious (Maybe Delicious) Cookies - PlasticsToday",
-    "Tue, 22 Sep 2026 07:00:00"
+   "tutte": [
+    [
+     "Upcycling Plastic into Nutritious (Maybe Delicious) Cookies - PlasticsToday",
+     "Tue, 22 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVHo2MXFfM05PcWhfWkI0UV9WczJwQTU0S0ZnQWVsTnctcUVycEdESGl1bW9NRktxR1pMVWpDQzlnSmc5NXJybmlCSk5rNjI5SEo4MGU2bGtOWXpPRjhncnAxeGRBS2NyN1BJWnd1Yk9JUUlCcm9SNHRTdF94X0ZuSFAzSy1TSC1FS3JneDU3dEpEaC1hUGpzZTVOSHUxU24tU3VVNg?oc=5"
+    ],
+    [
+     "Best Bottled Water 2026 - Dr. Axe",
+     "Mon, 28 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ULXI0dnFNYlFPWmhNZVdpQlNUdVpFY0VTWjRjamgwVGtlaDl6QTFoNW1ZczY3T0xWTEdNMjNIWFVnaklMcHBsNVJza2NGSHRETk1RcWpQSkpOYlp1cEc0?oc=5"
+    ],
+    [
+     "Microplastics in human blood raise health concerns in Telangana - Hyderabad Mail",
+     "Mon, 14 Dec 2026 05:30:36",
+     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZV3BiU3hvcDFRYlkySWpWOFVfYXVxNXZ2SkxUdlVGQWl4dTd3dm95dlhxY0JseDl0SlNwSTFnTDJWa2tNYWZFMTJwaDlzejRvVk1pUm9CRE5SbzdOSVA3R01VZmFYd2hhS1pibnFLZ1Y1cW00YXFjaDQ0SXNwUTA?oc=5"
+    ],
+    [
+     "Madras High Court refuses to review its order on micro/nano plastics warning labels on bottled water, sugar, and salt - The Hindu",
+     "Mon, 28 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMikgJBVV95cUxQNWNOaG93SC1RWVlxTzVma1d1SkpWVUZyaVJScmdCXzZPdzJHWUJBbmRkM18tczE2MWhNc2themJGN3BTM1dBM0d0SkhrTzdqbTlrZzd2cnBBM0JaTk1hRjhiRDg1TThkb2ZmaGI3cS1yTUVwS3BFQjdpS3ZKNGRPMnNPUUVVeW1pQ25EOTNMd1ZzWWo1aHZCRzZkZ1I5OHRwY1ltS2M3eS12LVU2UFpZeG9FV2VIR3QtRnpIekp2NlZBNy1ZNEpPazZxTzVrbjEzQVZPV1FXOF9hOGZta0FyMUZ4djJQRWxaRUpGbExFZEJKRGgwWF8teXF6cGQxODhLcjBqN2pHMFltWE1nLXlfMmZR0gGYAkFVX3lxTE1lbEtjUHAyTVEzeEx0ZFB1d2prdHFSN0I3WDVFRUdESzhfbUk5VWY0YkVDSE91Mnl5el9ZTlVsTWt1UlFvSFJVc21Sa21zbnpuZzNyMTFxb1FXcmx4bW9MUzBoUm9uWGltQmpRTjFKX29uODh3T1Q3bVJoeS1hZ3lRbXkwUmxnMW1hb21kbFMzMTkwQTlqRnprTnpMOTNGZmpIMUIwcDVMeVotZlhybUltYkUyeGt4ZXpWZVd5VjhrcUpPOG1sZkN5ZG9xSzJycEVqV3k3emI4WTR3d2FuaUl6NWNWMGhHNnVmaXpfcnllR2Zub0NTekwwVWxWb3JiTkF1SEhTMXJkM2t4NFFRbGtXbjM2V05KTjU?oc=5"
+    ],
+    [
+     "Madras High Court refuses to recall order to disclose microplastics in packaged water, sugar, salt - Bar and Bench",
+     "Fri, 02 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZm5yeHFiRlBYa055akJZNDlHS3hSMlJqNEtENlJ3UVZlQ1ZPc18yX2RvWTRQTkFWVHdSNjBtSDZfRnpNT3hXbGNrQ0xJLTJxZkM0SWxFOV90aGJwQWNQWDJ2VmFZMlhvZGdRbUJwVE5qVTlzeDdicnN1Vnp1bnVxdzV3aGlKbGdLWnVtR01TWWFWZlEtTHpUQUZTREttSVVJYUxla0xQbDhZaUxCazJGcVVyM3dvNklrSUNiQjc1azJGZE04dm9ZYVdqS1p5MnMzYzZ5T3l4Z9IB5AFBVV95cUxPdTJXRlhId05lN2F1SEdPZUx2RkJMaC1iSTBWdE9uaXFhZy04Qm1PLWdvUHo3LXZsTHo5aVNXbWtMZDMwRHczUjNuMkF3NjFvUWVCVjFCVk1mV01yVmplSktyZHNlUl8yNVFCNUt4THZQVVBxZUdhLXJJbC1KX0NQajRlenc4T1NmRExfMDhsdkZvNUluV2ZVVkdWU0dWcm9sR1QtbXRQTlVsbEhqcnd4dEtXbEd3WVRpMjl3bXZCU1duYW9SQWVxT2xPenN6cTNaSlpmRjdKSlE2dldHLWxXWGVYYWQ?oc=5"
+    ],
+    [
+     "Does Drinking Water from Plastic Bottles Harm Your Health? - The Healthy Indian Project (THIP)",
+     "Tue, 01 Dec 2026 05:44:29",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1NPcjJwUWpBZGRBaks4TnpfOXJyOTBmeDV3TEFFTjl4cDBsTGFKUTM1YXI2ZF8xeEpuSnZHM09iMXNnOGVkSl93b1ZtNktrQWJkRHljRG9sX1lnUl9lMFktbkE3NDdvRVA3V2VZZklYZ0RHT0gzWDZMaUYtcnRSNjJtbXNwUmRmX2NuMEotOUt3Y3dvWVk2Q0xoUnoxSGpzZUZnX1pEQ3lnZ1U?oc=5"
+    ]
    ]
   },
   "notizie di scienza / GN: siti di scienza": {
    "voci": 9,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "Spatiotemporal patterns, loads, and risks of microplastics in subtropical coastal stormwater system - EurekAlert!",
-    "Sat, 19 Sep 2026 07:00:00"
+   "tutte": [
+    [
+     "Spatiotemporal patterns, loads, and risks of microplastics in subtropical coastal stormwater system - EurekAlert!",
+     "Sat, 19 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ZSjYxQXJTZjFnZ0hYdUZaNm9OeTNaNG5GSV9zaVZEeVJLc2JoQWpuWDY2NmhHSlN0eURSQ2VzS2dKdF95NzFnOTk2a3Q4RFl3b2xfazBIUHpPRTF0?oc=5"
+    ],
+    [
+     "Low-cost 3D-printed filter removes up to 90 per cent of microplastics from water - EurekAlert!",
+     "Tue, 29 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KOERaQnBPLWVCY09YTlJFNFdZeE5kS2M4ZUFkUXFrTnF5bkFEVFYtaDRlUTEwd2pSTDNiZjRIX2FnOG5JRXVGQ1hya0JQWWxoWV9LY1YwcVJzOUFl?oc=5"
+    ],
+    [
+     "Enzymes could unlock biological recycling of difficult plastic waste - Phys.org",
+     "Wed, 07 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSkRackt1QWRfMEN5TFFQVUNFX09JelhrTGhnTkxsM3M0TE5UZlRLTUxfLXZNN0NSdkVLajFmdGJEZ1FfRjFjM09fSHdObDhFdGFSc0RQVWo5UXdDXzBJYjBFbFNCZjdOT0ctZFd4ZEhjV3ZDTU1KbzVJdHdnRFVmZGZ6UDY5eEI4?oc=5"
+    ],
+    [
+     "New approach boosts plastic-eating enzyme's activity nearly tenfold - Phys.org",
+     "Tue, 10 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxd21zYWI2S1d1ZzUzclh6bHE3VFJrNnZsbExnanZMRFpmTnFEYk1ZM1lFOG5QdDRtM1E4ckM5Y3lLRGNlTlgxdWRvT3VNY2lrbWFnOXhiZ3FkLTNsMmZDaHRYS0FZTzlyWldlbW44UXZQNlFqUHAzNkZuQW5lZw?oc=5"
+    ],
+    [
+     "Tiny atomic tweak makes plastic-eating enzymes more powerful - Phys.org",
+     "Fri, 18 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0SlJSR2lCN2NZZ2dMSElzcjFyZ1ZEeXZBNHJwNTRWOWVSOHNPR2ZkZmJXbzJxaVFJZkV1TFpXVExfSkp3ZkFNREZ2bWo4TkVKVV9jUkZudjRLWEV4Q1VCREV1RzRpVnNkNzk0Vll4ODVldmlpdGJF?oc=5"
+    ],
+    [
+     "Bond-breaking reactions have a surprising preference for loops - EurekAlert!",
+     "Thu, 03 Dec 2026 22:41:08",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9haGhOaldmRFdTRlgtQlc4Q2o1WHlrV2MtXzl3d1MxY2lEanB6dTRRUDl0Wlh6Ujh3ZTRTNktQZWE1SFo0VjhKb3RlT2RyTlZ2eC1CRFAyQlZuVkI5?oc=5"
+    ],
+    [
+     "Penn Engineers turn everyday Mylar into a promising insulator for the moon - EurekAlert!",
+     "Fri, 23 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oMVJrX1FqUEZxUWZMd0c4TTFBelIxN2NFN0gzYTRkNmlEQjE3UWZnaUNvUXEyV2ltcWlFTmwyUWRyVmRUTUx2MDNhME5XSFRxVmhPQVJET3ZUOHdT?oc=5"
+    ],
+    [
+     "The secret to building Moon bases may be hiding in emergency blankets - Science Daily",
+     "Sun, 15 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkTk9Fa3EwQVNRUkE5Y0Z1Mk1rQm9QVXY1bzVuM3JnaDNHYmhmZHBTNDRMbmpDQi1ZZ1pYeFVKQXJEdDFZOVhnQU5mcGJ1VFZvc25IbUx6X0x3NFlvZ2tYaGNTX1M2TEFVZUtleDZzZw?oc=5"
+    ],
+    [
+     "Microplastics in sediment could trace decades of human activity worldwide - Phys.org",
+     "Thu, 22 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMUR3RklPRHZfdHVNdjViTXppblA4djNUb0w2UURaaWl2RURsZGZkNmZicm9FRXRhQkV0M19yWk1UM2EycDdHbk8tMVNQcnNYbHlMT3V4ZE4tWVVud0ZmUHRkQUEwcVZ4LXU5b05NVVhlLW1tOVR2WjhQU29aSXVsSXQ5Wm9pLWN2?oc=5"
+    ]
    ]
   },
   "notizie di scienza / GN: istituti": {
-   "voci": 8,
+   "voci": 7,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": [
-    "Guilford County, Town of Oak Ridge Partner for Drive-Thru Recycling Event - Guilford County (.gov)",
-    "Wed, 14 Oct 2026 07:00:00"
+   "tutte": [
+    [
+     "Guilford County, Town of Oak Ridge Partner for Drive-Thru Recycling Event - Guilford County (.gov)",
+     "Wed, 14 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ29RNjJsazJLZm9mc0hPZEU3eDZsZVB3LXRHSEZFS3BRTkR6dnhfU1VZampUc1ctc0s0TWhXd083anlmd0xmRnZTamdJc3JyamlRbTNvRUNrS0EzczFtWnNUR1pUQTUybDByclBKN2R0QXJ2TTVDLXRTWHlZUUo1Qm42WHY2SVItVy1oWFFkM09iY0lOR2dXb1JCei0wbHJvUlh0cGVVeWRESnJvbUZwamhkZTJuTWhOZ2xmZnd4WjAzVTAyOUdPYg?oc=5"
+    ],
+    [
+     "A new process turns plastic waste into gasoline and diesel fuel - Science Daily",
+     "Mon, 21 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SanRDV1lhdk9mRnBZMVUyME42d1FpT2Zva1YyZFRLOE9OZU1xcDNMQV9fUFpBQ2NVZ1dCQ3ZuR0VvSUlKWE1PbTI4djlWR25kQjhkb3dGVlZoUjhwb3FSWk5KTmJrSkpFSklhWHhxbw?oc=5"
+    ],
+    [
+     "Recycled Plastics Market to Reach $117.9 Billion by 2031 at 9% CAGR | Wissen Research - PR Newswire",
+     "Wed, 21 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzctYS1yZGtpMTVaN29iWXR1YnNjTkdSM1VjV3hRcVpMYjdOQUxTTkpPblRJQ1E4OGpDaWEyWUpCVXlWODVFV1BSN0R0WHlWOEtiN2hyNF9kaHpoVURGanUzamR3Q0oycnEwRTdleHlCRXFOMTA2b2YtSjJnMlgyOWVtT1JSWlNEYVdCYXUzOF9iSEJfZDl3UWczVm85cFhyRHNJZnJqYzItUG50ZUtBOXdEZjI5UXQ0TEllTF9DLThIMnpJc3NYbURxR2lpZmtkODhHNg?oc=5"
+    ],
+    [
+     "Scientists discover that a clogged filter could revolutionize oil refining - Science Daily",
+     "Thu, 05 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMib0FVX3lxTE41aVJyMmFMZnpTd2tWUm9YOEV3dDJ0M2JXOUlqSDU3aS1BODJuNjh3dkpEeGVGTER2d1pWMHIyTVBUSjhfZVdwelBiRi1HMy1reGVMb1BCQVA4MzU1Rm1nTkVkbGo0aklTLVhjcm9fdw?oc=5"
+    ],
+    [
+     "How often should you *really* clean your water bottle? - News.com.au",
+     "Mon, 21 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT0hKbk1KYk14UzRVcFZFdEtYelo3TlhkbkNBRXB3dGx4dlJqdGN6eVRab0VGbjBiRWhteDRMcEZyOGJsN1YyZ2ZIMFAxZVpUZjdrTmppWW1qSzJ4SFJ4VFVNUFVNY1FEN3RtRWlCSTI5VkdPaW1fdzBDUjh2OEJ4YUlRV0RPZHVLU1VKc3ZFTTlITnlyMjBkUGdPTHMxWUc1V25JMDV3Qndza2oxU2toTEJRYzRSUjJETFBFeENvbWlXS1lLd2hCNW1NeC1ReGozSGZZMFliUUc2ZjVPdVk0?oc=5"
+    ],
+    [
+     "Haryana plans semiconductor, battery tech hubs with German institute - The Times of India",
+     "Sat, 05 Dec 2026 03:36:00",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQ3Vyakt5MXByWm85ZEJmakI1NDlhTnFoRUdKSnpiNFlxMlE1NVBSMUZYbkdiVmtDa2xuQ2lsWkpZbmFuemhJVHVueU5NekdMSy1jd0N0dUkzZEdXSU9wSWd1eFZkcnRLYXM0M1NVb3FwczZ2MGQ2T0ljVG1WbEVzVUp1Mk9nM1RyY2g3V0NmelZZRk9mM0U5cFdrUGhCZzYzaGRsUUM3S1RVSE9kaDNxNjFTblVUX2JHLTBtVjNfVjhST09ZcUs3M0MtQXhCYkYyb1h1WXlBSFJud9IB3wFBVV95cUxPemZkV1JaeUNjYlJoSllvY0FhcmttSFhXaFM5bGxZMm9Da0FGa2dxXzhfRkFoUXR4WTN2cWxqNkUwU0N6MF9TNXdhdFdxbHcwVUI5MTZicnNNU1FpSGFFWmMwclNwNVEtNExuY2NOUWk1ZEZ0VTZILUZJWUNMWU5acGowUUpESlNWdFBMaG5UUDFxdll5c0RxMDNSWnV4d3JxTXpkN3A1ZVpXbG00WlRBQ3I4OTJ3UDFiRF9HU0pla3BILUpuczFkT283LTNRQ1B3TnlaM1ZZR0xmdEU0bUZF?oc=5"
+    ],
+    [
+     "Plastic to Gasoline Just Got Cheaper. The Catch Is Not Chemistry - Intelligent Living",
+     "Tue, 29 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XckFhNmY0NjlKZDZ1ck80MGNBVXZTa0ZsWWVfNUdIMXhMc1owR2kwTG9RUWY4ZkQzX1p6YnlnYXdJRFlnLTZvVmh2aENPbXZTUVJQVDhvZFFwcHJlem9QN1VzbXFBa0JpOTYzeU55Y2VmZUkzYmpXaUpB?oc=5"
+    ]
+   ]
+  },
+  "notizie di scienza / GN: preforme e soffiaggio": {
+   "voci": 10,
+   "con PET": 3,
+   "esempi PET": [
+    [
+     "Sidel signs aseptic and PET bottling deal with CR Beverage - Packaging Insights",
+     "Wed, 11 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUFUZjUxdzlwdWN5MEZIMGdXdkJ3amxvUGxKekxmdlIyQUFBNF95UjR1RTJpLWJUVGlvYk1ydEJtZ19SZWFJUGdCTGhqMzE4OW4tTVU5czA3ZnlSeTNEYWdYclhHN2FLVzd3Q2Z0S3VYbk01ekN5Y19OTnFsVWZ4S1BWcDFtci1OSVpVMTNzNVh2Z2VOSmc?oc=5"
+    ],
+    [
+     "KHS optimises PET Bottle Production through energy and material savings - Asia Food Beverages",
+     "Sun, 29 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2JPa1JDNkFGTVl6SDBja2N6dE85d05QZk5KRl9rVFdGSlM1UTNZV2p1NG5tT1pZLUtqOXRXeUE3dmtnLUlESWVwZ3FlWUtuMEJJQUdoandidUp2TzdXV215OEZfaDEyRmQ4MjRLMXgwSTBYNUVDalZoaUd5RDI5MG1SdzhtNFhfNzM4Z1BTY2hkZTlIdXVoanp6a2xUZndzOU9LLQ?oc=5"
+    ],
+    [
+     "Coca-Cola bottler installs aseptic PET line for in-house production - Design World",
+     "Sun, 13 Dec 2026 17:29:46",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa2pueWFjMkZQUnJIWHNiSGNvXzRYTHFVRWZvUWhNRC12WmJqSmhYVGtqdVU4UDhkcjVLSXdPeWZ0dklLOFZ1Q1psTmZjZ3AwWEE0WngwNjc0dDd3T3FnVFE4d2pIdFZQVHhZNUh0NDRuSDM1WUV1VXNXeTJPYURZQUxiWDdveUxfOWdTSjVhWnNNbFZMWXhYQQ?oc=5"
+    ]
+   ],
+   "tutte": [
+    [
+     "KHS stretch blow molding technology: established on the market. Continuously optimized. - Asia Food Journal",
+     "Thu, 12 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMDVic1BVTElmcGxEUkFSWGFSQll0TzRRVHY3Tmp2ZHBpLWdqQWdNWlpVcUlCeVZabG52QlExbXJrZW1lVV9VeHZ5dnd6SW9veE5IYkhYZGlqTkU4Qi1WZlNXbWtibm5IU2gxbHdxQWxWRW9sa0U1NHJHaGFwM2ZYaU1nbFNuUkVfZldhSW55ZnA3dWlFYmRBVEFiSlpMVUxwLWZUSkQ0WlBoYUwwc2dndDRYVQ?oc=5"
+    ],
+    [
+     "Sidel signs aseptic and PET bottling deal with CR Beverage - Packaging Insights",
+     "Wed, 11 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMUFUZjUxdzlwdWN5MEZIMGdXdkJ3amxvUGxKekxmdlIyQUFBNF95UjR1RTJpLWJUVGlvYk1ydEJtZ19SZWFJUGdCTGhqMzE4OW4tTVU5czA3ZnlSeTNEYWdYclhHN2FLVzd3Q2Z0S3VYbk01ekN5Y19OTnFsVWZ4S1BWcDFtci1OSVpVMTNzNVh2Z2VOSmc?oc=5"
+    ],
+    [
+     "West Virginia college opens plastics lab built around processors’ workforce needs - Plastics News",
+     "Tue, 22 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVThYMDNFMW9TOEtWcnB1VUFxYzVDeWxRcW1senRGbklsNUs2MWZndFo4ZHFQcldnaEMtZjEwbHUyRU1ndkhUSmR4WFdTem0xZ3I1eW5pY3pMZTIyOTJ0ZU9ESnBPaUU1ZjdvV2NFSGZOaXlHS3Nkc0tldXJ4ZXlaS09IRzhZMzdEdDU2X3FZWWtzUk9IQXMwbDFBTWJrUEZqaUxsbEdoZ25JWENtYWpoOFQ0VzNiZms1ZFpKN1RkNEZGZUNnZ2ZCekdpY2Y?oc=5"
+    ],
+    [
+     "KHS optimises PET Bottle Production through energy and material savings - Asia Food Beverages",
+     "Sun, 29 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2JPa1JDNkFGTVl6SDBja2N6dE85d05QZk5KRl9rVFdGSlM1UTNZV2p1NG5tT1pZLUtqOXRXeUE3dmtnLUlESWVwZ3FlWUtuMEJJQUdoandidUp2TzdXV215OEZfaDEyRmQ4MjRLMXgwSTBYNUVDalZoaUd5RDI5MG1SdzhtNFhfNzM4Z1BTY2hkZTlIdXVoanp6a2xUZndzOU9LLQ?oc=5"
+    ],
+    [
+     "Coca-Cola bottler installs aseptic PET line for in-house production - Design World",
+     "Sun, 13 Dec 2026 17:29:46",
+     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa2pueWFjMkZQUnJIWHNiSGNvXzRYTHFVRWZvUWhNRC12WmJqSmhYVGtqdVU4UDhkcjVLSXdPeWZ0dklLOFZ1Q1psTmZjZ3AwWEE0WngwNjc0dDd3T3FnVFE4d2pIdFZQVHhZNUh0NDRuSDM1WUV1VXNXeTJPYURZQUxiWDdveUxfOWdTSjVhWnNNbFZMWXhYQQ?oc=5"
+    ],
+    [
+     "Nissei ASB's year-end order backlog hits a record ¥21.9bn as it plans a ¥5.6bn fourth plant in India - Tokyo Brief",
+     "Fri, 11 Dec 2026 11:13:49",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeElNeWVVNmV6d29JV0tzYUZSTzBSRHBWbndkLVZtcmZIWW01djhUWmZwRDUxUEszTS1pUHVCZFloaWl2Mk1LVkZCNHNhaU9LN2l3S0xSOHBDX2xtV2d5cFRiblotVW9lWDNYZjZfVlhycDhtXzJ1WHZVajk0RWpvMlln?oc=5"
+    ],
+    [
+     "Sidel to spotlight liquid packaging technologies in Japan - Packaging Insights",
+     "Fri, 13 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVm8tMUJNTnhzMlVPc3hoTWlxTUQ4XzJNS01ndG51bjRCb1h1TU1aVDJxRWkzZ1N4NF9UZDZCQTNkLTdOTVNaa0R6dFBuRGNKaTBDUmRwSjg0M0RzbG45UE1vdGJ2SzRUOTVMN1ZuUE5RLWVJZWI5S1psQmF1eFQxazlIb1VzVjU2UERWSWpYY1lHYml0M1MzOFpuRlY?oc=5"
+    ],
+    [
+     "Sidel to showcase liquid packaging innovations at Drink Japan 2026 - Asia Food Journal",
+     "Fri, 13 Nov 2026 02:37:55",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGdoSHVqdE9UbXVBZ1BwQ2t1bjl0SG4tTXlaajBobk44TWxBU1AxdHhuTXFIMkNobEVobktsUjRwTlVvZjdqQ1dNLXUzakxhajlhUjFreFd2S2RJUlJzbDdlMUFWTkgxcHktSDZnMk5Ha3VNYlhreVpZQlh1OVJNV2t0VEJIUzU0dEJZay1YNUs4R3hZdGg5Nk9RTQ?oc=5"
+    ],
+    [
+     "Sidel To Showcase Advanced Packaging Solutions At Drinktec India 2026 - THE PACKMAN - the packman",
+     "Wed, 23 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVjNBTWJIV0tFT0h5dno5TFY1XzlDVjN5WFFVQ1FYS3BwVFBvbGJpQ2xvU3pQZkM4WkNQTWQxZVNaNDRVM1RKVlpSbEdMVGttM3F3TjNibmRFTzlPYWkyeUxWNTI0LXJYZmZ5bkpDUENxZm1EbVdyWURLQWFOT2dhV2ZUbzVnN0RaSWFNSTRlSWhpRjJ6cVE40gGcAUFVX3lxTFA0YjFvOFVfbUFuTlNpVFlSTVBwWHhCRi15a1N4Zmg0eTVUZGYyNTdFSERnWGZTd2VaRXlRQUxpVnZxa1hPTk85c2V5cldfRjhnZEZSRzVoUXU0TWctYmo5UVpIQWhSSWNpUUVZMHpoX0RRUDJiUzByb0Y2ZHhTWld2b2xJWXJvclM2QlRkVmxHSVA5NTc0Rmd6UDZCeA?oc=5"
+    ],
+    [
+     "Bai-Kakaji Polymers H1FY27 Results: Revenue up 124.5% YoY to ₹363.9 crore - scanx.trade",
+     "Wed, 09 Dec 2026 16:46:08",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWnB6ZTFwT21acHlZR1JvVl9ha3lpWDlITDNRalFnbkN2ZmRaZTlsaU5EQWpOanhrWGZTdjZFZXJMVUtvNWNQR2xHMUQ1UlVPaTRxVkJyMXJsYnVEbzNYX1RYMTBwb3N3bERkN0RyUGlxbHVlRkp1UWpsQzgyZy0xQ1c3b05CUnh5RVNKSlRIcW55aTQycm5YdzE4WWVkRU9NY01RNnhFUUpPSGx5YUcxZ1AyeHM2RW16SWxPaVFXZE1FUQ?oc=5"
+    ]
+   ]
+  },
+  "notizie di scienza / GN: riciclo in impianto": {
+   "voci": 17,
+   "con PET": 15,
+   "esempi PET": [
+    [
+     "Polysmart opens Africa’s largest food-grade PET recycling plant in Nigeria - Plastics News",
+     "Sun, 01 Nov 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkhqaGkwOHc1amZjOVMxRk93N2toLWVkYmhNVEJWWmwzRGQ4akJfNUdSOGNXMWlkZ2E4OUYwTXlGNU5sS2pFaHRzeDBnbl9udHhzQnVraFpOLUM5amdZc0k0Nk1DQUtWazdxeUY5X2JBOFlwRUkxNXcyU1FQZkVJWjdqaTI2Q0RTWVJUSDhMOUN1NVJkOVE3S2UxNEpzWHB2a1g3MFFVSlhWakJabW00?oc=5"
+    ],
+    [
+     "Polysmart lands $29.8M FCMB loan for Nigerian rPET plant - Dealroom",
+     "Tue, 17 Nov 2026 23:22:06",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXZ2U05YcUI2dUZMVkh1T1Q5OEk3dTIxTXlzUEFvclc4RFB2bFlCaWRuemtlRGx1RnJkVGlzQmlibkdUWkFYQnZ0eUllbTNpQzdOSC03R2ZyVmlMNmxJLVJFSXpkcHdoYmp3QzNlcHVrdnYxdzlVUldzNjlXeUVBNXNBTWxmenRBTnZwTXlwYWxydHc?oc=5"
+    ],
+    [
+     "Polysmart gets FCMB backing for food-grade rPET facility in Nigeria - Packaging Gateway",
+     "Mon, 16 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZU42T2QxSUN2Q21BOURvVkd1VEh1UjcwdUg2YzVRSW0tT3F3Nm5hXy1UNkk0YXNWalRERFlnLXlVcWMyOU9qeEZkeUpDTWZnNjE0dHl4YThJT0JWcnprdDFEUlEwTmVZSVF4MzJwek9PYTMweW9oVjVnRG9jM3ZkeFJ3?oc=5"
+    ],
+    [
+     "China’s food-grade rPET approval could reshape global recycling markets - Plastics News",
+     "Tue, 10 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdmQyb1IzTzlodUJtRWZ3S0c4WXdjRk9XeDJTa2k3ai1vMFZhTjM0VzVnMGFwQk9vQlFPSmY1TlYwdXIzNmVaYTRUVXVrMUcwYmZWQWpwZmxiVm5aWkdlcFJyazRZdjVBdl95Nkx4X1FybjNlSi1iTFN5UWx4ZmxPSE1WWWNoUUQxaHFJdDU4VjBzMEQtT1BIWTBfVlV5ME5VRU9xQlRfaDZaNXQyVmdrNS05TWtJWk5zVHVPX0VYQlNkWTVDdGFkTUNRZkNsZHBDc2VSYWUxTlgycmdUbWFORzJn?oc=5"
+    ],
+    [
+     "Polysmart Commissions 60,000-Tonne Food-Grade rPET Plant - THISDAYLIVE",
+     "Fri, 20 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXpjaWttVUZQSklpT2FHdUNuanIwSVIxYmZsSWlkMlRtUVo0ODNTWkJsa3dscXBjUXFtY2FqUWcxUG45MUFtRE1hUEtxLWF1bm9MM3ZLTFlDTF9QMXJxV3ZQemFLVkJqbzJzLWNGWG1xZG0yQU4yLUNwWG4wRmxIaGtCRGttdTJkUGFCZEFCeE43aEt2UDhscVJTbw?oc=5"
+    ],
+    [
+     "Polysmart to commission Africa’s largest food-grade rPET plant October 29 - The Guardian Nigeria News",
+     "Mon, 26 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV01KUG5Fa3JlNjdvQW5BY09uR0dSVDBvQzYya3lxbkxlRFU0NlFmZnJNUHlsQ0NkNTdIWThjNHNOLS1HU1NXMUxqMWZpOURwZ1RzdkRUc0FWWHVhSEwyTFpKNzNIT24yRWtnSkZiVTFHakNHTXFUWnVvVXZWNHQzcHAzaUdGOVlzcjJlaU5LWHdlMXFtRGZabDlfbFJsUzA?oc=5"
+    ],
+    [
+     "Polysmart Packaging Pays Off ₦5.7bn Across Four CP Series, Quietly Building Africa’s Largest Food-Grade rPET Plant - Business News Nigeria",
+     "Fri, 23 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd2kzanVpREdwRXFoakdmQ2EtR0h0T3kzTjNTbThtNXZCNjVvbzBJMThkekFUR3A4MmhuSFFUYTh4dW5PUGE3YmxQRERQTDlPM2piRnZMR0htNTYyb3hqd1htdlczd2hUUlV0bmVhVEhSd0FHWnV4V18tRExPU3BIcWdBVkZUTlNlZ0YycUhHTTNmVF90UndtLWpJYi1qTDMxQXZENW9oU243NDNOYVg3eXJRREl0SEhkWUZMQ1BySUxxM1ZpXzgwVTBXenBqWGpOVHpqVk9xSURobGNjSFlBOVVPT1hHcUdhTGtFWnhVR0l2MV9BNzZwbTMyc19YRE5M?oc=5"
+    ],
+    [
+     "Ganesha Ecosphere subsidiary secures FSSAI nod for fourth rPET line - scanx.trade",
+     "Thu, 15 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtqcERaNVpVZTZGNGp5ejZRNXVSZVZVZ196YkNaT205Rzh1UEdNS2N4b29sbEZFR3V1LWlDRUhpQnhwUV9qdDJ6d0ZfMmZMcWVVYlg1TFZoYmhfcHp0RkJqSmMybFZaOHhOOUxhV0tUVFFEeUhWOGViVVZYRF9SblZPT1NDLXlHTFJvYkRxQzVsOEt6aHo0cU5abGh5VjFRWjZpcmU5eTVvU0FlREJaQkdDdThKWmp3SDZhekx5OHI0Zw?oc=5"
+    ],
+    [
+     "FCMB provides N40bn financing as Polysmart commissions 60,000-tonne food-grade rPET plant - Business News Nigeria",
+     "Mon, 16 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGZZQ04wOTFvZHlFYmQyTWZlWTFKTmhaa09CUlRhc1N0VVAtaXI4Z3QxT3RUMzFOUC12TXZCZ2dMQzhaNU10bzZYbkJCYW8xaE8wZXdWVmkyQkhnTVRERlI5TmpRUURmVS10SmJnbHpWcXhRRXNLd2ozT203TEwtRTNWMV82UFBmYU1IM3psUlRWRGlYWGIteng3NUZnVm42MVlxTDZGTF82Y3dRUFVZdVY0Vk5kZDZzWlpFWW1NbHloSXhHOWR0OW9R?oc=5"
+    ],
+    [
+     "Ganesha Ecosphere Subsidiary Secures Two-Year FSSAI Approval For Fourth rPET Line - Sahi",
+     "Fri, 16 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcm9xQlJPcVBPNEpWcG55Uk9ZOV9uODg5WUxsbW40WDhCSGhGNHRQX3VwT25EbWlzSXpnTG1IR1k0eUVBeU1fcWZtd295STB3Mm93TzVjVmFGdi1CUDFrWlotcWNVNlp1WnMwcHFydTd6QWVWVndPMWtmYWFDOUFKTnpHTFF6a0pvMW5qSWJtaE9iRlBOemphd05Ja2RQOGFqcF9sa0hybEQxRms?oc=5"
+    ],
+    [
+     "Polysmart to open food-grade rPET recycling plant Oct. 29 - The Nation Newspaper",
+     "Tue, 27 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3pzaU14ZExjRElIdGVscTZlSXdMbElfY1h4b28wOTF0VGpONmlZdjRidGVmSmpJc3BSSzlJcENDZEdGNDJhQ0phc2FtbElpUFM4RWwzbEFwalljQ2dpaU9CQ2xuQTJ3VFJyUi1STHhpY1NjM0hFUTRQbXlrOUNfX0JvcmNCaHdQLUJkUUdZeTHSAZYBQVVfeXFMTnNzeU0tVy0xMm9KOEZEODJfakVnUE43UXp2NFl1UG9QbFZudTB4TktyeV9jNHJJV0NCX0xDUUZzbzlBYXNSaW5SRmUycFhEUXlaTTVsUVh1RTZQWkI2VFc3Z0dVZ2d1aW80RlRsSXpOLTAybmZicnVSU3ZweWVVb1BIaTc5OVQzRndPTjdYQ3BuQ2lENlN3?oc=5"
+    ],
+    [
+     "Polysmart commissions 60,000mt food-grade rPET plant - Vanguard News",
+     "Tue, 17 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGt0Ylk5NnRRRzRoS0NENkM5bkZJZ0JVbTlCTGt0YlhYWi1vZE5qQ2JuZmE1YUVPc0lOcVVHNVd3QnI4X1FtcnNILTA4MFRGc2RuTjZNQk5xQlBqSmJhVDUzNFgySjJqN185N0FycHlhTEJ1bDRUYWpsdVE1ZjE0Q3ZXbjZMRmROMGQxOUNyRmFkQdIBlwFBVV95cUxQVGhRNWR1a042dUN3NVFkMVBsa1pVNGdzYlpGSm1nSEFDd1BiSUFTeXRqaGh6VjZxWFRrcUxySjEwc08tWWJaQkhHSDE3QUN3TzB5QVlfMkVkMUtVZENyeWhlOWxlQUx2V3JDZ05PZW1nZmc2c21QbkZmNi1xa180ZlhVSGFGSExnNV84Wmxoc0x2bTBJNzIw?oc=5"
+    ],
+    [
+     "Digital Watermarking for Food-Grade rPET Sorting Market - openPR.com",
+     "Fri, 11 Dec 2026 12:10:29",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWS1XR0NPRlQwYktRVVA1dnlBVlQyMFpGbVdvTW4xbDA1RTIxU25paVI4aHJZZmVnRmFORktJWWhFV29aNm5tWTc1Y3ZoZi1jWUcwQzFkbF80RE00SUJRZnZrbXc4SzZta0R1UEt4UjA4cFBzUFZKM2JhckdDQm1nMFFSbU5oZTNYUEpZdmlKUFF4TTQ4VlE?oc=5"
+    ],
+    [
+     "Polysmart to commission Africa’s largest food-grade rPET recycling plant 0ct. 29 - The Nation Newspaper",
+     "Mon, 26 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQajlMWFV5N1pXMkdIdk0wMFRxRXlWVWVqYkR1WHA4TnBDeTgxcEpwVUNyaXNua0JpejUwWS1mMlQzZUdybzZ0VTB2TUxPeEJoV243WHJjZTlRQzhkQXJvNS1Zb2loUmlKTkJRUXlTcEJ0X0dUMm5MVDVOems1QUlNbXI3dHAtTlR5QnZybG5wVkhkZkp2VGhhdlVvOEdGclQ2QWtOemVfRm5XUjBtNmfSAbMBQVVfeXFMT1ZyeFhjQWZETmIxdDFIam1CdUotMjhZRXdDWEZHczBfMVVmWG1yNXJua00xNDJ1b0dMZVA3YXVWN1ZUQnpkMnBHNnlENDBPZDYxYnc0VWpZVGJDa2QzY19NaHA3UlJkaGYxZkNPMGNNWWZidm5wYU1PcWNreV81UmxwaEFOeEptMjZ5WTJlcE9iV0VOZlc2ZWpldXhfQ0d4VlRJbDd6OHBYLXZfU0hoVGNGMUk?oc=5"
+    ],
+    [
+     "FCMB supports Polysmart with N40 billion as firm commissions 60,000 tonne food-grade rPET plant - The Nation Newspaper",
+     "Mon, 16 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMUtPVGQ4cEFSb1RvV3JEcHVHeDZtTll0QlNYdnU3bktYOHpvU2RzbW5Nb0N4ZEwtR1BZWHlTZ09BNWk1RTJrMHVxelZlQ2ZwUy00LVp4Sk1fS1l5djZvQ0QyZFRfU2I2QlBPZlA2enZqc19yY29kaHRQTGlnUFlRRnNCNm1MUzVyWGtWMno2OC14bzQ1SUlyTzVjUHRwajdHdmhYSTNldGRIM2o3ZHBxY2E2d3FrQ3B2OXhmcU9qa1JocnfSAcgBQVVfeXFMTmI3cVotSkhQczctclBmYVZ0Zy1JaXE4SXdWQ0VsbE9GTTlGS1RTOVZIZXBRVXE3TUl0UDgzMW9WS3JFR0lHZXhVUFA3eGdmUC1ER0dmYkJOV3RoMEtRcDNxc0lIZ29Rang0cGNSR3lXb1phR3JIMGREdW0tSEhfUVJxMWIxMzVTYjU5VVp0Wmg0TkdiUWhWLVJ2cHF4eHR0Y05yakwzQ1VDczR0UE5jLUN6UWlPYkxqR0tkUG5kSHphdjdHcnZleTM?oc=5"
+    ]
+   ],
+   "tutte": [
+    [
+     "Polysmart opens Africa’s largest food-grade PET recycling plant in Nigeria - Plastics News",
+     "Sun, 01 Nov 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdkhqaGkwOHc1amZjOVMxRk93N2toLWVkYmhNVEJWWmwzRGQ4akJfNUdSOGNXMWlkZ2E4OUYwTXlGNU5sS2pFaHRzeDBnbl9udHhzQnVraFpOLUM5amdZc0k0Nk1DQUtWazdxeUY5X2JBOFlwRUkxNXcyU1FQZkVJWjdqaTI2Q0RTWVJUSDhMOUN1NVJkOVE3S2UxNEpzWHB2a1g3MFFVSlhWakJabW00?oc=5"
+    ],
+    [
+     "Polysmart lands $29.8M FCMB loan for Nigerian rPET plant - Dealroom",
+     "Tue, 17 Nov 2026 23:22:06",
+     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdXZ2U05YcUI2dUZMVkh1T1Q5OEk3dTIxTXlzUEFvclc4RFB2bFlCaWRuemtlRGx1RnJkVGlzQmlibkdUWkFYQnZ0eUllbTNpQzdOSC03R2ZyVmlMNmxJLVJFSXpkcHdoYmp3QzNlcHVrdnYxdzlVUldzNjlXeUVBNXNBTWxmenRBTnZwTXlwYWxydHc?oc=5"
+    ],
+    [
+     "Polysmart gets FCMB backing for food-grade rPET facility in Nigeria - Packaging Gateway",
+     "Mon, 16 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZU42T2QxSUN2Q21BOURvVkd1VEh1UjcwdUg2YzVRSW0tT3F3Nm5hXy1UNkk0YXNWalRERFlnLXlVcWMyOU9qeEZkeUpDTWZnNjE0dHl4YThJT0JWcnprdDFEUlEwTmVZSVF4MzJwek9PYTMweW9oVjVnRG9jM3ZkeFJ3?oc=5"
+    ],
+    [
+     "Packaging for berries is moving towards more efficient formats and food-grade recycled materials - Blueberries Consulting",
+     "Tue, 08 Dec 2026 08:30:06",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSGVXb3Q4Tm42WmVDLS1RM2UxY3VodjJERUhGbzdQbnRjM2xyZHI0MlQybmNSTVZzYXQxUGVXZGlFaUcxQ0stcWZwU3Z0bGdiX3luVkRwNG5tMndWLUlhclp3aTZWSVc5R2RMb19pOF96MkhLQ29fWVJuWHhITjVwM1pmM2ZoRmdfMldSb0pqZU03N2M0NjlENHZZUldRSUMtaXBNajFaWHFvNjBPRFFLMENmOTMtX0NXcGRYSkprX3J2SUEwQzdCTU82YzBqVGtiSEx0Mw?oc=5"
+    ],
+    [
+     "China’s food-grade rPET approval could reshape global recycling markets - Plastics News",
+     "Tue, 10 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNdmQyb1IzTzlodUJtRWZ3S0c4WXdjRk9XeDJTa2k3ai1vMFZhTjM0VzVnMGFwQk9vQlFPSmY1TlYwdXIzNmVaYTRUVXVrMUcwYmZWQWpwZmxiVm5aWkdlcFJyazRZdjVBdl95Nkx4X1FybjNlSi1iTFN5UWx4ZmxPSE1WWWNoUUQxaHFJdDU4VjBzMEQtT1BIWTBfVlV5ME5VRU9xQlRfaDZaNXQyVmdrNS05TWtJWk5zVHVPX0VYQlNkWTVDdGFkTUNRZkNsZHBDc2VSYWUxTlgycmdUbWFORzJn?oc=5"
+    ],
+    [
+     "Polysmart Commissions 60,000-Tonne Food-Grade rPET Plant - THISDAYLIVE",
+     "Fri, 20 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXpjaWttVUZQSklpT2FHdUNuanIwSVIxYmZsSWlkMlRtUVo0ODNTWkJsa3dscXBjUXFtY2FqUWcxUG45MUFtRE1hUEtxLWF1bm9MM3ZLTFlDTF9QMXJxV3ZQemFLVkJqbzJzLWNGWG1xZG0yQU4yLUNwWG4wRmxIaGtCRGttdTJkUGFCZEFCeE43aEt2UDhscVJTbw?oc=5"
+    ],
+    [
+     "Polysmart to commission Africa’s largest food-grade rPET plant October 29 - The Guardian Nigeria News",
+     "Mon, 26 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNV01KUG5Fa3JlNjdvQW5BY09uR0dSVDBvQzYya3lxbkxlRFU0NlFmZnJNUHlsQ0NkNTdIWThjNHNOLS1HU1NXMUxqMWZpOURwZ1RzdkRUc0FWWHVhSEwyTFpKNzNIT24yRWtnSkZiVTFHakNHTXFUWnVvVXZWNHQzcHAzaUdGOVlzcjJlaU5LWHdlMXFtRGZabDlfbFJsUzA?oc=5"
+    ],
+    [
+     "Polysmart Packaging Pays Off ₦5.7bn Across Four CP Series, Quietly Building Africa’s Largest Food-Grade rPET Plant - Business News Nigeria",
+     "Fri, 23 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd2kzanVpREdwRXFoakdmQ2EtR0h0T3kzTjNTbThtNXZCNjVvbzBJMThkekFUR3A4MmhuSFFUYTh4dW5PUGE3YmxQRERQTDlPM2piRnZMR0htNTYyb3hqd1htdlczd2hUUlV0bmVhVEhSd0FHWnV4V18tRExPU3BIcWdBVkZUTlNlZ0YycUhHTTNmVF90UndtLWpJYi1qTDMxQXZENW9oU243NDNOYVg3eXJRREl0SEhkWUZMQ1BySUxxM1ZpXzgwVTBXenBqWGpOVHpqVk9xSURobGNjSFlBOVVPT1hHcUdhTGtFWnhVR0l2MV9BNzZwbTMyc19YRE5M?oc=5"
+    ],
+    [
+     "Ganesha Ecosphere subsidiary secures FSSAI nod for fourth rPET line - scanx.trade",
+     "Thu, 15 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQREtqcERaNVpVZTZGNGp5ejZRNXVSZVZVZ196YkNaT205Rzh1UEdNS2N4b29sbEZFR3V1LWlDRUhpQnhwUV9qdDJ6d0ZfMmZMcWVVYlg1TFZoYmhfcHp0RkJqSmMybFZaOHhOOUxhV0tUVFFEeUhWOGViVVZYRF9SblZPT1NDLXlHTFJvYkRxQzVsOEt6aHo0cU5abGh5VjFRWjZpcmU5eTVvU0FlREJaQkdDdThKWmp3SDZhekx5OHI0Zw?oc=5"
+    ],
+    [
+     "FCMB provides N40bn financing as Polysmart commissions 60,000-tonne food-grade rPET plant - Business News Nigeria",
+     "Mon, 16 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGZZQ04wOTFvZHlFYmQyTWZlWTFKTmhaa09CUlRhc1N0VVAtaXI4Z3QxT3RUMzFOUC12TXZCZ2dMQzhaNU10bzZYbkJCYW8xaE8wZXdWVmkyQkhnTVRERlI5TmpRUURmVS10SmJnbHpWcXhRRXNLd2ozT203TEwtRTNWMV82UFBmYU1IM3psUlRWRGlYWGIteng3NUZnVm42MVlxTDZGTF82Y3dRUFVZdVY0Vk5kZDZzWlpFWW1NbHloSXhHOWR0OW9R?oc=5"
+    ],
+    [
+     "Ganesha Ecosphere Subsidiary Secures Two-Year FSSAI Approval For Fourth rPET Line - Sahi",
+     "Fri, 16 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcm9xQlJPcVBPNEpWcG55Uk9ZOV9uODg5WUxsbW40WDhCSGhGNHRQX3VwT25EbWlzSXpnTG1IR1k0eUVBeU1fcWZtd295STB3Mm93TzVjVmFGdi1CUDFrWlotcWNVNlp1WnMwcHFydTd6QWVWVndPMWtmYWFDOUFKTnpHTFF6a0pvMW5qSWJtaE9iRlBOemphd05Ja2RQOGFqcF9sa0hybEQxRms?oc=5"
+    ],
+    [
+     "Polysmart to open food-grade rPET recycling plant Oct. 29 - The Nation Newspaper",
+     "Tue, 27 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPd3pzaU14ZExjRElIdGVscTZlSXdMbElfY1h4b28wOTF0VGpONmlZdjRidGVmSmpJc3BSSzlJcENDZEdGNDJhQ0phc2FtbElpUFM4RWwzbEFwalljQ2dpaU9CQ2xuQTJ3VFJyUi1STHhpY1NjM0hFUTRQbXlrOUNfX0JvcmNCaHdQLUJkUUdZeTHSAZYBQVVfeXFMTnNzeU0tVy0xMm9KOEZEODJfakVnUE43UXp2NFl1UG9QbFZudTB4TktyeV9jNHJJV0NCX0xDUUZzbzlBYXNSaW5SRmUycFhEUXlaTTVsUVh1RTZQWkI2VFc3Z0dVZ2d1aW80RlRsSXpOLTAybmZicnVSU3ZweWVVb1BIaTc5OVQzRndPTjdYQ3BuQ2lENlN3?oc=5"
+    ],
+    [
+     "Polysmart commissions 60,000mt food-grade rPET plant - Vanguard News",
+     "Tue, 17 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOGt0Ylk5NnRRRzRoS0NENkM5bkZJZ0JVbTlCTGt0YlhYWi1vZE5qQ2JuZmE1YUVPc0lOcVVHNVd3QnI4X1FtcnNILTA4MFRGc2RuTjZNQk5xQlBqSmJhVDUzNFgySjJqN185N0FycHlhTEJ1bDRUYWpsdVE1ZjE0Q3ZXbjZMRmROMGQxOUNyRmFkQdIBlwFBVV95cUxQVGhRNWR1a042dUN3NVFkMVBsa1pVNGdzYlpGSm1nSEFDd1BiSUFTeXRqaGh6VjZxWFRrcUxySjEwc08tWWJaQkhHSDE3QUN3TzB5QVlfMkVkMUtVZENyeWhlOWxlQUx2V3JDZ05PZW1nZmc2c21QbkZmNi1xa180ZlhVSGFGSExnNV84Wmxoc0x2bTBJNzIw?oc=5"
+    ],
+    [
+     "Digital Watermarking for Food-Grade rPET Sorting Market - openPR.com",
+     "Fri, 11 Dec 2026 12:10:29",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWS1XR0NPRlQwYktRVVA1dnlBVlQyMFpGbVdvTW4xbDA1RTIxU25paVI4aHJZZmVnRmFORktJWWhFV29aNm5tWTc1Y3ZoZi1jWUcwQzFkbF80RE00SUJRZnZrbXc4SzZta0R1UEt4UjA4cFBzUFZKM2JhckdDQm1nMFFSbU5oZTNYUEpZdmlKUFF4TTQ4VlE?oc=5"
+    ],
+    [
+     "Polysmart to commission Africa’s largest food-grade rPET recycling plant 0ct. 29 - The Nation Newspaper",
+     "Mon, 26 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQajlMWFV5N1pXMkdIdk0wMFRxRXlWVWVqYkR1WHA4TnBDeTgxcEpwVUNyaXNua0JpejUwWS1mMlQzZUdybzZ0VTB2TUxPeEJoV243WHJjZTlRQzhkQXJvNS1Zb2loUmlKTkJRUXlTcEJ0X0dUMm5MVDVOems1QUlNbXI3dHAtTlR5QnZybG5wVkhkZkp2VGhhdlVvOEdGclQ2QWtOemVfRm5XUjBtNmfSAbMBQVVfeXFMT1ZyeFhjQWZETmIxdDFIam1CdUotMjhZRXdDWEZHczBfMVVmWG1yNXJua00xNDJ1b0dMZVA3YXVWN1ZUQnpkMnBHNnlENDBPZDYxYnc0VWpZVGJDa2QzY19NaHA3UlJkaGYxZkNPMGNNWWZidm5wYU1PcWNreV81UmxwaEFOeEptMjZ5WTJlcE9iV0VOZlc2ZWpldXhfQ0d4VlRJbDd6OHBYLXZfU0hoVGNGMUk?oc=5"
+    ],
+    [
+     "Polysmart unveils $60m plant to recycle 15m bottles daily - Daily Trust",
+     "Mon, 02 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTUxWEJWV3NPa3oyMlFXQ0V1TnFrNkhOdXFmWG41dEt3Zl9FOHF0aGE1bC1rczQzYjVJMWFYV2ZZUEpoSkQtaTRQdnVUcExRYW9UUnpaQXY4dHhCeFZnX0w1c3NUTHVDNzVqeEd3N09ab0lwZUhQVnR2UDcweTRrZlpyVlAxMTg?oc=5"
+    ],
+    [
+     "FCMB supports Polysmart with N40 billion as firm commissions 60,000 tonne food-grade rPET plant - The Nation Newspaper",
+     "Mon, 16 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMUtPVGQ4cEFSb1RvV3JEcHVHeDZtTll0QlNYdnU3bktYOHpvU2RzbW5Nb0N4ZEwtR1BZWHlTZ09BNWk1RTJrMHVxelZlQ2ZwUy00LVp4Sk1fS1l5djZvQ0QyZFRfU2I2QlBPZlA2enZqc19yY29kaHRQTGlnUFlRRnNCNm1MUzVyWGtWMno2OC14bzQ1SUlyTzVjUHRwajdHdmhYSTNldGRIM2o3ZHBxY2E2d3FrQ3B2OXhmcU9qa1JocnfSAcgBQVVfeXFMTmI3cVotSkhQczctclBmYVZ0Zy1JaXE4SXdWQ0VsbE9GTTlGS1RTOVZIZXBRVXE3TUl0UDgzMW9WS3JFR0lHZXhVUFA3eGdmUC1ER0dmYkJOV3RoMEtRcDNxc0lIZ29Rang0cGNSR3lXb1phR3JIMGREdW0tSEhfUVJxMWIxMzVTYjU5VVp0Wmg0TkdiUWhWLVJ2cHF4eHR0Y05yakwzQ1VDczR0UE5jLUN6UWlPYkxqR0tkUG5kSHphdjdHcnZleTM?oc=5"
+    ]
+   ]
+  },
+  "notizie di scienza / GN: riciclo chimico in impianto": {
+   "voci": 19,
+   "con PET": 4,
+   "esempi PET": [
+    [
+     "Carbios, Wankai abandon plans for PET chemical recycling plant in China - Plastics News",
+     "Fri, 27 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2JUNWFmRGFvZG5lU195YmVERDk1dHFFMUJFYVFWY0dPU1p4OGdVQmdwUE82UnFkNl96QWI2alM0YWlpTDNMbldQbC1uUjN2Z3Zxd1NKcFdnZ2lpeWMtSF9IU2lybUpGUFNQbEp4ckNwUUE2RU1oZzkwZ3pFckZiQllVYmlxUV9IVHZxZ2tmZFQ3V1FRMnoxNFRnbDJTaVFUaXJSYWNxNEhoenU1RDdQcEw3dFA1WDdQ?oc=5"
+    ],
+    [
+     "Loop cuts planned size of India PET recycling plant by 36% - Plastics News",
+     "Fri, 16 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDFKSldxaDliQkZOVE5NbzJrSjM5Y1RqUEQ5TnIyN0wtclA2dE1WLWlrdUtiaWYxUHkxQnFuNW90YUltVDNDamtqTHQ4bVNyNE9VRTA0V29Ub1ZSZWhROVpsMVVuZE9iSEphR2RFQ3JjcklVSUxDM2k5ZGlXam9NdDJLYmpZaDNRdmprbUlFVjN4c3N2MWc5OVVvQ0M4TUdBcFNmdExR?oc=5"
+    ],
+    [
+     "Técnicas Reunidas will design the conceptual engineering of a chemical recycling plant for PET in Germany - Demócrata",
+     "Mon, 07 Dec 2026 07:58:27",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLVpFVy1BWl9rWWNqcVFtNHROLTBCNnd0aUZSTG9Qb3VzSEVwcHdNS0w2bUItZTZsd0dhcWt0Ui1iUEs3eE9KMWg2VnhFekFwMEwyNVgzTkljRkViaEZzR01NNWJYRVZFUnNGZVpOT1QxLWZUYjhLOEtSTmstM3V3NFhPM09RaWtkQTVHQkpxVFgwOHI2N3dzcWk5OHFoYXRtYlAyZDlQSmRCRmV2aG5kY05PcWxWV3RBLTQxVWY5NlZ0RFRPSFBMU094WE9LWjFrbl9LbkhKSnRMZ9IB3wFBVV95cUxNRXNTeE9xbkxfaDc3NU1fWDV1R2c2QVh1c1lvSV9XS3dwMTRHMzBxMnNOSUlha0dRbDVBdjFTTzFmck9adGpINEFuTkIzY1BMRjNKeWF0Q3l4R2NESHF0dnZyczBXY0tZRVFaRUk3Q3g0X1pTWEc5ZUlVTkRrWlJTSHhwS2FvTWczaTV6WVJpMV9rVURsaHdwVk9mVUJvTVVCdzlYaG1XOHNPTUx2TVhQVC1XOHRCOUFQZ25pTTVQaWZVMTk2NmFUZlUtTHBkcjlZS0ZwWEV0R1lJSjhLNWZ3?oc=5"
+    ],
+    [
+     "Domestic PET bottle recycling rate falls in 2025 - Plastics News",
+     "Wed, 11 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFZwa2k0SGV1WGtJektCRk9LWVpvM01DZlgwdGxWeUxJNnA0c3dnc0M4ZDFYMlEwSDVfa3QwV3pFWUlOcktNYl9iQnNDVmlKY0o2VFJPR0RUTG5LUlRGOFBtWThsbEtPLXhaTnpHbWlGUHhfU3pPQkgtZVpySTZkQVFjQVFuUQ?oc=5"
+    ]
+   ],
+   "tutte": [
+    [
+     "Carbios, Wankai abandon plans for PET chemical recycling plant in China - Plastics News",
+     "Fri, 27 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc2JUNWFmRGFvZG5lU195YmVERDk1dHFFMUJFYVFWY0dPU1p4OGdVQmdwUE82UnFkNl96QWI2alM0YWlpTDNMbldQbC1uUjN2Z3Zxd1NKcFdnZ2lpeWMtSF9IU2lybUpGUFNQbEp4ckNwUUE2RU1oZzkwZ3pFckZiQllVYmlxUV9IVHZxZ2tmZFQ3V1FRMnoxNFRnbDJTaVFUaXJSYWNxNEhoenU1RDdQcEw3dFA1WDdQ?oc=5"
+    ],
+    [
+     "Eastman’s US chemical recycling grant restored - Recycling Today",
+     "Fri, 30 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGp3a0RsOGRWOWtoMFhoMXNpVVFNb2k0ckRNVWlub29oNXU1cG1zT0FUWHg1ajJ3R0stcmhWWjNmOFZXRlVlTGkteTZKT3FzU1JKSjkwVWJEbF8xTE02bVhCbmVuZ3o2SC1qbDhYTUNIVTZHb2huWEswTkJsQ1h0VEpkeW5UaGNfcXVvUFdCRUdzV0tHZGNPd0RNcDBHRkJCQlEyTy1sRQ?oc=5"
+    ],
+    [
+     "Chemical recycling plans ‘far outpaced’ operating capacity, Closed Loop says - Waste Dive",
+     "Fri, 11 Dec 2026 17:23:36",
+     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdlFBQ0ptWDhwbmRGWldPR05Da1k5QTlLa3o4UDk3V3ZkYTQwRHYxWXktYnVLdkFMTkI5RGVoeDkxNlJ1NjN3TjFSd0FmMnJXQ29vMzRnV1c2ZFpRekUtYXI1bXpCNTkycEt0UFpkWkpDMVhabFRJT0RzbFpvNEJacGo4YTJmUEV1Y25OOWFfa0JUSVZzSmc?oc=5"
+    ],
+    [
+     "Loop cuts planned size of India PET recycling plant by 36% - Plastics News",
+     "Fri, 16 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVDFKSldxaDliQkZOVE5NbzJrSjM5Y1RqUEQ5TnIyN0wtclA2dE1WLWlrdUtiaWYxUHkxQnFuNW90YUltVDNDamtqTHQ4bVNyNE9VRTA0V29Ub1ZSZWhROVpsMVVuZE9iSEphR2RFQ3JjcklVSUxDM2k5ZGlXam9NdDJLYmpZaDNRdmprbUlFVjN4c3N2MWc5OVVvQ0M4TUdBcFNmdExR?oc=5"
+    ],
+    [
+     "Carbios loses partner for scale-up of its recycling technology in China - EUWID Recycling and Waste Management",
+     "Fri, 27 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdE5WMUJKb3pPOHhSem9zUGQzMlZBem5TVWtmNWE1d0ZlQWFSMGhoZjBfYXVaX2I2cy1vZVMzUVFnWWpPcVc2Rl9MNG9KSm44YWUzd0dZN0ZLekJmNXJIV2xzUzhNZFdlMmVYNlJBOTU2Z2J1QWp3czVsaWROV1BjZk9yNjloc0trSHlmU1JHekx0Sjg0a1RLMjl4dEhaVXdUdzBMZ0Y1R20yUzktaW5mblpFTENpN19YRFZZ?oc=5"
+    ],
+    [
+     "Técnicas Reunidas awards engineering contract for a chemical recycling plant in Germany - Técnicas Reunidas",
+     "Wed, 09 Dec 2026 15:40:08",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOUR6WEFKbGsweS1pQ0t4eUxtNlVxUTNRYm43YVFwQkRWSFg3amZsaEtoX2pHOXFjSm54NTFOTksxWG15SDZJZnJ1QWVjWFB6MTIxN3JBQkNWakZQLXUxRmhFNmctdGxYdU0xdnVJd2VzdXN6dWhPQVhLa1NvU1M1bEV2MGVValBzTFpIdlpFN1p4U3NINHQzR1k1NXpmV1ZMSUgzUHU2M1ZrU3oxOGhQcWQtai1tTHlWb1NPMg?oc=5"
+    ],
+    [
+     "Técnicas Reunidas will design the conceptual engineering of a chemical recycling plant for PET in Germany - Demócrata",
+     "Mon, 07 Dec 2026 07:58:27",
+     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLVpFVy1BWl9rWWNqcVFtNHROLTBCNnd0aUZSTG9Qb3VzSEVwcHdNS0w2bUItZTZsd0dhcWt0Ui1iUEs3eE9KMWg2VnhFekFwMEwyNVgzTkljRkViaEZzR01NNWJYRVZFUnNGZVpOT1QxLWZUYjhLOEtSTmstM3V3NFhPM09RaWtkQTVHQkpxVFgwOHI2N3dzcWk5OHFoYXRtYlAyZDlQSmRCRmV2aG5kY05PcWxWV3RBLTQxVWY5NlZ0RFRPSFBMU094WE9LWjFrbl9LbkhKSnRMZ9IB3wFBVV95cUxNRXNTeE9xbkxfaDc3NU1fWDV1R2c2QVh1c1lvSV9XS3dwMTRHMzBxMnNOSUlha0dRbDVBdjFTTzFmck9adGpINEFuTkIzY1BMRjNKeWF0Q3l4R2NESHF0dnZyczBXY0tZRVFaRUk3Q3g0X1pTWEc5ZUlVTkRrWlJTSHhwS2FvTWczaTV6WVJpMV9rVURsaHdwVk9mVUJvTVVCdzlYaG1XOHNPTUx2TVhQVC1XOHRCOUFQZ25pTTVQaWZVMTk2NmFUZlUtTHBkcjlZS0ZwWEV0R1lJSjhLNWZ3?oc=5"
+    ],
+    [
+     "Report: Chemical recycling lags early expectations - Plastics News",
+     "Thu, 10 Dec 2026 13:53:00",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaGhyZzVzZWU0WGk4V0t5clplbTZwSVRLcjhaWDdGSFFvSVdTamlid2lVeHNBbVk2eEdqcEZjVEx0elM2SlM5WkJFTVhkdnBYVTRRMlFsVXByVVc4c3drZEh6Q1JuRWJjRWx6a2ZHcTdyY2RZXzA0M01oRVRPZFBtR2hlOVI3d1hJUF9TTHdlR2dIVlFu?oc=5"
+    ],
+    [
+     "Carbios ends Wankai partnership as Longlaville Plant financing advances - Indian Chemical News",
+     "Sat, 28 Nov 2026 11:01:01",
+     "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS0hQbWFJZVprTEZiOThoTFM2UmRGel9meFlRZXp5cWx6VFVHdUVPNlN5SG1xS2d1Q0NObkR0N043eW1QUlFnSVFDQlo2andMU3N3b1dac0syYnBnTUhLSm5BdWo4LU1iYWgxaW1COUhnRWI5amdRTEIwaFEtcng5MWJwTk92clJnNXp2eHgwY0Q3RUJLYzQxLVFERWs2UHVsb1VmOXA0dXphN0p5c25KMVhoSV9yUFVXM1drMtIBwwFBVV95cUxPNGNYY1U3MHRIalJEeUo0dDZFOXQwSmowT1BTT193eFRsVU40LXFOaHllUmNiRUdpdW1pWExabVY5S1lRX29UWElTcjhOWmZCLTAxbE96aGpITElacWxaNmRaWWlHXzRubEREXzRybDJYdUhidUZ3Y2x4SXE1eUUteWhmQWZER1Bmc3hFMnFWbHN5X3huajJVUW1hdE1jQ0U2Qnh3YjBMOElyS0U4Z0pzRUR5eEowdDhrM0V4T05menpkdTg?oc=5"
+    ],
+    [
+     "Chemical recycling in Asia: from ambition to operation - Plastics News",
+     "Mon, 30 Nov 2026 13:17:00",
+     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMUlJeExLQUpWSFhJNWsyRFF5aUk0QVhHOUpSSVprYVA4Q1FwMnBXSDRudE5acVZFbHY4a3Fwb1p5cnNRak9iVTVsVDFDVEtRVE9RRVhJYi1uZDQ4ZDZiMFJwUWVFOUNQQ0s4Zl84b05oTVdJN0xBd0kyMDdGejFhSTFlSUFFNGgtSThxZnpaSEt0c3lVQ3FEV21lNVl3a0F4X0EzZVh6ZW95elp4SDZHeExielZ5bUhKak1mdGNRaHZaN0RCNzZhSm1yQ1VPa3ZTT3MtMEZuX0JPSUJ4YlVBa3ZFUzVMdw?oc=5"
+    ],
+    [
+     "Eastman wins back $375M federal grant for revamped chemical recycling strategy - Plastics News",
+     "Thu, 29 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMFpmS3l1Q2R5RDRYMzRFQmlBNVNQNTUzWXR6dFNPTWpYQXdaal9YallMb2UxaUpPZ3A1RjBmeWxrQ3FZbDFOWENCLVh6ZmR4SEZsdUdGdXliVGhrZzh2bk5ZWWRvX0ZhZE5wNEdtX3dYTHNzZWtYTWtnYTVCOHR1VmJwTTFJT0h0VHVjckxjMGdzNzMxOHBwRDZzWEVEUHVTQ2Rz?oc=5"
+    ],
+    [
+     "SK Chemicals targets banner fabric in closed-loop recycling push - Plastics News",
+     "Wed, 07 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR3BEanpnMEc1amRTQXM0NXFyNjZUenRBcDVpN0pVRndLTU15cXpFMzJUQXgtOWhpZnhDeHAxS1dpX2loM1BjRXZnV19KRzlFcHBMMkJGRmxoRXpvdlE2dE9iZHEzWkhFNWZNdnAyNm92OEtpNHdremUxQ3pWMnVkY2FrYTR3MzRtcEpyby1zZzhTanowY0NwOENMcnU5YWFqX0NqUm1kb0dGX3NtT0dneExLOUwtRWlpLVVYVTRPQ3A?oc=5"
+    ],
+    [
+     "Domestic PET bottle recycling rate falls in 2025 - Plastics News",
+     "Wed, 11 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFZwa2k0SGV1WGtJektCRk9LWVpvM01DZlgwdGxWeUxJNnA0c3dnc0M4ZDFYMlEwSDVfa3QwV3pFWUlOcktNYl9iQnNDVmlKY0o2VFJPR0RUTG5LUlRGOFBtWThsbEtPLXhaTnpHbWlGUHhfU3pPQkgtZVpySTZkQVFjQVFuUQ?oc=5"
+    ],
+    [
+     "Inside China’s first tray-to-tray recycling plant - Plastics News",
+     "Thu, 03 Dec 2026 09:00:00",
+     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX2hGUVVzYnBwMFhyM2lSOGVWV1hZTTZPUGt2M2lRTV9KRGdfTGc2NE1OemVib1dzTDAtN2NLUU5OX1dkU3lzcTF1MUJkb3BraEdqczlzd3I2MzhBdFRIeTlaelltYzN6ZHFKdEViT1dEZHFnbG5NSG91RENuLUxJQm9yTFBhbGhyTXZVZ3JRVm90M3FiNy1lNnd1NHhBSkE5bUJJS3NsRHViLVQxLUlz?oc=5"
+    ],
+    [
+     "Worker injured in explosion at Michigan plastics recycler - Plastics News",
+     "Tue, 29 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLUdwVGJGdnNtWnRuVllfbmxCU0kwaGZQVjVJYkVZSDh1NmJjNmoxeVBFN2JEMnVqSGdfVWRJU3pOajhxeF83TlUxUjZXV3haREZZZ1JlQTZ0QTNyclQ2dU9EbWNqNTlxVTVNUjNRUjlYXzk2dmVTd3RPeHFjRUZRY1JqZDhRUm80aHVYWU9QUTM3Q29MamZNWWdaMGQ?oc=5"
+    ],
+    [
+     "EU recycled 42.4% of plastic packaging waste in 2024 - Plastics News",
+     "Thu, 22 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWUppaWpzeXlTdDc3SElUR2IwMTEwY2I5MFhkdU1TOTNqSHFteUNuN29HZlA2Z1BaZmh6TFd6cnFNMFFaZGZCOWMwdXlDQXZSTUZ3Q294RlF3VTdEdFNNcTVEWEtJZlczTFVQWTNMV1J2RS16Z2g2b09rVDJ3N25BOU8talk1Qy00ek1mblBIM3NVMEtTbTVfc2lscmtjZGhKSmc?oc=5"
+    ],
+    [
+     "Loop Industries looking at alternatives to push the company forward - Plastics News",
+     "Mon, 21 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMUpQWUZnZWxsdjlFYlk4YWZaLVMzdHZpdE5Db3BjMmIzSEt0Uzl0M2cxbHZKbXYteWpnWUxqd0R0b1ZNUXF1dHdOTFhxM3Vxejk3blp6bm9vVmwwel82MGZhV1dqNXRvQW1QUlBQRWc3MnMtSGJ3ZWFhNkpYTGZHWEZjcGU5NFNQQno4R1U1TTZFV2hCdFN3?oc=5"
+    ],
+    [
+     "Beyond Plastics continues its push against Starbucks cups - Plastics News",
+     "Tue, 29 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb0l3S0c0ak8yczdEbmxmYjY3SGFvSVVCVl9JVTFYbEJraUVuZmZwUjk3Y3BSWUs4WGp6NG1HdXRBUnRzM2RCUEZCc1pmZlEyZFRvRGtzbzlrTW5idGlkdUNGTHJNNWVvWE5qckN6NXhOWTIyQzQzbnJaUFdlVmxIZHIzU2JtUEp5djFKQ0o5ajVnUUVoYzVVLXhR?oc=5"
+    ],
+    [
+     "Cleanup continues, public safe after Michigan plastics fire, officials say - Plastics News",
+     "Tue, 29 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSkJRWm1oOWtxZ1lnLWV4N2FjNVRjSHE3X0ozUENFdDBvLXVwVTVJYTNtbU8yRjlNTFdhdzJacWpnUmxvcjJxY1AtT205clZNT3dVd3RGemNkVmhlY0RwV3dHalZsUDFPSW1MNlhfUWo0U0l6M3BHZFg5V3NGbGVaTlN0UnU3SEhuYmc?oc=5"
+    ]
+   ]
+  },
+  "notizie di scienza / GN: brevetti": {
+   "voci": 3,
+   "con PET": 1,
+   "esempi PET": [
+    [
+     "Revolutionary Recycled PET Bottle Method Launches in Asia - Packaging World",
+     "Wed, 14 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxORE1ud3o2M1ZSX3BhZE9INVlRSVNOXzZqT3ZqempQQ1ozUjlLdW51VVg5bFNzdXFlbDlaZlh1MUstNzZLclNNZVNkcXJDRG5RekJtOC1VbUNNZ2o5dWJCQThDdkFhQzJmT2RXLWx1MF9jSHlrbGR5cV9DcjdZOWZJc2E0RzhlYlJyS01IMnpyVEdFbXRrX3ZVZFRVLTRZRHgta3NJWkNUNE04dHFSdmQ1SDNBcG1pYkxBVEFjZTBMTFE1YUtsVkt1cnQxR2k?oc=5"
+    ]
+   ],
+   "tutte": [
+    [
+     "Eastman’s US chemical recycling grant restored - Waste Today -",
+     "Fri, 30 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVlBIaDJpeU1iWUdzLW9RaXk5aW1CQ2Yyb2wtdWhlb21CS2VuUFVKZFNsS0cwY3VSSndrczNOVW9vdmpEVk52aVEtcXNGbko2ZEczcTRCQ3cwTU9hSmNhYUNSZ1lSOUthREZyMTdxeC1DS1lNZWdHVm1KcjcyZnNxcWZYM0VZb3JpU09CZUM2bTlnVWhtYWNSLUZTYXV2eGhBSHZaWXdmUlQyc1hV?oc=5"
+    ],
+    [
+     "Revolutionary Recycled PET Bottle Method Launches in Asia - Packaging World",
+     "Wed, 14 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMizAFBVV95cUxORE1ud3o2M1ZSX3BhZE9INVlRSVNOXzZqT3ZqempQQ1ozUjlLdW51VVg5bFNzdXFlbDlaZlh1MUstNzZLclNNZVNkcXJDRG5RekJtOC1VbUNNZ2o5dWJCQThDdkFhQzJmT2RXLWx1MF9jSHlrbGR5cV9DcjdZOWZJc2E0RzhlYlJyS01IMnpyVEdFbXRrX3ZVZFRVLTRZRHgta3NJWkNUNE04dHFSdmQ1SDNBcG1pYkxBVEFjZTBMTFE1YUtsVkt1cnQxR2k?oc=5"
+    ],
+    [
+     "Benoît Grenot: \"Plastic waste is a strategic raw material\" - L'Hémicycle",
+     "Tue, 10 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREM0Nmxmdk1hS0JGNnQxWUVONVBBcGc0SmxLWVpodmNqM2J6a1lVOXdqTDZSTjRZSWNlTWg1Qm9uamhYWTNUcThDNmNZT3doVGJucFJTMTNlNDRIaEJCdEx6Unh5T0lsVExUSHpsY0ctanE2TTVDbE1pZWlZMTVmSDd1N2NQZk1TT3hqQ0o0U2FneTJvX1NBYTVaeGxEbERHamdiV1JWdGpWbXI5dHloem5SeTAyWkZKY2c?oc=5"
+    ]
    ]
   },
   "notizie di scienza / GN: fabbrica": {
@@ -1195,28 +1614,71 @@
    "esempi PET": [
     [
      "US PET recycling stalls as \"record\" recycled imports fuel competition - Packaging Insights",
-     "Thu, 19 Nov 2026 08:00:00"
+     "Thu, 19 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yTnRnZGctRkx2dkp4TDc3MEo3eWR6dG1CUG5QQjlqNXB1WE1XcFkyTjdfTWVzZEZxWEJtODc1UFV1dkI3YjNXekYzNUlmbVp0c2hYaWZSRlpXbURtazRUTl9Va044d1RJLTI4aUk2YzRiWHFQaUU4RXk2a01KQQ?oc=5"
     ],
     [
      "KHS optimises PET Bottle Production through energy and material savings - Asia Food Beverages",
-     "Sun, 29 Nov 2026 08:00:00"
+     "Sun, 29 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2JPa1JDNkFGTVl6SDBja2N6dE85d05QZk5KRl9rVFdGSlM1UTNZV2p1NG5tT1pZLUtqOXRXeUE3dmtnLUlESWVwZ3FlWUtuMEJJQUdoandidUp2TzdXV215OEZfaDEyRmQ4MjRLMXgwSTBYNUVDalZoaUd5RDI5MG1SdzhtNFhfNzM4Z1BTY2hkZTlIdXVoanp6a2xUZndzOU9LLQ?oc=5"
     ],
     [
      "KEO cuts PET bottle weight by up to 31% in Saint Nicholas redesign with Sidel - Process and Control Today",
-     "Wed, 02 Dec 2026 05:04:00"
+     "Wed, 02 Dec 2026 05:04:00",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFY4dTZIcXBzc1NidEVQM2NpcHJtdDhZVnJUVTlPT2twaExoaTV0MDNBdkRmQUJ6MkhkT1JYZS1xVWVNbVpfZTdhR2pQLUYwTjVYMDZoNFNCVjZZU1BKRC1TcXctU29mdzBjUVBjNFVnbk5EOGdWdTZDUlpCOGs4S21mUzdhOHZwd1JwT05MZEtYeVJhc3hqNVMtNkM5WmxvcjU0dlEwZ0U?oc=5"
     ],
     [
      "Atlas Copco brings new rotary screw tech to PET plants - Manufacturing Today India",
-     "Thu, 29 Oct 2026 07:00:00"
+     "Thu, 29 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nMDFBMENvMXBjZS15b0huWF83OGdvSVppMzhaTTFNV0dKWG9HcWtIdHN3X09OYVBCaW5tNnU5T1oybEZDTURnS3dPenNkZTVTRVR1SzI5M0MzU2dVNWRyVFY5aHpEU19pek51VXJIMWl2bnBzNWZ6cg?oc=5"
     ],
     [
      "Polyethylene Terephthalate (PET) Market Overview - Market Growth Reports",
-     "Fri, 18 Sep 2026 07:00:00"
+     "Fri, 18 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZExFLVRPUWloMVlFYTA5c2E1VGY5a29kbnFndGhkdVgteXBDd2xBc0dSUHg5OGk0cG12a1pLb1NTWVBib2hoR1ZIVlJoZlJ4QUtFMHUzWjctVzM4cVp4ckRGXzRKeW5BQTNOa1VyMzJMbmcwRE1Ja1VWaEduUUJQR1BZSDZsZnhtOGFkWXN5ZlFWTlhfMVQtd3oyZw?oc=5"
     ]
    ],
-   "prima voce": [
-    "US PET recycling stalls as \"record\" recycled imports fuel competition - Packaging Insights",
-    "Thu, 19 Nov 2026 08:00:00"
+   "tutte": [
+    [
+     "Blow molders hold steady, but the numbers tell a bigger story - Plastics News",
+     "Mon, 23 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZm1JQmgyZUVHcWFadWJvOFpIakhndDgxWEQtYUVUeXpxUXFmTjVrckJRenE5bnhzVDlBdlRwejM5NWhzOWJDdEVpckxjN0NydEs4WEt0SFdEdFR5RDFuak9TUjVNYUV1UmZNak4xWk9SeWU0TW9pb0xBWjl6YVVOUWdjd0dMVFE1ZFRjaFB3?oc=5"
+    ],
+    [
+     "US PET recycling stalls as \"record\" recycled imports fuel competition - Packaging Insights",
+     "Thu, 19 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yTnRnZGctRkx2dkp4TDc3MEo3eWR6dG1CUG5QQjlqNXB1WE1XcFkyTjdfTWVzZEZxWEJtODc1UFV1dkI3YjNXekYzNUlmbVp0c2hYaWZSRlpXbURtazRUTl9Va044d1RJLTI4aUk2YzRiWHFQaUU4RXk2a01KQQ?oc=5"
+    ],
+    [
+     "KHS stretch blow molding technology: established on the market. Continuously optimized. - Asia Food Journal",
+     "Thu, 12 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMDVic1BVTElmcGxEUkFSWGFSQll0TzRRVHY3Tmp2ZHBpLWdqQWdNWlpVcUlCeVZabG52QlExbXJrZW1lVV9VeHZ5dnd6SW9veE5IYkhYZGlqTkU4Qi1WZlNXbWtibm5IU2gxbHdxQWxWRW9sa0U1NHJHaGFwM2ZYaU1nbFNuUkVfZldhSW55ZnA3dWlFYmRBVEFiSlpMVUxwLWZUSkQ0WlBoYUwwc2dndDRYVQ?oc=5"
+    ],
+    [
+     "KHS optimises PET Bottle Production through energy and material savings - Asia Food Beverages",
+     "Sun, 29 Nov 2026 08:00:00",
+     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2JPa1JDNkFGTVl6SDBja2N6dE85d05QZk5KRl9rVFdGSlM1UTNZV2p1NG5tT1pZLUtqOXRXeUE3dmtnLUlESWVwZ3FlWUtuMEJJQUdoandidUp2TzdXV215OEZfaDEyRmQ4MjRLMXgwSTBYNUVDalZoaUd5RDI5MG1SdzhtNFhfNzM4Z1BTY2hkZTlIdXVoanp6a2xUZndzOU9LLQ?oc=5"
+    ],
+    [
+     "KEO cuts PET bottle weight by up to 31% in Saint Nicholas redesign with Sidel - Process and Control Today",
+     "Wed, 02 Dec 2026 05:04:00",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbFY4dTZIcXBzc1NidEVQM2NpcHJtdDhZVnJUVTlPT2twaExoaTV0MDNBdkRmQUJ6MkhkT1JYZS1xVWVNbVpfZTdhR2pQLUYwTjVYMDZoNFNCVjZZU1BKRC1TcXctU29mdzBjUVBjNFVnbk5EOGdWdTZDUlpCOGs4S21mUzdhOHZwd1JwT05MZEtYeVJhc3hqNVMtNkM5WmxvcjU0dlEwZ0U?oc=5"
+    ],
+    [
+     "Atlas Copco brings new rotary screw tech to PET plants - Manufacturing Today India",
+     "Thu, 29 Oct 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nMDFBMENvMXBjZS15b0huWF83OGdvSVppMzhaTTFNV0dKWG9HcWtIdHN3X09OYVBCaW5tNnU5T1oybEZDTURnS3dPenNkZTVTRVR1SzI5M0MzU2dVNWRyVFY5aHpEU19pek51VXJIMWl2bnBzNWZ6cg?oc=5"
+    ],
+    [
+     "Arpanon advances its SENDAI brand with a Sidel developed ultra- lightweight 600 ml bottle, cutting bottle weight by 30% and energy consumption by 50% - Process and Control Today",
+     "Wed, 16 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOEpXejR3N0FDYWdReDl3N25mREVwM1RjWlZyN1JHczNHdElOWVRMbmRGcW1WN29sX1hTMld2QldkZ3FCaURBdXJsQmZ0LV84cVI5NEJEeE9Hek1sZFN2UmU5aWxLMjF6Q3VqbklRRDdnQVczSjh5TWN2Q05HOWlPbm9hV0dzbzIwbVFPZGh6VlVMOEtOWDVjSzAwTl83cko0YVFoeXZxQmJ2RTVnWm12VFdTMGhVNm9fMGh2Vlo3NGhNWlhPWGtta2RKWnkzZlRINzJLMXhnQ3dTZF9VN2tkbS1YZXdYRWdFLXF1SmhhM3EyRHExb09JTlpoZi05ZnNjczFoVA?oc=5"
+    ],
+    [
+     "Polyethylene Terephthalate (PET) Market Overview - Market Growth Reports",
+     "Fri, 18 Sep 2026 07:00:00",
+     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZExFLVRPUWloMVlFYTA5c2E1VGY5a29kbnFndGhkdVgteXBDd2xBc0dSUHg5OGk0cG12a1pLb1NTWVBib2hoR1ZIVlJoZlJ4QUtFMHUzWjctVzM4cVp4ckRGXzRKeW5BQTNOa1VyMzJMbmcwRE1Ja1VWaEduUUJQR1BZSDZsZnhtOGFkWXN5ZlFWTlhfMVQtd3oyZw?oc=5"
+    ]
    ]
   },
   "brevetti / Patentscope RSS": {
@@ -1294,7 +1756,7 @@
    "voci": 0,
    "con PET": 0,
    "esempi PET": [],
-   "prima voce": null
+   "tutte": []
   }
  }
 }
