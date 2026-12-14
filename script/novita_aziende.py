@@ -35,7 +35,10 @@ RE_DATE = [
     (re.compile(r'\b(\d{1,2})[./-](\d{1,2})[./-](20\d\d)\b'), lambda m: (int(m[3]), int(m[2]), int(m[1]))),
     (re.compile(r'\b(\d{1,2})\.?\s+([A-Za-zÀ-ÿşğ]{3,})\.?,?\s+(20\d\d)\b'), lambda m: (int(m[3]), mese(m[2]), int(m[1]))),
     (re.compile(r'\b([A-Za-zÀ-ÿşğ]{3,})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)\b'), lambda m: (int(m[3]), mese(m[1]), int(m[2]))),
+    # date cinesi e giapponesi: 2025年12月3日
+    (re.compile(r'(?<!\d)(20\d\d)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日'), lambda m: (int(m[1]), int(m[2]), int(m[3]))),
 ]
+RE_CJK = re.compile(r'[\u4e00-\u9fff]')   # caratteri cinesi: un titolo di 8 caratteri vale una frase intera
 
 
 def mese(nome):
@@ -161,7 +164,9 @@ def titoli_pagina(testo, url):
         if not titolo:
             t = re.search(r'(?:title|aria-label)=["\']([^"\']+)', m.group(1))
             titolo = html.unescape(t.group(1)).strip() if t else ''
-        if not (25 <= len(titolo) <= 220) or len(titolo.split()) < 4:
+        frase = 25 <= len(titolo) <= 220 and len(titolo.split()) >= 4
+        cinese = len(RE_CJK.findall(titolo)) >= 8 and len(titolo) <= 220
+        if not (frase or cinese):
             continue
         if link in visti:
             continue
