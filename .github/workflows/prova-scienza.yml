@@ -1,0 +1,24 @@
+# Prova una volta le fonti di ricerca scientifica. Vive solo sul ramo prova-scienza: non tocca il sito.
+name: Prova fonti di ricerca scientifica
+on:
+  push:
+    branches: [prova-scienza]
+    paths: ['script/prova_scienza.py', '.github/workflows/prova-scienza.yml']
+permissions:
+  contents: write
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python script/prova_scienza.py .
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati/prova-scienza.json
+          git commit -m "Esito della prova delle fonti di ricerca scientifica"
+          git push origin HEAD:prova-scienza
