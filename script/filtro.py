@@ -19,7 +19,7 @@ PET = re.compile(r'(\bPET\b|\b[rR]-?PET\b|PET-|PETボトル|ペットボトル|�
                  r'ボトルtoボトル|水平リサイクル|보틀투보틀|ขวด|nhựa PET|chai nhựa|phôi|butel[ek]|бутыл|преформ)')
 # Nomi di aziende e associazioni del settore.
 AZIENDE = re.compile(r'(Indorama|อินโดรามา|Alpek|Plastipak|ALPLA|Alpla|RETAL|Retal|Husky|Sidel|SIPA\b|Krones|KHS\b|Sacmi|SACMI|Netstal|Nissei ASB|'
-                     r'Novapet|SASA\b|Sasa Polyester|Köksan|Wankai|万凯|Sanfangxiang|三房巷|Yisheng|逸盛|China Resources Chem|华润化学|Far Eastern New|FENC|遠東新|'
+                     r'Novapet|SASA\b|Sasa Polyester|Köksan|Wankai|万凯|Sanfangxiang|三房巷|三房|Yisheng|逸盛|China Resources Chem|华润化学|华润材料|Rongsheng|荣盛石化|Hengyi|恒逸|Yizheng|仪征化纤|Far Eastern New|FENC|遠東新|'
                      r'UFlex|Uflex|JBF|Dhunseri|Ganesha Ecosphere|Revalyu|Srichakra|Manjushree|Lotte Chemical|롯데케미칼|SK케미칼|SK chemicals|TK케미칼|'
                      r'Carbios|Loop Industries|Eastman|Amcor|Graham Packaging|Ring Container|Pretium|Altium|Logoplaste|Resilux|Petainer|Esterform|'
                      r'Valgroup|Polysmart|Engee|OCTAL|Octal|Sulayr|TorrePet|Extrupet|Safripol|Polyoak|Mpact|PetStar|Envases Universales|'
