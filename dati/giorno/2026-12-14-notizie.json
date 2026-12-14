@@ -1,0 +1,22 @@
+{
+ "notizie": [
+  {"data": "2026-12-14", "tema": "ric", "area": "asia", "paese": "Hong Kong", "slug": "hong-kong-proposta-reso-bottiglie-cartoni",
+   "titolo": "Hong Kong: proposta di restituire bottiglie di plastica e cartoni in cambio di denaro",
+   "riga": "La proposta punta a far riciclare di più: chi riporta bottiglie di plastica e cartoni per bevande riceverebbe denaro, riferisce Spring News.",
+   "fonti": [0]},
+  {"data": "2026-12-14", "tema": "mer", "area": "mondo", "paese": "", "slug": "citic-soia-pet-piu-cari-condimenti",
+   "titolo": "Soia e PET più cari: CITIC Securities si aspetta ritocchi di prezzo nei condimenti",
+   "riga": "Per CITIC Securities il forte aumento dei costi di soia e PET porterà i grandi marchi di condimenti ad aumenti di prezzo contenuti, riferisce BigGo Finance.",
+   "fonti": [1]},
+  {"data": "2026-12-11", "tema": "fab", "area": "asia", "paese": "Cina", "slug": "sanfangxiang-seconda-asta-deserta",
+   "titolo": "Cina: va deserta anche la seconda asta per il 32,77% di Sanfangxiang",
+   "riga": "Le azioni del produttore di resina PET non hanno trovato compratori al secondo turno d'asta, riferisce Stockstar; la società ha pubblicato due aggiornamenti sull'asta giudiziaria delle azioni del socio di controllo.",
+   "fonti": [8, 9, 10]}
+ ],
+ "aggiunte": [
+  {"id": "2026-12-10-turchia-salvaguardia-pet-tre-anni", "fonti": [2, 3, 7]},
+  {"id": "2026-12-11-indorama-segni-di-ripresa", "fonti": [4]}
+ ],
+ "candidati_letti": 45,
+ "nota": "Primo giro vero della routine. La raccolta programmata delle 3:40 UTC non era partita: lanciata a mano alle 5:39 UTC. 190 titoli nuovi, 45 candidati, 3 notizie nuove e 4 fonti aggiunte a due notizie già sul sito. Scartati: gli altri annunci di Sanfangxiang (cause, affitti, assemblea), l'articolo su Rongsheng e gli investimenti finanziari, le pagine di Wankai, Newamstar, Demark e Huayan (prima lettura di pagine appena aggiunte: titoli vecchi o senza data, fra cui la visita di Wankai in Indonesia per un progetto di PET da 1,5 milioni di tonnellate, senza data). Le date di Hengyi non sono affidabili: il saluto di Capodanno 2026 risulta del 9 dicembre, quindi anche il progetto di glicole da carbone a Turpan è rimasto fuori."
+}

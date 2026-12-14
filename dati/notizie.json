@@ -1,5 +1,78 @@
 [
  {
+  "id": "2026-12-11-sanfangxiang-seconda-asta-deserta",
+  "data": "2026-12-11",
+  "tema": "fab",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Cina: va deserta anche la seconda asta per il 32,77% di Sanfangxiang",
+  "riga": "Le azioni del produttore di resina PET non hanno trovato compratori al secondo turno d'asta, riferisce Stockstar; la società ha pubblicato due aggiornamenti sull'asta giudiziaria delle azioni del socio di controllo.",
+  "fonti": [
+   {
+    "nome": "Stockstar",
+    "dominio": "stock.stockstar.com",
+    "data": "2026-12-11",
+    "titolo": "多空辩论更新：三房巷32.77%股份二轮流拍，关联占款抵偿与控制权悬置",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1kRjdpU2lmTk9mOE9rN0U5Uzh0Z0NpRDJjMEtPZFl0ZTRrU3BLakc4MmxlNUhnNUp6TmtDbkd5YXRWdEVOaE5mQ3RwTVRnMFQwUXVLNTN2a0VPZmZlRkpaTDR3?oc=5"
+   },
+   {
+    "nome": "Sanfangxiang (三房巷) · annuncio in borsa",
+    "dominio": "static.cninfo.com.cn",
+    "data": "2026-12-11",
+    "titolo": "*ST三房（600370）：江苏三房巷聚材股份有限公司关于控股股东所持公司部分股份被司法拍卖的进展公告",
+    "lingua": "zh",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225718539.PDF"
+   },
+   {
+    "nome": "CFI",
+    "dominio": "cfi.net.cn",
+    "data": "2026-12-11",
+    "titolo": "*ST三房(600370):江苏三房巷聚材股份有限公司关于控股股东及一致行动人所持公司部分股份被司法拍卖的进展公告（二）",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9KWmZya1BsSjFNcTA4WDFpV0lDMTBnbDY5RU5FeEo2Mnd3c1Nuc3MtRTBWcTMzN3ljMTN5Y3lTWHk2R28tNWlGa2x1dGdzVDVVVEotb0Jn?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-citic-soia-pet-piu-cari-condimenti",
+  "data": "2026-12-14",
+  "tema": "mer",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Soia e PET più cari: CITIC Securities si aspetta ritocchi di prezzo nei condimenti",
+  "riga": "Per CITIC Securities il forte aumento dei costi di soia e PET porterà i grandi marchi di condimenti ad aumenti di prezzo contenuti, riferisce BigGo Finance.",
+  "fonti": [
+   {
+    "nome": "BigGo Finance",
+    "dominio": "finance.biggo.com",
+    "data": "2026-12-14",
+    "titolo": "Soybean, PET Cost Surge Has CITIC Securities Expecting Modest Price Hikes From Seasoning Leaders",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RdDhJWTJDQTRfbVRzaDRBdTk0ZXJ6ZHFLY3pnV0x3aURETDVpblcwWHV2T3JCQTcwVXJwaWZEME4wYlRzT2VhNGhfMmpIOUlPSGYzLURTV0FBNU5remNjWFNJUHM4TTBhMlN1S3ptaUJIcG1rcFE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-14-hong-kong-proposta-reso-bottiglie-cartoni",
+  "data": "2026-12-14",
+  "tema": "ric",
+  "area": "asia",
+  "paese": "Hong Kong",
+  "titolo": "Hong Kong: proposta di restituire bottiglie di plastica e cartoni in cambio di denaro",
+  "riga": "La proposta punta a far riciclare di più: chi riporta bottiglie di plastica e cartoni per bevande riceverebbe denaro, riferisce Spring News.",
+  "fonti": [
+   {
+    "nome": "springnews",
+    "dominio": "springnews.co.th",
+    "data": "2026-12-14",
+    "titolo": "ฮ่องกงเสนอ รับคืนขวดพลาสติก-กล่องเครื่องดื่มแลกเงิน จูงใจคนรีไซเคิลเพิ่ม",
+    "lingua": "th",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NQ3N2OVZhMzZDVGhjb0RGTWRIN0g4NlhvSXEwMC16ckZkVVNENWJfVWcxcWFnMVJzeUlOcXJwQ3hkZmRRSHU1a2hMZTk2ZFljVXUydnpsQVQ4WDBJcTBsVGtGcWlVdFRyeGdTcG9vZw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "2026-12-13-imbottigliatore-coca-cola-linea-asettica-pet",
   "data": "2026-12-13",
   "tema": "tec",
@@ -238,6 +311,14 @@
     "titolo": "Indorama vede segni di ripresa nel PET",
     "lingua": "it",
     "url": "http://www.polimerica.it/articolo.asp?id=36994&from_rss=yes"
+   },
+   {
+    "nome": "Polyestertime",
+    "dominio": "polyestertime.com",
+    "data": "2026-12-13",
+    "titolo": "Indorama PET Market Recovery: Capacity Slowdown and Trade Barriers Boost Outlook",
+    "lingua": "en",
+    "url": "https://www.polyestertime.com/indorama-pet-market-recovery/"
    }
   ],
   "paese": "",
@@ -594,6 +675,30 @@
     "titolo": "İthalat Koruması Uzatıldı, SASA’nın Kârına Yansır mı?",
     "lingua": "tr",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWxSYkVWSWRyQjJQLW44Y1E3WFVoRVNfWUIzdU1LTlZWa1pwWlotUU5mUkMtRDR2TlhLaXIxY0JnUU1SaDh2S3UzdmdZNk13STIxTFpzQ1NpSjZtS0NldDhlYW1Ka3NYQlJKaTVXSWVBaEQ5VmxhSDFwR2hKWTl0Q2ZTTmtSLVFkamVoZDRzd2I?oc=5"
+   },
+   {
+    "nome": "ad-hoc-news.de",
+    "dominio": "ad-hoc-news.de",
+    "data": "2026-12-14",
+    "titolo": "SASA Polyester stock: Turkey extends PET chip safeguard through 2029",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTGx3V0JpRnRKd0NHRE1INWNDclk2LUtQZGxRSkRTZXlVdWsyMjlVellzWGR5MlUweXJsdEplZEs3dURCWlFoS3RCSlpWUWFvbUJOWWI4UGEtYWhBTEpHQl9yalJfT2JLZWotbkV3Y1ZmREFWSkNBWHZIMHpiN3pseFplLVF1QmpFcml2MTZxaEFnb1Fqcm5Hc29nSWdYS1dVZE8wdkJLeXJkWDVhS1BYWWtrYVhSVi1OaFpIcVZ1MEd4d0xG?oc=5"
+   },
+   {
+    "nome": "Akdeniz Gazetesi",
+    "dominio": "akdenizgazetesi.com",
+    "data": "2026-12-13",
+    "titolo": "İthal PET Cipsine 3 Yıl Koruma Önlemi",
+    "lingua": "tr",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81WjRWbkRWdk5sTzVXWF9oSnFXZWdfVGt0TElONjVhRzJPOWgtMGlNbUdUYndSNmJkc2xOLXlNMWVWbnNia2hWTUF0Vk51eWdJWGcyUzZqQ2tEYlk5LV9OcS1INERmNWhzeUN4OFoyeVgtYjFZcVpyUQ?oc=5"
+   },
+   {
+    "nome": "Sabah",
+    "dominio": "sabah.com.tr",
+    "data": "2026-12-11",
+    "titolo": "PET cips ithalatında yeni karar! Ek mali yükümlülük 3 yıl daha uzatıldı",
+    "lingua": "tr",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM213bzhyLWhKMXlZY3BWZ19jVnozZVRjLTdKWk5JYmVleUVHck9jZHp1T2UyVjZZX3lpclRqWENaMlZNTFdxUEJuUkNsRjhQQTdxUW1DSlgtUG12LVFNYzVoalZuZEdDaG40RkhyeUxGM0xHZ2MtUDdhUkliSXBYMkJzaEZLWUhsbzRoU2JSNndiZkluM1o3bHFDZ2Q5aGlmclEtdTM0WVJVNEpVMHdOb9IBswFBVV95cUxOZktKUjVkQWt4MFNZcXM5am9lX2ZPSWN1OWVneXNzSzdPZWdSNEswdDFfTUV3cEtWellhRHJRNjBpUGtKZ2RtcEc3cHFiNjlHemxIUEdZRDRDV3N0UnhJZ1lpeW1DRTA0emNER3pzc0F2d1FLaGNYa0NwUVp4eUU3UzZYSzVZQjc4SGZhOHpPWVVzSU1ScDBoQlJJZXRrMjFhaWZ2VERhUVNfZTJHQml0dDRjYw?oc=5"
    }
   ],
   "paese": "Turchia"
