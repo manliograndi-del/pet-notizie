@@ -5,11 +5,12 @@ Uso:  python script/raccolta_giorno.py . [AAAA-MM-GG] [giorni]
 
 Gira sui server di GitHub (.github/workflows/raccolta.yml) perché dal cloud di Claude la rete è chiusa;
 si può lanciare anche dal PC del committente (py -3 script/raccolta_giorno.py .).
-Tre canali:
+Quattro canali:
 1. le ricerche di Google News dei due elenchi (fonti/ricerche-google-news.csv e fonti/ricerche-mondo.csv),
    limitate agli ultimi giorni con «when:»;
 2. i feed vivi del registro (fonti/prova-feed.csv);
 3. le pagine novità dei produttori (fonti/aziende-novita.csv, lette con novita_aziende.py).
+4. i grandi cinesi della resina (annunci in borsa e notizie di Rongsheng, letti con giganti_cina.py).
 Un titolo già visto (dati/visti.txt: impronte di titolo e link) non torna. Quello che resta passa dal filtro
 di script/filtro.py: via il rumore, dentro quello che parla di PET o di un'azienda del settore.
 Scrive dati/giorno/AAAA-MM-GG-candidati.json (i titoli da leggere, gli esiti della raccolta e le chiusure
@@ -168,6 +169,19 @@ def main():
     except Exception as err:          # un sito che cambia non deve fermare la raccolta
         az_errore = '%s: %s' % (type(err).__name__, err)
 
+    # i grandi cinesi della resina: annunci in borsa (cninfo) e notizie di Rongsheng (script/giganti_cina.py)
+    gc_esiti = {}
+    try:
+        gc = modulo('giganti_cina')
+        gc_righe, gc_esiti = gc.tutto(max(GIORNI, 10), OGGI)
+        for canale, d, titolo, link, azienda in gc_righe:
+            az_righe.append(dict(canale='azienda', origine=azienda, nazione='Cina', tema='resina',
+                                 fonte_dominio=dominio(link),
+                                 fonte_nome=azienda + (' · annuncio in borsa' if canale == 'borsa' else ''),
+                                 data=d, titolo=titolo, sommario='', link=link))
+    except Exception as err:
+        gc_esiti = {'errore': '%s: %s' % (type(err).__name__, err)}
+
     righe = []
     for canale, chi, esito, vv in ris:
         for v in vv:
@@ -213,6 +227,7 @@ def main():
         'feed': len(fd), 'feed_riusciti': sum(1 for r in fd if r[2] == 'ok'),
         'feed_falliti': sorted(r[1] for r in fd if r[2] != 'ok'),
         'aziende_lette': az_lette, 'aziende_errore': az_errore,
+        'giganti_cina': gc_esiti,
         'titoli_letti': len(righe), 'titoli_nuovi': nuovi, 'candidati': len(candidati),
     }
     uscita = {'giorno': OGGI.isoformat(), 'dal': DAL.isoformat(),

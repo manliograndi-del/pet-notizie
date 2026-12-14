@@ -9,6 +9,7 @@ Tre strade, tutte pubbliche e senza browser:
    Gli atti di routine (verbali, pareri dei legali, statuti…) si scartano: restano progetti, impianti, conti,
    acquisti, cause, aste delle azioni.
 2. la pagina «公司新闻» di China Resources Chemical Materials (crcchem.com): HTML semplice, data nel link.
+   Respinge i server di GitHub (HTTP 567, prova del 14 dicembre 2026): si legge solo dal PC, con GIGANTI_CRCCHEM=1.
 3. le notizie di Rongsheng: il sito le carica da un file JavaScript pubblico (img.wanwang.xin); si legge quello.
 Sinopec Yizheng non è più quotata e il suo sito non risponde: si segue con le ricerche di Google News
 (fonti/ricerche-mondo.csv). Sanfangxiang ha la pagina notizie vuota: restano gli annunci.
@@ -127,8 +128,10 @@ def tutto(giorni=10, oggi=None):
     oggi = oggi or dt.date.today()
     dal = oggi - dt.timedelta(days=giorni)
     righe, esiti = annunci(dal)
-    for nome, f in (('China Resources Chemical Materials (华润材料) · sito', crcchem),
-                    ('Rongsheng Petrochemical (荣盛石化) · sito', rongsheng)):
+    strade = [('Rongsheng Petrochemical (荣盛石化) · sito', rongsheng)]
+    if os.environ.get('GIGANTI_CRCCHEM'):    # crcchem.com respinge i server di GitHub (HTTP 567): solo dal PC
+        strade.append(('China Resources Chemical Materials (华润材料) · sito', crcchem))
+    for nome, f in strade:
         try:
             vv = f(dal)
             righe += vv
