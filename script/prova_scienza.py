@@ -122,7 +122,6 @@ def arxiv():
     return {'conta': len(v), 'esempi': v[:10]}
 
 
-prova('OpenAlex', openalex)
 prova('Crossref', crossref)
 prova('Europe PMC', europepmc)
 prova('arXiv', arxiv)
@@ -140,9 +139,16 @@ def feed(url, ua=UAB):
     tit = []
     for it in (el for el in root.iter() if tag(el) in ('item', 'entry')):
         d = {tag(c2): (c2.text or '') for c2 in it}
-        tit.append((' '.join(d.get('title', '').split())[:170], (d.get('pubdate') or d.get('date') or d.get('updated') or d.get('published') or '')[:25],
-                    PET.search(d.get('title', '') + ' ' + d.get('description', '') + ' ' + d.get('summary', '')) is not None))
-    return {'voci': len(tit), 'con PET': sum(1 for t in tit if t[2]), 'esempi PET': [t[:2] for t in tit if t[2]][:8], 'prima voce': tit[0][:2] if tit else None}
+        link = d.get('link', '').strip()
+        if not link:
+            for c2 in it:
+                if tag(c2) == 'link' and c2.get('href'):
+                    link = c2.get('href')
+                    break
+        tit.append((' '.join(d.get('title', '').split())[:200], (d.get('pubdate') or d.get('date') or d.get('updated') or d.get('published') or '')[:25],
+                    PET.search(d.get('title', '') + ' ' + d.get('description', '') + ' ' + d.get('summary', '')) is not None, link))
+    return {'voci': len(tit), 'con PET': sum(1 for t in tit if t[2]), 'esempi PET': [(t[0], t[1], t[3]) for t in tit if t[2]][:15],
+            'tutte': [(t[0], t[1], t[3]) for t in tit][:25] if 'news.google' in url or 'phys.org/rss-feed/search' in url else []}
 
 
 gn = lambda s: 'https://news.google.com/rss/search?q=%s&hl=en-US&gl=US&ceid=US:en' % q(s + ' when:90d')
@@ -178,6 +184,10 @@ FEED = {
         'GN: PET bottle study': gn('"PET bottles" (study OR researchers) (microplastics OR antimony OR migration)'),
         'GN: siti di scienza': gn('"polyethylene terephthalate" (site:phys.org OR site:eurekalert.org OR site:sciencedaily.com OR site:techxplore.com)'),
         'GN: istituti': gn('PET (recycling OR bottle OR preform) (Fraunhofer OR NREL OR "Oak Ridge" OR CSIRO OR KAIST OR "Chinese Academy of Sciences")'),
+        'GN: preforme e soffiaggio': gn('("PET preform" OR "preform" OR "stretch blow molding") (Husky OR Sidel OR Krones OR KHS OR SIPA OR Sacmi OR Netstal OR "Nissei ASB") (new OR launches OR technology)'),
+        'GN: riciclo in impianto': gn('(rPET OR "recycled PET") ("bottle-to-bottle" OR "food-grade" OR decontamination OR Starlinger OR Erema OR "solid state") (plant OR line OR technology)'),
+        'GN: riciclo chimico in impianto': gn('PET ("chemical recycling" OR "enzymatic recycling" OR depolymerization) (Carbios OR Eastman OR Loop OR JEPLAN OR revalyu OR gr3n OR Indorama) (plant OR pilot OR demonstration)'),
+        'GN: brevetti': gn('(patent OR patented) (PET OR rPET) (preform OR bottle OR recycling) (Husky OR Sidel OR Krones OR KHS OR SIPA OR Sacmi OR Carbios OR Eastman OR Indorama OR Alpla)'),
         'GN: fabbrica': gn('("PET preform" OR "PET bottle" OR "stretch blow") (lightweighting OR "new technology" OR "cycle time" OR "energy saving" OR "tethered")'),
     },
     'brevetti': {
