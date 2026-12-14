@@ -158,7 +158,9 @@ def titoli_pagina(testo, url):
         if percorso == qui.path.rstrip('/') and not p.query:
             continue
         dentro = radice_novita and percorso.startswith(radice_novita) and len(percorso) > len(radice_novita) + 3
-        if not (dentro or PAROLA_NOVITA.search(percorso) or re.search(r'/20\d\d/', percorso)):
+        # articoli numerati, come /1595.html (Newamstar) o /titolo-dell-articolo_n88 (Huayan)
+        numerato = re.search(r'^/\d+\.html?$|_n\d+$', percorso)
+        if not (dentro or PAROLA_NOVITA.search(percorso) or re.search(r'/20\d\d/', percorso) or numerato):
             continue
         titolo = pulito(m.group(2))
         if not titolo:

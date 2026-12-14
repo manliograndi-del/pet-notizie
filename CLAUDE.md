@@ -35,7 +35,7 @@ Il sito è pensato per chi lavora in una fabbrica di PET e preforme: gli serve p
 - `ricerche/` note R01–R20 e `00-indice.md`
 - `rapporti/` rapporti consegnati al committente
 - `piano/` piani numerati (P01, P02…)
-- `fonti/` registro delle fonti; elenchi delle ricerche (`ricerche-google-news.csv`, 60 ricerche per tema; `ricerche-mondo.csv`, 56 ricerche paese per paese: una routine giornaliera deve leggerli tutti e due); `aziende-novita.csv`, 46 produttori di cui seguire le novità
+- `fonti/` registro delle fonti; elenchi delle ricerche (`ricerche-google-news.csv`, 60 ricerche per tema; `ricerche-mondo.csv`, 56 ricerche paese per paese: una routine giornaliera deve leggerli tutti e due); `aziende-novita.csv`, 48 produttori di cui seguire le novità
 - `script/` programmi che leggono feed e pagine; `script/_tmp/` attrezzi usati una volta per scrivere le notizie dei tre mesi
 - `dati/` notizie raccolte; `dati/notizie.json` è l'elenco delle notizie del sito e vale come originale (gli attrezzi che l'hanno scritto la prima volta non sono nel repository); `dati/giorno/` ha due file per giorno (i candidati raccolti e le notizie scritte); `dati/visti.txt` è l'elenco delle impronte dei titoli già visti
 - `.github/workflows/raccolta.yml` la raccolta del mattino sui server di GitHub
