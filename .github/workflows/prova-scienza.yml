@@ -3,7 +3,7 @@ name: Prova fonti di ricerca scientifica
 on:
   push:
     branches: [prova-scienza]
-    paths: ['script/prova_scienza.py', '.github/workflows/prova-scienza.yml']
+    paths: ['script/ricerca_scienza.py', '.github/workflows/prova-scienza.yml']
 permissions:
   contents: write
 jobs:
@@ -15,10 +15,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python script/prova_scienza.py .
+      - run: python script/ricerca_scienza.py . 30 > dati/prova-ricerca.json
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dati/prova-scienza.json
+          git add dati/prova-ricerca.json
           git commit -m "Esito della prova delle fonti di ricerca scientifica"
           git push origin HEAD:prova-scienza
