@@ -147,11 +147,11 @@
   },
   {
    "id": "ricerca",
-   "titolo": "Ricerca e brevetti",
-   "sotto": "Articoli e brevetti nuovi",
-   "intro": "Le banche dati dove cercare articoli scientifici e brevetti su preforme, soffiaggio e riciclo.",
+   "titolo": "La ricerca anno per anno",
+   "sotto": "Laboratorio e fabbrica, dal 2006 a oggi",
+   "intro": "Le cose più importanti della ricerca sul PET, anno per anno: quello che è uscito dai laboratori e quello che è arrivato in fabbrica (macchine, bottiglie, impianti), più le regole che hanno cambiato il lavoro. Ogni voce ha il link alla sua fonte. In fondo, le banche dati dove cercare articoli scientifici e brevetti.",
    "sezioni": [6],
-   "temi": ["tec"]
+   "temi": ["sci", "tec"]
   }
  ]
 }

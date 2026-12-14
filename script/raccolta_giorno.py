@@ -57,6 +57,10 @@ pf = modulo('prova_feed')
 fl = modulo('filtro')
 
 
+# titoli delle ricerche «ricerca» che parlano di enzimi o di riciclo chimico senza scrivere «PET»
+ENZIMI = re.compile(r'PETase|plastic-eating|plastic-degrading|enzym|depolymeri[sz]|glycolysis|methanolysis', re.I)
+
+
 def dominio(u):
     h = urllib.parse.urlparse(u).netloc.lower().split(':')[0]
     return h[4:] if h.startswith('www.') else h
@@ -182,6 +186,14 @@ def main():
     except Exception as err:
         gc_esiti = {'errore': '%s: %s' % (type(err).__name__, err)}
 
+    # la ricerca scientifica: articoli e preprint nuovi, feed di riviste, Phys.org (script/ricerca_scienza.py)
+    sc_esiti = {}
+    try:
+        sc_righe, sc_esiti = modulo('ricerca_scienza').tutto(max(GIORNI, 10), OGGI)
+        az_righe += sc_righe
+    except Exception as err:
+        sc_esiti = {'errore': '%s: %s' % (type(err).__name__, err)}
+
     righe = []
     for canale, chi, esito, vv in ris:
         for v in vv:
@@ -209,7 +221,8 @@ def main():
             if c['nome'] not in numeri or c['data'] > numeri[c['nome']]['data']:
                 numeri[c['nome']] = c
             continue
-        g = fl.giudica(t, x['sommario'], x['fonte_dominio'], pet_gia=pf.pet(t + ' ' + x['sommario']) or x['canale'] == 'azienda')
+        g = fl.giudica(t, x['sommario'], x['fonte_dominio'], pet_gia=pf.pet(t + ' ' + x['sommario']) or x['canale'] in ('azienda', 'scienza')
+                       or (x['tema'] == 'ricerca' and bool(ENZIMI.search(t))))
         if not g:
             continue
         candidati.append(dict(x, titolo=t, forte=g[0], nome=g[1]))
@@ -227,7 +240,7 @@ def main():
         'feed': len(fd), 'feed_riusciti': sum(1 for r in fd if r[2] == 'ok'),
         'feed_falliti': sorted(r[1] for r in fd if r[2] != 'ok'),
         'aziende_lette': az_lette, 'aziende_errore': az_errore,
-        'giganti_cina': gc_esiti,
+        'giganti_cina': gc_esiti, 'scienza': sc_esiti,
         'titoli_letti': len(righe), 'titoli_nuovi': nuovi, 'candidati': len(candidati),
     }
     uscita = {'giorno': OGGI.isoformat(), 'dal': DAL.isoformat(),

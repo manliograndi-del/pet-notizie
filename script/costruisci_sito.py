@@ -30,7 +30,11 @@ TEMI = {
             'dentro': 'marchi di acqua e bibite, tasse sulle bibite, lattina, vetro, carta, PEF', 'sezioni': [11, 12, 16]},
     'sal': {'nome': 'Salute e opinione pubblica', 'breve': 'Salute e opinione',
             'dentro': 'richiami, microplastiche, associazioni ambientaliste', 'sezioni': [14, 15]},
+    'sci': {'nome': 'Ricerca e laboratorio', 'breve': 'Ricerca',
+            'dentro': 'studi e risultati di laboratorio: enzimi, riciclo chimico, materiali nuovi', 'sezioni': [6]},
 }
+TIPI_RICERCA = {'lab': 'Laboratorio', 'fab': 'Fabbrica', 'reg': 'Regole'}
+LETTA_RICERCA = '2026-12-14'     # giorno in cui le fonti di sito/ricerca-anni.tsv sono state lette
 AREE = ('eu', 'asia', 'nam', 'lat', 'mea', 'mondo')   # Europa, Asia e Oceania, Nord America, America Latina, Medio Oriente e Africa, più paesi
 ACCESSO = (('parziale', 'in parte a pagamento'), ('pagamento', 'in parte a pagamento'),
            ('anti-robot', 'chiede una verifica'))
@@ -45,6 +49,28 @@ def leggi_json(percorso, vuoto=None):
         return vuoto
     with open(percorso, encoding='utf-8') as f:
         return json.load(f)
+
+
+def leggi_anni(base):
+    """La cronologia della ricerca: sito/ricerca-anni.tsv, una voce per riga (anno, tipo, testo, fonte, indirizzo
+    e, se diverso da LETTA_RICERCA, il giorno di lettura). Ogni voce deve avere la sua fonte."""
+    percorso = os.path.join(base, 'sito', 'ricerca-anni.tsv')
+    if not os.path.exists(percorso):
+        return []
+    anni = {}
+    with open(percorso, encoding='utf-8') as f:
+        for i, riga in enumerate(f, 1):
+            if not riga.strip():
+                continue
+            c = riga.rstrip('\n').split('\t')
+            assert len(c) in (5, 6), 'ricerca-anni.tsv riga %d: %d colonne' % (i, len(c))
+            anno, tipo, testo, fonte, url = c[:5]
+            assert re.fullmatch(r'(19|20)\d\d', anno) and tipo in TIPI_RICERCA, 'ricerca-anni.tsv riga %d: anno o tipo' % i
+            assert testo and fonte and url.startswith('http'), 'ricerca-anni.tsv riga %d: voce senza fonte' % i
+            anni.setdefault(anno, []).append({'k': tipo, 't': testo, 'f': fonte, 'u': url,
+                                              'l': c[5] if len(c) == 6 and c[5] else LETTA_RICERCA})
+    ordine = {'lab': 0, 'fab': 1, 'reg': 2}
+    return [{'anno': a, 'voci': sorted(v, key=lambda x: ordine[x['k']])} for a, v in sorted(anni.items(), reverse=True)]
 
 
 def nota_pulita(nota):
@@ -119,6 +145,10 @@ def main():
             assert str(s) in sezioni, 'pagina %s: sezione %s non è nel registro' % (p['id'], s)
         for fatto in p.get('fatti', []):
             assert fatto['url'].startswith('http') and fatto['letto'], 'fatto senza fonte in ' + p['id']
+        if p['id'] == 'ricerca':
+            anni = leggi_anni(base)
+            if anni:
+                p['anni'] = anni
 
     dati = {'oggi': oggi, 'temi': {k: {c: v[c] for c in ('nome', 'breve', 'dentro')} for k, v in TEMI.items()},
             'notizie': notizie, 'numeri': numeri, 'pagine': pagine, 'fonti': fonti, 'sezioni': sezioni}
