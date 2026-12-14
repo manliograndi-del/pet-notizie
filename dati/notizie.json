@@ -1237,7 +1237,7 @@
  {
   "id": "2026-12-10-itene-visione-artificiale-riciclo",
   "data": "2026-12-10",
-  "tema": "tec",
+  "tema": "sci",
   "area": "eu",
   "paese": "Spagna",
   "titolo": "Spagna: visione artificiale per riciclare meglio PET e polietilene",
@@ -1668,7 +1668,7 @@
  {
   "id": "2026-12-08-polonia-lukasiewicz-pet-plastificanti",
   "data": "2026-12-08",
-  "tema": "tec",
+  "tema": "sci",
   "area": "eu",
   "paese": "Polonia",
   "titolo": "Polonia: dai rifiuti di PET ai plastificanti",
@@ -1703,7 +1703,7 @@
  {
   "id": "2026-12-08-microalghe-enzima-pet",
   "data": "2026-12-08",
-  "tema": "tec",
+  "tema": "sci",
   "area": "mondo",
   "paese": "",
   "titolo": "Microalghe marine come «fabbriche viventi» di un enzima che degrada il PET",
@@ -3428,7 +3428,7 @@
  {
   "id": "2026-11-19-enzimi-pet-passi-avanti",
   "data": "2026-11-19",
-  "tema": "tec",
+  "tema": "sci",
   "area": "mondo",
   "paese": "",
   "titolo": "Enzimi che degradano il PET: più veloci",
@@ -3533,7 +3533,7 @@
  {
   "id": "2026-11-18-corea-catalizzatore-laser-91",
   "data": "2026-11-18",
-  "tema": "tec",
+  "tema": "sci",
   "area": "asia",
   "paese": "Corea del Sud",
   "titolo": "Corea del Sud: un catalizzatore al laser recupera fino al 91% di materie prime dal PET",
@@ -4824,7 +4824,7 @@
  {
   "id": "2026-11-04-unist-luce-calore-riciclo-chimico",
   "data": "2026-11-04",
-  "tema": "tec",
+  "tema": "sci",
   "area": "asia",
   "paese": "Corea del Sud",
   "titolo": "Corea del Sud: luce e 50 °C per trasformare le bottiglie di PET in materie prime",
@@ -5162,7 +5162,7 @@
  {
   "id": "2026-11-01-corea-segatura-alternativa-pet",
   "data": "2026-11-01",
-  "tema": "tec",
+  "tema": "sci",
   "area": "asia",
   "paese": "Corea del Sud",
   "titolo": "Corea del Sud: dalla segatura un'alternativa al PET pura al 99%",
@@ -8167,6 +8167,155 @@
     "titolo": "PET REFINE TECHNOLOGY Fully Redeems Bonds Financed through the Green Fund － PET Chemical Recycling Plant Restart Project Completed as Planned －",
     "lingua": "en",
     "url": "https://www.jeplan.co.jp/en/2026/09/14/21319/"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-03-nature-enzimi-pet-progettati-al-computer",
+  "data": "2026-11-03",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Nature: molti enzimi diversi che scompongono il PET, progettati al computer",
+  "riga": "Lo studio alterna il calcolo e la progettazione ragionata, un passaggio dopo l'altro, per ottenere idrolasi del PET diverse fra loro, pensate per depolimerizzare la plastica.",
+  "fonti": [
+   {
+    "nome": "Nature",
+    "dominio": "nature.com",
+    "data": "2026-11-03",
+    "titolo": "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vdmhCMDU0T3lwV3lmOWZwcm5XMzFsa053a1E1MVZaWllYd0drQlRQWjIzckMxYmlIQkVDQjlIdjlBeTlKeFVHSG1qcW54NmZtNmtzTm5tTGxfa1RIM2RN?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-03-modello-linguistico-proteine-enzimi-pet",
+  "data": "2026-12-03",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Un modello linguistico delle proteine genera enzimi che degradano il PET",
+  "riga": "Secondo un lavoro non ancora rivisto da altri studiosi, addestrare il modello su una sola famiglia di proteine permette di generare enzimi nuovi che funzionano.",
+  "fonti": [
+   {
+    "nome": "bioRxiv",
+    "dominio": "biorxiv.org",
+    "data": "2026-12-03",
+    "titolo": "Family-Specific Protein Language Model Fine-Tuning Enables the Generation of Functional PET-Degrading Enzymes",
+    "lingua": "en",
+    "url": "https://doi.org/10.64898/2026.12.01.769756"
+   }
+  ]
+ },
+ {
+  "id": "2026-10-22-nature-compositi-pet-riciclato-cellulosa",
+  "data": "2026-10-22",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Nature: compositi di PET che sopportano la contaminazione",
+  "riga": "I materiali descritti nello studio si ottengono da PET riciclato e da scarti di cellulosa e tollerano le impurità della materia di partenza.",
+  "fonti": [
+   {
+    "nome": "Nature",
+    "dominio": "nature.com",
+    "data": "2026-10-22",
+    "titolo": "Contamination tolerant poly(ethylene terephthalate) composites from recycled feedstocks and cellulosic waste",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NZTNyN3F6NHlBZThIWWVFcEJNLTdqMTltZVhUaXlGWkJRcnhBbDBIWkZ6MFJzUkptVW9nLUhrd1NkX1RHMkFYUmJ0VGZxdDlvcTZIS2lyZm5qVFNkUWg0?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-18-riciclo-chimico-togliere-colore-bhet",
+  "data": "2026-11-18",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Riciclo chimico: resine porose per togliere il colore al BHET",
+  "riga": "Lo studio, uscito su Waste Management, unisce adsorbimento e fotocatalisi per decolorare il BHET, il prodotto intermedio del riciclo chimico del PET.",
+  "fonti": [
+   {
+    "nome": "Waste Management",
+    "dominio": "sciencedirect.com",
+    "data": "2026-11-18",
+    "titolo": "Macroporous resins for BHET decolorization via synergistic adsorption and photocatalysis in PET chemical recycling",
+    "lingua": "en",
+    "url": "https://doi.org/10.1016/j.wasman.2026.115999"
+   }
+  ]
+ },
+ {
+  "id": "2026-11-01-agenti-nucleanti-pet-riciclato",
+  "data": "2026-11-01",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "PET riciclato: agenti nucleanti scelti e progettati su misura",
+  "riga": "Lo studio, su Polymer Engineering and Science, seleziona sali disodici di acidi organici come nucleanti per l'rPET e ne misura l'effetto su cristallizzazione e proprietà meccaniche.",
+  "fonti": [
+   {
+    "nome": "Polymer Engineering and Science",
+    "dominio": "4spepublications.onlinelibrary.wiley.com",
+    "data": "2026-11-01",
+    "titolo": "Screening and Design of the rPET Nucleating Agents Based on Organic Carboxylate Disodium Salt: Crystallization and Mechanical Properties",
+    "lingua": "en",
+    "url": "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.70828"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-pet-usato-miscele-pbat-film",
+  "data": "2026-12-09",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Dal PET usato a miscele con PBAT per fare film",
+  "riga": "Lo studio, su Polymer Engineering and Science, trasforma PET post-consumo in miscele reattive a base di PBAT destinate ai film.",
+  "fonti": [
+   {
+    "nome": "Polymer Engineering and Science",
+    "dominio": "4spepublications.onlinelibrary.wiley.com",
+    "data": "2026-12-09",
+    "titolo": "Conversion of Post‐Consumer PET Into PBAT‐Based Reactive Blends for Sustainable Film Applications",
+    "lingua": "en",
+    "url": "https://4spepublications.onlinelibrary.wiley.com/doi/10.1002/pen.71074"
+   }
+  ]
+ },
+ {
+  "id": "2026-09-17-lieviti-pet-proteine-biscotti",
+  "data": "2026-09-17",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Lieviti modificati trasformano il PET in ingredienti proteici per biscotti",
+  "riga": "I lieviti lavorano su PET delle bottiglie e scarti agricoli; le prove di assaggio aspettano ancora l'autorizzazione, scrive Nature World News.",
+  "fonti": [
+   {
+    "nome": "Nature World News",
+    "dominio": "natureworldnews.com",
+    "data": "2026-09-17",
+    "titolo": "Engineered Yeast Turns Plastic Bottle Waste into Protein Cookie Ingredients, but Taste Tests Still Await Approval",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRHBhVEhON3VNT0tvREpxSmUzTmN6ejVybUdJZTR3dGh5RldDWFV2YnpDR1FzQ0ZRZ0U4WEY2VEZ0WU9ySFoyMlNNQkVGNnBsWmNXQW5fMklZaDMwdUNJRFMwS3F5V1hPNnJLTjF3ay01YTBCWG1qV3B4NGV4Z0Joek1MWVgyX0tkS1lhQTJ1cThsblpIZkJqV2dCYUlUckFJTXV0WXVhdWd4RElFSUpLaGViaUhfM2pXVWJxUmRVQzdaNzFfdkRCS0Z0SXpia3ZBOTVPdU1UWDRHT2ZiNGxvWUlpdGpWbWZvd3c?oc=5"
+   },
+   {
+    "nome": "SciTechDaily",
+    "dominio": "scitechdaily.com",
+    "data": "2026-09-18",
+    "titolo": "Scientists Turn Plastic Waste Into Protein-Rich Cookies",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObXNjaGVxaVZ6Z0VLekt5V2pzV1lNYURuMnlwTGdJQXE2SE5TeXNlX3dDLTE1aG1zTUEzXzA3S0hrWjZka280SmhFSF9JcjlkU010eG1KeUt0azIzbmdtV3ZXclpsOThHR2o3NmNib2NDRWUwMWMweDFITjh4NE8zXzlmc25YOWM5c1luNkhFVnZNNzNBbWRwNzZ3?oc=5"
+   },
+   {
+    "nome": "Phys.org",
+    "dominio": "phys.org",
+    "data": "2026-08-24",
+    "titolo": "Engineered yeasts help turn PET plastic and crop waste into protein-rich cookies",
+    "lingua": "en",
+    "url": "https://phys.org/news/2026-08-yeasts-pet-plastic-crop-protein.html"
    }
   ]
  }

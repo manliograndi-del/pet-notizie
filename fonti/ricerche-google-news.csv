@@ -59,3 +59,7 @@
 """acqua minerale"" consumi OR vendite","it","IT","consumi"
 "珠海中富 OR 紫江企业","zh-CN","CN","Cina"
 "مصنع عبوات بلاستيكية","ar","SA","Medio Oriente"
+"PETase OR ""PET-degrading enzyme"" OR ""plastic-eating enzyme""","en-US","US","ricerca"
+"PET plastic (depolymerization OR glycolysis OR methanolysis) (study OR researchers)","en-US","US","ricerca"
+"""polyethylene terephthalate"" (researchers OR study OR university OR scientists)","en-US","US","ricerca"
+"PET (""chemical recycling"" OR ""enzymatic recycling"" OR depolymerization) (Carbios OR Eastman OR Loop OR JEPLAN OR revalyu OR gr3n OR Indorama) (plant OR pilot OR demonstration)","en-US","US","ricerca"

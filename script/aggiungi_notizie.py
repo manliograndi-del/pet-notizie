@@ -24,7 +24,7 @@ base = sys.argv[1] if len(sys.argv) > 1 else '.'
 GIORNO = sys.argv[2]
 PROVA = '--prova' in sys.argv
 dt.date.fromisoformat(GIORNO)
-TEMI = ('fab', 'mer', 'ric', 'tec', 'nor', 'cli', 'sal')
+TEMI = ('fab', 'mer', 'ric', 'tec', 'nor', 'cli', 'sal', 'sci')
 AREE = ('eu', 'asia', 'nam', 'lat', 'mea', 'mondo')
 
 _sp = importlib.util.spec_from_file_location('filtro', os.path.join(base, 'script', 'filtro.py'))
