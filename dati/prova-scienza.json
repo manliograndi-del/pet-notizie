@@ -1,0 +1,1300 @@
+{
+ "giorno": "2026-12-14",
+ "dal": "2026-09-14",
+ "fonti": {
+  "OpenAlex": {
+   "tutto": {
+    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   "riciclo chimico": {
+    "conta": 203,
+    "esempi": [
+     {
+      "t": "Kinetically controlled proton removal via bio-inspired hybrid bilayer membrane functionalized electrode for ethylene glycol oxidation to generate C2 products",
+      "d": "2027-01-01",
+      "tipo": "article",
+      "riv": "Faraday Discussions",
+      "doi": "https://doi.org/10.1039/d6fd00077k",
+      "riassunto": true,
+      "paesi": [
+       "HK"
+      ]
+     },
+     {
+      "t": "Separation-free upcycling of waste polyethylene terephthalate into rigid polyurethane foams enabled by MgAl layered double hydroxide",
+      "d": "2027-01-01",
+      "tipo": "article",
+      "riv": "Journal of Materials Chemistry A",
+      "doi": "https://doi.org/10.1039/d6ta09422h",
+      "riassunto": true,
+      "paesi": [
+       "CN"
+      ]
+     },
+     {
+      "t": "Unveiling the molecular-level mechanism of water-induced deactivation in TBD-catalyzed PET glycolysis",
+      "d": "2026-12-12",
+      "tipo": "article",
+      "riv": "Waste Management",
+      "doi": "https://doi.org/10.1016/j.wasman.2026.116032",
+      "riassunto": false,
+      "paesi": [
+       "CN"
+      ]
+     },
+     {
+      "t": "Conversions of Polyesters through Transesterification with Alcohols Using Cp′TiCl3 Catalysts: Efficient Conversions of Textile Wastes to Monomers and Polymers",
+      "d": "2026-12-12",
+      "tipo": "article",
+      "riv": "JACS Au",
+      "doi": "https://doi.org/10.1021/jacsau.6c01540",
+      "riassunto": true,
+      "paesi": [
+       "JP"
+      ]
+     },
+     {
+      "t": "ISOLATION OF BIS(2-HYDROXYETHYL) TEREPHTHALATE AND TEREPHTHALATE DERIVATIVES FROM SECONDARY POLYETHYLENETEREPHTHALATE ALCOHOLYSIS PRODUCTS USING DIFFERENT GLYCO",
+      "d": "2026-12-12",
+      "tipo": "article",
+      "riv": "Technical science and innovation",
+      "doi": "https://doi.org/10.59048/2181-1180.1916",
+      "riassunto": true,
+      "paesi": [
+       "UZ"
+      ]
+     },
+     {
+      "t": "Upcycling polyethylene terephthalate into Cu-MOF-derived carbon catalyst for enhanced peroxymonosulfate activation in water purification",
+      "d": "2026-12-11",
+      "tipo": "article",
+      "riv": "Journal of Water Process Engineering",
+      "doi": "https://doi.org/10.1016/j.jwpe.2026.111389",
+      "riassunto": false,
+      "paesi": [
+       "CN"
+      ]
+     },
+     {
+      "t": "Microbial approaches to microplastic degradation: a critical review of evidence, mechanisms, and translational challenges",
+      "d": "2026-12-11",
+      "tipo": "article",
+      "riv": "Journal of Hazardous Materials Advances",
+      "doi": "https://doi.org/10.1016/j.hazadv.2026.101866",
+      "riassunto": true,
+      "paesi": [
+       "BD"
+      ]
+     },
+     {
+      "t": "Synthesis of plate-like Mg8Sc2(OH)20CO3 layered double hydroxide and its derived catalyst for upcycling waste PET",
+      "d": "2026-12-10",
+      "tipo": "article",
+      "riv": "Fuel",
+      "doi": "https://doi.org/10.1016/j.fuel.2026.142682",
+      "riassunto": false,
+      "paesi": [
+       "CN"
+      ]
+     },
+     {
+      "t": "The Role of Ideonella sakaiensis in PET Biodegradation and Its Potential for Aquatic Plastic Pollution Mitigation",
+      "d": "2026-12-10",
+      "tipo": "article",
+      "riv": "Microbiology Research",
+      "doi": "https://doi.org/10.3390/microbiolres17120253",
+      "riassunto": true,
+      "paesi": [
+       "TR"
+      ]
+     },
+     {
+      "t": "Enzymatic Hydrolysis of High‐Crystallinity Polyethylene Terephthalate by Solvent‐Precipitation",
+      "d": "2026-12-10",
+      "tipo": "article",
+      "riv": "ChemSusChem",
+      "doi": "https://doi.org/10.1002/cssc.71278",
+      "riassunto": true,
+      "paesi": [
+       "DE",
+       "DK"
+      ]
+     },
+     {
+      "t": "Synthesis, characterization, thermal analysis, DFT studies, molecular docking, and biological evaluation of new binuclear Ni(I), Cu(II), Zn(II), and Fe(III) com",
+      "d": "2026-12-09",
+      "tipo": "article",
+      "riv": "Journal of Molecular Structure",
+      "doi": "https://doi.org/10.1016/j.molstruc.2026.148343",
+      "riassunto": false,
+      "paesi": [
+       "EG",
+       "SA"
+      ]
+     },
+     {
+      "t": "Analysis of chemical recycling processes of insulating nonwoven materials made from polyethylene terephthalate",
+      "d": "2026-12-07",
+      "tipo": "dissertation",
+      "riv": "University of Maribor digital library (University of Maribor)",
+      "doi": null,
+      "riassunto": true,
+      "paesi": []
+     }
+    ]
+   },
+   "enzimi": {
+    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   "riciclo meccanico e rPET": {
+    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   "bottiglie e preforme": {
+    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   "contatto con alimenti": {
+    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   "barriera e proprieta": {
+    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   "concorrenti (PEF, bio-PET)": {
+    "errore": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   "riviste": [
+    [
+     "Zenodo (CERN European Organization for Nuclear Research)",
+     44
+    ],
+    [
+     "Polymers",
+     21
+    ],
+    [
+     "Chemical Engineering Journal",
+     19
+    ],
+    [
+     "Research Square",
+     19
+    ],
+    [
+     "Scientific Reports",
+     18
+    ],
+    [
+     "Elsevier eBooks",
+     18
+    ],
+    [
+     "Journal of environmental chemical engineering",
+     17
+    ],
+    [
+     "ACS Sustainable Chemistry & Engineering",
+     13
+    ],
+    [
+     "ChemRxiv",
+     13
+    ],
+    [
+     "Polymer Degradation and Stability",
+     12
+    ],
+    [
+     "Journal of Hazardous Materials",
+     11
+    ],
+    [
+     "Waste Management",
+     10
+    ],
+    [
+     "Environmental Pollution",
+     9
+    ],
+    [
+     "Microplastics",
+     9
+    ],
+    [
+     "Environmental Science & Technology",
+     8
+    ],
+    [
+     "Angewandte Chemie International Edition",
+     8
+    ],
+    [
+     "Applied Catalysis B: Environmental",
+     7
+    ],
+    [
+     "Materials",
+     7
+    ],
+    [
+     "RSC Advances",
+     7
+    ],
+    [
+     "Microplastics and Nanoplastics",
+     7
+    ],
+    [
+     "Journal of Hazardous Materials Advances",
+     7
+    ],
+    [
+     "bioRxiv (Cold Spring Harbor Laboratory)",
+     7
+    ],
+    [
+     "Separation and Purification Technology",
+     7
+    ],
+    [
+     "Environmental Science and Pollution Research",
+     7
+    ],
+    [
+     "Water",
+     6
+    ],
+    [
+     "Microchemical Journal",
+     6
+    ],
+    [
+     "Polymer",
+     6
+    ],
+    [
+     "Angewandte Chemie",
+     6
+    ],
+    [
+     "ACS Omega",
+     6
+    ],
+    [
+     "Talanta",
+     5
+    ],
+    [
+     "Polymer Composites",
+     5
+    ],
+    [
+     "Fuel",
+     5
+    ],
+    [
+     "Analytical Chemistry",
+     5
+    ],
+    [
+     "ChemSusChem",
+     5
+    ],
+    [
+     "Regional Studies in Marine Science",
+     5
+    ],
+    [
+     "Materials Today Communications",
+     5
+    ],
+    [
+     "Chemical Engineering Science",
+     5
+    ],
+    [
+     "Processes",
+     5
+    ],
+    [
+     "Applied Sciences",
+     5
+    ],
+    [
+     "ACS Applied Polymer Materials",
+     5
+    ]
+   ],
+   "tipi": "HTTPError: HTTP Error 429: Too Many Requests",
+   "paesi": [
+    [
+     "China",
+     345
+    ],
+    [
+     "India",
+     126
+    ],
+    [
+     "United States",
+     91
+    ],
+    [
+     "South Korea",
+     64
+    ],
+    [
+     "Indonesia",
+     53
+    ],
+    [
+     "Turkey",
+     43
+    ],
+    [
+     "United Kingdom",
+     41
+    ],
+    [
+     "Brazil",
+     37
+    ],
+    [
+     "Japan",
+     36
+    ],
+    [
+     "Nigeria",
+     35
+    ],
+    [
+     "Spain",
+     34
+    ],
+    [
+     "Germany",
+     32
+    ],
+    [
+     "France",
+     30
+    ],
+    [
+     "Italy",
+     30
+    ],
+    [
+     "Malaysia",
+     30
+    ],
+    [
+     "Canada",
+     29
+    ],
+    [
+     "Russia",
+     28
+    ],
+    [
+     "Saudi Arabia",
+     27
+    ],
+    [
+     "Australia",
+     26
+    ],
+    [
+     "Mexico",
+     23
+    ],
+    [
+     "Thailand",
+     19
+    ],
+    [
+     "Pakistan",
+     16
+    ],
+    [
+     "Taiwan",
+     16
+    ],
+    [
+     "Hong Kong",
+     15
+    ],
+    [
+     "Poland",
+     15
+    ],
+    [
+     "Iran",
+     14
+    ],
+    [
+     "Czechia",
+     13
+    ],
+    [
+     "Portugal",
+     13
+    ],
+    [
+     "Bangladesh",
+     12
+    ],
+    [
+     "Algeria",
+     10
+    ],
+    [
+     "Ethiopia",
+     10
+    ],
+    [
+     "Greece",
+     10
+    ],
+    [
+     "Kazakhstan",
+     10
+    ],
+    [
+     "Sweden",
+     10
+    ],
+    [
+     "Singapore",
+     10
+    ],
+    [
+     "Denmark",
+     9
+    ],
+    [
+     "Egypt",
+     9
+    ],
+    [
+     "Iraq",
+     9
+    ],
+    [
+     "Romania",
+     9
+    ],
+    [
+     "Belgium",
+     8
+    ]
+   ],
+   "ultimi 7 giorni": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "Crossref": {
+   "articoli": {
+    "totale dichiarato": 1108,
+    "letti": 100,
+    "con PET nel titolo": 37,
+    "con riassunto": 2,
+    "esempi": [
+     {
+      "t": "Biological Degradation of Polyethylene Terephthalate (PET) by Bacillus and Pseudomonas Species: A Review",
+      "riv": "Egyptian Journal of Medical Microbiology",
+      "d": "2027-7-1",
+      "doi": "10.21608/ejmm.2026.494960.2479"
+     },
+     {
+      "t": "Dual cation doping enables electrochemical surface reconstruction of nickel sulfide via electronic structure modulation toward electrocatalytic polyethylene ter",
+      "riv": "Journal of Colloid and Interface Science",
+      "d": "2027-4",
+      "doi": "10.1016/j.jcis.2026.142041"
+     },
+     {
+      "t": "Efficient and sustainable neutron-shielding composites based on recycled polyethylene terephthalate (r-PET) with metal oxides and boric acid (H3BO3) for attenua",
+      "riv": "Radiation Physics and Chemistry",
+      "d": "2027-4",
+      "doi": "10.1016/j.radphyschem.2026.114630"
+     },
+     {
+      "t": "Performance assessment of a solar-driven system for polyethylene terephthalate supercritical water gasification integrated with seawater desalination to produce",
+      "riv": "Fuel",
+      "d": "2027-3",
+      "doi": "10.1016/j.fuel.2026.141840"
+     },
+     {
+      "t": "Enhanced photocatalytic upcycling of polyethylene terephthalate into hydrogen fuel using S-scheme g-C3N4/WO3 heterojunction",
+      "riv": "Materials Science in Semiconductor Processing",
+      "d": "2027-3",
+      "doi": "10.1016/j.mssp.2026.111486"
+     },
+     {
+      "t": "Cosolvent-assisted enzymatic hydrolysis of di(2-ethylhexyl) terephthalate, a PET alcoholysis product, to terephthalic acid",
+      "riv": "Biochemical Engineering Journal",
+      "d": "2027-3",
+      "doi": "10.1016/j.bej.2026.110503"
+     },
+     {
+      "t": "Upcycling PET Waste into Cu (II)- and Zn (II)‐Terephthalate Metal‐Organic Frameworks: Synthesis and Anticancer Activity Against A549 Cells",
+      "riv": "Biochemical Engineering Journal",
+      "d": "2027-3",
+      "doi": "10.1016/j.bej.2026.110496"
+     },
+     {
+      "t": "Dislocation-engineered NiO for efficient polyethylene terephthalate upcycling coupled with hydrogen production",
+      "riv": "Applied Catalysis B: Environment and Energy",
+      "d": "2027-3",
+      "doi": "10.1016/j.apcatb.2026.127478"
+     },
+     {
+      "t": "Synthesis, characterization, thermal analysis, DFT studies, molecular docking, and biological evaluation of new binuclear Ni(I), Cu(II), Zn(II), and Fe(III) com",
+      "riv": "Journal of Molecular Structure",
+      "d": "2027-3",
+      "doi": "10.1016/j.molstruc.2026.148343"
+     },
+     {
+      "t": "Oxygen-bridged Zn single-atoms and ZnO sub-nanocluster for efficient depolymerization of waste polyethylene terephthalate",
+      "riv": "Applied Catalysis B: Environment and Energy",
+      "d": "2027-3",
+      "doi": "10.1016/j.apcatb.2026.127524"
+     },
+     {
+      "t": "Electro-upcycling of polyethylene terephthalate plastic using NiFe-oxalate derived electrocatalysts",
+      "riv": "Fuel",
+      "d": "2027-3",
+      "doi": "10.1016/j.fuel.2026.142343"
+     },
+     {
+      "t": "Highly selective depolymerization of polyethylene terephthalate plastic via Au/attapulgite dual-site synergy",
+      "riv": "Journal of Colloid and Interface Science",
+      "d": "2027-3",
+      "doi": "10.1016/j.jcis.2026.141848"
+     }
+    ]
+   },
+   "preprint": {
+    "totale dichiarato": 40,
+    "letti": 40,
+    "con PET nel titolo": 7,
+    "con riassunto": 6,
+    "esempi": [
+     {
+      "t": "Comparative Evaluation of Recycled Polyethylene Terephthalate and High-Density Polyethylene in Hot-Mix Asphalt Mixtures",
+      "riv": "Springer Science and Business Media LLC",
+      "d": "2026-12-11",
+      "doi": "10.21203/rs.3.rs-10974869/v1"
+     },
+     {
+      "t": "Flame retardant poly(ionic liquid) coating for polyethylene terephthalate fabrics: Improving anti-dripping performance with silica-containing flame retardant",
+      "riv": "Springer Science and Business Media LLC",
+      "d": "2026-11-19",
+      "doi": "10.21203/rs.3.rs-11286132/v1"
+     },
+     {
+      "t": "Late Fluorescence Goes First: Dose-Resolved Suppression in Time-Gated Raman Spectroscopy of Recycled Poly(ethylene terephthalate)",
+      "riv": "American Chemical Society (ACS)",
+      "d": "2026-11-12",
+      "doi": "10.26434/chemrxiv.15012088/v1"
+     },
+     {
+      "t": "Comparative Assessment of Degradation Pathways for Enzymatic Degradation of Polybutylene Terephthalate (PBT) and Polyethylene Terephthalate (PET) and their Degr",
+      "riv": "American Chemical Society (ACS)",
+      "d": "2026-11-11",
+      "doi": "10.26434/chemrxiv.15011977/v1"
+     },
+     {
+      "t": "New approach for deciphering polyethylene terephthalate (PET)-based plastics’ diols: Application on PET daily-life packaging objects paving their chemical modif",
+      "riv": "American Chemical Society (ACS)",
+      "d": "2026-10-8",
+      "doi": "10.26434/chemrxiv.15010082/v1"
+     },
+     {
+      "t": "Analysis of the Effect of Adding PET (Polyethylene Terephthalate) Plastic Waste to a Laston Aus (AC-WC) Mixture Using the Marshall Method",
+      "riv": "Universitas Muhammadiyah Sidoarjo",
+      "d": "2026-9-29",
+      "doi": "10.21070/ups.12457"
+     },
+     {
+      "t": "Crowding-induced interfacial aggregation underlies enzyme concentration-dependent inhibition during poly(ethylene terephthalate) depolymerization",
+      "riv": "American Chemical Society (ACS)",
+      "d": "2026-9-21",
+      "doi": "10.26434/chemrxiv.15009159/v1"
+     }
+    ]
+   },
+   "EFSA Journal": [
+    [
+     "Safety assessment of the process EREMA_VACUREMA MPR used to recycle post‐consumer PET into food contact materials",
+     "10.2903/j.efsa.2026.10394"
+    ]
+   ]
+  },
+  "Europe PMC": {
+   "articoli": {
+    "conta": 261,
+    "esempi": [
+     {
+      "t": "A novel, cost-efficient and sinusoidal voltage-based amperometric biosensor integrated into a 3D-printed microfluidic system for glucose determination in untrea",
+      "riv": "Talanta",
+      "d": "2026-10-31",
+      "doi": "10.1016/j.talanta.2026.130875"
+     },
+     {
+      "t": "Unified alcoholysis-GC-MS/MS for simultaneous differentiation and quantification of polyester microplastics in water.",
+      "riv": "Talanta",
+      "d": "2026-10-23",
+      "doi": "10.1016/j.talanta.2026.130822"
+     },
+     {
+      "t": "Enzyme-driven fluorescence quantification of micro and nanoplastics.",
+      "riv": "Talanta",
+      "d": "2026-09-22",
+      "doi": "10.1016/j.talanta.2026.130659"
+     },
+     {
+      "t": "Evaluating the impact of digestion pre-treatments on microplastics using NIR spectroscopy.",
+      "riv": "Talanta",
+      "d": "2026-09-18",
+      "doi": "10.1016/j.talanta.2026.130621"
+     },
+     {
+      "t": "ABS and PETG as candidate materials for 3D-printed mammography phantoms: Physical and radiological characterization and assessment of TLD-indicated air kerma as",
+      "riv": "Appl Radiat Isot",
+      "d": "2026-11-21",
+      "doi": "10.1016/j.apradiso.2026.113131"
+     },
+     {
+      "t": "Experimental benchmarking of Geant4 electromagnetic physics lists for X-ray transmission and relative air-kerma profiles in 3D-Printed ABS and PETG mammography ",
+      "riv": "Appl Radiat Isot",
+      "d": "2026-11-19",
+      "doi": "10.1016/j.apradiso.2026.113112"
+     },
+     {
+      "t": "Deep learning-guidedtacpromoter engineering for efficient functional expression of PET hydrolase inEscherichia coli.",
+      "riv": "Enzyme Microb Technol",
+      "d": "2026-11-15",
+      "doi": "10.1016/j.enzmictec.2026.111002"
+     },
+     {
+      "t": "Fabrication of gold nanostars for SERS detection of microplastics in water.",
+      "riv": "Spectrochim Acta A Mol Biomol Spectrosc",
+      "d": "2026-10-06",
+      "doi": "10.1016/j.saa.2026.128946"
+     },
+     {
+      "t": "Potential mechanisms linking polyethylene terephthalate microplastic-associated exposure factors to abnormal biomineralization.",
+      "riv": "Comput Biol Chem",
+      "d": "2026-09-28",
+      "doi": "10.1016/j.compbiolchem.2026.109449"
+     },
+     {
+      "t": "Biological collagen matrix membrane augmentation of an overlayed and interlocked non-woven polyethylene terephthalate patch for rotator cuff repair was not asso",
+      "riv": "JSES Int",
+      "d": "2026-10-17",
+      "doi": "10.1016/j.jseint.2026.101811"
+     },
+     {
+      "t": "Macroporous resins for BHET decolorization via synergistic adsorption and photocatalysis in PET chemical recycling.",
+      "riv": "Waste Manag",
+      "d": "2026-11-18",
+      "doi": "10.1016/j.wasman.2026.115999"
+     },
+     {
+      "t": "Sex-related biochemical response to chronic microplastic exposure in the reef-building polychaete Sabellaria spinulosa (Leuckart, 1849).",
+      "riv": "Mar Pollut Bull",
+      "d": "2026-11-17",
+      "doi": "10.1016/j.marpolbul.2026.120596"
+     }
+    ]
+   },
+   "preprint": {
+    "errore": "TimeoutError: The read operation timed out"
+   }
+  },
+  "arXiv": {
+   "conta": 4,
+   "esempi": [
+    [
+     "2026-12-08",
+     "Detecting and Mitigating Shape-Induced Bias in Scattering-Based Microplastic Characterization"
+    ],
+    [
+     "2026-12-07",
+     "Microwave-Induced Formation of Gold Nanoparticles on CVD-Grown Graphene for Flexible Transparent Electrodes"
+    ],
+    [
+     "2026-11-10",
+     "Optical characterization of microcellular PET and crystallized PEN reflectors in liquid argon for LEGEND-1000"
+    ],
+    [
+     "2026-09-18",
+     "Mechanical Activation of Terahertz Tunneling in Metallic Nanogaps"
+    ]
+   ]
+  },
+  "riviste / Polymers (MDPI)": {
+   "voci": 100,
+   "con PET": 6,
+   "esempi PET": [
+    [
+     "Valorization of Waste Water Bottles and Discarded Date Palm Leaves as Waste-Derived Polymer Composites for Thermal Insulation and Sound Absorption",
+     "2026-12-13"
+    ],
+    [
+     "Machinability of MEX-Printed Carbon Fiber-Reinforced PET Composites in an Additive&amp;ndash;Subtractive Manufacturing Route: A Comparative Study of Dry and Compressed-Ai",
+     "2026-12-12"
+    ],
+    [
+     "Low-Impact Wool Coloration Through DES-Assisted Madder Dyeing and Plasma&amp;ndash;Chitosan Surface Modification",
+     "2026-12-11"
+    ],
+    [
+     "Bio-Based PLA/PBAT Hot-Melt Adhesive Film for Selective Separation of Textile-Foam Laminates",
+     "2026-12-11"
+    ],
+    [
+     "Valorization of Plastic Waste in Lignocellulosic Particleboards: Materials, Performance, Challenges, and Future Perspectives",
+     "2026-12-07"
+    ],
+    [
+     "A Recoverable Iron-Based Metal&amp;ndash;Organic Framework/Polyethylene Terephthalate Geotextile Composite for Batch Adsorption of Pb(II) and Cd(II)",
+     "2026-12-06"
+    ]
+   ],
+   "prima voce": [
+    "Development of Hybrid Nanodevices Based on Chitosan/Hyaluronic Acid/Folic Acid&amp;mdash;Carbon Dots for Therapeutic Applications in Pulmonary Infections",
+    "2026-12-14"
+   ]
+  },
+  "riviste / Recycling (MDPI)": {
+   "voci": 100,
+   "con PET": 8,
+   "esempi PET": [
+    [
+     "Early-Age Physical and Mechanical Performance of Cement Mortars Containing PET Bottle and Polyethylene Bag Waste",
+     "2026-12-12"
+    ],
+    [
+     "Candidate Surrogate Markers for Screening Recycled Polyolefins: Associations Between Printing Ink-Related Migrants and Ames-MPFTM Test Outcomes in Strain TA98 (+S9)",
+     "2026-12-08"
+    ],
+    [
+     "Post-Design Integration of Recycled PET into Hot Mix Asphalt: Preserved Binder Dosage and a Stiffness Gain Independent of Binder Content",
+     "2026-11-26"
+    ],
+    [
+     "Thermal Processing Window Evaluation of an Uncompatibilized PET/HDPE Blend for Sustainable Applications: A Factorial Mechanical Characterization",
+     "2026-10-15"
+    ],
+    [
+     "Property Recovery in Thermo-Mechanically Recycled Polyester Textiles via Virgin Material Addition and PBO Chain Extension",
+     "2026-10-08"
+    ],
+    [
+     "The Energy and Environmental Tradeoffs of Upcycling Waste Plastics via 3D Printing",
+     "2026-09-25"
+    ],
+    [
+     "Integrating Sustainable Recycling Practices into Mechanical&amp;ndash;Electrical and Industrial Engineering Education Programs: Sustainable PET Bottle Recycling",
+     "2026-08-19"
+    ],
+    [
+     "Improving the Performance of Recycled Multilayer PET Through Reactive Compatibilization Strategies",
+     "2026-08-07"
+    ]
+   ],
+   "prima voce": [
+    "Polyphenol Recovery from Liquid and Solid Olive Mill Wastewater and Pomace: A Comprehensive Review of Pathways to Circular Bio-Economy and Sustainability",
+    "2026-12-12"
+   ]
+  },
+  "riviste / Polymer Degradation and Stability": {
+   "voci": 37,
+   "con PET": 2,
+   "esempi PET": [
+    [
+     "A closed loop recycling strategy: Selective upcycling of waste PET/cotton fabrics into a core-shell MOF-based flame-retardant toward recyclable and fire-safe PET",
+     ""
+    ],
+    [
+     "A thermostable cutinase <em>Sc</em>Cut with a distinct scissor-like substrate-binding cleft enables high-efficiency PET depolymerization",
+     ""
+    ]
+   ],
+   "prima voce": [
+    "Solvent-driven morphological changes on cellulose acetate membrane with controllable structure via non-solvent induced phase separation",
+    ""
+   ]
+  },
+  "riviste / Waste Management": {
+   "voci": 85,
+   "con PET": 4,
+   "esempi PET": [
+    [
+     "Unveiling the molecular-level mechanism of water-induced deactivation in TBD-catalyzed PET glycolysis",
+     ""
+    ],
+    [
+     "Shear-controlled separation of PET/HDPE blend wastes for high-purity PET recovery in mechanical recycling",
+     ""
+    ],
+    [
+     "Macroporous resins for BHET decolorization via synergistic adsorption and photocatalysis in PET chemical recycling",
+     ""
+    ],
+    [
+     "The role of rubber and label disruptors in the re-processing of polyester from PET-rich textile Wastes",
+     ""
+    ]
+   ],
+   "prima voce": [
+    "Waste management towards a post-fossil society – an environmental perspective",
+    ""
+   ]
+  },
+  "riviste / Resources, Conservation and Recycling": {
+   "voci": 47,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "Interprovincial agricultural trade drives intensifying polarization of ecological resource pressure in China",
+    ""
+   ]
+  },
+  "riviste / Food Packaging and Shelf Life": {
+   "voci": 67,
+   "con PET": 2,
+   "esempi PET": [
+    [
+     "Biodegradable poly(butylene adipate-co-terephthalate)/thermoplastic starch–zinc oxide active sachets for moisture management, carbon dioxide generation, and microbial gro",
+     ""
+    ],
+    [
+     "Multifunctional MIP-202 via postsynthetic halamination enhances interfacial, crystallization, and antibacterial properties of poly(lactic acid)/poly(butylene adipate-co-t",
+     ""
+    ]
+   ],
+   "prima voce": [
+    "Novel activated cellulosic bilayer composite as a scaffold for developing direct-contact food spoilage monitoring devices",
+    ""
+   ]
+  },
+  "riviste / Polymer (Elsevier)": {
+   "voci": 100,
+   "con PET": 4,
+   "esempi PET": [
+    [
+     "Surface-initiated PET-RAFT fabrication of P(DEMMP-<em>b</em>-POSS) nanocoatings on polyester fabrics for flame retardancy, melt-dripping resistance, and smoke suppression",
+     ""
+    ],
+    [
+     "Polydopamine-mediated anchoring of metal ions on graphitic carbon nitride: The interfacial synergy for enhancing the flame retardancy of poly (butylene adipate-Co-terepht",
+     ""
+    ],
+    [
+     "Poly(ethylene terephthalate): Solid-state polymerization and the role of cyclization",
+     ""
+    ],
+    [
+     "Drawing-induced interfacial voids regulate selective blue-light scattering and blue undertone in in-situ polymerized polyethylene terephthalate/carbon black fibers",
+     ""
+    ]
+   ],
+   "prima voce": [
+    "Thermal, viscometric, and tribological behaviors of synthetic lubricants from 5-<em>n</em>-hexyl-2-norbornene oligomers: The role of molecular weight",
+    ""
+   ]
+  },
+  "riviste / Packaging Technology and Science": {
+   "voci": 26,
+   "con PET": 2,
+   "esempi PET": [
+    [
+     "Starch/PBAT Composite Films With Hybrid Silicates: Structure–Property Relationships and Application in Cherry Modified‐Atmosphere Packaging",
+     "Mon, 07 Dec 2026 08:25:10"
+    ],
+    [
+     "Extrusion Blow‐Moulded Oregano Essential Oil/Poly(butylene adipate‐co‐terephthalate) Functional Films for Citrus Preservation",
+     "Sun, 01 Nov 2026 21:31:33"
+    ]
+   ],
+   "prima voce": [
+    "Corrigendum to ‘Amidated Pectin/Gelatin‐Based Films Containing Black Rice Anthocyanins and Their Coating Preservation Effect on Seriola aureovittata Fillets’",
+    "Wed, 09 Dec 2026 17:09:34"
+   ]
+  },
+  "riviste / Journal of Applied Polymer Science": {
+   "voci": 108,
+   "con PET": 3,
+   "esempi PET": [
+    [
+     "Effect of Poly(Trimethylene Terephthalate) In Situ Fibrillation and Selective Localization of β‐Nucleating Agent on the Microcellular Foaming Behavior and Mechanical Prop",
+     "Mon, 07 Dec 2026 21:57:00"
+    ],
+    [
+     "Stable Helical Crimp Formation in PET/PA6 Bicomponent Filaments via Hygrothermally Enhanced Shrinkage Mismatch",
+     "Mon, 07 Dec 2026 06:38:11"
+    ],
+    [
+     "Sustainable Low‐Temperature Dyeing of Polyester Enabled by Deep Eutectic Solvent Pretreatment",
+     "Mon, 07 Dec 2026 06:38:11"
+    ]
+   ],
+   "prima voce": [
+    "Room‐Temperature‐Curable Flexible Epoxy Resins With Improved Cryogenic and γ‐Irradiation Stability",
+    "Fri, 11 Dec 2026 20:07:06"
+   ]
+  },
+  "riviste / Polymer Engineering and Science": {
+   "voci": 120,
+   "con PET": 10,
+   "esempi PET": [
+    [
+     "Multi‐Scale Structure and Property Regulation of Large‐Diameter PET Monofilaments via Drawing Ratio Distribution at Different Stages",
+     "Fri, 11 Dec 2026 05:46:01"
+    ],
+    [
+     "Conversion of Post‐Consumer PET Into PBAT‐Based Reactive Blends for Sustainable Film Applications",
+     "Wed, 09 Dec 2026 03:18:05"
+    ],
+    [
+     "Preparation and Characterization of Poly(Butylene Adipate‐Co‐Terephthalate)‐Based Biocomposites Filled With Hemp Flour for a Sustainable Production",
+     "Wed, 09 Dec 2026 03:04:16"
+    ],
+    [
+     "Enhancing the Mechanical and Tribological Performance of 3D‐Printed Recycled PET via Salt Remelting Process",
+     "Tue, 01 Dec 2026 23:32:26"
+    ],
+    [
+     "Design, Preparation, and Properties of Toughened, Flame Retardant, and Weather Resistant Polylactic Acid/PBAT Composites Based on Bio‐Derived Functional Auxiliaries",
+     "Sun, 22 Nov 2026 22:52:21"
+    ],
+    [
+     "Impact of Dye and Auxiliary Structures on Vapor Decolorization and Closed‐Loop Recycling of Waste PET Textiles",
+     "Sun, 01 Nov 2026 00:00:00"
+    ],
+    [
+     "Polybutylene Adipate Terephthalate Meltblown Nonwoven With Annular Meltblown Die: Processability and Structure–Property Relationship",
+     "Sun, 01 Nov 2026 00:00:00"
+    ],
+    [
+     "Screening and Design of the rPET Nucleating Agents Based on Organic Carboxylate Disodium Salt: Crystallization and Mechanical Properties",
+     "Sun, 01 Nov 2026 00:00:00"
+    ]
+   ],
+   "prima voce": [
+    "Tailoring the Size and Composition of Core‐Shell Rubber for Poly(Methyl Methacrylate)‐Based Composites With Balanced Transparency and Toughness",
+    "Sat, 12 Dec 2026 03:16:31"
+   ]
+  },
+  "riviste / EFSA Journal": {
+   "voci": 14,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "Plain language summary of the European Union One Health 2025 Zoonoses Report",
+    "Thu, 10 Dec 2026 19:19:13"
+   ]
+  },
+  "riviste / ACS Sustainable Chemistry and Engineering": {
+   "errore": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "riviste / Green Chemistry (RSC)": {
+   "voci": 4,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "Unveiling surface evolution of vanadium nitride during ammonia synthesis at atmospheric pressure",
+    "Fri, 11 Dec 2026 00:00:00"
+   ]
+  },
+  "riviste / Food Additives and Contaminants A": {
+   "voci": 51,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "Aggregate risk assessment of bisphenols A, S, and F among the general Korean population",
+    "2026-10-06T01:22:40Z"
+   ]
+  },
+  "riviste / Nature (cerca)": {
+   "errore": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "riviste / ChemRxiv (cerca)": {
+   "errore": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "notizie di scienza / Phys.org (cerca)": {
+   "voci": 30,
+   "con PET": 7,
+   "esempi PET": [
+    [
+     "New approach boosts plastic-eating enzyme's activity nearly tenfold",
+     "Tue, 10 Nov 2026 16:00:26"
+    ],
+    [
+     "Lab-aged microplastics enable tests of interactions with contaminants",
+     "Thu, 29 Oct 2026 22:20:01"
+    ],
+    [
+     "Microplastics fall across rural Switzerland, adding over 200 tons yearly to land and water",
+     "Fri, 11 Sep 2026 17:00:01"
+    ],
+    [
+     "Engineered yeasts help turn PET plastic and crop waste into protein-rich cookies",
+     "Mon, 24 Aug 2026 05:00:07"
+    ],
+    [
+     "Innovative recycling method can convert waste PET into high-quality raw materials and clean hydrogen",
+     "Fri, 20 Mar 2026 13:30:04"
+    ],
+    [
+     "'Plastic-eating' fusion enzyme improves polyester textile recycling",
+     "Fri, 20 Mar 2026 13:20:01"
+    ],
+    [
+     "Selective PET recycling: Iron catalyst and alcohols convert bottles and textiles into valuable compounds",
+     "Sat, 15 Nov 2025 11:10:03"
+    ]
+   ],
+   "prima voce": [
+    "Chemists find that bond-breaking reactions have a surprising preference for loops",
+    "Wed, 02 Dec 2026 18:20:06"
+   ]
+  },
+  "notizie di scienza / Phys.org polimeri": {
+   "voci": 30,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
+    "Sat, 12 Dec 2026 18:30:01"
+   ]
+  },
+  "notizie di scienza / EurekAlert chimica": {
+   "errore": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "notizie di scienza / ScienceDaily riciclo": {
+   "voci": 60,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "A popular superfood could help fight vitamin B12 deficiency",
+    "Thu, 10 Dec 2026 06:35:19"
+   ]
+  },
+  "notizie di scienza / Chemistry World": {
+   "errore": "non è un feed (not well-formed (invalid token): line 16, column 102), 84533 byte, inizio: \r\n<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n\t<meta charset=\"utf-8\">\r\n<link rel="
+  },
+  "notizie di scienza / C&EN": {
+   "voci": 390,
+   "con PET": 1,
+   "esempi PET": [
+    [
+     "Business Watch: US reinstates grant for Eastman PET recycling plant, and more",
+     "03 Nov 2026 19:30:09 +000"
+    ]
+   ],
+   "prima voce": [
+    "‘Biochemistry’ names next editor in chief",
+    "11 Dec 2026 23:00:02 +000"
+   ]
+  },
+  "notizie di scienza / GN: PETase / enzyme": {
+   "voci": 8,
+   "con PET": 1,
+   "esempi PET": [
+    [
+     "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization - Nature",
+     "Tue, 03 Nov 2026 08:00:00"
+    ]
+   ],
+   "prima voce": [
+    "New approach boosts plastic-eating enzyme's activity nearly tenfold - Phys.org",
+    "Tue, 10 Nov 2026 08:00:00"
+   ]
+  },
+  "notizie di scienza / GN: researchers PET": {
+   "voci": 45,
+   "con PET": 5,
+   "esempi PET": [
+    [
+     "Contamination tolerant poly(ethylene terephthalate) composites from recycled feedstocks and cellulosic waste - Nature",
+     "Thu, 22 Oct 2026 07:00:00"
+    ],
+    [
+     "Polyethylene Terephthalate Market Size, Share, Trends 2036 - Future Market Insights",
+     "Fri, 06 Nov 2026 08:00:00"
+    ],
+    [
+     "Chemically Treated PET Microplastics Alter Soil Responses and Reduce Maize Biomass - Bioengineer.org",
+     "Sat, 28 Nov 2026 08:00:00"
+    ],
+    [
+     "Decentralized PET Bottle Recycling Averages 51.9% Filament Yield in Feasibility Study - Bioengineer.org",
+     "Wed, 09 Dec 2026 07:56:37"
+    ],
+    [
+     "Polyethylene Terephthalate (PET) Blow Moulder Market Forecast Emphasizes Industry Expansion Through 2030 - openPR.com",
+     "Fri, 27 Nov 2026 12:43:17"
+    ]
+   ],
+   "prima voce": [
+    "Contamination tolerant poly(ethylene terephthalate) composites from recycled feedstocks and cellulosic waste - Nature",
+    "Thu, 22 Oct 2026 07:00:00"
+   ]
+  },
+  "notizie di scienza / GN: PET chemical recycling study": {
+   "voci": 7,
+   "con PET": 3,
+   "esempi PET": [
+    [
+     "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization - Nature",
+     "Tue, 03 Nov 2026 08:00:00"
+    ],
+    [
+     "ZyEn improves performance of PET-degrading enzymes - Recycling Today",
+     "Fri, 06 Nov 2026 08:00:00"
+    ],
+    [
+     "Niagara to test enzymatic PET recycling at former rPlanet Earth plant - Plastics News",
+     "Thu, 15 Oct 2026 07:00:00"
+    ]
+   ],
+   "prima voce": [
+    "Iterative computational and rational design generates diverse PET hydrolases for plastic depolymerization - Nature",
+    "Tue, 03 Nov 2026 08:00:00"
+   ]
+  },
+  "notizie di scienza / GN: PET bottle study": {
+   "voci": 6,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "Upcycling Plastic into Nutritious (Maybe Delicious) Cookies - PlasticsToday",
+    "Tue, 22 Sep 2026 07:00:00"
+   ]
+  },
+  "notizie di scienza / GN: siti di scienza": {
+   "voci": 9,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "Spatiotemporal patterns, loads, and risks of microplastics in subtropical coastal stormwater system - EurekAlert!",
+    "Sat, 19 Sep 2026 07:00:00"
+   ]
+  },
+  "notizie di scienza / GN: istituti": {
+   "voci": 8,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": [
+    "Guilford County, Town of Oak Ridge Partner for Drive-Thru Recycling Event - Guilford County (.gov)",
+    "Wed, 14 Oct 2026 07:00:00"
+   ]
+  },
+  "notizie di scienza / GN: fabbrica": {
+   "voci": 8,
+   "con PET": 5,
+   "esempi PET": [
+    [
+     "US PET recycling stalls as \"record\" recycled imports fuel competition - Packaging Insights",
+     "Thu, 19 Nov 2026 08:00:00"
+    ],
+    [
+     "KHS optimises PET Bottle Production through energy and material savings - Asia Food Beverages",
+     "Sun, 29 Nov 2026 08:00:00"
+    ],
+    [
+     "KEO cuts PET bottle weight by up to 31% in Saint Nicholas redesign with Sidel - Process and Control Today",
+     "Wed, 02 Dec 2026 05:04:00"
+    ],
+    [
+     "Atlas Copco brings new rotary screw tech to PET plants - Manufacturing Today India",
+     "Thu, 29 Oct 2026 07:00:00"
+    ],
+    [
+     "Polyethylene Terephthalate (PET) Market Overview - Market Growth Reports",
+     "Fri, 18 Sep 2026 07:00:00"
+    ]
+   ],
+   "prima voce": [
+    "US PET recycling stalls as \"record\" recycled imports fuel competition - Packaging Insights",
+    "Thu, 19 Nov 2026 08:00:00"
+   ]
+  },
+  "brevetti / Patentscope RSS": {
+   "errore": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "brevetti / Google Patents (xhr)": {
+   "totale": 16563,
+   "esempi": [
+    [
+     " Battery cell, battery pack and vehicle comprising the same",
+     "KR20260172302A",
+     "2026-12-04",
+     "주식회사 엘지에너지솔루션"
+    ],
+    [
+     " Method for preparing lithium metal negative electrode, lithium metal negative &hellip;",
+     "KR20260169183A",
+     "2026-11-27",
+     "주식회사 엘지에너지솔루션"
+    ],
+    [
+     " Manufacturing method of multilayer electronic component",
+     "KR20260170785A",
+     "2026-12-01",
+     "삼성전기주식회사"
+    ],
+    [
+     " Aerosol generating device comprising thermal imager",
+     "KR20260169840A",
+     "2026-11-30",
+     "주식회사 케이티앤지"
+    ],
+    [
+     " Display panel and electronic apparatus",
+     "KR20260168711A",
+     "2026-11-26",
+     "삼성디스플레이 주식회사"
+    ],
+    [
+     " Pouch film lamination, pouch-type battery case and pouch-type secondary battery",
+     "KR20260169182A",
+     "2026-11-27",
+     "주식회사 엘지에너지솔루션"
+    ],
+    [
+     " Plasma ion processing of substrates",
+     "AU2026268767A1",
+     "2026-11-26",
+     "Lifehouse Australia"
+    ],
+    [
+     " Electrode mixture film, method for manufacturing the same, electrode comprising &hellip;",
+     "KR20260169179A",
+     "2026-11-27",
+     "주식회사 엘지에너지솔루션"
+    ],
+    [
+     " Display device",
+     "KR20260168101A",
+     "2026-11-25",
+     "삼성디스플레이 주식회사"
+    ],
+    [
+     " Display device",
+     "KR20260164832A",
+     "2026-11-18",
+     "삼성디스플레이 주식회사"
+    ]
+   ]
+  },
+  "brevetti / Espacenet RSS": {
+   "errore": "HTTPError: HTTP Error 503: Service Unavailable"
+  },
+  "brevetti / GN: patent PET": {
+   "voci": 0,
+   "con PET": 0,
+   "esempi PET": [],
+   "prima voce": null
+  }
+ }
+}
