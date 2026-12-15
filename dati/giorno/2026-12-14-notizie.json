@@ -1,22 +1,184 @@
 {
  "notizie": [
-  {"data": "2026-12-14", "tema": "ric", "area": "asia", "paese": "Hong Kong", "slug": "hong-kong-proposta-reso-bottiglie-cartoni",
+  {
+   "data": "2026-12-14",
+   "tema": "ric",
+   "area": "asia",
+   "paese": "Hong Kong",
+   "slug": "hong-kong-proposta-reso-bottiglie-cartoni",
    "titolo": "Hong Kong: proposta di restituire bottiglie di plastica e cartoni in cambio di denaro",
    "riga": "La proposta punta a far riciclare di più: chi riporta bottiglie di plastica e cartoni per bevande riceverebbe denaro, riferisce Spring News.",
-   "fonti": [0]},
-  {"data": "2026-12-14", "tema": "mer", "area": "mondo", "paese": "", "slug": "citic-soia-pet-piu-cari-condimenti",
+   "fonti": [
+    0
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "mer",
+   "area": "mondo",
+   "paese": "",
+   "slug": "citic-soia-pet-piu-cari-condimenti",
    "titolo": "Soia e PET più cari: CITIC Securities si aspetta ritocchi di prezzo nei condimenti",
    "riga": "Per CITIC Securities il forte aumento dei costi di soia e PET porterà i grandi marchi di condimenti ad aumenti di prezzo contenuti, riferisce BigGo Finance.",
-   "fonti": [1]},
-  {"data": "2026-12-11", "tema": "fab", "area": "asia", "paese": "Cina", "slug": "sanfangxiang-seconda-asta-deserta",
+   "fonti": [
+    1
+   ]
+  },
+  {
+   "data": "2026-12-11",
+   "tema": "fab",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "sanfangxiang-seconda-asta-deserta",
    "titolo": "Cina: va deserta anche la seconda asta per il 32,77% di Sanfangxiang",
    "riga": "Le azioni del produttore di resina PET non hanno trovato compratori al secondo turno d'asta, riferisce Stockstar; la società ha pubblicato due aggiornamenti sull'asta giudiziaria delle azioni del socio di controllo.",
-   "fonti": [8, 9, 10]}
+   "fonti": [
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "fab",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "sanfangxiang-63-per-cento-seconda-asta",
+   "titolo": "Cina: il 63,58% di Sanfangxiang va all'asta per la seconda volta",
+   "riga": "Per Stockstar la nuova messa all'asta riguarda il 63,58% del capitale, fra dubbi sul controllo della società e rischio di esclusione dalla borsa; la società ha annunciato la seconda asta giudiziaria di parte delle azioni del socio di controllo e dei soci che agiscono con lui.",
+   "fonti": [
+    64,
+    79,
+    47
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "ric",
+   "area": "eu",
+   "paese": "Russia",
+   "slug": "polief-5-miliardi-bottiglie",
+   "titolo": "Russia: Polief ha riciclato 5 miliardi di bottiglie di plastica",
+   "riga": "Lo stabilimento di Blagoveščensk ha raggiunto i 5 miliardi di bottiglie di plastica lavorate, riferisce Panorama.",
+   "fonti": [
+    52
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "ric",
+   "area": "mea",
+   "paese": "Sudafrica",
+   "slug": "sudafrica-riciclatore-pet-distributore",
+   "titolo": "Sudafrica: un riciclatore di PET aiuta un distributore a centrare gli obiettivi sugli imballaggi",
+   "riga": "FreshPlaza racconta come quello che presenta come l'unico riciclatore di PET del paese aiuta una catena di negozi a raggiungere obiettivi ambiziosi sugli imballaggi.",
+   "fonti": [
+    56
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "sci",
+   "area": "mondo",
+   "paese": "",
+   "slug": "riciclo-pet-anche-idrogeno",
+   "titolo": "Dal riciclo del PET anche idrogeno",
+   "riga": "Un processo che dalle vecchie bottiglie ricava nuova plastica produce anche idrogeno, riferisce Phys.org.",
+   "fonti": [
+    59
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "cli",
+   "area": "asia",
+   "paese": "India",
+   "slug": "csir-niist-impianto-bottiglie-bio",
+   "titolo": "India: CSIR-NIIST apre un impianto per bottiglie «bio» alternative al PET",
+   "riga": "L'istituto di ricerca ha aperto un impianto di produzione di bottiglie di origine biologica pensate come alternativa al PET, riferisce Packaging Gateway.",
+   "fonti": [
+    61
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "mer",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "cina-orientale-prezzi-pet-in-calo",
+   "titolo": "Cina: scendono i prezzi del PET per bottiglie nella Cina orientale",
+   "riga": "Il 14 dicembre i prezzi del PET per bottiglie sul mercato della Cina orientale sono calati, riferisce Eastmoney.",
+   "fonti": [
+    63
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "fab",
+   "area": "nam",
+   "paese": "Stati Uniti",
+   "slug": "retal-secondo-stabilimento-nord-america",
+   "titolo": "RETAL pensa a un secondo stabilimento in Nord America",
+   "riga": "L'idea arriva mentre l'attività negli Stati Uniti compie dieci anni, riferisce Plastics News.",
+   "fonti": [
+    74
+   ]
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "nor",
+   "area": "eu",
+   "paese": "Regno Unito",
+   "slug": "amcor-tassa-imballaggi-plastica-modifiche",
+   "titolo": "Regno Unito: Amcor invita i produttori a prepararsi alle modifiche della tassa sugli imballaggi di plastica",
+   "riga": "L'appello ai produttori riguarda i cambiamenti in arrivo per la Plastic Packaging Tax, riferisce Packaging News.",
+   "fonti": [
+    76
+   ]
+  },
+  {
+   "data": "2026-12-13",
+   "tema": "sci",
+   "area": "mondo",
+   "paese": "",
+   "slug": "enzima-poliesteri-costi-produzione-industriale",
+   "titolo": "Enzimi per il riciclo: quanto costa e quanto pesa sull'ambiente produrli su scala industriale",
+   "riga": "Uno studio su Biotechnology for Biofuels and Bioproducts analizza i costi e il ciclo di vita della produzione industriale di un enzima che degrada i poliesteri.",
+   "fonti": [
+    82
+   ]
+  }
  ],
  "aggiunte": [
-  {"id": "2026-12-10-turchia-salvaguardia-pet-tre-anni", "fonti": [2, 3, 7]},
-  {"id": "2026-12-11-indorama-segni-di-ripresa", "fonti": [4]}
+  {
+   "id": "2026-12-10-turchia-salvaguardia-pet-tre-anni",
+   "fonti": [
+    2,
+    3,
+    7
+   ]
+  },
+  {
+   "id": "2026-12-11-indorama-segni-di-ripresa",
+   "fonti": [
+    4
+   ]
+  },
+  {
+   "id": "2026-12-11-polonia-cauzione-tariffe-2027",
+   "fonti": [
+    81,
+    84
+   ]
+  },
+  {
+   "id": "2026-12-10-infinite-loop-schwarzheide",
+   "fonti": [
+    53,
+    57
+   ]
+  }
  ],
- "candidati_letti": 45,
- "nota": "Primo giro vero della routine. La raccolta programmata delle 3:40 UTC non era partita: lanciata a mano alle 5:39 UTC. 190 titoli nuovi, 45 candidati, 3 notizie nuove e 4 fonti aggiunte a due notizie già sul sito. Scartati: gli altri annunci di Sanfangxiang (cause, affitti, assemblea), l'articolo su Rongsheng e gli investimenti finanziari, le pagine di Wankai, Newamstar, Demark e Huayan (prima lettura di pagine appena aggiunte: titoli vecchi o senza data, fra cui la visita di Wankai in Indonesia per un progetto di PET da 1,5 milioni di tonnellate, senza data). Le date di Hengyi non sono affidabili: il saluto di Capodanno 2026 risulta del 9 dicembre, quindi anche il progetto di glicole da carbone a Turpan è rimasto fuori."
+ "candidati_letti": 90,
+ "nota": "Primo giro vero della routine. La raccolta programmata delle 3:40 UTC non era partita: lanciata a mano alle 5:39 UTC. 190 titoli nuovi, 45 candidati, 3 notizie nuove e 4 fonti aggiunte a due notizie già sul sito. Scartati: gli altri annunci di Sanfangxiang (cause, affitti, assemblea), l'articolo su Rongsheng e gli investimenti finanziari, le pagine di Wankai, Newamstar, Demark e Huayan (prima lettura di pagine appena aggiunte: titoli vecchi o senza data, fra cui la visita di Wankai in Indonesia per un progetto di PET da 1,5 milioni di tonnellate, senza data). Le date di Hengyi non sono affidabili: il saluto di Capodanno 2026 risulta del 9 dicembre, quindi anche il progetto di glicole da carbone a Turpan è rimasto fuori. Secondo giro: la corsa programmata di GitHub è partita solo alle 20:00 UTC del 14 dicembre e ha aggiunto 45 candidati, letti la mattina del 15: 9 notizie nuove e 4 fonti aggiunte. Scartati gli atti di routine di China Resources (linee di credito, coperture, operazioni con parti correlate 2027), la raccolta di tappi di Mastern in Corea, il premio a Starlinger, ReadyMac di Erema (non dice PET), gli altri studi accademici (già due di ricerca)."
 }

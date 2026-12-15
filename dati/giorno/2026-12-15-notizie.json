@@ -1,0 +1,40 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-15",
+   "tema": "mer",
+   "area": "asia",
+   "paese": "Thailandia",
+   "slug": "indorama-debito-riorganizzazione-utili-2027",
+   "titolo": "Indorama: meno debito e riorganizzazione per sostenere gli utili del 2027",
+   "riga": "La riduzione del debito e la riorganizzazione dovrebbero sostenere gli utili 2027 di Indorama Ventures anche con margini del PET più deboli, riferisce Kaohoon International.",
+   "fonti": [
+    1
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-14",
+   "tema": "mer",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "cina-future-pet-bottiglie-ribasso-massimo",
+   "titolo": "Cina: i future del PET per bottiglie toccano il limite di ribasso",
+   "riga": "Il contratto principale dei future sul PET per bottiglie ha toccato il limite di ribasso, con un calo del 6% a 7.614 yuan la tonnellata, riferisce NetEase.",
+   "fonti": [
+    3
+   ],
+   "primo": false
+  }
+ ],
+ "aggiunte": [
+  {
+   "id": "2026-12-10-infinite-loop-schwarzheide",
+   "fonti": [
+    0
+   ]
+  }
+ ],
+ "candidati_letti": 7,
+ "nota": "La raccolta programmata delle 3:40 UTC non era partita nemmeno oggi: lanciata a mano alle 5:39 UTC. 124 ricerche riuscite su 124, 147 feed su 153, 16 produttori letti; Europe PMC non ha risposto (HTTP 503). 182 titoli nuovi, 7 candidati: 2 notizie nuove e 1 fonte aggiunta (Plasteurope su Loop in Germania: stesso fatto del 10 dicembre). Scartati: l'avviso di Billion su un impianto di film di poliestere da 330 mila tonnellate (film, non bottiglie; titolo troncato), i raccoglitori di bottiglie in Nigeria (cronaca), ReadyMac 900 di Erema (non dice PET), il comunicato di Köksan «al pubblico» (il titolo non dice di che cosa parla)."
+}
