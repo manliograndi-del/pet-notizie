@@ -71,7 +71,6 @@ section+section{margin-top:54px}
 .primo .altre .mono{color:#B9B2A2;flex:none}
 .primo .altre>.mono{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
 .tessere{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.tessere .tessera:last-child{grid-column:1/-1;min-height:0}
 .tessera{background:var(--foglio);border:1.5px solid var(--inchiostro);border-top:6px solid var(--c,var(--inchiostro));padding:12px 14px;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;min-width:0}
 .tessera:hover{box-shadow:4px 4px 0 var(--inchiostro);transform:translate(-2px,-2px)}
 .tessera strong{font-family:var(--titoli);font-weight:900;font-size:clamp(17px,1.9vw,22px);line-height:1.08;overflow-wrap:anywhere}
@@ -297,7 +296,7 @@ function fa(s){var n=distanza(s);return n<=0?'oggi':n===1?'ieri':n+' giorni fa';
 function inSettimana(n){return distanza(n.data)<7;}
 /* Importanza di una notizia, sul modello di AIgregatore: più testate diverse = più in alto (con il logaritmo: 12 testate non valgono 12 volte una);
    i temi più vicini alla fabbrica pesano di più; cala del 20% al giorno contando dall'ultimo articolo arrivato, così chi continua a essere ripreso resta su. */
-var PESI={mer:1.3,fab:1.2,nor:1.2,tec:1.1,ric:1,cli:.9,sal:.9,sci:.8};
+var PESI={mer:1.3,fab:1.2,nor:1.2,tec:1.1,ric:1,cli:.9,sci:.9};
 function punti(n){
   if(n._p!==undefined)return n._p;
   var t={}, ultimo=n.data;
@@ -391,9 +390,8 @@ function vOggi(){
     h+='<a class="tessera" style="--c:var(--t-'+t+')" href="#tema-'+t+'"><strong>'+e(TEMI[t].breve)+'</strong><span>'+s+' questa settimana · '+tot+' in tutto</span></a>';
   });
   var PF=D.pagine.filter(function(x){return x.id==='fiere';})[0], PE=PF?prossimi(PF):[];
-  if(PE.length){var g=giorniA(PE[0].i);h+='<a class="tessera" href="#p-fiere"><strong>Prossimo: '+e(PE[0].n)+'</strong><span>'+e(PE[0].l)+' · '+(g<=0?'in corso':g===1?'domani':'tra '+g+' giorni')+' · '+PE.length+' eventi in calendario</span></a>';}
-  h+='<a class="tessera" href="#pagine"><strong>Pagine fisse</strong><span>'+D.pagine.length+' pagine</span></a>'+
-     '<a class="tessera" href="#fonti"><strong>Tutte le fonti</strong><span>'+num(D.fonti.length)+' siti</span></a></div></div></section>';
+  if(PE.length){var g=giorniA(PE[0].i);h+='<a class="tessera" href="#p-fiere"><strong>Fiere e convegni</strong><span>prossimo: '+e(PE[0].n)+', '+e(PE[0].l)+' · '+(g<=0?'in corso':g===1?'domani':'tra '+g+' giorni')+'</span></a>';}
+  h+='<a class="tessera" href="#pagine"><strong>Pagine fisse</strong><span>'+D.pagine.length+' pagine · '+num(D.fonti.length)+' fonti</span></a></div></div></section>';
 
   if(D.numeri.length){
     h+='<section>'+testata('le ultime chiusure trovate','Il numero del giorno',String(D.numeri.length))+'<div class="numeri">'+
@@ -627,6 +625,7 @@ function mostra(){
   else if(h.indexOf('paese-')===0){var pp=paesi(D.notizie).filter(function(x){return chiave(x[0])===h.slice(6);})[0];F.tema='';F.area='';F.paese=pp?pp[0]:'';F.q='';F.sett='tutte';menu='paesi';html=pp?vNotizie():vPaesi();}
   else if(h==='archivio'){menu='archivio';html=vArchivio();}
   else if(/^settimana-\d{4}-\d\d-\d\d$/.test(h)){F.tema='';F.area='';F.paese='';F.q='';F.sett=Math.min(ULTIMA,Math.max(0,Math.floor(distanza(h.slice(10))/7)));menu=F.sett===0?'notizie':'archivio';html=vNotizie();}
+  else if(h==='tema-sal'){location.replace('#tema-sci');return;}
   else if(h.indexOf('tema-')===0&&TEMI[h.slice(5)]){F.tema=h.slice(5);F.area='';F.paese='';F.q='';F.sett='tutte';menu='notizie';html=vNotizie();}
   else if(h.indexOf('n-')===0){menu='notizie';html=vNotizia(h.slice(2));}
   else if(h==='pagine'){menu='pagine';html=vPagine();}
