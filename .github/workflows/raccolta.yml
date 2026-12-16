@@ -1,14 +1,11 @@
-# Ogni mattina raccoglie i titoli nuovi da tutte le fonti e li salva in dati/giorno/.
+# Raccoglie i titoli nuovi da tutte le fonti e li salva in dati/giorno/.
 # Gira qui perché dai server di GitHub la rete è aperta. Le notizie le scrive poi Claude leggendo quei titoli.
+# Parte solo a mano: la lancia Claude ogni mattina all'inizio della routine (vedi CLAUDE.md, «Routine del mattino»).
+# Fino al 16 dicembre 2026 aveva un orario (3:40 UTC), ma GitHub faceva partire la corsa con 16-20 ore di ritardo.
 name: Raccolta del mattino
 
 on:
-  schedule:
-    - cron: '40 3 * * *'        # 3:40 UTC: le 4:40 in Italia d'inverno, le 5:40 d'estate
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/raccolta.yml']
 
 permissions:
   contents: write
