@@ -30,10 +30,9 @@ TEMI = {
             'dentro': 'regolamento imballaggi, plastica monouso, plastic tax, granuli', 'sezioni': [10]},
     'cli': {'nome': 'Clienti, consumi e concorrenti', 'breve': 'Clienti e concorrenti',
             'dentro': 'marchi di acqua e bibite, tasse sulle bibite, lattina, vetro, carta, PEF', 'sezioni': [11, 12, 16]},
-    'sal': {'nome': 'Salute e opinione pubblica', 'breve': 'Salute e opinione',
-            'dentro': 'richiami, microplastiche, associazioni ambientaliste', 'sezioni': [14, 15]},
-    'sci': {'nome': 'Ricerca e laboratorio', 'breve': 'Ricerca',
-            'dentro': 'studi e risultati di laboratorio: enzimi, riciclo chimico, materiali nuovi', 'sezioni': [6]},
+    # dal 17 dicembre 2026 «Salute e opinione» (sal) è dentro la ricerca (scelta del committente: ricerca per prima)
+    'sci': {'nome': 'Ricerca, salute e opinione pubblica', 'breve': 'Ricerca e salute',
+            'dentro': 'studi e risultati di laboratorio (enzimi, riciclo chimico, materiali nuovi), poi richiami, microplastiche, associazioni ambientaliste', 'sezioni': [6, 14, 15]},
 }
 TIPI_RICERCA = {'lab': 'Laboratorio', 'fab': 'Fabbrica', 'reg': 'Regole'}
 LETTA_RICERCA = '2026-12-14'     # giorno in cui le fonti di sito/ricerca-anni.tsv sono state lette
