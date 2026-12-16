@@ -54,6 +54,9 @@ section+section{margin-top:54px}
 
 /* apertura */
 .apertura{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px}
+.apertura>.primo{grid-column:1;grid-row:1}
+.apertura>.tessere{grid-column:2;grid-row:1}
+.novita{grid-column:1/-1;grid-row:2;min-width:0;margin-top:10px}
 .primo{background:var(--inchiostro);color:var(--foglio);padding:26px 28px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .primo .eti{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
 .primo .eti span:first-child::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--t-fab);margin-right:8px}
@@ -201,6 +204,8 @@ footer p{margin:0;max-width:70ch}
 
 @media (max-width:900px){
   .apertura{grid-template-columns:1fr}
+  .apertura>.primo,.apertura>.tessere,.novita{grid-column:auto;grid-row:auto}
+  .novita{margin-top:4px}
   .settimana{grid-template-columns:repeat(2,minmax(0,1fr))}
   .scheda:nth-child(n){margin-top:0}
 }
@@ -274,6 +279,15 @@ function dataBreve(s){var d=giorno(s);return GIORNI[d.getUTCDay()]+' '+d.getUTCD
 function dataLunga(s){var d=giorno(s);return d.getUTCDate()+' '+MESI_L[d.getUTCMonth()]+' '+d.getUTCFullYear();}
 function fa(s){var n=distanza(s);return n<=0?'oggi':n===1?'ieri':n+' giorni fa';}
 function inSettimana(n){return distanza(n.data)<7;}
+/* Importanza di una notizia, sul modello di AIgregatore: più testate diverse = più in alto (con il logaritmo: 12 testate non valgono 12 volte una);
+   i temi più vicini alla fabbrica pesano di più; cala del 20% al giorno contando dall'ultimo articolo arrivato, così chi continua a essere ripreso resta su. */
+var PESI={mer:1.3,fab:1.2,nor:1.2,tec:1.1,ric:1,cli:.9,sal:.9,sci:.8};
+function punti(n){
+  if(n._p!==undefined)return n._p;
+  var t={}, ultimo=n.data;
+  n.fonti.forEach(function(f){t[f.dominio||f.nome||f.url]=1;if(f.data&&f.data>ultimo&&f.data<=D.oggi)ultimo=f.data;});
+  return n._p=(1+Math.log(Object.keys(t).length)/Math.LN2)*(PESI[n.tema]||1)*Math.pow(.8,Math.max(0,distanza(ultimo)));
+}
 function settDi(n){return Math.max(0,Math.floor(distanza(n.data)/7));}
 function fineSett(k){var d=giorno(D.oggi);d.setUTCDate(d.getUTCDate()-7*k);return d;}
 function iso(d){return d.toISOString().slice(0,10);}
@@ -335,17 +349,15 @@ function testata(occhiello, titolo, etichetta){
 
 /* ---------- viste ---------- */
 function vOggi(){
-  /* In primo piano: una notizia degli ultimi tre giorni (quella scelta a mano, altrimenti quella con più articoli).
-     Sotto, le due più seguite della settimana in altre aree. Le schede: prima le più nuove, a pari giorno quella con più articoli. */
+  /* L'ordine è per importanza (punti): quante testate diverse ne parlano, il tema, e quanto è recente l'ultimo articolo. */
   var sett=D.notizie.filter(inSettimana);
-  var perPeso=sett.slice().sort(function(a,b){return b.fonti.length-a.fonti.length||(a.data<b.data?1:-1);});
-  var perData=sett.slice().sort(function(a,b){return (a.data<b.data?1:a.data>b.data?-1:0)||b.fonti.length-a.fonti.length;});
-  var recenti=perPeso.filter(function(n){return distanza(n.data)<=2;});
-  if(!recenti.length)recenti=perPeso.filter(function(n){return n.data===perData[0].data;});
-  var primo=recenti.filter(function(n){return n.primo;})[0]||recenti[0];
+  var perPunti=sett.slice().sort(function(a,b){return punti(b)-punti(a)||(a.data<b.data?1:a.data>b.data?-1:0);});
+  var primo=perPunti[0];
   var viste={};
-  var seconde=perPeso.filter(function(n){if(n===primo||viste[n.area])return false;viste[n.area]=1;return true;}).slice(0,2);
-  var perTema={}, perArea={}, schede=[primo].concat(perData.filter(function(n){return n!==primo;})).filter(function(n){
+  var seconde=perPunti.filter(function(n){if(n===primo||viste[n.area])return false;viste[n.area]=1;return true;}).slice(0,2);
+  var ultima=D.notizie.reduce(function(m,n){return n.aggiunta&&n.aggiunta>m?n.aggiunta:m;},'');
+  var novita=ultima?D.notizie.filter(function(n){return n.aggiunta===ultima;}).sort(function(a,b){return punti(b)-punti(a);}):[];
+  var perTema={}, perArea={}, schede=perPunti.filter(function(n){
     if((perTema[n.tema]||0)>=2||(perArea[n.area]||0)>=2)return false;perTema[n.tema]=(perTema[n.tema]||0)+1;perArea[n.area]=(perArea[n.area]||0)+1;return true;}).slice(0,6);
   var h='<section><p class="occhiello"><b>PET-Notizie</b><span>PET e preforme · aggiornato il '+dataLunga(D.oggi)+'</span></p>'+
     '<h1 class="sotto-titolo">Tutto quello che si muove intorno al PET</h1>'+
@@ -353,8 +365,11 @@ function vOggi(){
       '<div class="eti"><span>In primo piano</span><span>'+e(TEMI[primo.tema].breve)+'</span></div>'+
       '<h3><a href="#n-'+e(primo.id)+'">'+e(primo.titolo)+'</a></h3><p>'+e(primo.riga)+'</p>'+
       '<p class="mono">'+articoli(primo.fonti.length)+' · '+dataBreve(primo.data)+' · <a href="#n-'+e(primo.id)+'">apri →</a></p>'+
-      '<div class="altre">'+(seconde.length?'<span class="mono">Le più seguite della settimana</span>':'')+seconde.map(function(n){return '<a href="#n-'+e(n.id)+'"><span class="mono">'+e(dove(n))+'</span><span>'+e(n.titolo)+'</span></a>';}).join('')+'</div>'+
-    '</div><div class="tessere">';
+      '<div class="altre">'+(seconde.length?'<span class="mono">Subito dopo, per importanza</span>':'')+seconde.map(function(n){return '<a href="#n-'+e(n.id)+'"><span class="mono">'+e(dove(n))+'</span><span>'+e(n.titolo)+'</span></a>';}).join('')+'</div>'+
+    '</div>'+(novita.length?'<div class="novita">'+testata(ultima===D.oggi?'le notizie aggiunte questa mattina':'le ultime notizie aggiunte, '+dataLunga(ultima).replace(/ \d{4}$/,''),ultima===D.oggi?'Novità di oggi':'Ultime arrivate',String(novita.length))+
+      '<div class="griglia">'+novita.slice(0,12).map(nota).join('')+'</div>'+
+      (novita.length>12?'<div class="centro"><a class="bottone" href="#notizie">Tutte le notizie della settimana →</a></div>':'')+'</div>':'')+
+    '<div class="tessere">';
   Object.keys(TEMI).forEach(function(t){
     var tot=D.notizie.filter(function(n){return n.tema===t;}).length, s=sett.filter(function(n){return n.tema===t;}).length;
     h+='<a class="tessera" style="--c:var(--t-'+t+')" href="#tema-'+t+'"><strong>'+e(TEMI[t].breve)+'</strong><span>'+s+' questa settimana · '+tot+' in tutto</span></a>';
@@ -372,12 +387,13 @@ function vOggi(){
   }
   var g=sett.map(function(n){return n.data;}).sort();
   h+='<section>'+testata('notizie dal '+giorno(g[0]).getUTCDate()+' al '+dataLunga(g[g.length-1]).replace(/ \d{4}$/,''),'La settimana del PET',String(sett.length))+
+     '<p class="avviso" style="margin:0 0 14px">In ordine di importanza: contano quante testate diverse ne parlano, il tema e quanto è recente l\'ultimo articolo.</p>'+
      '<div class="settimana">'+schede.map(scheda).join('')+'</div>'+
      '<div class="centro"><a class="bottone grande" href="#notizie">Tutte le '+sett.length+' notizie della settimana →</a>'+
      (ULTIMA>0?'<a class="bottone grande chiaro" href="#settimana-'+iso(fineSett(1))+'">← Le settimane prima</a>':'')+'</div></section>';
   h+='<section>'+testata('questa settimana, area per area','Il giro del mondo',String(paesi(sett).length)+' paesi')+'<div class="griglia">';
   Object.keys(AREE).forEach(function(a){
-    var L=perPeso.filter(function(n){return n.area===a;});
+    var L=perPunti.filter(function(n){return n.area===a;});
     h+='<div class="nota" style="--c:var(--inchiostro)"><div class="su"><span>'+L.length+(L.length===1?' notizia':' notizie')+' questa settimana</span></div><h3><a href="#area-'+a+'">'+e(AREE[a])+'</a></h3>'+
       (L.length?'<ul class="titoli">'+L.slice(0,4).map(function(n){return '<li><a href="#n-'+e(n.id)+'">'+(n.paese?'<b>'+e(n.paese)+'.</b> ':'')+e(n.titolo)+'</a></li>';}).join('')+'</ul>':'<p>Nessuna notizia raccolta questa settimana.</p>')+
       '<ul class="testate"><li><a href="#area-'+a+'">tutte le notizie di quest\'area →</a></li></ul></div>';

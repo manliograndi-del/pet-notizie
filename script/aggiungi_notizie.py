@@ -26,6 +26,11 @@ PROVA = '--prova' in sys.argv
 dt.date.fromisoformat(GIORNO)
 TEMI = ('fab', 'mer', 'ric', 'tec', 'nor', 'cli', 'sal', 'sci')
 AREE = ('eu', 'asia', 'nam', 'lat', 'mea', 'mondo')
+try:
+    from zoneinfo import ZoneInfo
+    OGGI_VERO = dt.datetime.now(ZoneInfo('Europe/Rome')).date().isoformat()
+except Exception:
+    OGGI_VERO = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=1)).date().isoformat()
 
 _sp = importlib.util.spec_from_file_location('filtro', os.path.join(base, 'script', 'filtro.py'))
 fl = importlib.util.module_from_spec(_sp); _sp.loader.exec_module(fl)
@@ -93,6 +98,7 @@ def main():
                  'paese': s['paese'], 'titolo': s['titolo'].strip(), 'riga': s['riga'].strip(), 'fonti': ff}
         if s.get('primo'):
             nuova['primo'] = True
+        nuova['aggiunta'] = OGGI_VERO     # il giorno in cui entra nel sito: serve al riquadro «Novità di oggi»
         if nuova['id'] in per_id:
             assert per_id[nuova['id']]['titolo'] == nuova['titolo'], 'id già usato da un\'altra notizia: ' + nuova['id']
             continue                  # già aggiunta in un giro precedente
