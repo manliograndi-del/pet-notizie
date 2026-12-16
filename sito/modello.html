@@ -66,6 +66,7 @@ section+section{margin-top:54px}
 .primo .altre a{text-decoration:none;display:flex;gap:10px;align-items:baseline}
 .primo .altre a:hover span:last-child{text-decoration:underline}
 .primo .altre .mono{color:#B9B2A2;flex:none}
+.primo .altre>.mono{font-size:11px;letter-spacing:.12em;text-transform:uppercase}
 .tessere{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 .tessere .tessera:last-child{grid-column:1/-1;min-height:0}
 .tessera{background:var(--foglio);border:1.5px solid var(--inchiostro);border-top:6px solid var(--c,var(--inchiostro));padding:12px 14px;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;min-width:0}
@@ -334,11 +335,17 @@ function testata(occhiello, titolo, etichetta){
 
 /* ---------- viste ---------- */
 function vOggi(){
-  var sett=D.notizie.filter(inSettimana), primo=sett.filter(function(n){return n.primo;})[0]||sett[0];
+  /* In primo piano: una notizia degli ultimi tre giorni (quella scelta a mano, altrimenti quella con più articoli).
+     Sotto, le due più seguite della settimana in altre aree. Le schede: prima le più nuove, a pari giorno quella con più articoli. */
+  var sett=D.notizie.filter(inSettimana);
   var perPeso=sett.slice().sort(function(a,b){return b.fonti.length-a.fonti.length||(a.data<b.data?1:-1);});
-  var viste={};viste[primo.area]=1;
+  var perData=sett.slice().sort(function(a,b){return (a.data<b.data?1:a.data>b.data?-1:0)||b.fonti.length-a.fonti.length;});
+  var recenti=perPeso.filter(function(n){return distanza(n.data)<=2;});
+  if(!recenti.length)recenti=perPeso.filter(function(n){return n.data===perData[0].data;});
+  var primo=recenti.filter(function(n){return n.primo;})[0]||recenti[0];
+  var viste={};
   var seconde=perPeso.filter(function(n){if(n===primo||viste[n.area])return false;viste[n.area]=1;return true;}).slice(0,2);
-  var perTema={}, perArea={}, schede=[primo].concat(perPeso.filter(function(n){return n!==primo;})).filter(function(n){
+  var perTema={}, perArea={}, schede=[primo].concat(perData.filter(function(n){return n!==primo;})).filter(function(n){
     if((perTema[n.tema]||0)>=2||(perArea[n.area]||0)>=2)return false;perTema[n.tema]=(perTema[n.tema]||0)+1;perArea[n.area]=(perArea[n.area]||0)+1;return true;}).slice(0,6);
   var h='<section><p class="occhiello"><b>PET-Notizie</b><span>PET e preforme · aggiornato il '+dataLunga(D.oggi)+'</span></p>'+
     '<h1 class="sotto-titolo">Tutto quello che si muove intorno al PET</h1>'+
@@ -346,7 +353,7 @@ function vOggi(){
       '<div class="eti"><span>In primo piano</span><span>'+e(TEMI[primo.tema].breve)+'</span></div>'+
       '<h3><a href="#n-'+e(primo.id)+'">'+e(primo.titolo)+'</a></h3><p>'+e(primo.riga)+'</p>'+
       '<p class="mono">'+articoli(primo.fonti.length)+' · '+dataBreve(primo.data)+' · <a href="#n-'+e(primo.id)+'">apri →</a></p>'+
-      '<div class="altre">'+seconde.map(function(n){return '<a href="#n-'+e(n.id)+'"><span class="mono">'+e(dove(n))+'</span><span>'+e(n.titolo)+'</span></a>';}).join('')+'</div>'+
+      '<div class="altre">'+(seconde.length?'<span class="mono">Le più seguite della settimana</span>':'')+seconde.map(function(n){return '<a href="#n-'+e(n.id)+'"><span class="mono">'+e(dove(n))+'</span><span>'+e(n.titolo)+'</span></a>';}).join('')+'</div>'+
     '</div><div class="tessere">';
   Object.keys(TEMI).forEach(function(t){
     var tot=D.notizie.filter(function(n){return n.tema===t;}).length, s=sett.filter(function(n){return n.tema===t;}).length;

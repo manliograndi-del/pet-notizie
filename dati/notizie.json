@@ -70,7 +70,8 @@
     "lingua": "ko",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ITWRva1ZRMG5RX3pDQi1mdkRPQ2JMZGowbkZoZGprOG1UbnhSbWNwUkZXTXZ4bzdjTWJJSnF1OWdJemx4NmJkYTRBRHo1N3pYVzV2OUhwUGVLSTZFRVl1eXpaNk1qZw?oc=5"
    }
-  ]
+  ],
+  "primo": true
  },
  {
   "id": "2026-12-14-cina-future-pet-bottiglie-ribasso-massimo",
@@ -676,7 +677,7 @@
    }
   ],
   "paese": "",
-  "primo": true
+  "primo": false
  },
  {
   "id": "2026-12-11-greyparrot-pet-punto-critico",
