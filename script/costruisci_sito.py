@@ -9,6 +9,8 @@ Legge:
   dati/link-originali.json   (se c'è) indirizzo della fonte al posto del link di Google News
   fonti/registro-fonti.csv   il registro delle fonti
   sito/pagine-fisse.json     i testi delle pagine fisse
+  sito/ricerca-anni.tsv      la cronologia della ricerca (pagina «La ricerca anno per anno»)
+  sito/fiere.tsv             il calendario di fiere e convegni (pagina «Fiere e convegni»)
   sito/modello.html          la grafica
 Scrive docs/index.html (una sola pagina con i dati dentro) e docs/.nojekyll, poi rilegge quello che ha scritto.
 Solo libreria standard.
@@ -71,6 +73,36 @@ def leggi_anni(base):
                                               'l': c[5] if len(c) == 6 and c[5] else LETTA_RICERCA})
     ordine = {'lab': 0, 'fab': 1, 'reg': 2}
     return [{'anno': a, 'voci': sorted(v, key=lambda x: ordine[x['k']])} for a, v in sorted(anni.items(), reverse=True)]
+
+
+TIPI_EVENTO = ('fiera', 'convegno')
+
+
+def leggi_fiere(base):
+    """Il calendario: sito/fiere.tsv, prima riga intestazione, colonne inizio, fine, nome, tipo, luogo, paese, area,
+    cosa, indirizzo, letto. Ogni evento ha il sito ufficiale e il giorno in cui le date sono state lette lì.
+    Inizio e fine vuoti = edizione nuova non ancora annunciata (la riga «cosa» dice quando è stata l'ultima)."""
+    percorso = os.path.join(base, 'sito', 'fiere.tsv')
+    if not os.path.exists(percorso):
+        return []
+    eventi = []
+    with open(percorso, encoding='utf-8') as f:
+        for i, riga in enumerate(f, 1):
+            if i == 1 or not riga.strip():
+                continue
+            c = riga.rstrip('\n').split('\t')
+            assert len(c) == 10, 'fiere.tsv riga %d: %d colonne' % (i, len(c))
+            inizio, fine, nome, tipo, luogo, paese, area, cosa, url, letto = c
+            assert tipo in TIPI_EVENTO and area in AREE, 'fiere.tsv riga %d: tipo o area' % i
+            assert nome and luogo and cosa and url.startswith('http'), 'fiere.tsv riga %d: voce senza sito ufficiale' % i
+            datetime.date.fromisoformat(letto)
+            assert bool(inizio) == bool(fine), 'fiere.tsv riga %d: inizio e fine vanno insieme' % i
+            if inizio:
+                assert datetime.date.fromisoformat(inizio) <= datetime.date.fromisoformat(fine), 'fiere.tsv riga %d: date' % i
+            eventi.append({'i': inizio, 'f': fine, 'n': nome, 'k': tipo, 'l': luogo, 'p': paese, 'a': area,
+                           't': cosa, 'u': url, 'v': letto})
+    eventi.sort(key=lambda x: (x['i'] or '9999', x['n']))
+    return eventi
 
 
 def nota_pulita(nota):
@@ -149,6 +181,10 @@ def main():
             anni = leggi_anni(base)
             if anni:
                 p['anni'] = anni
+        if p['id'] == 'fiere':
+            eventi = leggi_fiere(base)
+            if eventi:
+                p['eventi'] = eventi
 
     dati = {'oggi': oggi, 'temi': {k: {c: v[c] for c in ('nome', 'breve', 'dentro')} for k, v in TEMI.items()},
             'notizie': notizie, 'numeri': numeri, 'pagine': pagine, 'fonti': fonti, 'sezioni': sezioni}
