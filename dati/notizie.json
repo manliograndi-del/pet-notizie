@@ -1,5 +1,78 @@
 [
  {
+  "id": "2026-12-15-sanfangxiang-15-per-cento-asta-giudiziaria",
+  "data": "2026-12-15",
+  "tema": "fab",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Cina: all'asta giudiziaria il 15,16% di Sanfangxiang",
+  "riga": "Il 15,16% delle azioni del produttore di resina PET, in mano al socio di controllo e ai soci che agiscono con lui, sarà messo all'asta giudiziaria; la società parla di seconda asta e per Stockstar le opinioni restano divise sul controllo e sul recupero dei fondi.",
+  "fonti": [
+   {
+    "nome": "手机新浪网",
+    "dominio": "wap.cj.sina.cn",
+    "data": "2026-12-15",
+    "titolo": "*ST三房：控股股东及一致行动人15.16%股份将被司法拍卖",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XdWRzdldJQW8teVdJZHBQWTVweUd4dXlVYkZRTnVHQS1tSXREV3NhM2M5YV83dHVfVElEQlM2QXlyOHBPVV9qWDlYOA?oc=5"
+   },
+   {
+    "nome": "CFI",
+    "dominio": "cfi.net.cn",
+    "data": "2026-12-15",
+    "titolo": "*ST三房(600370):江苏三房巷聚材股份有限公司关于控股股东及一致行动人所持公司部分股份将被第二次司法拍卖的提示性公告（二）- CFi.CN 中财网",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IU0d2N1IwUC1jcGUxeGFxNmQzOUlMN3k3NG11cmh2WW1kTjNzd3RPOUNjRFRyX0ZrSGpyRVB1RVZrSHpXRzc3clFHVVV4dElnNEJTOGRn?oc=5"
+   },
+   {
+    "nome": "Stockstar",
+    "dominio": "stock.stockstar.com",
+    "data": "2026-12-15",
+    "titolo": "多空辩论更新：三房巷15.16%股份二拍定档，控制权与占款回收分歧",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XZmJ1MWplUkd5bm4tUENBUUNiZVZJai1HT3lMNlp3NFJPVjFmTzlUU0NOQ25pb3plTE55RF9yd2ZQd21ucTN2cDVHTTY5Q3pHREw3Nk82dTF5LTNPajVpaEtn?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-charlotte-impianto-selezione-26-milioni-pet",
+  "data": "2026-12-15",
+  "tema": "ric",
+  "area": "nam",
+  "paese": "Stati Uniti",
+  "titolo": "Stati Uniti: a Charlotte 26 milioni di dollari per recuperare più PET nell'impianto di selezione",
+  "riga": "L'ammodernamento dell'impianto di selezione dei rifiuti di Charlotte, da 26 milioni di dollari, aumenta il recupero del PET, riferisce Resource Recycling.",
+  "fonti": [
+   {
+    "nome": "Resource Recycling",
+    "dominio": "resource-recycling.com",
+    "data": "2026-12-15",
+    "titolo": "$26M Charlotte MRF retrofit expands PET recovery",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcTNvQjVCNV9uV2hVS2pxRWVicFByU3hOcW9FaFc0SnVUR3BYWWNYNGhLYi1FUnRaSjBlNkE2b3ZhbU5pWDBWT0lFZ1BjVjZYR2M0Y2FqTklYMFdLTGo4dGMyd3V5Z0ZQNUpBdm5rWkpsMVNtdlp4TkhLdjB1Zl91VEM3dGhZbnczWjlEMW9ScUNoRndEMWJYMzU3VVAzOVFkaUE?oc=5"
+   }
+  ]
+ },
+ {
+  "id": "2026-12-15-ue-guida-calcolo-riciclato-bottiglie-pet",
+  "data": "2026-12-15",
+  "tema": "nor",
+  "area": "eu",
+  "paese": "Unione europea",
+  "titolo": "UE: pubblicata la guida per calcolare il contenuto riciclato nelle bottiglie in PET monouso",
+  "riga": "L'Unione europea ha reso pubblica una guida al calcolo della materia riciclata nelle bottiglie in PET monouso, riferisce la testata coreana Vegan News.",
+  "fonti": [
+   {
+    "nome": "비건뉴스",
+    "dominio": "vegannews.co.kr",
+    "data": "2026-12-15",
+    "titolo": "EU, 일회용 페트병 재생원료 계산 안내서 공개",
+    "lingua": "ko",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ITWRva1ZRMG5RX3pDQi1mdkRPQ2JMZGowbkZoZGprOG1UbnhSbWNwUkZXTXZ4bzdjTWJJSnF1OWdJemx4NmJkYTRBRHo1N3pYVzV2OUhwUGVLSTZFRVl1eXpaNk1qZw?oc=5"
+   }
+  ]
+ },
+ {
   "id": "2026-12-14-cina-future-pet-bottiglie-ribasso-massimo",
   "data": "2026-12-14",
   "tema": "mer",
@@ -129,6 +202,22 @@
     "titolo": "CSIR-NIIST opens bio-bottle production plant for PET alternatives",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUDVEaVlYSmcxQ2FWd1ZzQ1A4blpLcm5WSElQelhXNVhOSG5BOS00QTFhSnVUVUdFT0RtSTBkcldnN2JKaEJwSVFmU3k5SlJBUXA3QWNtakhISmZKSGRLUkpoblBNVkpGclVrWXdLRHc1UkZLQXNJcWQxdGVNRXNCLWR1U3U?oc=5"
+   },
+   {
+    "nome": "PETplanet Insider",
+    "dominio": "petpla.net",
+    "data": "2026-12-15",
+    "titolo": "CSIR-NIIST opens bio-bottle production plant as PET alternative",
+    "lingua": "en",
+    "url": "https://petpla.net/2026/12/15/csir-niist-opens-bio-bottle-production-plant-as-pet-alternative/"
+   },
+   {
+    "nome": "Polyestertime",
+    "dominio": "polyestertime.com",
+    "data": "2026-12-14",
+    "titolo": "India Opens Promising New Production Plant for Bio-Based PET Alternatives",
+    "lingua": "en",
+    "url": "https://www.polyestertime.com/bio-based-pet-alternatives-india/"
    }
   ]
  },
@@ -148,6 +237,22 @@
     "titolo": "Old bottles, new plastic: PET recycling also yields hydrogen",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9TWE1SUGo0RjdzMXV2bHVsR2R5UmF5Um93NmZNbXcwTFFyUlJYSXpVQzlOWFVzZHoxVFJqUTMtZ2hEaHhFQ2hQSnA1ajU2TmhmdFI2aFdfd1FzNUozdUVYQWpCaUpxbGU5LUVEWTduazEtMjJHLU5sSk0zNA?oc=5"
+   },
+   {
+    "nome": "Rupec",
+    "dominio": "rupec.ru",
+    "data": "2026-12-15",
+    "titolo": "В Британии разработали технологию переработки ПЭТ с получением терефталевой кислоты и водорода",
+    "lingua": "ru",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBpUDAtT0RIN2FxbGFpYllHTUJCM1BzVC03ODRRR083dFFtMHVON1A0SUpKNVViWURhVE40MmZEbTRZQQ?oc=5"
+   },
+   {
+    "nome": "인천매거진",
+    "dominio": "imaganews.com",
+    "data": "2026-12-15",
+    "titolo": "버려진 페트병의 반전...새 플라스틱 원료에 ‘청정수소’까지 동시에 뽑아낸다",
+    "lingua": "ko",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ET3Q5Q3ZiUDlwWEloN0NPOEs0RE9iR3lTZjJ2TUMtV0NJS3pDejVfY1pPWUhGWHN2Qmo0MC1SWDQ0X0pWdjFtbUp6SzBOcTFpMWR3eHRnZ21hVEpXS2NzaW80SzR0YWxoNFHSAW5BVV95cUxOek1UWXRpOEtJU2JjY1RHOURMOEVjWk1WUzhWeEJ5a2NsODR4X3NiQ2tqNklLc2hxUWRqU21STUpveDZxNExkeE1LcTVPYURsSElkcUFfVjRZNXlWN3N2S3JIb1hHYzNMZ0JzSFdEQQ?oc=5"
    }
   ]
  },
@@ -167,6 +272,14 @@
     "titolo": "South Africa's only PET recycler helps retailer reach lofty packaging goals",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYU1XSzJTMzhRVk93MGo2VmNLREw0Q2VPc05qMmdoUUpicS1YTXdGS2o5cG8tUkVuS3gyM05vOHF2Z3NOaXkyVGszSXItUXh6bkhCbm1mZGQyMlU0SnlNUzQtRlUyUG13RW1HNnZYZWZwSXJHU3hXd2NiNjk5MDRPT0Vtb2VDeXIxY0lHVkpfMTUzSmVIejN3aEZsSlVnRVZ0T1hKWkRMM2pYcXpCbWhhQlcxVzAtZXNkT0VGRktmekZYa3JTWDJDOU5SWDd1QQ?oc=5"
+   },
+   {
+    "nome": "FreshPlaza",
+    "dominio": "freshplaza.es",
+    "data": "2026-12-15",
+    "titolo": "El único reciclador de PET de Sudáfrica ayuda a un retailer a alcanzar sus ambiciosas metas de envasado",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdWlYVmFRZGllNjQ4aHg2WVA1MHU1N00zR3l1emMzUno0YmlpRVZwdXEtSzEyQ1UxbUEzVG9BT2Q4NEdOb1dQRTNiRjJLZ2pMalNmN3RaMGQxQlBoZUMzMFg1b2VaYkZjZXZfRDR5d1R4dlFyNEthYjVxMXk4YmJOSmtwZDZIT2lsRFF5UW51ZG9WQzJ6aGZsN2NFYW1yNDZDZ0RfOG1SQV9MVXR0a1FGVVV3Wl9fT1FkXzNieEcwWkZGcXNtMW1Jdmt0c01YMlpyTVk0Z1hIUzlvVU53V09aeG9iZHRubFE?oc=5"
    }
   ]
  },
@@ -580,6 +693,14 @@
     "titolo": "Metal and fiber recycling trends improved in 2026, but PET a sticking point",
     "lingua": "en",
     "url": "https://www.wastedive.com/news/metal-and-fiber-recycling-trends-improved-in-2026-but-pet-a-sticking-point/877105/"
+   },
+   {
+    "nome": "Packaging Europe",
+    "dominio": "packagingeurope.com",
+    "data": "2026-12-15",
+    "titolo": "MRFs losing fewer recyclables to landfill, Greyparrot finds",
+    "lingua": "en",
+    "url": "https://www.packagingeurope.com/mrfs-losing-fewer-recyclables-to-landfill-greyparrot-finds/"
    }
   ],
   "paese": ""
@@ -2884,6 +3005,14 @@
     "titolo": "サステナブルデータ／ペットボトル水平再生40％",
     "lingua": "ja",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JZU95M3Mwa0ZramVGcy1wbzltaklmV0d0eTllTnFXemJnVHloQmJjR1Z5a3NOdHpGal9seTBJbGhidTRMN084cVcyUFU3RHhuYWNKdzRjdmQ?oc=5"
+   },
+   {
+    "nome": "化学工業日報 電子版",
+    "dominio": "chemicaldaily.com",
+    "data": "2026-12-15",
+    "titolo": "ＰＥＴボトル水平リサイクル率、４０％を達成",
+    "lingua": "ja",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05LUEtbHlmSTQ2eER1bkhxbld4RThMRDFzM2pJXzZkTV9yR3ItaTU1YXJ5TURtN2ZSVnVGZkg1ZFlteXdPT25MWmVTRmtINWJvOHY0?oc=5"
    }
   ],
   "paese": "Giappone"

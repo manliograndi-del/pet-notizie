@@ -1,0 +1,81 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-15",
+   "tema": "nor",
+   "area": "eu",
+   "paese": "Unione europea",
+   "slug": "ue-guida-calcolo-riciclato-bottiglie-pet",
+   "titolo": "UE: pubblicata la guida per calcolare il contenuto riciclato nelle bottiglie in PET monouso",
+   "riga": "L'Unione europea ha reso pubblica una guida al calcolo della materia riciclata nelle bottiglie in PET monouso, riferisce la testata coreana Vegan News.",
+   "fonti": [
+    9
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-15",
+   "tema": "ric",
+   "area": "nam",
+   "paese": "Stati Uniti",
+   "slug": "charlotte-impianto-selezione-26-milioni-pet",
+   "titolo": "Stati Uniti: a Charlotte 26 milioni di dollari per recuperare più PET nell'impianto di selezione",
+   "riga": "L'ammodernamento dell'impianto di selezione dei rifiuti di Charlotte, da 26 milioni di dollari, aumenta il recupero del PET, riferisce Resource Recycling.",
+   "fonti": [
+    12
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-15",
+   "tema": "fab",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "sanfangxiang-15-per-cento-asta-giudiziaria",
+   "titolo": "Cina: all'asta giudiziaria il 15,16% di Sanfangxiang",
+   "riga": "Il 15,16% delle azioni del produttore di resina PET, in mano al socio di controllo e ai soci che agiscono con lui, sarà messo all'asta giudiziaria; la società parla di seconda asta e per Stockstar le opinioni restano divise sul controllo e sul recupero dei fondi.",
+   "fonti": [
+    20,
+    21,
+    16
+   ],
+   "primo": false
+  }
+ ],
+ "aggiunte": [
+  {
+   "id": "2026-12-14-riciclo-pet-anche-idrogeno",
+   "fonti": [
+    2,
+    1
+   ]
+  },
+  {
+   "id": "2026-12-14-sudafrica-riciclatore-pet-distributore",
+   "fonti": [
+    8
+   ]
+  },
+  {
+   "id": "2026-12-14-csir-niist-impianto-bottiglie-bio",
+   "fonti": [
+    11,
+    22
+   ]
+  },
+  {
+   "id": "2026-11-28-giappone-bottiglia-a-bottiglia-40",
+   "fonti": [
+    0
+   ]
+  },
+  {
+   "id": "2026-12-11-greyparrot-pet-punto-critico",
+   "fonti": [
+    5
+   ]
+  }
+ ],
+ "candidati_letti": 24,
+ "nota": "Candidati raccolti alle 23:56 UTC del 15 dicembre dalla corsa programmata di GitHub (quella del 15, partita con venti ore di ritardo); alle 5:39 UTC del 16 quella di oggi non era ancora partita e non è stata lanciata a mano perché il file di oggi c'era già. 124 ricerche riuscite su 124, 145 feed su 153, 17 produttori letti, Europe PMC di nuovo raggiungibile. 507 titoli nuovi, 24 candidati: 3 notizie nuove e 7 fonti aggiunte a cinque notizie già sul sito (idrogeno dal riciclo del PET, riciclatore sudafricano, CSIR-NIIST, Giappone al 40% da bottiglia a bottiglia, Greyparrot). Numero del giorno: future del PET per bottiglie a 7.396 yuan (−0,91%) il 15 dicembre. Scartati: l'articolo locale polacco su Indorama a Włocławek e il cambio del baht (nessun fatto nel titolo), lo studio su tubi stampati in 3D e gli allineatori in PET-G (non bottiglie), l'avviso dell'FDA filippina su una bevanda non registrata, l'indagine antidumping UE sul film BOPA (non è PET), i titoli di borsa su Rongsheng, Zhuhai Zhongfu e Zijiang, Putin e i beni di Coca-Cola HBC (politica), l'intervista di ALPLA, il premio a Huayan, il titolo SIPA senza data."
+}
