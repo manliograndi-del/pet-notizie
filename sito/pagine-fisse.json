@@ -9,27 +9,90 @@
    "sezioni": [],
    "temi": [],
    "glossario": [
-    ["PET", "Polietilene tereftalato: la plastica delle bottiglie di acqua e bibite, delle vaschette e delle fibre di poliestere."],
-    ["Preforma", "Il pezzo stampato a iniezione, con il collo già finito, che poi viene riscaldato e soffiato fino a diventare bottiglia. In inglese preform, in tedesco Preform o Vorformling, in spagnolo preforma."],
-    ["Stiro-soffiaggio", "Il passaggio da preforma a bottiglia: la preforma calda viene stirata e gonfiata con aria dentro uno stampo. In inglese stretch blow molding."],
-    ["Granuli", "La forma in cui la resina arriva alla pressa. Nelle fonti si trovano come pellet, chips, resin; in cinese «bottle chip» è il PET per bottiglie."],
-    ["rPET", "PET riciclato. Si scrive anche R-PET."],
-    ["Scaglie", "Bottiglie usate macinate e lavate: la materia prima del riciclo. In inglese flakes, in tedesco Flakes o Mahlgut, in spagnolo escamas."],
-    ["Balle", "Le bottiglie raccolte e pressate, prima della macinazione. In inglese bales."],
-    ["Da bottiglia a bottiglia", "Il riciclo di bottiglie usate in bottiglie nuove. In inglese bottle-to-bottle."],
-    ["Riciclo meccanico", "Selezione, macinazione, lavaggio e nuova granulazione del PET usato."],
-    ["Riciclo chimico", "Il PET usato viene riportato ai suoi componenti di partenza, da cui si rifà la resina. Nelle fonti anche depolimerizzazione."],
-    ["PTA e MEG", "Acido tereftalico purificato e glicole monoetilenico: le due materie prime da cui si produce il PET."],
-    ["Paraxilene (PX)", "Derivato del petrolio da cui si ottiene il PTA. Il suo prezzo si riflette su quello del PET."],
-    ["Viscosità intrinseca (IV)", "Numero che descrive la lunghezza delle catene del polimero. È il primo dato di una scheda tecnica di PET per bottiglie."],
-    ["Acetaldeide (AA)", "Sostanza che si forma quando il PET viene lavorato a caldo. Si tiene bassa perché può dare sapore all'acqua."],
-    ["Alleggerimento", "Riduzione dei grammi di PET per bottiglia. In inglese lightweighting."],
-    ["Cauzione (DRS)", "Sistema di deposito: si paga qualche centesimo in più all'acquisto e lo si riprende restituendo il vuoto. In inglese deposit return scheme, in tedesco Pfand."],
-    ["Tappo attaccato", "Il tappo che resta unito alla bottiglia dopo l'apertura. In inglese tethered cap."],
-    ["Salvaguardia e antidumping", "Due tipi di dazio. La salvaguardia protegge da un aumento improvviso delle importazioni da qualsiasi Paese; l'antidumping colpisce le vendite sotto costo da Paesi precisi."],
-    ["PPWR", "Il regolamento europeo sugli imballaggi, Regolamento (UE) 2025/40. Vedi la pagina Norme."],
-    ["SUP", "La direttiva europea sulla plastica monouso, Direttiva (UE) 2019/904. Vedi la pagina Norme."],
-    ["PEF", "Polietilene furanoato: un polimero da materie prime vegetali proposto come alternativa al PET."]
+    [
+     "PET",
+     "Polietilene tereftalato: la plastica delle bottiglie di acqua e bibite, delle vaschette e delle fibre di poliestere."
+    ],
+    [
+     "Preforma",
+     "Il pezzo stampato a iniezione, con il collo già finito, che poi viene riscaldato e soffiato fino a diventare bottiglia. In inglese preform, in tedesco Preform o Vorformling, in spagnolo preforma."
+    ],
+    [
+     "Stiro-soffiaggio",
+     "Il passaggio da preforma a bottiglia: la preforma calda viene stirata e gonfiata con aria dentro uno stampo. In inglese stretch blow molding."
+    ],
+    [
+     "Granuli",
+     "La forma in cui la resina arriva alla pressa. Nelle fonti si trovano come pellet, chips, resin; in cinese «bottle chip» è il PET per bottiglie."
+    ],
+    [
+     "rPET",
+     "PET riciclato. Si scrive anche R-PET."
+    ],
+    [
+     "Scaglie",
+     "Bottiglie usate macinate e lavate: la materia prima del riciclo. In inglese flakes, in tedesco Flakes o Mahlgut, in spagnolo escamas."
+    ],
+    [
+     "Balle",
+     "Le bottiglie raccolte e pressate, prima della macinazione. In inglese bales."
+    ],
+    [
+     "Da bottiglia a bottiglia",
+     "Il riciclo di bottiglie usate in bottiglie nuove. In inglese bottle-to-bottle."
+    ],
+    [
+     "Riciclo meccanico",
+     "Selezione, macinazione, lavaggio e nuova granulazione del PET usato."
+    ],
+    [
+     "Riciclo chimico",
+     "Il PET usato viene riportato ai suoi componenti di partenza, da cui si rifà la resina. Nelle fonti anche depolimerizzazione."
+    ],
+    [
+     "PTA e MEG",
+     "Acido tereftalico purificato e glicole monoetilenico: le due materie prime da cui si produce il PET."
+    ],
+    [
+     "Paraxilene (PX)",
+     "Derivato del petrolio da cui si ottiene il PTA. Il suo prezzo si riflette su quello del PET."
+    ],
+    [
+     "Viscosità intrinseca (IV)",
+     "Numero che descrive la lunghezza delle catene del polimero. È il primo dato di una scheda tecnica di PET per bottiglie."
+    ],
+    [
+     "Acetaldeide (AA)",
+     "Sostanza che si forma quando il PET viene lavorato a caldo. Si tiene bassa perché può dare sapore all'acqua."
+    ],
+    [
+     "Alleggerimento",
+     "Riduzione dei grammi di PET per bottiglia. In inglese lightweighting."
+    ],
+    [
+     "Cauzione (DRS)",
+     "Sistema di deposito: si paga qualche centesimo in più all'acquisto e lo si riprende restituendo il vuoto. In inglese deposit return scheme, in tedesco Pfand."
+    ],
+    [
+     "Tappo attaccato",
+     "Il tappo che resta unito alla bottiglia dopo l'apertura. In inglese tethered cap."
+    ],
+    [
+     "Salvaguardia e antidumping",
+     "Due tipi di dazio. La salvaguardia protegge da un aumento improvviso delle importazioni da qualsiasi Paese; l'antidumping colpisce le vendite sotto costo da Paesi precisi."
+    ],
+    [
+     "PPWR",
+     "Il regolamento europeo sugli imballaggi, Regolamento (UE) 2025/40. Vedi la pagina Norme."
+    ],
+    [
+     "SUP",
+     "La direttiva europea sulla plastica monouso, Direttiva (UE) 2019/904. Vedi la pagina Norme."
+    ],
+    [
+     "PEF",
+     "Polietilene furanoato: un polimero da materie prime vegetali proposto come alternativa al PET."
+    ]
    ]
   },
   {
@@ -37,33 +100,58 @@
    "titolo": "Chi è chi",
    "sotto": "Produttori di resina, fabbriche di preforme, costruttori di macchine",
    "intro": "Gli indirizzi delle aziende del settore e delle fonti che ne seguono proprietà e conti. Per ora la pagina raccoglie i siti utili; le schede azienda per azienda arrivano in seguito.",
-   "sezioni": [2, 5, 17],
-   "temi": ["fab"]
+   "sezioni": [
+    2,
+    5,
+    17
+   ],
+   "temi": [
+    "fab"
+   ]
   },
   {
    "id": "prezzi",
    "titolo": "Prezzi",
    "sotto": "Dove si leggono i prezzi e come",
    "intro": "Chi pubblica i prezzi di PET, PET riciclato e materie prime. Molte fonti danno il titolo libero e il numero a pagamento: è indicato riga per riga. Nessuna fonte libera pubblica la quotazione italiana del PET.",
-   "sezioni": [7, 8],
-   "temi": ["mer"]
+   "sezioni": [
+    7,
+    8
+   ],
+   "temi": [
+    "mer"
+   ]
   },
   {
    "id": "dazi",
    "titolo": "Dazi e commercio",
    "sotto": "Misure in vigore e banche dati",
    "intro": "Le banche dati ufficiali su salvaguardie e antidumping e le fonti che seguono le misure sul PET. Le notizie collegate qui sotto dicono che cosa è cambiato nelle ultime settimane.",
-   "sezioni": [9],
-   "temi": ["mer"],
-   "parole": ["dazi", "dazio", "salvaguardia", "doganal", "importazion"]
+   "sezioni": [
+    9
+   ],
+   "temi": [
+    "mer"
+   ],
+   "parole": [
+    "dazi",
+    "dazio",
+    "salvaguardia",
+    "doganal",
+    "importazion"
+   ]
   },
   {
    "id": "norme",
    "titolo": "Norme",
    "sotto": "Regole europee e italiane che toccano la fabbrica",
    "intro": "Le regole che contano per chi produce preforme e bottiglie, con il link alla pagina ufficiale.",
-   "sezioni": [10],
-   "temi": ["nor"],
+   "sezioni": [
+    10
+   ],
+   "temi": [
+    "nor"
+   ],
    "fatti": [
     {
      "titolo": "Plastica monouso (Direttiva SUP, 2019/904)",
@@ -100,33 +188,57 @@
    "titolo": "Riciclo e cauzione",
    "sotto": "Consorzi, sistemi di deposito, quote di riciclato",
    "intro": "I consorzi italiani, le associazioni europee del riciclo e chi segue i sistemi di deposito paese per paese.",
-   "sezioni": [3, 13],
-   "temi": ["ric"]
+   "sezioni": [
+    3,
+    13
+   ],
+   "temi": [
+    "ric"
+   ]
   },
   {
    "id": "standard",
    "titolo": "Standard tecnici",
    "sotto": "Colli, tappi, guide di progettazione per il riciclo",
    "intro": "Gli enti che pubblicano gli standard di colli e tappi e le guide su come progettare una bottiglia che si ricicla bene.",
-   "sezioni": [18, 4],
-   "temi": ["tec"]
+   "sezioni": [
+    18,
+    4
+   ],
+   "temi": [
+    "tec"
+   ]
   },
   {
    "id": "salute",
    "titolo": "Salute e richiami",
    "sotto": "Banche dati dei richiami, pareri EFSA",
    "intro": "Le banche dati ufficiali dei richiami di alimenti e bevande e le fonti su microplastiche e sicurezza dei materiali a contatto con gli alimenti.",
-   "sezioni": [15, 14],
-   "temi": ["sal"]
+   "sezioni": [
+    15,
+    14
+   ],
+   "temi": [
+    "sal"
+   ]
   },
   {
    "id": "lavoro",
    "titolo": "Lavoro e sicurezza",
    "sotto": "Contratto nazionale, banche dati degli incidenti",
    "intro": "Il contratto nazionale del settore e le banche dati degli incidenti industriali.",
-   "sezioni": [19],
-   "temi": ["fab"],
-   "parole": ["licenziament", "sciopero", "sicurezza", "lavorator"],
+   "sezioni": [
+    19
+   ],
+   "temi": [
+    "fab"
+   ],
+   "parole": [
+    "licenziament",
+    "sciopero",
+    "sicurezza",
+    "lavorator"
+   ],
    "fatti": [
     {
      "titolo": "Contratto nazionale gomma-plastica 2026–2028",
@@ -139,19 +251,50 @@
   },
   {
    "id": "fiere",
-   "titolo": "Fiere e calendario",
-   "sotto": "Fiere, convegni, podcast",
-   "intro": "I siti delle fiere e dei convegni del settore, e i podcast. Le date vanno lette sul sito di ogni fiera: il calendario dell'anno arriva in seguito.",
-   "sezioni": [21],
-   "temi": []
+   "titolo": "Fiere e convegni",
+   "sotto": "Il calendario del PET nel mondo, i siti delle fiere, i podcast",
+   "intro": "Le fiere e i convegni che contano per chi fa PET e preforme, in ordine di data: dalla plastica in generale (K, Chinaplas, NPE, Plast) alle bevande (drinktec, BrauBeviale), all'imballaggio (interpack, Ipack-Ima) e al riciclo, più i convegni dedicati solo al PET. Ogni data è stata letta sul sito ufficiale dell'evento, che si apre col link; prima di partire conviene ricontrollarla lì. Gli eventi passati spariscono da soli.",
+   "sezioni": [
+    21
+   ],
+   "temi": [
+    "fab",
+    "mer",
+    "ric",
+    "tec",
+    "nor",
+    "cli",
+    "sal",
+    "sci"
+   ],
+   "parole": [
+    "fiera",
+    "convegno",
+    "conferenz",
+    "ecomondo",
+    "chinaplas",
+    "drinktec",
+    "interpack",
+    "fakuma",
+    "petnology",
+    "plastindia",
+    "arabplast",
+    "braubeviale",
+    "ipack"
+   ]
   },
   {
    "id": "ricerca",
    "titolo": "La ricerca anno per anno",
    "sotto": "Laboratorio e fabbrica, dal 2006 a oggi",
    "intro": "Le cose più importanti della ricerca sul PET, anno per anno: quello che è uscito dai laboratori e quello che è arrivato in fabbrica (macchine, bottiglie, impianti), più le regole che hanno cambiato il lavoro. Ogni voce ha il link alla sua fonte. In fondo, le banche dati dove cercare articoli scientifici e brevetti.",
-   "sezioni": [6],
-   "temi": ["sci", "tec"]
+   "sezioni": [
+    6
+   ],
+   "temi": [
+    "sci",
+    "tec"
+   ]
   }
  ]
 }

@@ -167,6 +167,22 @@ select{font:inherit;font-size:14px;background:var(--foglio);border:1.5px solid v
 .fatto h3{font-size:21px;font-weight:700;margin-bottom:6px}
 .fatto p{margin:0 0 6px;max-width:70ch}
 .fatto small{font-family:var(--macchina);font-size:12.5px;color:var(--inchiostro2)}
+.cal-filtri{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;max-width:900px}
+.cal-filtri button{font-family:var(--macchina);font-size:13px;border:1.5px solid var(--inchiostro);padding:4px 10px;background:var(--foglio);color:var(--inchiostro);cursor:pointer}
+.cal-filtri button.qui,.cal-filtri button:hover{background:var(--inchiostro);color:var(--foglio)}
+.cal{max-width:900px;margin:0 0 28px}
+.cal h2{font-family:var(--titoli);font-style:italic;font-weight:900;font-size:30px;line-height:1;margin:18px 0 8px;padding-bottom:6px;border-bottom:3px double var(--inchiostro)}
+.evento{display:grid;grid-template-columns:118px 1fr;gap:14px;background:var(--foglio);border:1.5px solid var(--inchiostro);border-left:8px solid var(--accento);padding:12px 16px;margin:0 0 10px}
+.evento.convegno{border-left-color:#B8461B}
+.evento .quando{display:flex;flex-direction:column;align-items:flex-start;font-family:var(--macchina);font-size:13px;line-height:1.35}
+.evento .quando b{display:block;white-space:nowrap;font-family:var(--titoli);font-size:24px;font-weight:900;line-height:1.05}
+.evento h3{font-size:20px;font-weight:700;margin:0 0 2px}
+.evento h3 a{text-underline-offset:3px}
+.evento p{margin:4px 0 6px;max-width:70ch}
+.evento small{font-family:var(--macchina);font-size:12.5px;color:var(--inchiostro2)}
+.evento .dove{font-family:var(--macchina);font-size:13px;color:var(--inchiostro2)}
+.evento .presto{display:inline-block;vertical-align:middle;font-family:var(--macchina);font-size:12px;font-weight:400;background:var(--accento);color:#fff;padding:2px 7px;margin-left:8px}
+@media (max-width:600px){.evento{grid-template-columns:1fr;gap:4px}.evento .quando{flex-direction:row;align-items:baseline;gap:8px}}
 .anni-indice{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 22px;max-width:900px}
 .anni-indice button{font-family:var(--macchina);font-size:13px;border:1.5px solid var(--inchiostro);padding:4px 9px;background:var(--foglio);color:var(--inchiostro);cursor:pointer}
 .anni-indice button:hover{background:var(--inchiostro);color:var(--foglio)}
@@ -374,6 +390,8 @@ function vOggi(){
     var tot=D.notizie.filter(function(n){return n.tema===t;}).length, s=sett.filter(function(n){return n.tema===t;}).length;
     h+='<a class="tessera" style="--c:var(--t-'+t+')" href="#tema-'+t+'"><strong>'+e(TEMI[t].breve)+'</strong><span>'+s+' questa settimana · '+tot+' in tutto</span></a>';
   });
+  var PF=D.pagine.filter(function(x){return x.id==='fiere';})[0], PE=PF?prossimi(PF):[];
+  if(PE.length){var g=giorniA(PE[0].i);h+='<a class="tessera" href="#p-fiere"><strong>Prossimo: '+e(PE[0].n)+'</strong><span>'+e(PE[0].l)+' · '+(g<=0?'in corso':g===1?'domani':'tra '+g+' giorni')+' · '+PE.length+' eventi in calendario</span></a>';}
   h+='<a class="tessera" href="#pagine"><strong>Pagine fisse</strong><span>'+D.pagine.length+' pagine</span></a>'+
      '<a class="tessera" href="#fonti"><strong>Tutte le fonti</strong><span>'+num(D.fonti.length)+' siti</span></a></div></div></section>';
 
@@ -488,9 +506,37 @@ function vAnni(p){
     p.anni.map(function(a){return '<section class="anno" id="anno-'+a.anno+'"><h2>'+a.anno+'</h2><ul>'+a.voci.map(function(v){
       return '<li><span class="tipo '+v.k+'">'+TIPI[v.k]+'</span><p>'+e(v.t)+'</p><small>Fonte: <a '+esterno(v.u)+'>'+e(v.f)+'</a> · letta il '+dataLunga(v.l)+'</small></li>';}).join('')+'</ul></section>';}).join('');
 }
+var C={k:''};
+function giorniA(s){return Math.round((giorno(s)-giorno(D.oggi))/864e5);}
+function prossimi(p){return (p.eventi||[]).filter(function(v){return v.i&&v.f>=D.oggi;});}
+function quando(v){var a=giorno(v.i),b=giorno(v.f);
+  if(v.i===v.f)return '<b>'+a.getUTCDate()+'</b>'+MESI_L[a.getUTCMonth()];
+  return '<b>'+a.getUTCDate()+'–'+b.getUTCDate()+'</b>'+(a.getUTCMonth()===b.getUTCMonth()?MESI_L[a.getUTCMonth()]:MESI[a.getUTCMonth()]+' – '+MESI[b.getUTCMonth()]);}
+function traQuanto(v){var g=giorniA(v.i);
+  if(g<=0)return '<span class="presto">in corso</span>';
+  if(g===1)return '<span class="presto">domani</span>';
+  return g<=60?'<span class="presto">tra '+g+' giorni</span>':'';}
+function rigaEvento(v,conData){
+  return '<div class="evento '+v.k+'"><div class="quando">'+(conData?quando(v):'<b>?</b>date da annunciare')+'</div><div>'+
+    '<h3><a '+esterno(v.u)+'>'+e(v.n)+'</a>'+(conData?traQuanto(v):'')+'</h3>'+
+    '<span class="dove">'+(v.k==='fiera'?'Fiera':'Convegno')+' · '+e(v.l)+(v.p&&v.p!==v.l?', '+e(v.p):'')+'</span>'+
+    '<p>'+e(v.t)+'</p><small>Date lette sul <a '+esterno(v.u)+'>sito ufficiale</a> il '+dataLunga(v.v)+'</small></div></div>';}
+function calendario(p){
+  var L=prossimi(p).filter(function(v){return !C.k||(C.k==='italia'?v.p==='Italia':v.k===C.k);}), h='', mese='';
+  if(!L.length)return '<p class="vuoto">Nessun evento in calendario con questo filtro.</p>';
+  L.forEach(function(v){var a=giorno(v.i),m=MESI_L[a.getUTCMonth()]+' '+a.getUTCFullYear();
+    if(m!==mese){h+=(mese?'</section>':'')+'<section><h2>'+m.charAt(0).toUpperCase()+m.slice(1)+'</h2>';mese=m;}
+    h+=rigaEvento(v,true);});
+  return h+'</section>';}
+function vEventi(p){
+  var P=prossimi(p), S=p.eventi.filter(function(v){return !v.i;});
+  var f=[['','Tutti ('+P.length+')'],['fiera','Fiere'],['convegno','Convegni'],['italia','In Italia']];
+  return '<nav class="cal-filtri" aria-label="Filtra il calendario">'+f.map(function(x){return '<button type="button" data-cal="'+x[0]+'"'+(C.k===x[0]?' class="qui"':'')+'>'+x[1]+'</button>';}).join('')+'</nav>'+
+    '<div class="cal" id="cal">'+calendario(p)+'</div>'+
+    (S.length?'<div class="cal"><h2>Date non ancora annunciate</h2>'+S.map(function(v){return rigaEvento(v,false);}).join('')+'</div>':'');}
 function vPagine(){
   return testata('informazioni e link che non scadono','Pagine fisse',String(D.pagine.length))+'<div class="griglia">'+
-    D.pagine.map(function(p){var n=fontiDi(p).length;return '<a class="nota" style="--c:var(--accento);text-decoration:none" href="#p-'+e(p.id)+'"><h3>'+e(p.titolo)+'</h3><p>'+e(p.sotto)+'</p><span class="mono" style="margin-top:auto">'+(p.glossario?p.glossario.length+' voci':p.anni?voci(p.anni)+' voci · '+p.anni.length+' anni':n+' siti')+(p.fatti?' · '+p.fatti.length+(p.fatti.length===1?' regola verificata':' regole verificate'):'')+' →</span></a>';}).join('')+'</div>';
+    D.pagine.map(function(p){var n=fontiDi(p).length;return '<a class="nota" style="--c:var(--accento);text-decoration:none" href="#p-'+e(p.id)+'"><h3>'+e(p.titolo)+'</h3><p>'+e(p.sotto)+'</p><span class="mono" style="margin-top:auto">'+(p.glossario?p.glossario.length+' voci':p.eventi?prossimi(p).length+' eventi in calendario':p.anni?voci(p.anni)+' voci · '+p.anni.length+' anni':n+' siti')+(p.fatti?' · '+p.fatti.length+(p.fatti.length===1?' regola verificata':' regole verificate'):'')+' →</span></a>';}).join('')+'</div>';
 }
 var ORD={'alta':0,'media-alta':1,'media':2,'da-misurare':3,'media-bassa':4,'bassa':5};
 function fontiDi(p){return D.fonti.filter(function(f){return p.sezioni.indexOf(f.s)>=0;}).sort(function(a,b){return ORD[a.g]-ORD[b.g]||(a.d<b.d?-1:1);});}
@@ -500,6 +546,7 @@ function vPagina(id){
   var h='<a class="torna" href="#pagine">← Pagine fisse</a>'+testata(p.sotto,p.titolo)+'<p class="intro">'+e(p.intro)+'</p>';
   if(p.fatti){h+='<div class="fatti">'+p.fatti.map(function(f){return '<div class="fatto"><h3>'+e(f.titolo)+'</h3><p>'+e(f.testo)+'</p><small>Fonte: <a '+esterno(f.url)+'>'+e(f.fonte)+'</a> · letta il '+dataLunga(f.letto)+'</small></div>';}).join('')+'</div>';}
   if(p.anni){h+=vAnni(p);}
+  if(p.eventi){h+=vEventi(p);}
   if(p.glossario){h+='<dl class="glossario">'+p.glossario.map(function(g){return '<div><dt>'+e(g[0])+'</dt><dd>'+e(g[1])+'</dd></div>';}).join('')+'</dl>';}
   var col=D.notizie.filter(function(n){
     if(p.temi.indexOf(n.tema)<0)return false;
@@ -594,6 +641,7 @@ function mostra(){
 }
 vista.addEventListener('click',function(ev){
   var b=ev.target.closest('button');if(!b)return;
+  if(b.dataset.cal!==undefined){C.k=b.dataset.cal;var pf=D.pagine.filter(function(x){return x.id==='fiere';})[0];document.getElementById('cal').innerHTML=calendario(pf);Array.prototype.forEach.call(document.querySelectorAll('.cal-filtri button'),function(x){x.classList.toggle('qui',x===b);});return;}
   if(b.dataset.anno){var s=document.getElementById('anno-'+b.dataset.anno);if(s)s.scrollIntoView();return;}
   if(b.dataset.g){var v=b.dataset.val;if(b.dataset.g==='area')F.paese='';F[b.dataset.g]=b.dataset.g==='sett'&&v!=='tutte'?+v:v;vista.innerHTML=vNotizie();if(b.closest('.passi'))window.scrollTo(0,0);}
   else if(b.dataset.e){E[b.dataset.e]=b.dataset.val;E.quante=80;vista.innerHTML=vFonti();}
