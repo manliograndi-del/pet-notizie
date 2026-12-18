@@ -1,5 +1,633 @@
 [
  {
+  "id": "2026-12-15-mari-polari-enzimi-che-degradano-poliestere",
+  "data": "2026-12-15",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Nei mari polari enzimi che degradano il poliestere",
+  "riga": "Nei metagenomi marini polari sono state trovate oltre 680 sequenze simili alle PETasi; in laboratorio 5 candidati su 9 degradano il poliestere, e alcuni di origine polare lavorano a 14–25 °C (Microbiome).",
+  "fonti": [
+   {
+    "nome": "Microbiome",
+    "dominio": "link.springer.com",
+    "data": "2026-12-15",
+    "titolo": "Polar marine microbial communities as reservoirs of polyester degrading enzymes",
+    "lingua": "en",
+    "url": "https://link.springer.com/article/10.1186/s40168-026-02591-7"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-on-loop-accordo-twist",
+  "data": "2026-12-18",
+  "tema": "ric",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "On e Loop Industries: accordo pluriennale per il poliestere circolare Twist",
+  "riga": "Il marchio di calzature On e Loop Industries firmano un accordo pluriennale di fornitura per Twist, poliestere circolare ricavato da scarti tessili.",
+  "fonti": [
+   {
+    "nome": "The Globe and Mail",
+    "dominio": "theglobeandmail.com",
+    "data": "2026-12-17",
+    "titolo": "On and Loop Industries Sign Multi-Year Offtake Agreement for Twist(TM) Circular Polyester Made From Textile Waste",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPX1FySHptcXA4MTlvZnlzc1hqVklQRktqYmozLUlZUGFpS3MwMlpxRmJXcHlodkJwQUhVY3NQbHJBLWZMZHZ0MFViTktxRzdFSmM4Q3k2VXR6MFBlUmRrRjI2UTZSU2lEOU4zeHBGQldPc1VJWktSVGhVQmRkTHV6djY4Z2JGXzFISUhZVUUtalBiYXRtZmdZbUpNZ3BBdVBYNFJsTGJ0Tkd0SXROYzg4T19WbUh4c213NjVBbnViOEI5ZExnTkVNOTI3ZEtYeFV3d3EycjlBTHpQMGNQamZVMEN1eFhJTnI0dWZ0c2NlRDFDd0xCRWVjZEVSaG9IQXQ4NjRUV2g3WDhNWFlqcHpqX201aERHV2VBSEZFQmF5X2RSQlo2Z0tnNQ?oc=5"
+   },
+   {
+    "nome": "Comunicae",
+    "dominio": "comunicae.es",
+    "data": "2026-12-18",
+    "titolo": "On y Loop Industries firman un acuerdo de suministro plurianual del poliéster circular Twist™",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcER5OXhaZng4dnlPU1JTMXJjNGpsV2FFYmNfY3Nab3hVOWEzMURQQzlpNXp1NmpZSXhlQ1AtSmRoV1VtRVNBcVo3RGtYTWZIbXkxb1U0c1hnTm93dEFQYWZRZ0ZsX2NXak5qRmJPTTMyVzNfUExNLWFKRHNtZVpSakk0ZFE?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-17-corea-contenitori-alimenti-da-bottiglie-trasparenti",
+  "data": "2026-12-17",
+  "tema": "ric",
+  "area": "asia",
+  "paese": "Corea del Sud",
+  "titolo": "Corea del Sud: in arrivo contenitori per alimenti fatti con le bottiglie trasparenti riciclate",
+  "riga": "Escono contenitori per alimenti fatti con materia riciclata dalle bottiglie di PET trasparenti, riferisce il quotidiano Seoul Pn.",
+  "fonti": [
+   {
+    "nome": "서울Pn",
+    "dominio": "go.seoul.co.kr",
+    "data": "2026-12-17",
+    "titolo": "투명페트병 재생 원료를 사용한 식품용기 출시된다",
+    "lingua": "ko",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Nc05uR21xWHFUaG9DUWR2QkI3SlBKOXlxaUl1SlplRndhRF81enlKd0g4TVM1b040a3hlLUg4bkIxN2pLaHhPU09GVHVDQVpjczV4MFJlQjBrWEgzYnlNU3BYMkVtRWJPX0FjYlpqNmlSSk1UQ1V2RjNiTQ?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-erema-readymac-900",
+  "data": "2026-12-18",
+  "tema": "tec",
+  "area": "eu",
+  "paese": "Austria",
+  "titolo": "Erema porta la serie ReadyMac a 900 kg l'ora",
+  "riga": "Erema allarga la serie di impianti di riciclo ReadyMac fino a capacità di 900 kg l'ora, riferiscono Plasticker e Recycling International.",
+  "fonti": [
+   {
+    "nome": "Plasticker",
+    "dominio": "plasticker.de",
+    "data": "2026-12-16",
+    "titolo": "Erema: Expansion of the \"ReadyMac\" Series to Processing Capacities of Up to 900 kg/h",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OZHczd1g0dmp5ckNMRTlSdVlWanlkbWtab19JaE1ISzAyX3ZpVUxhQW9OX0NQZEZVOVRKVzFXMFh1QTVITzhkaWhXd0ZFaW5URjRMNDZPU0E0dG53WWJzcQ?oc=5"
+   },
+   {
+    "nome": "Recycling International",
+    "dominio": "recyclinginternational.com",
+    "data": "2026-12-18",
+    "titolo": "Erema advances plastics recycling with ReadyMac 900",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ21STnZzQmVjRXpxcktWdnRhcGNSXzhoaGtuaEhTYlg0RWVHbFYwTVBGZFNmeDg4QUIxVjdkT1hoM05QTU9NNEUyNE1majMwX3M5dVVEaEtKb2hodkNCZkprNVVmbDkwNU04WGtNSmZxRTdSbHpHcFMtcUt1VWVOMmtzZWdsU3ZIbnBlNTZ4MGowbHUteWE0YV9Fd1BlZ3Njc2VkaTZwLVZEazd3SC10b0hBWElSbm8?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-resilux-iberica-nuovi-investimenti",
+  "data": "2026-12-18",
+  "tema": "fab",
+  "area": "eu",
+  "paese": "Spagna",
+  "titolo": "Spagna: Resilux Ibérica investe ancora nel suo piano di ottimizzazione",
+  "riga": "Resilux Ibérica Packaging prosegue con nuovi investimenti il suo progetto di ottimizzazione, riferisce Alimarket.",
+  "fonti": [
+   {
+    "nome": "Alimarket.es",
+    "dominio": "alimarket.es",
+    "data": "2026-12-18",
+    "titolo": "Resilux Ibérica Packaging da continuidad a su proyecto de optimización con nuevas inversiones",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT2dwaEtvUHhHM195dFZBQ2dOeWdFdFZIaWNyREJSMjNobElKLTVFVTRILVR0dnpwNWVuMXhwdUJURUpOVWRCN3pJQlNKaEpDVkFQUkdMTDNwU3E5ZElBVXF3TmpZYzg0SXJXV1Q4bTV0aHdZRWlwOTVVNFFNbkFMT0gtbkptVTBIYzFJbHlaS0lFUHUybnMyaUhPX0Q3WFRkODJHdHJjQ0RjYk9NbXlzZ1ZDX0l3RkVJTFpDQ3MxSHR3eDY4M0dURGlLUHdYSGthNEFjcVFUWdIB3AFBVV95cUxOTTVtN2RhR2FNeFdLclRseWF1VkpnRlRCOHVGbExzUGpzUmY0bnYzVEZkYWZ2SWVtU0R2aEl6VlJDbm1VUS1lQzlvZUl1eURJN3A2QWRYemNleW9NSkRUY0V2bVp3NEdURjV1VEgta1NUZUE1TllLR0l2aXQ1UUNoY25UWHJ4NUY4cVFIa2FzM1E5WjFESEF3dkJDRE9NamZJQ2VxUng3cHRpV1ozR2dYTjIwQ2VfRXFtcXRWUVlNdTdGNFNaakFJcHhXRXp1M2pyRFFtZDJWdVQ5M2h3?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-russia-reo-celjabinsk-scaglie-polief",
+  "data": "2026-12-18",
+  "tema": "ric",
+  "area": "eu",
+  "paese": "Russia",
+  "titolo": "Russia: 1,8 miliardi di rubli per un impianto di scaglie di PET destinate a Polief",
+  "riga": "L'operatore ambientale REO finanzia con 1,8 miliardi di rubli, su 2 miliardi di investimento, un impianto nella regione di Čeljabinsk per 13.800 tonnellate l'anno di scaglie di PET ad alta purezza; andranno a Polief, a Blagoveščensk, per PET alimentare, e Sibur compra tutta la produzione.",
+  "fonti": [
+   {
+    "nome": "AK&M",
+    "dominio": "akm.ru",
+    "data": "2026-12-18",
+    "titolo": "REO allocated 1.8 billion rubles for the construction of a plastic waste disposal facility in the Chelyabinsk region",
+    "lingua": "en",
+    "url": "https://www.akm.ru/eng/news/reo-allocated-1-8-billion-rubles-for-the-construction-of-a-plastic-waste-disposal-facility-in-the-ch/"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-17-spagna-bibite-61-per-cento-pet-riciclato",
+  "data": "2026-12-17",
+  "tema": "cli",
+  "area": "eu",
+  "paese": "Spagna",
+  "titolo": "Spagna: le bibite rinfrescanti arrivano al 61% di PET riciclato",
+  "riga": "L'industria spagnola delle bibite rinfrescanti ha portato al 61% il PET riciclato nelle sue bottiglie, contro il 25% del 2021.",
+  "fonti": [
+   {
+    "nome": "RETEMA",
+    "dominio": "retema.es",
+    "data": "2026-12-17",
+    "titolo": "La industria española de bebidas refrescantes eleva al 61 % el contenido de PET reciclado de sus botellas",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTjNzeXZYbVYxTTdwbXlsSy1QQkVVSVBidEpnLWJLelh0OGlsQ3hZaTU4ZXVwdHNNYkxMblZMQW1DZjNWcUpaQkllRk9XSERLVEF6UjdPNUNybzlkNVU1Zm02RVB5V3V6VUpiekhGYk83bk9NWDZXNGVZWlhzNlpnZVFuY3lxdlhITGRnWE82RkdaOHBkbUxhMnJKYVhDWG5oWkRZNklrOHJSUzFlNGJIOENNWUYyM2szQnV1ag?oc=5"
+   },
+   {
+    "nome": "Interempresas Media",
+    "dominio": "interempresas.net",
+    "data": "2026-12-17",
+    "titolo": "Las bebidas refrescantes elevan al 61% el material reciclado de sus envases PET",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uTHZqOVdyTjNNeG5fSXY4N3VLZmwxX2dCWm1VY3VpUE9fX3pzQy1XLWF4WWJJQTRqMHdZME5ZNm9kdERWS3J0ZUxKYzh0UQ?oc=5"
+   },
+   {
+    "nome": "Corresponsables",
+    "dominio": "corresponsables.com",
+    "data": "2026-12-16",
+    "titolo": "Las bebidas refrescantes elevan al 61% el PET reciclado en sus botellas, frente al 25% de 2021",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVBpMUNMVW5MRlFuRm5TV0V5WUF6Nm10anZxbFdFVG9MdHpSUlF1b2UtQjA3OFp5cVh5OVQ5emhSbU43MkcxcXdHeU5ROWtDQk9mOVQ1RGhyVEZURDA5c1llaWR6cVF0eTlTbDMyZjY0emVBNkhBVURERllUczRfZlljb2trNmkxaFhDVUMzWHd2Zmp2elh6NE82UGIxank5aGZuaGR1MmQ?oc=5"
+   },
+   {
+    "nome": "Expansión",
+    "dominio": "amp.expansion.com",
+    "data": "2026-12-16",
+    "titolo": "La industria de bebidas refrescantes alcanza un 61% de PET reciclado",
+    "lingua": "it",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb0JSLVplM2lKbDVMd1c3bEtEYlFpaUZRNk55VUZpZXdkREFGeFdCVkxNejRubXRVcTN2NnhjYVY2NG1DNG9SQUFWSklGN2lUMGtreUJCdUhiSEpCM2hGdlRRazFJRmVKZzJWU2Z5cWFDWXpOc08tWFdtVG9uMVF4eXBxMFpsV01HeWZvNkFQUGVXZmIyZXVIbktOTUlmRTlKUnlOUDJadmtlMVlnSkRxZmR30gGyAUFVX3lxTFBvQlItWmUzaUpsNUx3VzdsS0RiUWlpRlE2TnlVRmlld2REQUZ4V0JWTE16NG5tdFVxM3Y2eGNhVjY0bUM0b1JBQVZKSUY3aVQwa2t5QkJ1SGJISkIzaEZ2VFFrMUlGZUpnMlZTZnlxYUNZek5zTy1YV21Ub24xUXh5cHEwWmxXTUd5Zm82QVBQZVdmYjJldUhuS05NSWZFOUpSeU5QMlp2a2UxWWdKRHFmZHc?oc=5"
+   },
+   {
+    "nome": "EFEAgro",
+    "dominio": "efeagro.com",
+    "data": "2026-12-16",
+    "titolo": "Los envases de plástico PET en la industria de refrescos alcanzan el 61 % de material reciclado",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51OFpxcjZYMlZndTZLeEJRMDh3Z081T3RXdkhlaGs5WTJNbHVSb1gwaVotUmZHWXl3TmVIdlNISEZ4OUk2NG5KQTRjdmJQbjlRanpfaEUwZG9UVDhRN01mZVZhN2xESDBpaVVr?oc=5"
+   },
+   {
+    "nome": "ECOticias.com",
+    "dominio": "ecoticias.com",
+    "data": "2026-12-16",
+    "titolo": "Los refrescos en España usan ya un 61 % de PET reciclado",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPS1B6dXE0NXlTcndhdThlVE9DcHVVSlJHcUxtQzNhMF8zTWRFc1U0TFNjaDkxQTFkbGhpNEthQWdMT1JOUU1Mdl9CcVNsSVVBQ29Ud09nb0tKVVVrbC1SMFdmSzlxUkdVUm5KdjBEdmEyaHN3Q0ZOWXp2eVBQMGxsbGZ5NEZVT2RPXy1NdC1CTGk1amdnOVlHb3g5U2RkZnczdmxjbHNOTjA?oc=5"
+   },
+   {
+    "nome": "techpress.es",
+    "dominio": "techpress.es",
+    "data": "2026-12-16",
+    "titolo": "Los refrescos elevan al 61% el PET reciclado de sus envases",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMmUzdWU2X0xXVEJ4TjdnSlRiVm94U0lTWUZub195b2tXZzBjR2xldEtxQ0ZKdk1tMkJtQUtVeGNiUDRjVDBTUWl2VU81Y1BUOG9VdTB6ejh3Y0RxWEhxb2lzWXZHM1hMYUVVU1c0b25Sa1U0YXFEUFpwWDFCR1F3Zm1vZ0c4WDI1SGdrNXRPajE0bXI1NmlUS2FiZEwzaFhZMUI2Uy1IUkhxemlXQl9aYmpZUk1sUC1JbTF0dmkxVV8xUURX?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-17-ue-quando-pet-riciclato-smette-di-essere-rifiuto",
+  "data": "2026-12-17",
+  "tema": "nor",
+  "area": "eu",
+  "paese": "Unione europea",
+  "titolo": "UE: stabilito quando la plastica riciclata smette di essere un rifiuto",
+  "riga": "Secondo Beverfood, l'Unione europea ha stabilito quando la plastica, a cominciare dal PET riciclato, cessa di essere un rifiuto.",
+  "fonti": [
+   {
+    "nome": "Beverfood.com",
+    "dominio": "beverfood.com",
+    "data": "2026-12-17",
+    "titolo": "PET riciclato, l’UE stabilisce quando la plastica smette di essere un rifiuto",
+    "lingua": "it",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xdFRFSzZUd25KdWFPeW9lMzd1eGFQbmdyMmEwaXNxckFWQzFCTmRyR0xsR3JvZG9tUFphWVpZQmU2Q3ZNbHJOd2VkVTgtTDJUNS1KSXgxZjJkUmtsRGFsQ3RkM203MzRXZlg2Q1hNSUVLOTg?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-16-italia-schema-decreto-deposito-cauzionale",
+  "data": "2026-12-16",
+  "tema": "nor",
+  "area": "eu",
+  "paese": "Italia",
+  "titolo": "Italia: il deposito cauzionale per bottiglie e lattine prende forma",
+  "riga": "Lo schema di decreto di adeguamento al regolamento UE sugli imballaggi, approvato in via preliminare il 3 dicembre e trasmesso alle Camere il 9, apre a sistemi di deposito cauzionale istituiti dai produttori e accreditati presso il ministero dell'Ambiente; i pareri delle commissioni sono attesi entro il 18–19 gennaio.",
+  "fonti": [
+   {
+    "nome": "Adnkronos",
+    "dominio": "adnkronos.com",
+    "data": "2026-12-16",
+    "titolo": "Bottiglie e lattine, il deposito cauzionale prende forma in Italia",
+    "lingua": "it",
+    "url": "https://www.adnkronos.com/economia/bottiglie-e-lattine-il-deposito-cauzionale-prende-forma-in-italia_70ApdHZLs4Jx0jB6qdxktF"
+   },
+   {
+    "nome": "Il Riformista",
+    "dominio": "ilriformista.it",
+    "data": "2026-12-15",
+    "titolo": "Bottiglie e lattine con cauzione, come funziona la rivoluzione del vuoto a rendere per azzerare i rifiuti dispersi",
+    "lingua": "it",
+    "url": "https://www.ilriformista.it/bottiglie-e-lattine-con-cauzione-come-funziona-la-rivoluzione-del-vuoto-a-rendere-per-azzerare-i-rifiuti-dispersi-542826/"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-16-ue-proposta-circular-economy-act",
+  "data": "2026-12-16",
+  "tema": "nor",
+  "area": "eu",
+  "paese": "Unione europea",
+  "titolo": "UE: proposto il Circular Economy Act, l'industria si divide",
+  "riga": "Il 15 dicembre la Commissione europea ha proposto il Circular Economy Act, con regole armonizzate sulla responsabilità del produttore per gli imballaggi; Plastics Recyclers Europe lo accoglie, FEAD chiede più incentivi alla domanda di riciclato, gli ambientalisti lamentano l'assenza di obiettivi vincolanti su prevenzione e riuso.",
+  "fonti": [
+   {
+    "nome": "Packaging Insights",
+    "dominio": "packaginginsights.com",
+    "data": "2026-12-16",
+    "titolo": "EU Circular Economy Act divides industry over recycled material demand and EPR",
+    "lingua": "en",
+    "url": "https://www.packaginginsights.com/news/eu-circular-economy-act-packaging-industry-response.html"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-17-zhuhai-zhongfu-vende-hangzhou-zhongfu",
+  "data": "2026-12-17",
+  "tema": "fab",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Zhuhai Zhongfu vende Hangzhou Zhongfu per 224 milioni di yuan",
+  "riga": "Il gruppo cinese di imballaggi per bevande propone di vendere il 100% di Hangzhou Zhongfu per 224 milioni di yuan, se l'assemblea approva; rinuncia inoltre a 23,73 milioni di yuan di crediti verso la sua controllata di preforme di Changsha.",
+  "fonti": [
+   {
+    "nome": "观点网",
+    "dominio": "guandian.cn",
+    "data": "2026-12-17",
+    "titolo": "珠海中富拟2.24亿元出售杭州中富100%股权 尚需股东会审议",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54Yk1paTcxdENjRGNhN1RTYXltRWVIek0xc3dYVEpvYm1JeHJvZWNTZUtLU3FzTjF5QlRnX0JlS0hxWWluTEdCLWxaTlVsQQ?oc=5"
+   },
+   {
+    "nome": "CFI",
+    "dominio": "cfi.net.cn",
+    "data": "2026-12-17",
+    "titolo": "珠海中富(000659):重大资产出售报告书（草案）修订说明",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzODRheXpXazliSFNSV0dSZzRCb2tRNzlqcENrdGpQZ3VkVmZRZ2dSVUl3Rk9zdHh0Ml91WWc2dl9XQkxPSTloU3VMVnRaZ0xGcE9ZZHlB?oc=5"
+   },
+   {
+    "nome": "CFI",
+    "dominio": "cfi.net.cn",
+    "data": "2026-12-17",
+    "titolo": "珠海中富(000659):珠海中富实业股份有限公司重大资产出售报告书（草案）摘要（修订稿）",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBhMk51QWlRTTJNdmJTZ3JTdlRGbi1uQk9QNjVLRnp3SnVSejRjUmN1dURVZjh2R3VfbEt0dEg2dDdWUHptbW9LWF9rLXdxX251RzdXd0Fn?oc=5"
+   },
+   {
+    "nome": "CFI",
+    "dominio": "cfi.net.cn",
+    "data": "2026-12-17",
+    "titolo": "珠海中富(000659):2026年第三次临时股东会增加临时提案暨股东会补充通知",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lekc5RGFTa3BBN2lxQVEzQVZISXBXZUI1bnFvbGtGMzVOODdQejdjLVR5ZjByYlRaWHhhM3h1N3dOR21WeElycW9BZ3hFMGNxeU9TQW5n?oc=5"
+   },
+   {
+    "nome": "TradingView",
+    "dominio": "tradingview.com",
+    "data": "2026-12-17",
+    "titolo": "珠海中富(000659.SZ)：豁免公司持有长沙瓶胚债权中的2373万元",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDRDB3SWxyMm1EdzFOSGtFVHppOUpwQlNmcjhxUGRuN0Vib092Z2xXYmxWY2puWTF4R3c1MGhzdUJrYWFPOVFQREl0elB5SExEUzI0N3BqQm5RVW5MbmRsWFBLakc1YjhqemxN?oc=5"
+   },
+   {
+    "nome": "Caizhongshe",
+    "dominio": "m.caizhongshe.cn",
+    "data": "2026-12-17",
+    "titolo": "珠海中富拟豁免全资子公司2373万元债权",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11RUxzSkxIaWJYbllRdzVkRkhPNllhc1lRVEdrRTh5YTdPSGNEbW5ZZlZKUlJsVzA5ZnBLYnBkcHdjNkFCU2Ita1h4S0dDMlpHd1lFQkpsVXItdFJsalIwYTVxR3E?oc=5"
+   },
+   {
+    "nome": "信网",
+    "dominio": "m.qdxin.cn",
+    "data": "2026-12-18",
+    "titolo": "上市公司一笔勾销2373万债务 饮料塑料包装企业珠海中富豁免全资子公司债权",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lQm9QRWxNcnpYWDVFVm9vWmhBcTVBaUNGNHVuTXlFMnUtVm0wVldIVExYVDhLbXBuMVZFUnlDa0xnNUN5U3pHVllubkM?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-17-india-rpet-in-calo-con-il-vergine",
+  "data": "2026-12-17",
+  "tema": "mer",
+  "area": "asia",
+  "paese": "India",
+  "titolo": "India: il PET vergine scende e si porta dietro il riciclato",
+  "riga": "Nella settimana chiusa il 16 dicembre il PET vergine è sceso di 3–5 rupie al kg e il calo è passato ai granuli riciclati; balle a Surat a 60 rupie al kg (−1), PET per bottiglie CFR Nhava Sheva a 1.280 dollari la tonnellata (−40), secondo BigMint.",
+  "fonti": [
+   {
+    "nome": "BigMint",
+    "dominio": "bigmint.co",
+    "data": "2026-12-17",
+    "titolo": "India: rPET market softens as virgin PET spot prices slide on weaker feedstocks",
+    "lingua": "en",
+    "url": "https://www.bigmint.co/insights/detail/india-rpet-market-softens-as-virgin-pet-spot-prices-slide-on-weaker-feedstocks-818900"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-17-ivl-kgi-spread-pet-43-per-cento",
+  "data": "2026-12-17",
+  "tema": "mer",
+  "area": "asia",
+  "paese": "Thailandia",
+  "titolo": "Thailandia: KGI alza il giudizio su Indorama, lo spread del PET sale del 43%",
+  "riga": "KGI porta Indorama Ventures a «outperform», con obiettivo a 27,50 baht: la ripresa dello spread del PET in Asia, salito del 43% e migliore del previsto, sostiene il recupero degli utili nel quarto trimestre. Il titolo sale in borsa.",
+  "fonti": [
+   {
+    "nome": "kaohoon international",
+    "dominio": "kaohooninternational.com",
+    "data": "2026-12-17",
+    "titolo": "KGI Upgrades IVL to ‘Outperform’ Amid Better-Than-Expected Asian PET Spread Recovery",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LVS10cks5M0pKeVR5T01qdURkYjZncFhXVUtvZURqeU1DSVFraFNTN0RqN3Y4YktndTBXSXlrT09leW0xVVI5TmgyeXJpM2w5QmhEUUt2Rkd3LXA1YW8wVg?oc=5"
+   },
+   {
+    "nome": "ข่าวหุ้นธุรกิจออนไลน์",
+    "dominio": "kaohoon.com",
+    "data": "2026-12-17",
+    "titolo": "KGI ชู IVL รับอานิสงส์สเปรด PET พุ่ง 43% หนุนกำไร Q4 ฟื้น เชียร์ซื้อ เป้า 27.50 บาท",
+    "lingua": "th",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4bVVEWWdEOUFlQlpFQlR4aGFiQ0QtWGw3dzAyYnBMcE9NRzk2SGJsZjdpSkc3VG45UjIwMWNQRGtYeTRJWFlSU1lPOA?oc=5"
+   },
+   {
+    "nome": "Thunhoon",
+    "dominio": "thunhoon.com",
+    "data": "2026-12-17",
+    "titolo": "IVL สเปรด PET ติดเทอร์โบ! KGI เพิ่มคำแนะนำเป็น”ซื้อ”",
+    "lingua": "th",
+    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LcWVNNTVnTEtPT1NKWlRFSi1tS0pCYS0wSUF4cTYweER6TGJ1OWpESGt4RGozZFVTbHlFQlpUS2hCeXZSWTF5N1FHRHBzdw?oc=5"
+   },
+   {
+    "nome": "สำนักข่าวอินโฟเควสท์",
+    "dominio": "infoquest.co.th",
+    "data": "2026-12-18",
+    "titolo": "HILITE:IVL วิ่งขึ้นแรงเทรดคึกคักรับสเปรด PET พุ่งดันงบ 4Q-ดีมานด์เอลนีโญ่หนุน",
+    "lingua": "th",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MU0kyRUljTzdrU0dBMU43dThmRFMyMTNoSnAtbmpfR3JLZmtOaDFzQXhvTlhvYjRkTl9POHVkdmNNZ21oaU4yZVRCMUdnUnBa?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-17-cina-pet-bottiglie-prezzi-risalgono-17-dicembre",
+  "data": "2026-12-17",
+  "tema": "mer",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Cina: risalgono i prezzi del PET per bottiglie",
+  "riga": "Il 17 dicembre i produttori hanno alzato i listini di 100–300 yuan: nella Cina orientale il PET per bottiglie chiude a 8.400 yuan la tonnellata (+140), a pronti 8.451 (+474) secondo GF Futures; in giornata il contratto principale dei future è salito del 4%, a 7.676 yuan.",
+  "fonti": [
+   {
+    "nome": "Sinotex",
+    "dominio": "sinotex.cn",
+    "data": "2026-12-17",
+    "titolo": "12月17日华东聚酯瓶片价格上涨",
+    "lingua": "zh",
+    "url": "http://www.sinotex.cn/News/View.asp?id=270789"
+   },
+   {
+    "nome": "Sina Finance (GF Futures)",
+    "dominio": "finance.sina.com.cn",
+    "data": "2026-12-18",
+    "titolo": "瓶片：供需双弱，库存维持低位，现货加工费大幅走强",
+    "lingua": "zh",
+    "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkephrn3181464.shtml"
+   },
+   {
+    "nome": "www.mrjjxw.com",
+    "dominio": "mrjjxw.com",
+    "data": "2026-12-17",
+    "titolo": "瓶片期货主力合约日内涨幅达4%，报7676元/吨",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzZ1ZOU0Z5VVEybUFZbE5rOWxZeXBiRVRXOUFtczVXLXBQMnVBT2xRZm1oSzFQOFVJTnpNb2QzOHJKS2hSMHNMNl9oOS00d3lnbEVYVWZpU0ZQM25kVm54ejRJOWJJZw?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-17-wankai-sanfangxiang-lavorazione-conto-terzi",
+  "data": "2026-12-17",
+  "tema": "fab",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Cina: Wankai affida a Sanfangxiang fino a un milione di tonnellate di PET per bottiglie",
+  "riga": "Una controllata di Wankai New Materials affida a società del gruppo Sanfangxiang la produzione per conto terzi di fino a 800.000 tonnellate di PTA e fino a un milione di tonnellate di PET per bottiglie; è un accordo quadro di un anno, le quantità dipendono dall'esecuzione.",
+  "fonti": [
+   {
+    "nome": "GMT Eight",
+    "dominio": "gmteight.com",
+    "data": "2026-12-17",
+    "titolo": "Wankai New Materials (301216.SZ): Signs PTA and PET Entrusted Processing Agreement with Subsidiary of Sanfangxiang",
+    "lingua": "en",
+    "url": "https://gmteight.com/content/detail/465406"
+   },
+   {
+    "nome": "Sina Finance",
+    "dominio": "finance.sina.com.cn",
+    "data": "2026-12-17",
+    "titolo": "万凯新材：与三房巷旗下子公司签署PTA及PET委托加工协议",
+    "lingua": "zh",
+    "url": "https://finance.sina.com.cn/roll/2026-12-17/doc-inkenfcw6879455.shtml"
+   },
+   {
+    "nome": "Stockstar",
+    "dominio": "stock.stockstar.com",
+    "data": "2026-12-17",
+    "titolo": "万凯新材(301216.SZ)：签署PTA及PET委托加工协议_公司新闻",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zai1aU3puRjlMU0hIbGpIWUlydHZyN0FBQ2JZUU1wQXpLZnhlUkdma1pzeXZqRjg5Y2tMN3dvOExqdnUtMXR4YnJtRlk3TjVyMUhHeE5GYldaRldBQWlybjR3?oc=5"
+   },
+   {
+    "nome": "Stockstar",
+    "dominio": "stock.stockstar.com",
+    "data": "2026-12-17",
+    "titolo": "万凯新材(301216.SZ)：与三房巷旗下子公司签署PTA及PET委托加工协议_公司公告_每日必读",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12bUxWYUZXVW1qSEF6Z2R6M1VXSU1YTGI0bkxHY094QmNSRDlNanRzcW9UUWItUW9vVVRuRzhFVDFsaGFyYVh2d21Ja21IVGo3cnpfNFU1QkZneWhkN0R3elEyV0FEZC1ISG5Z?oc=5"
+   },
+   {
+    "nome": "凤凰网",
+    "dominio": "feng.ifeng.com",
+    "data": "2026-12-17",
+    "titolo": "万凯新材(301216.SZ)：与三房巷旗下子公司签署PTA及PET委托加工协议",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJSGVQalJjcTdjMnpDMk9iQTFMS1UtVkkyWkI0U1VEZGM4Zl9FcmVva2FpZ0dPLUtJM0N0UjJXSTJsaE8xOE02TlNTcmM?oc=5"
+   },
+   {
+    "nome": "CFI",
+    "dominio": "cfi.net.cn",
+    "data": "2026-12-17",
+    "titolo": "万凯新材(301216):签署委托加工协议",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHY2MyTzM1UVVtTEdQRllGb3NqT2lHbTQ0ZVdQdFJjd281RGhna0Y1dzh6WHhaQUtScjlBaU50a1RBRjdGUmFic1dsRVpNbHQ4elpqQUVn?oc=5"
+   },
+   {
+    "nome": "Stockstar",
+    "dominio": "stock.stockstar.com",
+    "data": "2026-12-17",
+    "titolo": "ST三房(600370.SH)：签署PET及PTA委托加工协议_公司新闻",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9SZkpucGloVlZtSTJlNmNyRW5YUGdXRWd4SzJhbzYxTmhWV1hvOFFoWldqX21XWWh0b00yeGxrNXVNMldOa1RvQkF3d093aFF3cnhLZnVHNXp5anNDV1FOV2Zn?oc=5"
+   },
+   {
+    "nome": "凤凰网",
+    "dominio": "feng.ifeng.com",
+    "data": "2026-12-17",
+    "titolo": "*ST三房(600370.SH)子公司签署PET及PTA委托加工协议",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5aldmTkVyaVREUERFVVN2d2l5Z2gxTTB3a01Nd1NHSkROYlZRS29SMzNBdS1IOW5WUTRKaWJ4ekZ0emlCYzJiMTJaMHA?oc=5"
+   },
+   {
+    "nome": "CFI",
+    "dominio": "cfi.net.cn",
+    "data": "2026-12-17",
+    "titolo": "*ST三房(600370):江苏三房巷聚材股份有限公司关于签署委托加工协议",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMY3F6NGZ5Zkt6aEg4VEJYb2RzbWMwd2FSRW1TVkc0N2VCcVdDeHY3bFNoeWNLeTkyOElvNDZWS3ZNZ1NibUlpUFMyRUVJNVBpVHZMUjVB?oc=5"
+   },
+   {
+    "nome": "Sanfangxiang (三房巷) · annuncio in borsa",
+    "dominio": "static.cninfo.com.cn",
+    "data": "2026-12-18",
+    "titolo": "*ST三房（600370）：江苏三房巷聚材股份有限公司关于签署委托加工协议的公告",
+    "lingua": "zh",
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-18/1225732397.PDF"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-khs-linea-ibrida-coca-cola-icecek-mersin",
+  "data": "2026-12-18",
+  "tema": "tec",
+  "area": "mea",
+  "paese": "Turchia",
+  "titolo": "Turchia: KHS, una sola linea di PET per bibite gassate e riempimento a caldo",
+  "riga": "KHS ha installato nello stabilimento di Coca-Cola İçecek a Mersin una linea di PET che riempie sia bibite gassate sia bevande a caldo, due processi prima separati; a caldo arriva a 43.000 bottiglie l'ora e, secondo Eplastics, raddoppia la capacità.",
+  "fonti": [
+   {
+    "nome": "Packaging Insights",
+    "dominio": "packaginginsights.com",
+    "data": "2026-12-18",
+    "titolo": "KHS equips Coca-Cola bottler with hybrid PET filling line to boost flexibility",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUFFRLUFTQllKc0NLc1BjUjVGNWZQMk1kc05TVWkyM0VLZ1BadjZXSF9hdTZxbVdLRHl2SnpwSnJQSlQzdzRvQlBwYXNObWNFVy11UktZNzJENktKcU9SX1g3enlSQUZSR2NtaHNkaXBsSWFxeVhTRWI0MUNjQnRsbkZSd3BWSTcyLWgzZWdOYw?oc=5"
+   },
+   {
+    "nome": "PETplanet Insider",
+    "dominio": "petpla.net",
+    "data": "2026-12-17",
+    "titolo": "Hybrid PET filling line combines carbonated and hot-fill production",
+    "lingua": "en",
+    "url": "https://petpla.net/2026/12/17/hybrid-pet-filling-line-combines-carbonated-and-hot-fill-production/"
+   },
+   {
+    "nome": "Plastech",
+    "dominio": "plastech.pl",
+    "data": "2026-12-16",
+    "titolo": "New combined KHS line for Coca-Cola İçecek",
+    "lingua": "tr",
+    "url": "https://www.plastech.pl/en/news/new-combined-khs-line-for-coca-cola-icecek-23172"
+   },
+   {
+    "nome": "Eplastics.pl",
+    "dominio": "eplastics.pl",
+    "data": "2026-12-16",
+    "titolo": "Dwa żywioły w jednej butelce PET. Przełomowa linia hybrydowa KHS podwaja wydajność rozlewu na gorąco w tureckim zakładzie Coca-Cola İçecek",
+    "lingua": "pl",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPOXpJR1lvUjhtU0hIakZ4bW9Cb0ZJcG5sMFJyTUFWTGN6dUpPUVF6SmpvTWFrTHlCcXVReFlzc1RpbElSU2lWczByN3dLZ3BfemtVZUt3aDNrM2NLY3pndEtnRnBITi1yVlZYLXltem1YdjNvUGNwX3AxRUxmQ2RSOHpSbEdXV29nampFZnJFOEtFV3ZYMFFnMU5UTFM5ckkwckxBQ0lHZGN3dTVvcDlqVzVRS05MQ1pGTWNjdFJxbENENGxuM0R3aHg0Qm9OSERRTWtZRFhobG81RUxRV1gtZ242SEFrWDFNS1NQZmJiM3d0RFdzZHZUbFE2UzhCRUNucUs1YnNSbw?oc=5"
+   },
+   {
+    "nome": "KHS",
+    "dominio": "khs.com",
+    "data": "2026-12-15",
+    "titolo": "Coca-Cola: KHS supplies a line for cold and hot filling",
+    "lingua": "en",
+    "url": "https://www.khs.com/en/company/news/press-releases/detail/two-in-one"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
+  "id": "2026-12-18-regno-unito-governo-respinge-dazio-65",
+  "data": "2026-12-18",
+  "tema": "mer",
+  "area": "eu",
+  "paese": "Regno Unito",
+  "titolo": "Regno Unito: il governo respinge il dazio del 65% sul PET importato",
+  "riga": "Blair McDougall ha respinto la salvaguardia provvisoria con dazio del 65% sul PET importato, per il rischio di far salire i prezzi; per The Grocer cadono così piani di dazi da 200 milioni di sterline. Il giorno prima alcuni deputati avevano chiesto spiegazioni sul progetto.",
+  "fonti": [
+   {
+    "nome": "Business Matters",
+    "dominio": "bmmagazine.co.uk",
+    "data": "2026-12-18",
+    "titolo": "Government rejects 65 per cent tariff on imported PET plastic",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52ZWktNHlablF3VWhYdGdsU0hiNUYyankzWE5kOTI2enhUa0U2MkM3LWxQWE1QMzBBUUFGbW1xNkk1R1hJSUxNVFAyOFhocnluYUFyUVA2NUJjZjd5QnVReWtSc0FnNU5rRzJfclVHTDZlSjJNR18w?oc=5"
+   },
+   {
+    "nome": "www.labourhome.co.uk",
+    "dominio": "labourhome.co.uk",
+    "data": "2026-12-18",
+    "titolo": "Blair McDougall rejects provisional 65% PET import safeguard over inflation risk",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLWh2dV8wVHNLVkV2YzhHWkFNVkdvdWNxMGZIb3lLdEN1RWRVSzB5T0p1eWp5N0lJRVJkOWcxTkVZNjQzdC03MHdCeGphR29RenNYeE1DOUxyVWlqUjdaWHd1YUt3RGVHMVJDU0NIbzM4cmRaZ0JyRlVSRWJHeGRDTFhkSUpQT3RQQVc2MzZwNThpSFdVcmZpX29RdGhVT2RCT0tZOEN3bDBSNXN1?oc=5"
+   },
+   {
+    "nome": "The Grocer",
+    "dominio": "thegrocer.co.uk",
+    "data": "2026-12-17",
+    "titolo": "PET plastic: government scraps plans for £200m tariffs",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRXV4UkgxQTlFTnB6WWVqQzRmbk9jZks5ZHljN0RHeHFBdVBpTlFldWdOVmlfMk9rcHMxa0FmbGg3VUxuRGRhMVRCUXBzWHQtR2FGVWtLeU9DVU1fY29aOUJCcE5aWTV4YnFsWE5fZXYwUmo1dV96aEJPVV9OM3JkVXRpNVJrYzNoRjl2SkUxdjZGamRiNzFaa296MGNyZ3lXSlE?oc=5"
+   },
+   {
+    "nome": "The Grocer",
+    "dominio": "thegrocer.co.uk",
+    "data": "2026-12-16",
+    "titolo": "MPs demand explanation over PET tariff plans",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1JQT0FFb01KMXRiVzhGekREclBiZllhRWx5akxBbGIzQkowOXBLN1pQV252SXpMeHM2OG50OW1VdlVPZkU4c1JxX0JSRHU2WmI0T3RxN1J0X3ZscEVCLWxuM1czS1NRZkdJUXR6QVJHRUFOcHRNWlcxTlk0R3IweG1EVFhoQU1mM1F4X2I1eXRGR1JjLXU4?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-18"
+ },
+ {
   "id": "2026-12-15-sanfangxiang-15-per-cento-asta-giudiziaria",
   "data": "2026-12-15",
   "tema": "fab",
@@ -71,6 +699,22 @@
     "titolo": "EU, 일회용 페트병 재생원료 계산 안내서 공개",
     "lingua": "ko",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ITWRva1ZRMG5RX3pDQi1mdkRPQ2JMZGowbkZoZGprOG1UbnhSbWNwUkZXTXZ4bzdjTWJJSnF1OWdJemx4NmJkYTRBRHo1N3pYVzV2OUhwUGVLSTZFRVl1eXpaNk1qZw?oc=5"
+   },
+   {
+    "nome": "Commissione europea",
+    "dominio": "environment.ec.europa.eu",
+    "data": "2026-12-15",
+    "titolo": "Commission publishes stakeholder guidance on implementing Single-Use Plastics Directive recycled content rules",
+    "lingua": "en",
+    "url": "https://environment.ec.europa.eu/news/commission-issues-guidance-single-use-plastics-rules-2026-12-15_en"
+   },
+   {
+    "nome": "EU Today",
+    "dominio": "eutoday.net",
+    "data": "2026-12-16",
+    "titolo": "Brussels Issues New Guidance on Recycled Content in Plastic Bottles",
+    "lingua": "en",
+    "url": "https://eutoday.net/eu-recycled-plastic-bottles-single-use-plastics-rules/"
    }
   ],
   "primo": true,
@@ -92,6 +736,14 @@
     "titolo": "瓶片期货主力合约触及跌停，跌幅6%，报7614元/吨",
     "lingua": "zh",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JbGs0ekR1bUpnSXhKUzlESU9ucEtnclNNNDlfZTBoaDRoQVJqdjU2eVRXTDZMSjZSVFJUUHhub3lpNkUzc3pwbFBQX2U5bnpGdjRrd0NVQ2h1MUhzV2dYZkt3?oc=5"
+   },
+   {
+    "nome": "ChinaTexnet (CCFGroup)",
+    "dominio": "chinatexnet.com",
+    "data": "2026-12-15",
+    "titolo": "PET bottle chip futures hit limit-down: what's driving the sharp decline?",
+    "lingua": "en",
+    "url": "https://www.chinatexnet.com/textile-news/2026-12-15/1091769.html"
    }
   ],
   "aggiunta": "2026-12-15"
@@ -472,6 +1124,14 @@
     "titolo": "Vietnam initiates investigation into imported PET plastic products.",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGJWa2R0XzZ3Z2pGcE1PRXBiSmhuSENtVmhyVVVfUDZLWW5NbWdOdWVGQlJpZ0xXdE5Oejd4QTZuQzJNR2xGLUg2dU1VcDZNdG0tdjc2UVEzYnBKcXpKeDVOTGIySXF0VTB5VFVaNVpMcVRhbWJyUFVZM1I1Yjh4NmY3cThiSU9Hbnc?oc=5"
+   },
+   {
+    "nome": "CCFGroup",
+    "dominio": "ccfgroup.com",
+    "data": "2026-12-15",
+    "titolo": "Vietnam opens anti-dumping probe into China PET bottle chip imports",
+    "lingua": "en",
+    "url": "https://www.ccfgroup.com/newscenter/newsview.php?Class_ID=D00000&Info_ID=2026121530045"
    }
   ]
  },
@@ -1892,6 +2552,14 @@
     "titolo": "Plastica riciclata, credito d’imposta fino al 36%: imprese in attesa del decreto attuativo",
     "lingua": "it",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeUo4VkxsSkhxcHFMVlRCcUZCeklHTkVFMDI2NkN0dllVNjRlYWR2SjktWUYyMnQ4NmJDTGozZUJtWlhlOVJBaVQ1c3dFT1VyREl1NmRzZVUxVzNjX3dUcktta1k4d0RkNmN0R1VOaWFmaUtOYjBrUmtyZ3J2d1NlMUtVU19GenZkU0pzT3VLVVp6WU1lRDl0NXN0ZGpTRkxKVTlSZ082c1AyMTBsQlVIWjZoUdIBuAFBVV95cUxNYXZhWEpMaFNSWTEtdWNTcUlCTmFpYlNHeTMwX1oteWNfblpPaU5GeHhMelp0YTBjU3RPVFl0TDRCZTZwdGVoYlVSb2s5RU4wLUZhOXJqczk2VzAyMzRhMC1pUGtzNlhpaUozcTR6Q0dkaHo1V1BfbDAxMVRISnAxdXlyTnk5T0hPWnNlLThkdWdzWTJUVFJpWGlNTHREcWJRWEN3dEhBV3RpU2F4Yi1zdDJERlRYNllW?oc=5"
+   },
+   {
+    "nome": "Baker Tilly Italy",
+    "dominio": "bakertilly.it",
+    "data": "2026-12-17",
+    "titolo": "Bottiglie di plastica: nuovi obblighi di comunicazione e credito d'imposta per l'utilizzo di materiale riciclato",
+    "lingua": "it",
+    "url": "https://www.bakertilly.it/insights/bottiglie-di-plastica-nuovi-obblighi-di-comunicazione-e-credito-dimposta-per-lutilizzo-di-materiale-riciclato"
    }
   ],
   "paese": "Italia"
