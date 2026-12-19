@@ -1,0 +1,151 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-18",
+   "tema": "mer",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "cina-tagli-produzione-margini-pet-tornano-positivi",
+   "titolo": "Cina: con i tagli di produzione il PET per bottiglie torna in utile",
+   "riga": "Nella settimana dal 12 al 18 dicembre l'utilizzo degli impianti è sceso al 65,15% (dal 68,12%) e il margine medio è passato da −212 a +336 yuan la tonnellata; il 18 il PET per bottiglie vale 8.450 yuan nella Cina orientale (+25), 8.500 nel sud e 8.430 nel nord.",
+   "fonti": [
+    30,
+    31,
+    25
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-17",
+   "tema": "fab",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "china-resources-petg-zhuhai-seconda-fase",
+   "titolo": "Cina: China Resources avvia la seconda fase dell'impianto di PETG a Zhuhai",
+   "riga": "China Resources Chemical Materials ha avviato i lavori della seconda fase del progetto da 100.000 tonnellate l'anno di poliestere speciale PETG a Zhuhai, finanziato con la raccolta di capitale.",
+   "fonti": [
+    18
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-18",
+   "tema": "nor",
+   "area": "eu",
+   "paese": "Francia",
+   "slug": "carbios-efsa-enzima-imballaggi-pla",
+   "titolo": "Carbios: parere favorevole dell'EFSA sul suo enzima per imballaggi, il titolo sale del 40%",
+   "riga": "L'EFSA non trova problemi di sicurezza per i consumatori in Carbios Active, l'enzima per imballaggi in PLA, che si avvicina così all'autorizzazione europea per il contatto con gli alimenti; in borsa Carbios guadagna il 40%.",
+   "fonti": [
+    15,
+    2
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-18",
+   "tema": "nor",
+   "area": "asia",
+   "paese": "Corea del Sud",
+   "slug": "corea-qualita-riciclato-bottiglie-norma-ks",
+   "titolo": "Corea del Sud: la qualità del riciclato da bottiglie si verificherà con le prove della norma nazionale",
+   "riga": "La qualità della materia riciclata dalle bottiglie di PET sarà controllata con i metodi di prova della norma nazionale coreana (KS), riferisce il quotidiano Seoul Pn.",
+   "fonti": [
+    3
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-18",
+   "tema": "cli",
+   "area": "lat",
+   "paese": "Argentina",
+   "slug": "la-serenisima-20-per-cento-riciclato",
+   "titolo": "Argentina: La Serenísima mette il 20% di plastica riciclata in tutte le bottiglie di PET",
+   "riga": "La Serenísima usa ora il 20% di plastica riciclata in tutte le sue bottiglie di PET, riferisce Futuro Sustentable.",
+   "fonti": [
+    8
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-18",
+   "tema": "tec",
+   "area": "eu",
+   "paese": "Italia",
+   "slug": "akomag-monoblocco-boccioni-sira",
+   "titolo": "Akomag: monoblocco SIRA per lavare e sterilizzare i boccioni in PET",
+   "riga": "Il monoblocco SIRA di Akomag lava e sterilizza boccioni in PET o policarbonato di varie misure e formati, prima del riempimento con acqua piatta (Alimentibevande).",
+   "fonti": [
+    6
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-18",
+   "tema": "sci",
+   "area": "mondo",
+   "paese": "",
+   "slug": "catalizzatore-ferro-mof-glicolisi-bottiglie",
+   "titolo": "Un catalizzatore al ferro ricava il 93% di BHET da bottiglie usate",
+   "riga": "Un catalizzatore a ferro su una struttura metallo-organica (MOF) scompone per glicolisi bottiglie d'acqua e di bibite e vaschette usate: conversione oltre il 99% e resa in BHET del 93% in condizioni blande (Chemistry – An Asian Journal).",
+   "fonti": [
+    32
+   ],
+   "primo": false
+  }
+ ],
+ "aggiunte": [
+  {
+   "id": "2026-12-18-khs-linea-ibrida-coca-cola-icecek-mersin",
+   "fonti": [
+    26
+   ]
+  },
+  {
+   "id": "2026-12-17-ue-quando-pet-riciclato-smette-di-essere-rifiuto",
+   "fonti": [
+    27,
+    33
+   ]
+  },
+  {
+   "id": "2026-12-16-ue-proposta-circular-economy-act",
+   "fonti": [
+    34
+   ]
+  },
+  {
+   "id": "2026-12-12-vietnam-indagine-pet-importato",
+   "fonti": [
+    29
+   ]
+  },
+  {
+   "id": "2026-12-18-regno-unito-governo-respinge-dazio-65",
+   "fonti": [
+    11
+   ]
+  },
+  {
+   "id": "2026-12-17-spagna-bibite-61-per-cento-pet-riciclato",
+   "fonti": [
+    7
+   ]
+  },
+  {
+   "id": "2026-12-15-ue-guida-calcolo-riciclato-bottiglie-pet",
+   "fonti": [
+    4
+   ]
+  },
+  {
+   "id": "2026-12-18-on-loop-accordo-twist",
+   "fonti": [
+    14
+   ]
+  }
+ ],
+ "candidati_letti": 35,
+ "nota": "Raccolta lanciata alle 6:40, tutto riuscito (124 ricerche su 124). Grazie a Exa: margini del PET in Cina e fonti aggiunte a KHS, fine rifiuto UE, Circular Economy Act, Vietnam; catalizzatore al ferro. Restano fuori: prezzi rPET USA di ChemAnalyst (rapporti di mercato), RecoPet a Genova (iniziativa locale), commento su Zhuhai Zhongfu, Köksan senza fatti, visite politiche a Rongsheng, studi su microplastiche e terre rare, PETasi della Costa d'Avorio (già uno studio oggi), la riga coreana sul riciclato obbligatorio «da gennaio 2026» (data poco chiara)."
+}

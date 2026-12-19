@@ -1,5 +1,169 @@
 [
  {
+  "id": "2026-12-18-catalizzatore-ferro-mof-glicolisi-bottiglie",
+  "data": "2026-12-18",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Un catalizzatore al ferro ricava il 93% di BHET da bottiglie usate",
+  "riga": "Un catalizzatore a ferro su una struttura metallo-organica (MOF) scompone per glicolisi bottiglie d'acqua e di bibite e vaschette usate: conversione oltre il 99% e resa in BHET del 93% in condizioni blande (Chemistry – An Asian Journal).",
+  "fonti": [
+   {
+    "nome": "Chemistry – An Asian Journal",
+    "dominio": "doi.org",
+    "data": "2026-12-18",
+    "titolo": "MOF-Supported Single-Site Iron(II) Hydroxide Catalyst for Closed-Loop Chemical Recycling of Polyethylene Terephthalate",
+    "lingua": "en",
+    "url": "https://doi.org/10.1002/asia.71088"
+   }
+  ],
+  "aggiunta": "2026-12-19"
+ },
+ {
+  "id": "2026-12-18-akomag-monoblocco-boccioni-sira",
+  "data": "2026-12-18",
+  "tema": "tec",
+  "area": "eu",
+  "paese": "Italia",
+  "titolo": "Akomag: monoblocco SIRA per lavare e sterilizzare i boccioni in PET",
+  "riga": "Il monoblocco SIRA di Akomag lava e sterilizza boccioni in PET o policarbonato di varie misure e formati, prima del riempimento con acqua piatta (Alimentibevande).",
+  "fonti": [
+   {
+    "nome": "alimentibevande.it",
+    "dominio": "alimentibevande.it",
+    "data": "2026-12-18",
+    "titolo": "Monoblocco per boccioni SIRA di AKOMAG",
+    "lingua": "it",
+    "url": "https://www.alimentibevande.it/imbottigliamento/impianti/monoblocco-per-boccioni-sira-di-akomag/"
+   }
+  ],
+  "aggiunta": "2026-12-19"
+ },
+ {
+  "id": "2026-12-18-la-serenisima-20-per-cento-riciclato",
+  "data": "2026-12-18",
+  "tema": "cli",
+  "area": "lat",
+  "paese": "Argentina",
+  "titolo": "Argentina: La Serenísima mette il 20% di plastica riciclata in tutte le bottiglie di PET",
+  "riga": "La Serenísima usa ora il 20% di plastica riciclata in tutte le sue bottiglie di PET, riferisce Futuro Sustentable.",
+  "fonti": [
+   {
+    "nome": "Futuro Sustentable",
+    "dominio": "futurosustentable.com.ar",
+    "data": "2026-12-18",
+    "titolo": "La Serenísima incorpora un 20% de plástico reciclado en todas sus botellas PET",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2QzUEpRajRnVzNGSlJ2bUFDWW1vUVhPX3p5aEw0SVRsU0UzVUo4RlNjbWZRNjUwYzdacnVURkczSUhoTjQ3QThubzJVS0x3U09MMXhXeTI4U0lnb2cyQWFUY1pFVnV2QWVka2xRdmpWN2NwVEZTMVl4N2gtcTFEbzFSVWtaOXFSc25DQndqQ1A4bUMwT2pDS3A1TDZRZWRGc0VLbXExN2N1cG4zWFgweg?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-19"
+ },
+ {
+  "id": "2026-12-18-corea-qualita-riciclato-bottiglie-norma-ks",
+  "data": "2026-12-18",
+  "tema": "nor",
+  "area": "asia",
+  "paese": "Corea del Sud",
+  "titolo": "Corea del Sud: la qualità del riciclato da bottiglie si verificherà con le prove della norma nazionale",
+  "riga": "La qualità della materia riciclata dalle bottiglie di PET sarà controllata con i metodi di prova della norma nazionale coreana (KS), riferisce il quotidiano Seoul Pn.",
+  "fonti": [
+   {
+    "nome": "서울Pn",
+    "dominio": "go.seoul.co.kr",
+    "data": "2026-12-18",
+    "titolo": "페트병 재생원료 품질, 국가표준(KS) 시험방법으로 확인한다",
+    "lingua": "ko",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekFINEpkd3ZfTmVrTlRtRFNpS3RSM0luOUhZVXNjcUk2VElCRk5nNjZFNUJBMUcweVJkQ0RVdWlMaTdFNm5MOUhDc0tfX1ltUUlFQkxGeldySWtrMEEtbGZyWVowNlJ2dHExejhRQm90TUtLdm96Q3hHaUpZV0p1MGtCeUQ?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-19"
+ },
+ {
+  "id": "2026-12-18-carbios-efsa-enzima-imballaggi-pla",
+  "data": "2026-12-18",
+  "tema": "nor",
+  "area": "eu",
+  "paese": "Francia",
+  "titolo": "Carbios: parere favorevole dell'EFSA sul suo enzima per imballaggi, il titolo sale del 40%",
+  "riga": "L'EFSA non trova problemi di sicurezza per i consumatori in Carbios Active, l'enzima per imballaggi in PLA, che si avvicina così all'autorizzazione europea per il contatto con gli alimenti; in borsa Carbios guadagna il 40%.",
+  "fonti": [
+   {
+    "nome": "plasticstoday.com",
+    "dominio": "plasticstoday.com",
+    "data": "2026-12-18",
+    "titolo": "EFSA Backs Carbios Enzyme for Food Packaging",
+    "lingua": "en",
+    "url": "https://www.plasticstoday.com/packaging/efsa-backs-carbios-enzyme-for-food-packaging"
+   },
+   {
+    "nome": "AD HOC NEWS",
+    "dominio": "ad-hoc-news.de",
+    "data": "2026-12-19",
+    "titolo": "Carbios Shares Surge 40% After EFSA Finds No Consumer Safety Concerns for CARBIOS Active®",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNM1JEVDB2cTFGQnQydUhBc2g2TmdwZ0RqbGNycFZKa2ZPWFRKQmVSYnh1SzJhNW51S2pfTUszd3pvWVBwRkhKZ1pFVGpTcUVucjJfS1pPMGI0enVNWEltMWNNMENuYVRTVnctalpSdDRXaVVkaDNyWk5UaDZ0TTRaUDI3R3p2RUF4UkNKVG1qN0pURGgtajVPTmNhdGdnOFJOOTVRT0JOX1FhVUdWRmxIa21HNC1aQjRNLXZjZGpLRXZSM1JDazh3eXJ6MktFdzJMaHhhVTJld3lHTGNNVmU3NzNidWd4MHFuYXhqUEUyWFZobF9CaEdKX3RwWQ?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-19"
+ },
+ {
+  "id": "2026-12-17-china-resources-petg-zhuhai-seconda-fase",
+  "data": "2026-12-17",
+  "tema": "fab",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Cina: China Resources avvia la seconda fase dell'impianto di PETG a Zhuhai",
+  "riga": "China Resources Chemical Materials ha avviato i lavori della seconda fase del progetto da 100.000 tonnellate l'anno di poliestere speciale PETG a Zhuhai, finanziato con la raccolta di capitale.",
+  "fonti": [
+   {
+    "nome": "TradingView",
+    "dominio": "it.tradingview.com",
+    "data": "2026-12-17",
+    "titolo": "华润材料(301090.SZ)：募投项目“珠海华润材料10万吨/年PETG特种聚酯工程”二期项目开工建设",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxRWI3bTlYazIyODFlY3k1VzdhSWdvXzhhbFBFYy1MMHF4QzV2U3pTUGZZeHIzVmFhYUJIQnVLQnRMQi1FRzBrV25CTFhfZ09TQ1RtX01iMDBMX3lzN2I3dkludVNPUS00dlE?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-19"
+ },
+ {
+  "id": "2026-12-18-cina-tagli-produzione-margini-pet-tornano-positivi",
+  "data": "2026-12-18",
+  "tema": "mer",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Cina: con i tagli di produzione il PET per bottiglie torna in utile",
+  "riga": "Nella settimana dal 12 al 18 dicembre l'utilizzo degli impianti è sceso al 65,15% (dal 68,12%) e il margine medio è passato da −212 a +336 yuan la tonnellata; il 18 il PET per bottiglie vale 8.450 yuan nella Cina orientale (+25), 8.500 nel sud e 8.430 nel nord.",
+  "fonti": [
+   {
+    "nome": "专塑视界",
+    "dominio": "zhuansushijie.com",
+    "data": "2026-12-18",
+    "titolo": "【装置动态】减产终见成效，瓶片负荷降至65%加工费大幅修复",
+    "lingua": "zh",
+    "url": "https://www.zhuansushijie.com/zixun/detail-e9cc061bce914a10846a62d608335e10.html"
+   },
+   {
+    "nome": "专塑视界",
+    "dominio": "zhuansushijie.com",
+    "data": "2026-12-18",
+    "titolo": "【聚酯瓶片日评】聚酯瓶片市场维持强势运行",
+    "lingua": "zh",
+    "url": "https://www.zhuansushijie.com/zixun/detail-17bcb867f0774730ad6b228da57847d7.html"
+   },
+   {
+    "nome": "Mysteel (Oilchem)",
+    "dominio": "mysteel.com",
+    "data": "2026-12-16",
+    "titolo": "[瓶级PET]：12月16日华南市场聚酯瓶片价格行情",
+    "lingua": "zh",
+    "url": "https://www.mysteel.com/oilchem/a/26121611/80E33179D7827EDD.html"
+   }
+  ],
+  "aggiunta": "2026-12-19"
+ },
+ {
   "id": "2026-12-15-mari-polari-enzimi-che-degradano-poliestere",
   "data": "2026-12-15",
   "tema": "sci",
@@ -43,6 +207,14 @@
     "titolo": "On y Loop Industries firman un acuerdo de suministro plurianual del poliéster circular Twist™",
     "lingua": "es",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcER5OXhaZng4dnlPU1JTMXJjNGpsV2FFYmNfY3Nab3hVOWEzMURQQzlpNXp1NmpZSXhlQ1AtSmRoV1VtRVNBcVo3RGtYTWZIbXkxb1U0c1hnTm93dEFQYWZRZ0ZsX2NXak5qRmJPTTMyVzNfUExNLWFKRHNtZVpSakk0ZFE?oc=5"
+   },
+   {
+    "nome": "Demócrata",
+    "dominio": "democrata.es",
+    "data": "2026-12-18",
+    "titolo": "On y Loop Industries signs a multi-year supply agreement for circular polyester Twist™",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOWEU0bXFqSlE4ZVZaZkpuOE9NLUo3LVpndEx0WkNRNm8wTEYwc2JNaGpUWEZKOVpiR2x0cElkSm5YclJjQkVsTGQxOTBHZjlDR2tzQ0xuUGJpUC1NZXFHbDh2enFaMk5zRUtPemV5RnZaRU9MdzFaVnV6bThXbDJRX3dBS3dyYkpvUDYxNHZqbnUwU2VJd0xpOFpBWUNvRmt0RWJQQnpnMXFrRnRTVXcxT1ZsZVFmQ2QxUjNiSHFJLWd0ODdCdTBiRGZLYXRnTTR6OFhHTXBn0gHbAUFVX3lxTE5aaHZVSTZtdnlaeDA1Y0g1Nk9NUVhGMS1xOE1ySXlLSHMwOVMxTFZFbGhPZHo2MnBOUFdKajlxTm42LURvYk5lRHBjT08xOEo4eUdjZk1LbE9fNGE0Rk5WLW9Rc1FHZl9NcmpScE9xZ3FrU3RfUDhQR1dTa01SN0p5OHpwMi1JLWRCclFJem1MYnNZTHFhT2dPcnA0eGFERlllM2VOYnVFTE1qWHBMSjJWcWtYVldtUnBFSnR6X3NwMjJRYlVndm85dTdrVzkyQ0NFUS12YTRBSmFtVQ?oc=5"
    }
   ],
   "aggiunta": "2026-12-18"
@@ -199,6 +371,14 @@
     "titolo": "Los refrescos elevan al 61% el PET reciclado de sus envases",
     "lingua": "es",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMmUzdWU2X0xXVEJ4TjdnSlRiVm94U0lTWUZub195b2tXZzBjR2xldEtxQ0ZKdk1tMkJtQUtVeGNiUDRjVDBTUWl2VU81Y1BUOG9VdTB6ejh3Y0RxWEhxb2lzWXZHM1hMYUVVU1c0b25Sa1U0YXFEUFpwWDFCR1F3Zm1vZ0c4WDI1SGdrNXRPajE0bXI1NmlUS2FiZEwzaFhZMUI2Uy1IUkhxemlXQl9aYmpZUk1sUC1JbTF0dmkxVV8xUURX?oc=5"
+   },
+   {
+    "nome": "Compromiso RSE",
+    "dominio": "compromisorse.com",
+    "data": "2026-12-18",
+    "titolo": "La industria de las bebidas refrescantes alcanza un 61% de material reciclado en sus envases de plástico PET",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWJDQnUzNXZKM0QzRHJEanZKZzlwV0xYTjlMM3ZWVHJkVy1YalZNcEtGY1ZiakppZzB4c3E4c01YT1prRVN6UVBONWlaNXZ4S0piXzRKLU1QUTlHc3d5b0YzcEtCVkJaUnNuYXcxNHJHN3ZBS3ViZVNSSTFUYlNRbnZWNzJpbXBETlVvWlNqNXhxQWRkMndsbUd0TlF0WGFuQjBEMW1Ba2MwN21lb1o5TVdRbWI1Zl9PTW9JV1o4UldCb19jNEs1cHBjUmRYYWdqTlBETHl5RnNNYURKNFdrSlRVcGNFYl9r?oc=5"
    }
   ],
   "aggiunta": "2026-12-18"
@@ -219,6 +399,22 @@
     "titolo": "PET riciclato, l’UE stabilisce quando la plastica smette di essere un rifiuto",
     "lingua": "it",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xdFRFSzZUd25KdWFPeW9lMzd1eGFQbmdyMmEwaXNxckFWQzFCTmRyR0xsR3JvZG9tUFphWVpZQmU2Q3ZNbHJOd2VkVTgtTDJUNS1KSXgxZjJkUmtsRGFsQ3RkM203MzRXZlg2Q1hNSUVLOTg?oc=5"
+   },
+   {
+    "nome": "2eu.brussels",
+    "dominio": "2eu.brussels",
+    "data": "2026-12-16",
+    "titolo": "European Commission sets rules for when recycled plastic ceases to be waste and can be marketed as a product",
+    "lingua": "en",
+    "url": "https://2eu.brussels/en/news/european-commission-sets-rules-for-when-recycled-plastic-ceases-to-be-waste-and-can-be-marketed-as-a-product"
+   },
+   {
+    "nome": "Recycling Today",
+    "dominio": "recyclingtoday.com",
+    "data": "2026-12-18",
+    "titolo": "European Commission issues new plastic waste rules, Single-Use Plastics Directive guidance",
+    "lingua": "en",
+    "url": "https://www.recyclingtoday.com/news/european-commission-issues-new-plastic-waste-rules-single-use-plastics-directive-guidance/"
    }
   ],
   "aggiunta": "2026-12-18"
@@ -267,6 +463,14 @@
     "titolo": "EU Circular Economy Act divides industry over recycled material demand and EPR",
     "lingua": "en",
     "url": "https://www.packaginginsights.com/news/eu-circular-economy-act-packaging-industry-response.html"
+   },
+   {
+    "nome": "PETplanet Insider",
+    "dominio": "petpla.net",
+    "data": "2026-12-16",
+    "titolo": "Circular Economy Act: Plastics industry sees progress but criticises gaps on chemical recycling",
+    "lingua": "en",
+    "url": "https://petpla.net/2026/12/16/circular-economy-act-plastics-industry-sees-progress-but-criticises-gaps-on-chemical-recycling/"
    }
   ],
   "aggiunta": "2026-12-18"
@@ -579,6 +783,14 @@
     "titolo": "Coca-Cola: KHS supplies a line for cold and hot filling",
     "lingua": "en",
     "url": "https://www.khs.com/en/company/news/press-releases/detail/two-in-one"
+   },
+   {
+    "nome": "Firmenpresse (PresseBox, comunicato KHS)",
+    "dominio": "firmenpresse.de",
+    "data": "2026-12-16",
+    "titolo": "Two in one: New combined KHS line for Coca-Cola İçecek",
+    "lingua": "tr",
+    "url": "https://www.firmenpresse.de/pressrelease745377/two-in-one.html"
    }
   ],
   "aggiunta": "2026-12-18"
@@ -623,6 +835,14 @@
     "titolo": "MPs demand explanation over PET tariff plans",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPb1JQT0FFb01KMXRiVzhGekREclBiZllhRWx5akxBbGIzQkowOXBLN1pQV252SXpMeHM2OG50OW1VdlVPZkU4c1JxX0JSRHU2WmI0T3RxN1J0X3ZscEVCLWxuM1czS1NRZkdJUXR6QVJHRUFOcHRNWlcxTlk0R3IweG1EVFhoQU1mM1F4X2I1eXRGR1JjLXU4?oc=5"
+   },
+   {
+    "nome": "moit.gov.vn",
+    "dominio": "moit.gov.vn",
+    "data": "2026-12-18",
+    "titolo": "Anh quyết định không áp dụng biện pháp tự vệ tạm thời đối với sản phẩm PET nhập khẩu",
+    "lingua": "vi",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPalZ3alRPaTNRX0ZDTnVReGF1enBRVl9reHhzNS03QkxsZFVtUHV1eENpY254eGY3akUyYWhoYU9tdnZiN2Nxb1poN0d5UEdGZEhFSFNLaTVFdEFiTUR5VHprd0VkT3dfektXd1ExQk5UYW9fekotczB1d2FIYTVzekttbTlrWVg3VHBTd0pNejd4TlRSY2NHbkhDc0tyU2gxekw2TFA2TUxnelJjZVlNTGU2NnMyaGxK?oc=5"
    }
   ],
   "aggiunta": "2026-12-18"
@@ -715,6 +935,14 @@
     "titolo": "Brussels Issues New Guidance on Recycled Content in Plastic Bottles",
     "lingua": "en",
     "url": "https://eutoday.net/eu-recycled-plastic-bottles-single-use-plastics-rules/"
+   },
+   {
+    "nome": "construible",
+    "dominio": "construible.es",
+    "data": "2026-12-18",
+    "titolo": "Una guía europea explica cómo calcular y verificar el plástico reciclado en las botellas de PET",
+    "lingua": "es",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnJuLWxzaEt2VU1yQnRYdnBiRUFVMkIyX2pZOHNGM0NaU2NmLU43bWw4RWpPR3psSG5xZ18weUlwQkJ5bk1Eb29qMlAxdGhEcks4Z2xiOHJFUTdrTWw0dS03MVB6NC1nbWZOelM4NHQ5OEdYbThEN3B1dzVxY3BNVFVMVUpPRjhFQmw1cnl3VmtGWjh4aHpXNHhSc1ZUWDFIT080?oc=5"
    }
   ],
   "primo": true,
@@ -1132,6 +1360,14 @@
     "titolo": "Vietnam opens anti-dumping probe into China PET bottle chip imports",
     "lingua": "en",
     "url": "https://www.ccfgroup.com/newscenter/newsview.php?Class_ID=D00000&Info_ID=2026121530045"
+   },
+   {
+    "nome": "Mysteel",
+    "dominio": "mysteel.net",
+    "data": "2026-12-16",
+    "titolo": "Vietnam opens anti-dumping probe into China PET products",
+    "lingua": "en",
+    "url": "https://www.mysteel.net/news/5153438-vietnam-opens-anti-dumping-probe-into-china-pet-products"
    }
   ]
  },
