@@ -1,0 +1,86 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-19",
+   "tema": "mer",
+   "area": "asia",
+   "paese": "India",
+   "slug": "india-pet-compratori-guardano-estate",
+   "titolo": "India: i compratori di PET guardano alla domanda dell'estate",
+   "riga": "Secondo il bollettino settimanale di BigMint, in India i compratori di PET guardano già alla domanda dell'estate e gli impegni dei contratti sostengono il mercato.",
+   "fonti": [
+    5
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-19",
+   "tema": "sci",
+   "area": "mondo",
+   "paese": "",
+   "slug": "riciclo-chimico-miscele-bottiglie-tessuti",
+   "titolo": "Riciclo chimico per miscele di bottiglie di PET e tessuti di poliestere",
+   "riga": "Uno studio presentato da EurekAlert descrive un riciclo chimico che trasforma in modo selettivo e quantitativo rifiuti misti di bottiglie di PET e tessuti di poliestere in materie prime chimiche.",
+   "fonti": [
+    8,
+    7
+   ],
+   "primo": false
+  }
+ ],
+ "aggiunte": [
+  {
+   "id": "2026-12-18-regno-unito-governo-respinge-dazio-65",
+   "fonti": [
+    9,
+    3,
+    6,
+    12
+   ]
+  },
+  {
+   "id": "2026-12-18-khs-linea-ibrida-coca-cola-icecek-mersin",
+   "fonti": [
+    1
+   ]
+  },
+  {
+   "id": "2026-12-17-wankai-sanfangxiang-lavorazione-conto-terzi",
+   "fonti": [
+    15
+   ]
+  },
+  {
+   "id": "2026-12-17-cina-pet-bottiglie-prezzi-risalgono-17-dicembre",
+   "fonti": [
+    16
+   ]
+  },
+  {
+   "id": "2026-12-17-corea-contenitori-alimenti-da-bottiglie-trasparenti",
+   "fonti": [
+    11
+   ]
+  },
+  {
+   "id": "2026-12-18-carbios-efsa-enzima-imballaggi-pla",
+   "fonti": [
+    14
+   ]
+  },
+  {
+   "id": "2026-12-11-polonia-cauzione-tariffe-2027",
+   "fonti": [
+    2
+   ]
+  },
+  {
+   "id": "2026-12-17-zhuhai-zhongfu-vende-hangzhou-zhongfu",
+   "fonti": [
+    10
+   ]
+  }
+ ],
+ "candidati_letti": 17,
+ "nota": "Domenica, raccolta lanciata alle 6:39, tutto riuscito. Poche notizie nuove: quasi tutto riprende fatti già sul sito, che ricevono fonti nuove. Grazie a Exa nessuna notizia nuova, due fonti aggiunte (Wankai-Sanfangxiang, prezzi cinesi del 17); Danone sulle etichette già sul sito da ottobre. Restano fuori: rapporto di mercato giapponese sulle bottiglie per olio, obbligazioni di Pet Plast, notizia indonesiana sulla sicurezza alimentare."
+}

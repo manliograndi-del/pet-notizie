@@ -39,7 +39,19 @@
   },
   "titoli_letti": 1175,
   "titoli_nuovi": 193,
-  "candidati": 15
+  "candidati": 17,
+  "exa": {
+   "ricerche": 6,
+   "risultati": 3,
+   "candidati_nuovi": 2,
+   "gia_visti_o_sul_sito": 1,
+   "vecchi_o_senza_data": 0,
+   "fonti_deboli_scartate": 5,
+   "numeri": [
+    15,
+    16
+   ]
+  }
  },
  "numeri": [],
  "candidati": [
@@ -267,6 +279,36 @@
    "forte": 0,
    "nome": 1,
    "n": 14
+  },
+  {
+   "canale": "exa",
+   "origine": "impianti",
+   "nazione": "",
+   "tema": "impianti",
+   "fonte_dominio": "longbridge.com",
+   "fonte_nome": "Longbridge (Zhitong)",
+   "data": "2026-12-17",
+   "titolo": "SFX: Subsidiaries Sign Entrusted Processing Agreements for PET and PTA",
+   "sommario": "Tre controllate di Sanfangxiang (Xingye Plastics, Xingjia New Materials, Hailun Petrochemical) produrranno per conto di Jinhengcheng Supply, controllata di Wankai, fino a 1 milione di t di PET per bottiglie e 800.000 t di PTA; accordo fino al 31 dicembre 2027, rinnovo automatico di un anno; non è operazione fra parti correlate.",
+   "link": "https://longbridge.com/en/news/309041237",
+   "forte": 1,
+   "nome": 0,
+   "n": 15
+  },
+  {
+   "canale": "exa",
+   "origine": "prezzi",
+   "nazione": "",
+   "tema": "prezzi",
+   "fonte_dominio": "mysteel.com",
+   "fonte_nome": "Mysteel (Oilchem)",
+   "data": "2026-12-17",
+   "titolo": "[瓶级PET]：12月17日华东市场聚酯瓶片价格行情",
+   "sommario": "17 dicembre: nella Cina orientale il PET per bottiglie chiude a 8.400 yuan/t (+140), spinto dal rialzo delle materie prime.",
+   "link": "https://nenghua.m.mysteel.com/a/26121711/57842B942BD30BB5_abc.html",
+   "forte": 1,
+   "nome": 0,
+   "n": 16
   }
  ]
 }
