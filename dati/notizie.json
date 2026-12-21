@@ -1,5 +1,101 @@
 [
  {
+  "id": "2026-12-21-ivl-kiatnakin-spread-pet-utili",
+  "data": "2026-12-21",
+  "tema": "mer",
+  "area": "asia",
+  "paese": "Thailandia",
+  "titolo": "Thailandia: anche Kiatnakin vede utili più alti per Indorama",
+  "riga": "Kiatnakin conferma il consiglio di acquisto su Indorama Ventures: il recupero dello spread del PET sostiene le previsioni sugli utili. La stampa thailandese scrive che l'utile del quarto trimestre potrebbe arrivare a 3,9 miliardi e che il prezzo obiettivo sale a 32,90 baht.",
+  "fonti": [
+   {
+    "nome": "kaohoon international",
+    "dominio": "kaohooninternational.com",
+    "data": "2026-12-21",
+    "titolo": "Kiatnakin Keeps ‘Buy’ on IVL as Stronger PET Spread Rebound Supports Earnings Outlook",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aWU9XZk9vUDlnSEFOS0F5Nm1JNWRLZ3MtbWhyVWU2THRqcEVpLU1uaTZtdkdhQkppcHhqeHlTX0xxLTU4LUtfa2dhU2FjaFZGNm9PcE94U0xzR0UxZ0FHbQ?oc=5"
+   },
+   {
+    "nome": "ข่าวหุ้นธุรกิจออนไลน์",
+    "dominio": "kaohoon.com",
+    "data": "2026-12-21",
+    "titolo": "IVL ลุ้นกำไร Q4 แตะ 3.9 พันล้าน รับสเปรด PET ฟื้น โบรกชูเป้า 32.90 บาท",
+    "lingua": "th",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1eEJ3c00yeHJBWm1MM3dmdjFwUkFfUDkzdUpybEhvS09VbWtoMUs1Ym9vN0JET3pOeTRvMFRMR1FPeGZmWktXSVlfdw?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-21"
+ },
+ {
+  "id": "2026-12-19-giappone-bottle-to-bottle-21-siti-8-prefetture",
+  "data": "2026-12-19",
+  "tema": "ric",
+  "area": "asia",
+  "paese": "Giappone",
+  "titolo": "Giappone: «da bottiglia a bottiglia» per le bottiglie delle attività commerciali",
+  "riga": "Produttori e riciclatori insieme avviano un modello di riciclo nazionale delle bottiglie di PET raccolte presso le attività commerciali: 21 sedi in otto prefetture del Chūgoku, dello Shikoku e del Kyūshū, riferisce il Sanyo Shimbun.",
+  "fonti": [
+   {
+    "nome": "山陽新聞",
+    "dominio": "sanyonews.jp",
+    "data": "2026-12-19",
+    "titolo": "事業系ペットボトルの国内循環モデルを構築 動静脈連携により、中国・四国・九州8県21拠点で「ボトルtoボトル」の取り組みを開始",
+    "lingua": "ja",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9yaElxcFhPZm1ya0U3b3FJTllwZlIxX001YnRsam1ESmMwV0VKc0VyeVdjLUEzV3BoMUw5Tm5UdnFpUHlQVHQzU2Q3WVlqS2NuZWRZaVloM2gzVTZoOW1IQVM4MXhqQllHVWlBS0hhcw?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-21"
+ },
+ {
+  "id": "2026-12-18-vietnam-duytan-erema-vacunite-bottle-to-bottle",
+  "data": "2026-12-18",
+  "tema": "ric",
+  "area": "asia",
+  "paese": "Vietnam",
+  "titolo": "Vietnam: Duytan avvia il primo impianto Erema Vacunite",
+  "riga": "Duytan Recycling ha messo in funzione il primo impianto Vacunite di Erema del Vietnam, inaugurato a novembre: dalle bottiglie usate ricava granulo di PET riciclato per alimenti, destinato a nuove bottiglie, con la post-condensazione sotto vuoto di Polymetrix. Nel 2025 Duytan ha trattato oltre 4,2 miliardi di bottiglie.",
+  "fonti": [
+   {
+    "nome": "Plasticker",
+    "dominio": "plasticker.de",
+    "data": "2026-12-18",
+    "titolo": "Erema: First 'Vacunite' system for PET bottle recycling commissioned in Vietnam",
+    "lingua": "en",
+    "url": "https://plasticker.de/Plastics_News_50312_Erema_First_Vacunite_system_for_PET_bottle_recycling_commissioned_in_Vietnam"
+   },
+   {
+    "nome": "Polyestertime",
+    "dominio": "polyestertime.com",
+    "data": "2026-12-20",
+    "titolo": "Vietnam Bottle-to-Bottle Recycling Achieves a Powerful Breakthrough",
+    "lingua": "en",
+    "url": "https://www.polyestertime.com/vietnam-bottle-to-bottle-recycling/"
+   }
+  ],
+  "aggiunta": "2026-12-21"
+ },
+ {
+  "id": "2026-12-21-cina-balle-bottiglie-scarse-prezzi-alti",
+  "data": "2026-12-21",
+  "tema": "mer",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Cina: balle di bottiglie scarse, prezzi vicini ai massimi di due anni",
+  "riga": "Pioggia e neve hanno più che dimezzato le bottiglie raccolte, riferisce CCFGroup. Il 18 dicembre impianti del Fujian e del Jiangxi hanno alzato il prezzo delle balle di 200-300 yuan/t e uno del Jiangsu settentrionale ha firmato a 7.450 yuan/t, 400 in più di un mese prima. Il margine della scaglia bianca 3A si è ristretto di circa 500 yuan/t da metà novembre.",
+  "fonti": [
+   {
+    "nome": "CCFGroup",
+    "dominio": "ccfgroup.com",
+    "data": "2026-12-21",
+    "titolo": "Bottle bale supply tight, 3A-grade white flake prices sustain firm",
+    "lingua": "it",
+    "url": "https://www.ccfgroup.com/newscenter/newsview.php?Class_ID=D00000&Info_ID=2026121830134"
+   }
+  ],
+  "aggiunta": "2026-12-21"
+ },
+ {
   "id": "2026-12-19-riciclo-chimico-miscele-bottiglie-tessuti",
   "data": "2026-12-19",
   "tema": "sci",
@@ -23,6 +119,14 @@
     "titolo": "Fig.1. Exclusive, quantitative chemical conversion of polyester (PET) waste bottle, textile to raw chemicals (chemical recycling), advanced materials (upcycling) through catalytic reaction (transesterification) with alcohols.",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxSnJtTk1VX3hMY1hYMFBYSXlQOXZSNzhWcGZibTcxR3V2dnN1N3E0UUZWaVAxR1pPalBldWN2TlpZRTVBMFNPTVRrMkxPeEtyS2RzR2VUZno?oc=5"
+   },
+   {
+    "nome": "ESG비즈니스리뷰",
+    "dominio": "esgbusinessreview.kr",
+    "data": "2026-12-20",
+    "titolo": "헌 옷·폐페트병 섞여도 새 소재로…日 ‘업사이클링 촉매’ 개발",
+    "lingua": "ko",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEd3hTU3ZsTUVZaGZELWFLZUl0SXhZZDJHd1ZSdVBoN2U5b3pJdXZDSXBpTUlKSXlIbW9tc3dyTk9WaEhPVlU4eTRUOTl3YXMwNDg3V0MzWkZ1SmVfcWJGQWd1bk9wdm1heE5UUlVSdzFQeU0?oc=5"
    }
   ],
   "aggiunta": "2026-12-20"
@@ -479,6 +583,14 @@
     "titolo": "European Commission issues new plastic waste rules, Single-Use Plastics Directive guidance",
     "lingua": "en",
     "url": "https://www.recyclingtoday.com/news/european-commission-issues-new-plastic-waste-rules-single-use-plastics-directive-guidance/"
+   },
+   {
+    "nome": "EUR-Lex",
+    "dominio": "eur-lex.europa.eu",
+    "data": "2026-12-15",
+    "titolo": "Commission Regulation (EU) 2026/2737 on end-of-waste criteria for PET",
+    "lingua": "en",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2737"
    }
   ],
   "aggiunta": "2026-12-18"
@@ -971,6 +1083,38 @@
     "titolo": "SK케미칼 수출 소재, 英 PET 수입규제 대상서 제외",
     "lingua": "ko",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kSEM4a0NJSFlwNG9vSFJjZHhLNTRzQlFLSUljSU1EUHRHMXIxRDd2aEt0M1NTWnF1OS1CdTV3SXRDM3p0Q1gzUGZ4aEd3cEVhb0NfOXpyd1JxU0NXR3ZoNdIBb0FVX3lxTFBiQnI4ZDlEWTN3cE5uMXlUOVYzWXpiMjZPaVdsX1c3SGlUaGhad0JVMG1xTm4wZFdmOTl1cklESGZlZFo4T3FlTVlkQXlvVEZzSXVlcjZObzBYLWxHMWxIeXA0RlJDM1hmZm8xY2dJcw?oc=5"
+   },
+   {
+    "nome": "Polyestertime",
+    "dominio": "polyestertime.com",
+    "data": "2026-12-20",
+    "titolo": "UK PET Import Safeguard: Crucial Rejection Halts 65% Tariff",
+    "lingua": "en",
+    "url": "https://www.polyestertime.com/uk-pet-import-safeguard-rejected/"
+   },
+   {
+    "nome": "Vietnam.vn",
+    "dominio": "vietnam.vn",
+    "data": "2026-12-20",
+    "titolo": "I prodotti in PET vietnamiti esportati nel Regno Unito sono temporaneamente esentati dal dazio di salvaguardia del 65%.",
+    "lingua": "it",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnV1Q2ZXWVJscjdhWm5kR3FtaEV6bWdRYnliRDUxTUJsQmN3RnhXS2p3NkZJcy1hcXdULWk2UGxRSXZfZGxTaGNzeFBzMTgzMGFBN3M4VjI0OGRfME5lZEZ0Qk4zSXVhUGlQWXNpT1RkcFBLZ3VCVHZoNGhselplN1htWjZDSGxqbXZHZER0Z1RLWHFhT2pORjBGdmNBN2xmSTBIdFBVWQ?oc=5"
+   },
+   {
+    "nome": "Tạp chí Doanh nghiệp và Hội nhập",
+    "dominio": "doanhnghiephoinhap.vn",
+    "data": "2026-12-20",
+    "titolo": "Anh chưa áp thuế tự vệ tạm thời với nhựa PET nhập khẩu, doanh nghiệp Việt tránh sức ép trước mắt",
+    "lingua": "vi",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOa1RFbDNJVHRudklmYWhqOFV6b3hya0RUTjc5ZXkyeG9RT3RZY2VBSkhzbHFGaW5TbUdJblMweGVOcFVGNHR0UWdzRGZacThFWHpkUm5QS1lJU09ZMU1VVFlpSnI4alpSNmRJZmM4TGJtN0I3XzdZWmZuTFVhODFKYzlrS25xblZzSDZxM1Y4WGJwMWRndXQwcV9RODRGYldKdkc0TW50R1dkRlowQ1lPd28xWFRFLWlTQ1U0MWNHMkpSc3pHZVRlcVc0RHN2eTFRSkRV?oc=5"
+   },
+   {
+    "nome": "Tạp chí Thương trường",
+    "dominio": "thuongtruong.com.vn",
+    "data": "2026-12-20",
+    "titolo": "Anh chưa áp dụng biện pháp tự vệ tạm thời với nhựa PET nhập khẩu",
+    "lingua": "vi",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY25PalViUkhpeFAzMzgtdEl2czdVSTVmd3hjc2c1dTU3RG5SbmNDVnB6a3AyT0ctQy03aTNBM0ZuTy12aVBUenRyZFJxYk5ZR2ZTQTFXcXNHZUFUeWUyU2ZYM0dvVklUU0VZdUF4czR5WDFkaVZ3MkVNc0EwdGtHdndqRG1uOS1Cb05UMjJqLXEwRHBjVWl1Z2xTaEh3Rl9OaHE0YXhodmY2aWJoQXc?oc=5"
    }
   ],
   "aggiunta": "2026-12-18"
@@ -4130,6 +4274,14 @@
     "titolo": "Material World: Carbios and Wankai Scrap PET Deal",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ3ZjRWNIcVdLVUl6NWhlX2szZl81RzVRVUhkRTBXRFVsb1dhR1ZaSmdSR2RlX1RWV0dEemlzUHB6d0h1eVByMEtsMVphUHpXWmRHaFg0blhmX3AzcWtoQzN1akpJRTd3TW1wYk9FZF81OXcxUkp6bDlreExtUG9mZ0dhVkRURFEwYlJBSmlnNlNMM0xFb1duVUN1Q0tNSEdIckdXc2h6cjlwUFFpZ29xUXJ6UWRzM2VaZzZB?oc=5"
+   },
+   {
+    "nome": "Actu-Environnement",
+    "dominio": "actu-environnement.com",
+    "data": "2026-12-18",
+    "titolo": "Carbios : clap de fin pour le partenariat avec le Chinois Wankai New Materials",
+    "lingua": "fr",
+    "url": "https://www.actu-environnement.com/ae/news/abandon-partenariat-carbios-wnakai-recyclage-pet-48955.php4"
    }
   ],
   "paese": "Francia"

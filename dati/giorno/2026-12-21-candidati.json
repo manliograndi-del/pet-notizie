@@ -39,7 +39,19 @@
   },
   "titoli_letti": 916,
   "titoli_nuovi": 247,
-  "candidati": 15
+  "candidati": 20,
+  "exa": {
+   "ricerche": 6,
+   "risultati": 5,
+   "candidati_nuovi": 5,
+   "gia_visti_o_sul_sito": 0,
+   "vecchi_o_senza_data": 0,
+   "fonti_deboli_scartate": 4,
+   "numeri": [
+    15,
+    19
+   ]
+  }
  },
  "numeri": [],
  "candidati": [
@@ -267,6 +279,81 @@
    "forte": 1,
    "nome": 0,
    "n": 14
+  },
+  {
+   "canale": "exa",
+   "origine": "prezzi",
+   "nazione": "",
+   "tema": "prezzi",
+   "fonte_dominio": "ccfgroup.com",
+   "fonte_nome": "CCFGroup",
+   "data": "2026-12-21",
+   "titolo": "Bottle bale supply tight, 3A-grade white flake prices sustain firm",
+   "sommario": "In Cina pioggia e neve hanno ridotto di oltre la metà le bottiglie riciclabili raccolte; i prezzi delle balle sono vicini ai massimi di due anni. Il 18 dicembre impianti del Fujian e del Jiangxi hanno alzato il prezzo delle balle di 200-300 yuan/t; un impianto del Jiangsu settentrionale ha firmato a 7.450 yuan/t (+400 rispetto a 7.050 di circa un mese prima). Il margine di lavorazione della scaglia bianca 3A si è ristretto di circa 500 yuan/t da metà novembre; i lavaggi lavorano vicino al costo.",
+   "link": "https://www.ccfgroup.com/newscenter/newsview.php?Class_ID=D00000&Info_ID=2026121830134",
+   "forte": 1,
+   "nome": 0,
+   "n": 15
+  },
+  {
+   "canale": "exa",
+   "origine": "riciclo",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "plasticker.de",
+   "fonte_nome": "Plasticker",
+   "data": "2026-12-18",
+   "titolo": "Erema: First 'Vacunite' system for PET bottle recycling commissioned in Vietnam",
+   "sommario": "Primo impianto Vacunite in Vietnam, da Duytan Recycling, inaugurato a novembre 2026: produce granulo rPET per alimenti destinato a nuove bottiglie, con Vacurema e la post-condensazione sotto vuoto e azoto di Polymetrix. Duytan ha trattato nel 2025 oltre 4,2 miliardi di bottiglie.",
+   "link": "https://plasticker.de/Plastics_News_50312_Erema_First_Vacunite_system_for_PET_bottle_recycling_commissioned_in_Vietnam",
+   "forte": 1,
+   "nome": 0,
+   "n": 16
+  },
+  {
+   "canale": "exa",
+   "origine": "impianti",
+   "nazione": "",
+   "tema": "impianti",
+   "fonte_dominio": "actu-environnement.com",
+   "fonte_nome": "Actu-Environnement",
+   "data": "2026-12-18",
+   "titolo": "Carbios : clap de fin pour le partenariat avec le Chinois Wankai New Materials",
+   "sommario": "Wankai rinuncia all'impianto da 50.000 t/anno di Haining previsto con Carbios; Carbios dice che non c'è stato trasferimento di tecnologia.",
+   "link": "https://www.actu-environnement.com/ae/news/abandon-partenariat-carbios-wnakai-recyclage-pet-48955.php4",
+   "forte": 1,
+   "nome": 0,
+   "n": 17
+  },
+  {
+   "canale": "exa",
+   "origine": "riciclo",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "eur-lex.europa.eu",
+   "fonte_nome": "EUR-Lex",
+   "data": "2026-12-15",
+   "titolo": "Commission Regulation (EU) 2026/2737 on end-of-waste criteria for PET",
+   "sommario": "Testo ufficiale del regolamento sui criteri per cui il PET riciclato smette di essere rifiuto: si applica dal 1 luglio 2027; materiali estranei sotto l'1,9%.",
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R2737",
+   "forte": 1,
+   "nome": 0,
+   "n": 18
+  },
+  {
+   "canale": "exa",
+   "origine": "scienza",
+   "nazione": "",
+   "tema": "scienza",
+   "fonte_dominio": "mdpi.com",
+   "fonte_nome": "Foods (MDPI)",
+   "data": "2026-12-18",
+   "titolo": "Lactiplantibacillus plantarum WJ28 adsorbs PET microplastics",
+   "sommario": "Il ceppo L. plantarum WJ28 trattiene l'88,76% delle microplastiche di PET da 5 micrometri in prove di laboratorio.",
+   "link": "https://www.mdpi.com/2304-8158/15/24/4595",
+   "forte": 1,
+   "nome": 0,
+   "n": 19
   }
  ]
 }
