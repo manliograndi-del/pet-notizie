@@ -6,6 +6,7 @@ Uso:  py -3 script/costruisci_sito.py . [AAAA-MM-GG]
 Legge:
   dati/notizie.json          le notizie (titolo e riga in italiano, fonti con link)
   dati/numeri.json           il numero del giorno
+  dati/prezzi-mondo.json     i prezzi mensili degli altri mercati (facoltativo)
   dati/link-originali.json   (se c'è) indirizzo della fonte al posto del link di Google News
   fonti/registro-fonti.csv   il registro delle fonti
   sito/pagine-fisse.json     i testi delle pagine fisse
@@ -158,6 +159,7 @@ def main():
     notizie = leggi_json(os.path.join(base, 'dati', 'notizie.json'))
     controlla_notizie(notizie)
     numeri = leggi_json(os.path.join(base, 'dati', 'numeri.json'), [])
+    prezzi = leggi_json(os.path.join(base, 'dati', 'prezzi-mondo.json'), None)
     originali = leggi_json(os.path.join(base, 'dati', 'link-originali.json'), {})
     da_google = risolti = 0
     for voce in [f for n in notizie for f in n['fonti']] + numeri:
@@ -186,7 +188,8 @@ def main():
                 p['eventi'] = eventi
 
     dati = {'oggi': oggi, 'temi': {k: {c: v[c] for c in ('nome', 'breve', 'dentro')} for k, v in TEMI.items()},
-            'notizie': notizie, 'numeri': numeri, 'pagine': pagine, 'fonti': fonti, 'sezioni': sezioni}
+            'notizie': notizie, 'numeri': numeri, 'prezzi': prezzi, 'pagine': pagine, 'fonti': fonti,
+            'sezioni': sezioni}
     with open(os.path.join(base, 'sito', 'modello.html'), encoding='utf-8') as f:
         modello = f.read()
     assert modello.count('__DATI__') == 1, 'il modello deve avere un solo segnaposto __DATI__'

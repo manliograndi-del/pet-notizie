@@ -1,0 +1,19 @@
+{
+  "mese": "2026-12",
+  "unita": "dollari al chilo",
+  "fonte": "Business Analytiq",
+  "titolo_fonte": "PET price index",
+  "url": "https://businessanalytiq.com/procurementanalytics/index/pet-price-index/",
+  "letto": "2026-12-21",
+  "nota": "Indice mensile gratuito. La fonte dà anche una variazione in percentuale ma non dice rispetto a quale periodo: è riportata com'è.",
+  "aree": [
+    {"nome": "Nord America", "valore": "1,54", "variazione": "−2,5%", "verso": "giu"},
+    {"nome": "Europa", "valore": "1,43", "variazione": "−2,1%", "verso": "giu"},
+    {"nome": "Asia nordorientale", "valore": "1,17", "variazione": "−2,5%", "verso": "giu"},
+    {"nome": "India", "valore": "1,15", "variazione": "−0,9%", "verso": "giu"},
+    {"nome": "Africa", "valore": "1,07", "variazione": "−2,7%", "verso": "giu"},
+    {"nome": "Sud America", "valore": "1,06", "variazione": "−3,6%", "verso": "giu"},
+    {"nome": "Sudest asiatico", "valore": "1,01", "variazione": "−4,7%", "verso": "giu"},
+    {"nome": "Medio Oriente", "valore": "0,80", "variazione": "−2,4%", "verso": "giu"}
+  ]
+}

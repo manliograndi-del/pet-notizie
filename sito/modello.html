@@ -84,6 +84,20 @@ section+section{margin-top:54px}
 .var{display:inline-block;font-family:var(--macchina);font-weight:700;font-size:14px;padding:1px 8px;border:1.5px solid var(--inchiostro);border-radius:99px}
 .var.giu{background:var(--t-sal)} .var.su{background:var(--t-ric)}
 .numero a{font-size:13px}
+.altri{margin:14px 0 0;background:var(--foglio);border:1.5px solid var(--inchiostro)}
+.altri>summary{list-style:none;cursor:pointer;padding:12px 16px;font-family:var(--macchina);font-weight:700;font-size:13.5px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.altri>summary::-webkit-details-marker{display:none}
+.altri>summary span:last-child{font-weight:400;color:var(--inchiostro2)}
+.altri>summary:hover{background:var(--t-ric)}
+.altri[open]>summary{border-bottom:1.5px solid var(--inchiostro)}
+.altri .dentro{padding:14px 16px 16px}
+.altri table{width:100%;border-collapse:collapse;font-family:var(--macchina);font-size:14px}
+.altri th,.altri td{text-align:left;padding:5px 0;border-bottom:1px solid #E3DDCC}
+.altri th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--inchiostro2)}
+.altri td:nth-child(2),.altri th:nth-child(2),.altri td:nth-child(3),.altri th:nth-child(3){text-align:right;font-variant-numeric:tabular-nums}
+.altri td:nth-child(2){font-weight:700}
+.altri tr:last-child td{border-bottom:none}
+.altri .dentro p{font-size:12.5px;color:var(--inchiostro2);margin:10px 0 0;max-width:75ch}
 .avviso{font-size:13.5px;color:var(--inchiostro2);margin:10px 0 0;max-width:75ch}
 
 /* schede della settimana */
@@ -358,6 +372,15 @@ function rigaFonte(f){
     '<span><b>'+e(f.d)+'</b>'+(f.n?'<em>'+e(f.n)+'</em>':'')+'</span>'+
     '<span class="cartellini">'+c.map(function(x){return '<span>'+e(x)+'</span>';}).join('')+'</span></a>';
 }
+function altriMercati(){
+  var P=D.prezzi; if(!P||!P.aree||!P.aree.length) return '';
+  var m=P.mese.split('-'), nomeMese=MESI_L[parseInt(m[1],10)-1]+' '+m[0];
+  return '<details class="altri"><summary><span>Gli altri mercati del mondo ▾</span>'+
+    '<span>'+P.aree.length+' aree · prezzi di '+nomeMese+'</span></summary>'+
+    '<div class="dentro"><table><thead><tr><th>Area</th><th>'+e(P.unita)+'</th><th>Variazione</th></tr></thead><tbody>'+
+    P.aree.map(function(a){return '<tr><td>'+e(a.nome)+'</td><td>'+e(a.valore)+'</td><td>'+e(a.variazione)+'</td></tr>';}).join('')+
+    '</tbody></table><p>Fonte: <a '+esterno(P.url)+'>'+e(P.fonte)+'</a>, letta il '+dataLunga(P.letto)+'. '+e(P.nota)+'</p></div></details>';
+}
 function testata(occhiello, titolo, etichetta){
   return '<div class="sotto-titolo"><p class="occhiello">'+(etichetta?'<b>'+e(etichetta)+'</b>':'')+'<span>'+e(occhiello)+'</span></p><h2>'+e(titolo)+'</h2></div>';
 }
@@ -399,7 +422,7 @@ function vOggi(){
         '<span class="val">'+e(x.valore)+'<small>'+e(x.unita)+'</small></span>'+
         '<span><span class="var '+e(x.verso)+'">'+e(x.variazione)+'</span> <span class="mono">chiusura del '+dataLunga(x.data)+'</span></span>'+
         '<a '+esterno(x.url)+'>Fonte: '+e(x.fonte)+' (in cinese)</a></div>';}).join('')+
-      '</div><p class="avviso">Sono prezzi di borsa cinesi, utili per capire la direzione. Non sono la quotazione italiana del PET, che nessuna fonte libera pubblica.</p></section>';
+      '</div><p class="avviso">I due numeri grandi sono prezzi di borsa cinesi, che cambiano ogni giorno: servono a capire la direzione. Non sono la quotazione italiana del PET, che nessuna fonte libera pubblica settimana per settimana.</p>'+altriMercati()+'</section>';
   }
   var g=sett.map(function(n){return n.data;}).sort();
   h+='<section>'+testata('notizie dal '+giorno(g[0]).getUTCDate()+' al '+dataLunga(g[g.length-1]).replace(/ \d{4}$/,''),'La settimana del PET',String(sett.length))+
