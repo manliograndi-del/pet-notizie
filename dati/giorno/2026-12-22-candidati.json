@@ -44,7 +44,21 @@
   },
   "titoli_letti": 939,
   "titoli_nuovi": 566,
-  "candidati": 41
+  "candidati": 48,
+  "exa": {
+   "ricerche": 6,
+   "risultati": 9,
+   "candidati_nuovi": 7,
+   "gia_visti_o_sul_sito": 2,
+   "vecchi_o_senza_data": 0,
+   "fonti_deboli_scartate": 4,
+   "numeri": [
+    41,
+    47
+   ],
+   "rimessi_a_mano": 1,
+   "nota_rimessi": "Phys.org sul catalizzatore al titanio: scartato come già visto, ma non era in nessun file dei candidati né sul sito"
+  }
  },
  "numeri": [],
  "candidati": [
@@ -662,6 +676,111 @@
    "forte": 0,
    "nome": 1,
    "n": 40
+  },
+  {
+   "canale": "exa",
+   "origine": "prezzi",
+   "nazione": "",
+   "tema": "prezzi",
+   "fonte_dominio": "spglobal.com",
+   "fonte_nome": "S&P Global",
+   "data": "2026-12-21",
+   "titolo": "Platts backfills Turkish R-PET assessment for Dec. 18",
+   "sommario": "Platts pubblica il 21 dicembre la quotazione del 18 dicembre delle scaglie azzurre di PET riciclato franco fabbrica Turchia: 980 dollari/t.",
+   "link": "https://www.spglobal.com/energy/en/pricing-benchmarks/our-methodology/subscriber-notes/122126-platts-backfills-turkish-r-pet-assessment-for-dec-18",
+   "forte": 1,
+   "nome": 0,
+   "n": 41
+  },
+  {
+   "canale": "exa",
+   "origine": "prezzi",
+   "nazione": "",
+   "tema": "prezzi",
+   "fonte_dominio": "ccfgroup.com",
+   "fonte_nome": "CCFGroup",
+   "data": "2026-12-22",
+   "titolo": "HC re-PSF: year-end shutdowns likely amid higher cost pressure",
+   "sommario": "Da dicembre le balle di bottiglie salgono più volte di 200-300 yuan/t e le scaglie restano scarse; nel Jiangsu e Zhejiang le scaglie blu e bianche lavate a freddo salgono a 5.400-5.500 yuan/t prima delle tasse, quelle lavate a caldo a 6.100-6.300 yuan/t. Le fibre da riciclato non riescono a seguire i costi: probabili fermate prima di fine anno.",
+   "link": "https://www.ccfgroup.com/newscenter/newsview.php?Class_ID=D00000&Info_ID=2026122230009",
+   "forte": 1,
+   "nome": 0,
+   "n": 42
+  },
+  {
+   "canale": "exa",
+   "origine": "prezzi",
+   "nazione": "",
+   "tema": "prezzi",
+   "fonte_dominio": "chemlocus.co.kr",
+   "fonte_nome": "Chemlocus",
+   "data": "2026-12-22",
+   "titolo": "PET, 연말 수요 부진에 하락세로… FOB NE Asia 1140달러로 30달러 하락",
+   "sommario": "Il PET asiatico scende per la domanda debole di fine anno e le offerte basse degli esportatori: il 16 dicembre il PET per bottiglie FOB Nord-Est Asia è a 1.140 dollari/t (-30), FOB Sud-Est Asia a 1.205 dollari/t (-20). Deboli anche MEG e PTA.",
+   "link": "https://www.chemlocus.co.kr/news/view/147107",
+   "forte": 1,
+   "nome": 0,
+   "n": 43
+  },
+  {
+   "canale": "exa",
+   "origine": "impianti",
+   "nazione": "",
+   "tema": "impianti",
+   "fonte_dominio": "argaam.com",
+   "fonte_nome": "Argaam",
+   "data": "2026-12-21",
+   "titolo": "Naqi Water signs SAR16.3M supply deal with United Seqa Group",
+   "sommario": "L'azienda saudita di acqua in bottiglia Naqi Water ha firmato il 21 dicembre un contratto da 16,27 milioni di riyal (IVA esclusa) con United Seqa Group per la fornitura di preforme per bottiglie d'acqua e tappi. United Seqa possiede il 35% di Naqi. Effetti economici dalla prima metà del 2027.",
+   "link": "https://www.argaam.com/en/article/articledetail/id/1962620",
+   "forte": 1,
+   "nome": 0,
+   "n": 44
+  },
+  {
+   "canale": "exa",
+   "origine": "riciclo",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "sustainability.chemlinked.com",
+   "fonte_nome": "ChemLinked",
+   "data": "2026-12-21",
+   "titolo": "EU Issues Guide on Single-Use Plastic Bottle Rules",
+   "sommario": "Il 15 dicembre la Commissione ha pubblicato il manuale sul contenuto riciclato delle bottiglie monouso per bevande; esclude dal riciclato i combustibili, le perdite e le quote non dimostrate.",
+   "link": "https://sustainability.chemlinked.com/news/eu-issues-guide-on-single-use-plastic-bottle-rules",
+   "forte": 1,
+   "nome": 0,
+   "n": 45
+  },
+  {
+   "canale": "exa",
+   "origine": "italia",
+   "nazione": "",
+   "tema": "italia",
+   "fonte_dominio": "staffettaonline.com",
+   "fonte_nome": "Staffetta Rifiuti",
+   "data": "2026-12-21",
+   "titolo": "Direttiva Sup, manuale UE sul contenuto riciclato delle bottiglie",
+   "sommario": "La Commissione europea ha pubblicato un manuale non vincolante per applicare le regole sulla plastica riciclata nelle bottiglie monouso per bevande (decisione di esecuzione 2026/1425).",
+   "link": "https://www.staffettaonline.com/staffetta-rifiuti/articolo.aspx?id=410077",
+   "forte": 1,
+   "nome": 0,
+   "n": 46
+  },
+  {
+   "canale": "exa",
+   "origine": "scienza",
+   "nazione": "",
+   "tema": "scienza",
+   "fonte_dominio": "phys.org",
+   "fonte_nome": "Phys.org",
+   "data": "2026-12-21",
+   "titolo": "Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals",
+   "sommario": "Università metropolitana di Tokyo e istituto di Osaka: catalizzatori al titanio scompongono con alcoli il PET di bottiglie e tessuti misti in esteri tereftalici e glicole etilenico, senza acidi né basi, recuperando il cotone. Studio su JACS Au.",
+   "link": "https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html",
+   "forte": 1,
+   "nome": 0,
+   "n": 47
   }
  ]
 }
