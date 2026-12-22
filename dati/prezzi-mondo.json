@@ -42,6 +42,31 @@
   ],
   "storico": [
     {
+      "mese": "2025-01",
+      "letto": "2025-01-20",
+      "valori": {
+        "Nord America": "1,35",
+        "Europa": "1,36",
+        "Asia nordorientale": "0,85",
+        "India": "1,18",
+        "Africa": "1,10",
+        "Sud America": "1,15",
+        "Sudest asiatico": "1,15",
+        "Medio Oriente": "0,72"
+      },
+      "variazione_dichiarata_dalla_fonte": {
+        "Nord America": "−0,7%",
+        "Europa": "−1,4%",
+        "Asia nordorientale": "−1,2%",
+        "India": "−0,8%",
+        "Africa": "invariato",
+        "Sud America": "invariato",
+        "Sudest asiatico": "invariato",
+        "Medio Oriente": "invariato"
+      },
+      "come": "Copia della pagina del 20 gennaio 2025 conservata da web.archive.org, aperta dal committente nel suo browser il 22 dicembre 2026."
+    },
+    {
       "mese": "2026-11",
       "letto": "2026-11-11",
       "valori": {
