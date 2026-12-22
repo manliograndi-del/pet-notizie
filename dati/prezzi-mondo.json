@@ -5,7 +5,7 @@
   "titolo_fonte": "PET price index",
   "url": "https://businessanalytiq.com/procurementanalytics/index/pet-price-index/",
   "letto": "2026-12-21",
-  "nota": "Indice mensile gratuito, in dollari al chilo ai cambi del momento. La fonte mette accanto a ogni prezzo anche una percentuale ma non dice rispetto a che cosa: il 21 dicembre 2026 era «in calo» in tutte le aree e per tutte le materie prime della stessa fonte (anche cemento e piombo), quindi non può voler dire «rispetto al mese prima». Finché non è chiaro, qui non è riportata.",
+  "nota": "Indice mensile gratuito, in dollari al chilo ai cambi del momento. La variazione qui accanto la calcoliamo noi fra due letture della stessa fonte. La percentuale che la fonte pubblica accanto ai suoi prezzi non è riportata: non dice rispetto a quale periodo e non torna con i conti (a dicembre dava −2,5% per il Nord America, mentre fra la lettura di novembre e quella di dicembre il calo è del 5,5%; la fonte rivede i numeri del mese prima strada facendo).",
   "aree": [
     {
       "nome": "Nord America",
@@ -41,6 +41,31 @@
     }
   ],
   "storico": [
+    {
+      "mese": "2026-11",
+      "letto": "2026-11-11",
+      "valori": {
+        "Nord America": "1,63",
+        "Europa": "1,49",
+        "Asia nordorientale": "1,25",
+        "India": "1,15",
+        "Africa": "1,16",
+        "Sud America": "1,10",
+        "Sudest asiatico": "1,05",
+        "Medio Oriente": "0,85"
+      },
+      "variazione_dichiarata_dalla_fonte": {
+        "Nord America": "+2,5%",
+        "Europa": "+2,8%",
+        "Asia nordorientale": "+1,6%",
+        "India": "+5,5%",
+        "Africa": "−1,7%",
+        "Sud America": "+3,8%",
+        "Sudest asiatico": "+1,9%",
+        "Medio Oriente": "+1,2%"
+      },
+      "come": "Copia della pagina del 11 novembre 2026 conservata da web.archive.org, aperta dal committente nel suo browser il 22 dicembre 2026 (da questa sessione web.archive.org non si apre)."
+    },
     {
       "mese": "2026-12",
       "letto": "2026-12-21",

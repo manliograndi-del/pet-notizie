@@ -94,7 +94,7 @@ section+section{margin-top:54px}
 .altri table{width:100%;border-collapse:collapse;font-family:var(--macchina);font-size:14px}
 .altri th,.altri td{text-align:left;padding:5px 0;border-bottom:1px solid #E3DDCC}
 .altri th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--inchiostro2)}
-.altri td:nth-child(2),.altri th:nth-child(2){text-align:right;font-variant-numeric:tabular-nums}
+.altri td:nth-child(n+2),.altri th:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
 .altri td:nth-child(2){font-weight:700}
 .altri tr:last-child td{border-bottom:none}
 .altri .dentro p{font-size:12.5px;color:var(--inchiostro2);margin:10px 0 0;max-width:75ch}
@@ -372,14 +372,25 @@ function rigaFonte(f){
     '<span><b>'+e(f.d)+'</b>'+(f.n?'<em>'+e(f.n)+'</em>':'')+'</span>'+
     '<span class="cartellini">'+c.map(function(x){return '<span>'+e(x)+'</span>';}).join('')+'</span></a>';
 }
+function scarto(prima, ora){
+  var a=parseFloat(String(prima).replace(',','.')), b=parseFloat(String(ora).replace(',','.'));
+  if(!(a>0)||!(b>0)) return '';
+  var v=(b/a-1)*100;
+  if(Math.abs(v)<0.05) return 'uguale';
+  return (v>0?'+':'−')+Math.abs(v).toFixed(1).replace('.',',')+'%';
+}
 function altriMercati(){
   var P=D.prezzi; if(!P||!P.aree||!P.aree.length) return '';
-  var m=P.mese.split('-'), nomeMese=MESI_L[parseInt(m[1],10)-1]+' '+m[0];
+  var nomeMese=function(ms){var m=ms.split('-');return MESI_L[parseInt(m[1],10)-1]+' '+m[0];};
+  var st=P.storico||[], prima=null;
+  for(var i=st.length-1;i>=0;i--){ if(st[i].mese!==P.mese && st[i].valori){ prima=st[i]; break; } }
+  if(prima) for(var k=0;k<P.aree.length;k++) if(prima.valori[P.aree[k].nome]===undefined){ prima=null; break; }
   return '<details class="altri"><summary><span>Gli altri mercati del mondo ▾</span>'+
-    '<span>'+P.aree.length+' aree · prezzi di '+nomeMese+'</span></summary>'+
-    '<div class="dentro"><table><thead><tr><th>Area</th><th>'+e(P.unita)+'</th></tr></thead><tbody>'+
-    P.aree.map(function(a){return '<tr><td>'+e(a.nome)+'</td><td>'+e(a.valore)+'</td></tr>';}).join('')+
-    '</tbody></table><p>Fonte: <a '+esterno(P.url)+'>'+e(P.fonte)+'</a>, letta il '+dataLunga(P.letto)+'. '+e(P.nota)+'</p></div></details>';
+    '<span>'+P.aree.length+' aree · prezzi di '+e(nomeMese(P.mese))+'</span></summary>'+
+    '<div class="dentro"><table><thead><tr><th>Area</th><th>'+e(P.unita)+'</th>'+(prima?'<th>su '+e(nomeMese(prima.mese))+'</th>':'')+'</tr></thead><tbody>'+
+    P.aree.map(function(a){return '<tr><td>'+e(a.nome)+'</td><td>'+e(a.valore)+'</td>'+(prima?'<td>'+e(scarto(prima.valori[a.nome],a.valore))+'</td>':'')+'</tr>';}).join('')+
+    '</tbody></table><p>Fonte: <a '+esterno(P.url)+'>'+e(P.fonte)+'</a>, letta il '+dataLunga(P.letto)+'. '+e(P.nota)+
+    (prima?' Confronto fra due letture: '+dataLunga(prima.letto)+' e '+dataLunga(P.letto)+'.':'')+'</p></div></details>';
 }
 function testata(occhiello, titolo, etichetta){
   return '<div class="sotto-titolo"><p class="occhiello">'+(etichetta?'<b>'+e(etichetta)+'</b>':'')+'<span>'+e(occhiello)+'</span></p><h2>'+e(titolo)+'</h2></div>';
