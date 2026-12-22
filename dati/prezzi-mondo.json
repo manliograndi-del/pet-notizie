@@ -5,7 +5,7 @@
   "titolo_fonte": "PET price index",
   "url": "https://businessanalytiq.com/procurementanalytics/index/pet-price-index/",
   "letto": "2026-12-21",
-  "nota": "Indice mensile gratuito, in dollari al chilo ai cambi del momento. La variazione qui accanto la calcoliamo noi fra due letture della stessa fonte. La percentuale che la fonte pubblica accanto ai suoi prezzi non è riportata perché la pagina non dice che cos'è: dal confronto di quattro letture sembra il paragone con lo stesso mese dell'anno prima, non con il mese prima (ad aprile 2026 dava +28,6% per l'Europa, impossibile da un mese all'altro).",
+  "nota": "Indice mensile gratuito, in dollari al chilo ai cambi del momento. La variazione qui accanto la calcoliamo noi fra due letture della stessa fonte. La percentuale che la fonte pubblica accanto ai suoi prezzi non è riportata: la pagina non dice che cosa sia e, con cinque letture alla mano, non corrisponde al passaggio fra i suoi stessi prezzi mensili (a dicembre dichiarava −2,5% per il Nord America, mentre fra novembre e dicembre il calo è del 5,5%).",
   "aree": [
     {
       "nome": "Nord America",
@@ -90,6 +90,31 @@
         "Medio Oriente": "+9,2%"
       },
       "come": "Copia della pagina del 12 aprile 2026 conservata da web.archive.org, aperta dal committente nel suo browser il 22 dicembre 2026."
+    },
+    {
+      "mese": "2026-06",
+      "letto": "2026-07-02",
+      "valori": {
+        "Nord America": "1,44",
+        "Europa": "1,58",
+        "Asia nordorientale": "1,19",
+        "India": "1,06",
+        "Africa": "0,96",
+        "Sud America": "1,06",
+        "Sudest asiatico": "1,13",
+        "Medio Oriente": "0,74"
+      },
+      "variazione_dichiarata_dalla_fonte": {
+        "Nord America": "−0,7%",
+        "Europa": "−0,6%",
+        "Asia nordorientale": "−4,0%",
+        "India": "−0,9%",
+        "Africa": "+1,1%",
+        "Sud America": "−0,9%",
+        "Sudest asiatico": "+0,9%",
+        "Medio Oriente": "−1,3%"
+      },
+      "come": "Copia della pagina del 2 luglio 2026 (prezzi di giugno) conservata da web.archive.org, aperta dal committente nel suo browser il 22 dicembre 2026."
     },
     {
       "mese": "2026-11",
