@@ -40,5 +40,30 @@
       "valore": "0,80"
     }
   ],
-  "variazioni_non_mostrate": "Valori letti il 21 dicembre 2026, tenuti solo per memoria: Nord America −2,5%; Europa −2,1%; Asia nordorientale −2,5%; India −0,9%; Africa −2,7%; Sud America −3,6%; Sudest asiatico −4,7%; Medio Oriente −2,4%"
+  "storico": [
+    {
+      "mese": "2026-12",
+      "letto": "2026-12-21",
+      "valori": {
+        "Nord America": "1,54",
+        "Europa": "1,43",
+        "Asia nordorientale": "1,17",
+        "India": "1,15",
+        "Africa": "1,07",
+        "Sud America": "1,06",
+        "Sudest asiatico": "1,01",
+        "Medio Oriente": "0,80"
+      },
+      "variazione_dichiarata_dalla_fonte": {
+        "Nord America": "−2,5%",
+        "Europa": "−2,1%",
+        "Asia nordorientale": "−2,5%",
+        "India": "−0,9%",
+        "Africa": "−2,7%",
+        "Sud America": "−3,6%",
+        "Sudest asiatico": "−4,7%",
+        "Medio Oriente": "−2,4%"
+      }
+    }
+  ]
 }
