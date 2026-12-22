@@ -5,7 +5,7 @@
   "titolo_fonte": "PET price index",
   "url": "https://businessanalytiq.com/procurementanalytics/index/pet-price-index/",
   "letto": "2026-12-21",
-  "nota": "Indice mensile gratuito, in dollari al chilo ai cambi del momento. La variazione qui accanto la calcoliamo noi fra due letture della stessa fonte. La percentuale che la fonte pubblica accanto ai suoi prezzi non è riportata: non dice rispetto a quale periodo e non torna con i conti (a dicembre dava −2,5% per il Nord America, mentre fra la lettura di novembre e quella di dicembre il calo è del 5,5%; la fonte rivede i numeri del mese prima strada facendo).",
+  "nota": "Indice mensile gratuito, in dollari al chilo ai cambi del momento. La variazione qui accanto la calcoliamo noi fra due letture della stessa fonte. La percentuale che la fonte pubblica accanto ai suoi prezzi non è riportata perché la pagina non dice che cos'è: dal confronto di quattro letture sembra il paragone con lo stesso mese dell'anno prima, non con il mese prima (ad aprile 2026 dava +28,6% per l'Europa, impossibile da un mese all'altro).",
   "aree": [
     {
       "nome": "Nord America",
@@ -65,6 +65,31 @@
         "Medio Oriente": "invariato"
       },
       "come": "Copia della pagina del 20 gennaio 2025 conservata da web.archive.org, aperta dal committente nel suo browser il 22 dicembre 2026."
+    },
+    {
+      "mese": "2026-04",
+      "letto": "2026-04-12",
+      "valori": {
+        "Nord America": "1,53",
+        "Europa": "1,71",
+        "Asia nordorientale": "1,16",
+        "India": "1,08",
+        "Africa": "1,17",
+        "Sud America": "1,12",
+        "Sudest asiatico": "1,21",
+        "Medio Oriente": "0,83"
+      },
+      "variazione_dichiarata_dalla_fonte": {
+        "Nord America": "+8,5%",
+        "Europa": "+28,6%",
+        "Asia nordorientale": "+0,9%",
+        "India": "+13,7%",
+        "Africa": "+7,3%",
+        "Sud America": "+8,7%",
+        "Sudest asiatico": "+2,5%",
+        "Medio Oriente": "+9,2%"
+      },
+      "come": "Copia della pagina del 12 aprile 2026 conservata da web.archive.org, aperta dal committente nel suo browser il 22 dicembre 2026."
     },
     {
       "mese": "2026-11",
