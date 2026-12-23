@@ -13,6 +13,7 @@ Nella colonna «feed» del file, oltre ai feed, si possono scrivere (separati da
   mappa:INDIRIZZO|PEZZO  la mappa del sito (sitemap.xml): apre le pagine nuove il cui indirizzo contiene PEZZO
   pagina:INDIRIZZO       una seconda pagina di notizie da leggere come la prima
   data:dopo              nella pagina la data sta sempre dopo il titolo (se no si prende la più vicina)
+  data:serve             si tengono solo i titoli con la data (se no quelli senza data passano una volta)
 I titoli trovati così si aggiungono a quelli del feed o della pagina.
 Scrive:
   dati/novita-aziende-AAAA-MM-GG.csv         una riga per titolo (data vuota se la pagina non la mostra)
@@ -301,6 +302,9 @@ def azienda(r):
             e['titoli'] += len(vv)
             e['con_data'] += len([v for v in vv if v[0]])
             e['ultimo'] = max([e['ultimo']] + [v[0] for v in vv])
+    if 'data:serve' in parti:
+        voci = [v for v in voci if v[1]]
+        e['titoli'] = len(voci)
     return e, voci
 
 
