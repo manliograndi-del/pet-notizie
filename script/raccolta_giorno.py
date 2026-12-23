@@ -5,12 +5,14 @@ Uso:  python script/raccolta_giorno.py . [AAAA-MM-GG] [giorni]
 
 Gira sui server di GitHub (.github/workflows/raccolta.yml) perché dal cloud di Claude la rete è chiusa;
 si può lanciare anche dal PC del committente (py -3 script/raccolta_giorno.py .).
-Quattro canali:
+Cinque canali:
 1. le ricerche di Google News dei due elenchi (fonti/ricerche-google-news.csv e fonti/ricerche-mondo.csv),
    limitate agli ultimi giorni con «when:»;
 2. i feed vivi del registro (fonti/prova-feed.csv);
 3. le pagine novità dei produttori (fonti/aziende-novita.csv, lette con novita_aziende.py).
-4. i grandi cinesi della resina (annunci in borsa e notizie di Rongsheng, letti con giganti_cina.py).
+4. i grandi cinesi della resina (annunci in borsa e notizie di Rongsheng, letti con giganti_cina.py);
+5. la ricerca interna: «PET» cercato dentro i siti di fonti/ricerca-interna.csv (feed di ricerca di WordPress,
+   SITO/?s=PET&feed=rss2), ultimi dieci giorni: porta gli articoli che il feed normale ha già fatto scorrere via.
 Un titolo già visto (dati/visti.txt: impronte di titolo e link) non torna. Quello che resta passa dal filtro
 di script/filtro.py: via il rumore, dentro quello che parla di PET o di un'azienda del settore.
 Scrive dati/giorno/AAAA-MM-GG-candidati.json (i titoli da leggere, gli esiti della raccolta e le chiusure
@@ -66,7 +68,7 @@ def dominio(u):
     return h[4:] if h.startswith('www.') else h
 
 
-def voci(url):
+def voci(url, dal=None):
     """Le voci di un feed con data fra DAL e OGGI (le voci senza data si scartano)."""
     cod, b, err = pf.leggi(url)
     if err:
@@ -87,7 +89,7 @@ def voci(url):
                 d = pf.data(pf.testo(f[k]))
                 if d:
                     break
-        if not d or not (DAL <= d.date() <= OGGI + dt.timedelta(days=1)):
+        if not d or not ((dal or DAL) <= d.date() <= OGGI + dt.timedelta(days=1)):
             continue
         link = pf.testo(f.get('link')).strip() or (f['link'].get('href', '') if 'link' in f else '')
         src = f.get('source')
@@ -194,6 +196,33 @@ def main():
     except Exception as err:
         sc_esiti = {'errore': '%s: %s' % (type(err).__name__, err)}
 
+    # la ricerca interna: «PET» cercato dentro i siti che rispondono (fonti/ricerca-interna.csv)
+    ri_esiti, ri_righe = {'siti': 0, 'riusciti': 0, 'falliti': []}, []
+    try:
+        with open(os.path.join(base, 'fonti', 'ricerca-interna.csv'), encoding='utf-8-sig', newline='') as f:
+            siti = [r['dominio'] for r in csv.DictReader(f)]
+        dal_interna = OGGI - dt.timedelta(days=max(GIORNI, 10))
+
+        def dentro(d):
+            for h in (d, 'www.' + d):
+                esito, vv = voci('https://%s/?s=PET&feed=rss2' % h, dal_interna)
+                if esito == 'ok':
+                    break
+            return d, esito, vv
+
+        with ThreadPoolExecutor(12) as ex:
+            for d, esito, vv in ex.map(dentro, siti):
+                ri_esiti['siti'] += 1
+                if esito == 'ok':
+                    ri_esiti['riusciti'] += 1
+                else:
+                    ri_esiti['falliti'].append(d)
+                ri_righe += [dict(canale='interna', origine=d, nazione='', tema='', fonte_dominio=d, fonte_nome='', data=v['data'],
+                                  titolo=v['titolo'], sommario=v['sommario'], link=v['link']) for v in vv]
+        ri_esiti['titoli'] = len(ri_righe)
+    except Exception as err:
+        ri_esiti['errore'] = '%s: %s' % (type(err).__name__, err)
+
     righe = []
     for canale, chi, esito, vv in ris:
         for v in vv:
@@ -201,7 +230,7 @@ def main():
             righe.append(dict(canale=canale, origine=chi, nazione=dove.get(chi, ('', ''))[0], tema=dove.get(chi, ('', ''))[1],
                               fonte_dominio=fd, fonte_nome=v['fonte_nome'], data=v['data'], titolo=v['titolo'],
                               sommario=v['sommario'], link=v['link']))
-    righe += az_righe
+    righe += az_righe + ri_righe
 
     visti = leggi_visti()
     nuove_impronte, candidati, numeri, nuovi = [], [], {}, 0
@@ -221,7 +250,7 @@ def main():
             if c['nome'] not in numeri or c['data'] > numeri[c['nome']]['data']:
                 numeri[c['nome']] = c
             continue
-        g = fl.giudica(t, x['sommario'], x['fonte_dominio'], pet_gia=pf.pet(t + ' ' + x['sommario']) or x['canale'] in ('azienda', 'scienza')
+        g = fl.giudica(t, x['sommario'], x['fonte_dominio'], pet_gia=pf.pet(t + ' ' + x['sommario']) or (x['canale'] in ('azienda', 'scienza') and x['tema'] != 'testata')
                        or (x['tema'] == 'ricerca' and bool(ENZIMI.search(t))))
         if not g:
             continue
@@ -240,7 +269,7 @@ def main():
         'feed': len(fd), 'feed_riusciti': sum(1 for r in fd if r[2] == 'ok'),
         'feed_falliti': sorted(r[1] for r in fd if r[2] != 'ok'),
         'aziende_lette': az_lette, 'aziende_errore': az_errore,
-        'giganti_cina': gc_esiti, 'scienza': sc_esiti,
+        'giganti_cina': gc_esiti, 'scienza': sc_esiti, 'ricerca_interna': ri_esiti,
         'titoli_letti': len(righe), 'titoli_nuovi': nuovi, 'candidati': len(candidati),
     }
     uscita = {'giorno': OGGI.isoformat(), 'dal': DAL.isoformat(),
