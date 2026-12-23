@@ -16,11 +16,11 @@ def prova(k, u):
         f = {str(c.tag).split('}')[-1].lower(): c for c in it}
         d = next((x for x in (pf.data(pf.testo(f.get(k2))) for k2 in ('pubdate', 'published', 'updated', 'date')) if x), None)
         t = F.senza_testata(pf.testo(f.get('title'))); n += 1
-        if d and d > DAL and F.giudica(t, F.pulisci(pf.testo(f.get('description'))), up.urlparse(f['source'].get('url', '')).netloc if 'source' in f else ''):
+        if d and d > DAL and (r in PIU or F.giudica(t, F.pulisci(pf.testo(f.get('description'))), up.urlparse(f['source'].get('url', '')).netloc if 'source' in f else '')):
             v.append((d.date().isoformat(), t, pf.testo(f.get('source')), pf.testo(f.get('link')).strip()))
     R[k] = dict(esito='ok', letti=n, buoni=len(v), titoli=sorted(v, reverse=True)[:25])
-for r in L('ricerche-mondo.csv')[-11:]:
+PIU = [dict(ricerca='site:infonegocios.com.py PET', lingua='es-419', paese='PY'), dict(ricerca='"Circular PET" Paraguay', lingua='es-419', paese='PY'), dict(ricerca='site:1obl.ru пластик завод Миасс', lingua='ru', paese='RU'), dict(ricerca='Миасский завод пластик флекса', lingua='ru', paese='RU')]
+for r in L('ricerche-mondo.csv')[-11:-6] + PIU:
     hl, gl = r['lingua'], r['paese']; ed = hl if hl == 'es-419' else hl.split('-')[0]
     prova(r['ricerca'], 'https://news.google.com/rss/search?q=%s&hl=%s&gl=%s&ceid=%s:%s' % (up.quote_plus(r['ricerca'] + ' when:30d'), hl, gl, gl, ed))
-for r in L('prova-feed.csv')[-8:]: prova(r['url'], r['url'])
 with open(os.path.join(B, 'dati', 'prova-fonti', 'pesca-prova.json'), 'w', encoding='utf-8') as f: json.dump(R, f, ensure_ascii=False, indent=0)
