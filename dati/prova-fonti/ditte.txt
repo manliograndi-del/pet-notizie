@@ -1,0 +1,37 @@
+# ditta | espressione nel titolo | chiara (nome unico) o ambigua | edizioni hl:gl | ricerche separate da ;;
+Indorama Ventures|Indorama|c|en-US:US,en-GB:GB,en-IN:IN,th:TH,pl:PL,lt:LT,nl:NL,es:ES,pt-PT:PT,pt-BR:BR,de:DE,it:IT|"Indorama" PET;;"Indorama Ventures"
+Alpek Polyester|Alpek|c|en-US:US,en-GB:GB,es-419:MX,es:ES,it:IT,ar:OM|"Alpek";;"Alpek Polyester" PET
+OCTAL / Lotte Chemical UK|\bOCTAL\b|a|en-GB:GB,en-AE:AE,en-US:US|"OCTAL" PET Oman;;"Lotte Chemical UK" PET Wilton
+NEO GROUP|Neo Group|a|en-GB:GB,lt:LT,ru:RU,pl:PL,de:DE,it:IT|"Neo Group" PET Klaipeda;;"Neo Group" Klaipėda;;"Neo Group" rPET
+Equipolymers|Equipolymers|c|en-GB:GB,de:DE,it:IT,en-US:US|"Equipolymers";;"Equipolymers" Schkopau OR Ottana
+JBF Global Europe|JBF|a|en-GB:GB,nl:BE,fr:BE,en-IN:IN,de:DE|"JBF Global Europe";;"JBF" Geel PET;;"JBF Industries" PET
+Novapet|Novapet|c|es:ES,en-GB:GB,en-US:US,fr:FR,it:IT|"Novapet";;"Novapet" Barbastro;;"Samca" PET Barbastro
+Plastiverd|Plastiverd|c|es:ES,ca:ES,en-GB:GB,de:DE|"Plastiverd";;"La Seda de Barcelona" PET
+Selenis|Selenis|a|pt-PT:PT,en-GB:GB,it:IT,en-US:US,es:ES|"Selenis" PET OR copolyester OR Portalegre;;"Selenis" "San Giorgio di Nogaro"
+Polisan Hellas|Polisan|c|el:GR,tr:TR,en-GB:GB|"Polisan Hellas";;"Polisan Hellas" PET Βόλος
+Carbios|Carbios|c|fr:FR,en-US:US,en-GB:GB,de:DE,it:IT,es:ES,zh-CN:CN,ja:JP,ko:KR|"Carbios";;"Carbios" Longlaville
+Dentis Recycling|Dentis|a|it:IT,en-GB:GB,es:ES,de:DE|"Dentis Recycling";;"Dentis" PET "Sant'Albano Stura";;"Dentis" rPET
+ALPLA|ALPLA|c|de:AT,de:DE,en-US:US,en-GB:GB,it:IT,es:ES,es-419:MX,pt-BR:BR,pl:PL,ro:RO,en-ZA:ZA,fr:FR,hu:HU,en-IN:IN,th:TH|"ALPLA" PET;;"ALPLA"
+Retal|\bRetal\b|a|en-GB:GB,en-US:US,lt:LT,pl:PL,cs:CZ,it:IT,es:ES,fr:FR,ru:RU,el:CY,uk:UA|"Retal" PET preforms;;"Retal Industries";;"Retal" PET
+Plastipak|Plastipak|c|en-US:US,en-GB:GB,it:IT,es:ES,fr:FR,pl:PL,cs:CZ,nl:BE,pt-BR:BR,de:DE,sk:SK|"Plastipak"
+Resilux|Resilux|a|nl:BE,fr:BE,en-GB:GB,es:ES,el:GR,de:CH,hu:HU,sr:RS,ro:RO,pl:PL,en-US:US|"Resilux" PET;;"Resilux" Wetteren
+Amcor Rigid Packaging|Amcor|c|en-US:US,en-AU:AU,en-GB:GB,es-419:MX,pt-BR:BR,it:IT,es:ES,de:DE,fr:FR|"Amcor" PET bottle;;"Amcor Rigid Packaging";;"Amcor" PET
+Petainer|Petainer|c|en-GB:GB,cs:CZ,sv:SE,en-US:US,de:DE,es:ES,it:IT|"Petainer"
+Greiner Packaging|Greiner|c|de:AT,de:DE,en-GB:GB,en-US:US,ro:RO,pl:PL,sr:RS,cs:CZ,hu:HU,it:IT|"Greiner Packaging" PET;;"Greiner Packaging"
+Valgroup|Valgroup|c|it:IT,pt-BR:BR,es:ES,en-US:US,en-GB:GB|"Valgroup" PET;;"Valgroup"
+SIPA|\bSIPA\b|a|it:IT,en-GB:GB,en-US:US,es:ES,de:DE,es-419:MX,en-IN:IN|"SIPA" PET preforme OR preforms;;"SIPA" Zoppas PET;;"Zoppas Industries" SIPA
+Daunia Plast|Daunia ?Plast|c|it:IT,en-GB:GB|"Daunia Plast";;"Dauniaplast"
+Puccetti Materie Plastiche|Puccetti|a|it:IT|"Puccetti" materie plastiche preforme;;"Puccetti" preforme Lucca PET
+CIP / San Benedetto|San Benedetto|a|it:IT,en-GB:GB,es:ES,pl:PL|"Compagnia Italiana Preforme";;"San Benedetto" preforme OR PET acqua;;"Acqua Minerale San Benedetto" rPET
+Plast Emilia|Plast ?Emilia|a|it:IT|"Plast Emilia" PET;;"Plast Emilia" "Bagnolo in Piano"
+rMIX / Nord Pal Plast|Nord ?Pal ?Plast|a|it:IT,en-GB:GB|"Nord Pal Plast";;"Nordpalplast";;"rMIX" PET riciclo
+SGT|\bSGT\b|a|fr:FR,fr:DZ,en-GB:GB,en-US:US|"SGT" préformes PET;;"SGT" Rezé préformes OR bouteilles;;"Société Générale des Techniques";;"SGT" preforms PET
+PDG Plastiques|PDG Plasti|c|fr:FR,en-GB:GB|"PDG Plastiques";;"PDG Plastiques" Malesherbes
+CAIBA|Caib[aà]|a|es:ES,en-GB:GB|"Caiba" PET;;"Caiba" preformas OR envases Paterna OR Valencia
+HODS|\bHODS\b|a|es:ES,en-GB:GB|"HODS" preformas OR garrafones PET;;"Home & Office Delivery Solutions" PET
+Pérez Linares|P[eé]rez Linares|a|es:ES|"Pérez Linares" preformas OR PET OR plásticos;;"Plásticos Pérez Linares"
+CGN Preform|CGN|a|de:DE,en-GB:GB|"CGN Preform";;"CGN" Preform Königswinter
+Rawoplast|Rawoplast|c|de:DE,en-GB:GB|"Rawoplast"
+Esterform|Esterform|c|en-GB:GB,en-US:US|"Esterform"
+Varioform PET|Varioform|a|de:AT,de:DE,en-GB:GB|"Varioform" PET;;"Varioform" Preforms
+Köksan|K[öo]ksan|c|tr:TR,en-GB:GB,en-US:US,ru:RU,de:DE|"Köksan";;"Köksan" PET preform;;"Koksan" PET

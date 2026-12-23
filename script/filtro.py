@@ -23,7 +23,7 @@ AZIENDE = re.compile(r'(Indorama|อินโดรามา|Alpek|Plastipak|ALP
                      r'UFlex|Uflex|JBF|Dhunseri|Ganesha Ecosphere|Revalyu|Srichakra|Manjushree|Lotte Chemical|롯데케미칼|SK케미칼|SK chemicals|TK케미칼|'
                      r'Carbios|Loop Industries|Eastman|Amcor|Graham Packaging|Ring Container|Pretium|Altium|Logoplaste|Resilux|Petainer|Esterform|'
                      r'Valgroup|Polysmart|Engee|OCTAL|Octal|Sulayr|TorrePet|Extrupet|Safripol|Polyoak|Mpact|PetStar|Envases Universales|'
-                     r'Pet Star|INPET|Engepack|Professional Recycle|Neo Group|NEO GROUP|Equipolymers|Erema|EREMA|Starlinger|Otto Hofstetter|協栄産業|ウツミ|遠東石塚|豊通ペット|Сенеж|Экопэт|Полиэф|'
+                     r'Pet Star|Engepack|Professional Recycle|Neo Group|NEO GROUP|Equipolymers|Erema|EREMA|Starlinger|Otto Hofstetter|協栄産業|ウツミ|遠東石塚|豊通ペット|Сенеж|Экопэт|Полиэф|'
                      r'Veolia PET|Biffa|Coca-Cola HBC|Hon Chuan|宏全|紫江|珠海中富|Zhongfu|Abipet|ABIPET|PETCO|Petcore|NAPCOR|Coripet|Corepla)')
 # Parole di mercato e di commercio che contano anche senza la parola «PET».
 MERCATO = re.compile(r'(anti-?dumping|antidumping|safeguard|salvaguardia|反倾销|chống bán phá giá|dampingi?|countervailing|'
@@ -51,7 +51,7 @@ TESTATE = {'polimerica.it': 'Polimerica', 'kunststoffweb.de': 'KunststoffWeb', '
            'positivelypet.org': 'Positively PET', 'plasticovirtual.com.br': 'Plástico Virtual', 'envaspres.com': 'Envasprés',
            'impacton.net': 'ImpactOn', 'energydaily.co.kr': 'Energy Daily', 'shokuhin.net': 'Shokuhin Shimbun',
            'odpady-portal.sk': 'Odpady-portal', 'portalkomunalny.pl': 'Portal Komunalny', 'zf.ro': 'Ziarul Financiar',
-           'itek.ru': 'InfoTEK', '5dias.com.py': '5Días', 'infonegocios.com.py': 'InfoNegocios',
+           'itek.ru': 'InfoTEK',
            'thehindubusinessline.com': 'The Hindu BusinessLine', 'manilastandard.net': 'Manila Standard',
            'manufacturingtodayindia.com': 'Manufacturing Today India'}
 
