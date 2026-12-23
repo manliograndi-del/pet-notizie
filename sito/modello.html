@@ -98,6 +98,11 @@ section+section{margin-top:54px}
 .altri td:nth-child(2){font-weight:700}
 .altri tr:last-child td{border-bottom:none}
 .altri .dentro p{font-size:12.5px;color:var(--inchiostro2);margin:10px 0 0;max-width:75ch}
+.dogana{margin:16px 0 0;padding:14px 0 0;border-top:1.5px solid var(--inchiostro)}
+.dogana .riga{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.dogana .cifra{font-family:var(--titoli);font-weight:900;font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.dogana .cifra small{font-family:var(--macchina);font-weight:400;font-size:12.5px;margin-left:7px}
+.dogana .serie{font-family:var(--macchina);font-size:12.5px;color:var(--inchiostro2);margin:8px 0 0;font-variant-numeric:tabular-nums}
 .avviso{font-size:13.5px;color:var(--inchiostro2);margin:10px 0 0;max-width:75ch}
 
 /* schede della settimana */
@@ -372,6 +377,11 @@ function rigaFonte(f){
     '<span><b>'+e(f.d)+'</b>'+(f.n?'<em>'+e(f.n)+'</em>':'')+'</span>'+
     '<span class="cartellini">'+c.map(function(x){return '<span>'+e(x)+'</span>';}).join('')+'</span></a>';
 }
+function nomeMese(ms){var m=ms.split('-');return MESI_L[parseInt(m[1],10)-1]+' '+m[0];}
+function scartoN(prima, ora){
+  var a=parseFloat(String(prima).replace(',','.')), b=parseFloat(String(ora).replace(',','.'));
+  return (a>0&&b>0)?(b/a-1)*100:0;
+}
 function scarto(prima, ora){
   var a=parseFloat(String(prima).replace(',','.')), b=parseFloat(String(ora).replace(',','.'));
   if(!(a>0)||!(b>0)) return '';
@@ -379,9 +389,22 @@ function scarto(prima, ora){
   if(Math.abs(v)<0.05) return 'uguale';
   return (v>0?'+':'−')+Math.abs(v).toFixed(1).replace('.',',')+'%';
 }
+function dogana(){
+  var G=D.dogana; if(!G||!G.mesi||!G.mesi.length) return '';
+  var m=G.mesi[G.mesi.length-1];
+  var anno=null;
+  var cerca=(parseInt(m.mese.slice(0,4),10)-1)+m.mese.slice(4);
+  for(var i=0;i<G.mesi.length;i++) if(G.mesi[i].mese===cerca) anno=G.mesi[i];
+  var h='<div class="dogana"><span class="occhiello" style="margin:0">'+e(G.titolo)+'</span>'+
+    '<div class="riga"><span class="cifra">'+e(m.prezzo)+'<small>'+e(G.unita)+'</small></span>'+
+    '<span class="mono">'+e(nomeMese(m.mese))+'</span>'+
+    (anno?'<span class="var '+(scartoN(anno.prezzo,m.prezzo)>0?'su':'giu')+'">'+e(scarto(anno.prezzo,m.prezzo))+' in un anno</span>':'')+'</div>';
+  h+='<p class="serie">'+G.mesi.map(function(x){return nomeMese(x.mese).replace(/ \d{4}$/,function(a){return " '"+a.trim().slice(2);})+' '+e(x.prezzo);}).join(' · ')+'</p>';
+  h+='<p>'+e(G.cosa)+'. Fonte: <a '+esterno(G.url)+'>'+e(G.fonte)+'</a> ('+e(G.banca_dati)+'), letta il '+dataLunga(G.letto)+'. '+e(G.avviso)+'</p></div>';
+  return h;
+}
 function altriMercati(){
   var P=D.prezzi; if(!P||!P.aree||!P.aree.length) return '';
-  var nomeMese=function(ms){var m=ms.split('-');return MESI_L[parseInt(m[1],10)-1]+' '+m[0];};
   var st=P.storico||[], prima=null;
   for(var i=st.length-1;i>=0;i--){ if(st[i].mese!==P.mese && st[i].valori){ prima=st[i]; break; } }
   if(prima) for(var k=0;k<P.aree.length;k++) if(prima.valori[P.aree[k].nome]===undefined){ prima=null; break; }
@@ -390,7 +413,7 @@ function altriMercati(){
     '<div class="dentro"><table><thead><tr><th>Area</th><th>'+e(P.unita)+'</th>'+(prima?'<th>su '+e(nomeMese(prima.mese))+'</th>':'')+'</tr></thead><tbody>'+
     P.aree.map(function(a){return '<tr><td>'+e(a.nome)+'</td><td>'+e(a.valore)+'</td>'+(prima?'<td>'+e(scarto(prima.valori[a.nome],a.valore))+'</td>':'')+'</tr>';}).join('')+
     '</tbody></table><p>Fonte: <a '+esterno(P.url)+'>'+e(P.fonte)+'</a>, letta il '+dataLunga(P.letto)+'. '+e(P.nota)+
-    (prima?' Confronto fra due letture: '+dataLunga(prima.letto)+' e '+dataLunga(P.letto)+'.':'')+'</p></div></details>';
+    (prima?' Confronto fra due letture: '+dataLunga(prima.letto)+' e '+dataLunga(P.letto)+'.':'')+'</p>'+dogana()+'</div></details>';
 }
 function testata(occhiello, titolo, etichetta){
   return '<div class="sotto-titolo"><p class="occhiello">'+(etichetta?'<b>'+e(etichetta)+'</b>':'')+'<span>'+e(occhiello)+'</span></p><h2>'+e(titolo)+'</h2></div>';

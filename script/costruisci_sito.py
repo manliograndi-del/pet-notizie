@@ -7,6 +7,7 @@ Legge:
   dati/notizie.json          le notizie (titolo e riga in italiano, fonti con link)
   dati/numeri.json           il numero del giorno
   dati/prezzi-mondo.json     i prezzi mensili degli altri mercati (facoltativo)
+  dati/prezzo-europa.json    il valore medio in dogana del PET importato nella UE (facoltativo)
   dati/link-originali.json   (se c'è) indirizzo della fonte al posto del link di Google News
   fonti/registro-fonti.csv   il registro delle fonti
   sito/pagine-fisse.json     i testi delle pagine fisse
@@ -160,6 +161,7 @@ def main():
     controlla_notizie(notizie)
     numeri = leggi_json(os.path.join(base, 'dati', 'numeri.json'), [])
     prezzi = leggi_json(os.path.join(base, 'dati', 'prezzi-mondo.json'), None)
+    dogana = leggi_json(os.path.join(base, 'dati', 'prezzo-europa.json'), None)
     originali = leggi_json(os.path.join(base, 'dati', 'link-originali.json'), {})
     da_google = risolti = 0
     for voce in [f for n in notizie for f in n['fonti']] + numeri:
@@ -188,7 +190,7 @@ def main():
                 p['eventi'] = eventi
 
     dati = {'oggi': oggi, 'temi': {k: {c: v[c] for c in ('nome', 'breve', 'dentro')} for k, v in TEMI.items()},
-            'notizie': notizie, 'numeri': numeri, 'prezzi': prezzi, 'pagine': pagine, 'fonti': fonti,
+            'notizie': notizie, 'numeri': numeri, 'prezzi': prezzi, 'dogana': dogana, 'pagine': pagine, 'fonti': fonti,
             'sezioni': sezioni}
     with open(os.path.join(base, 'sito', 'modello.html'), encoding='utf-8') as f:
         modello = f.read()

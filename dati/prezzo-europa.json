@@ -1,0 +1,42 @@
+{
+  "titolo": "La dogana europea",
+  "cosa": "valore medio del PET per bottiglie importato nell'Unione europea da fuori Unione (voce doganale 3907 61: PET in forme primarie con viscosità da 78 ml/g in su)",
+  "unita": "euro al chilo",
+  "fonte": "Eurostat",
+  "banca_dati": "banca dati Comext, DS-045409",
+  "url": "https://ec.europa.eu/eurostat/web/international-trade-in-goods/database",
+  "letto": "2026-12-23",
+  "avviso": "È il valore medio in dogana, non il prezzo che paga una fabbrica: comprende tutte le qualità e tutte le provenienze, e i dazi antidumping lo spostano in su. Serve per il livello e per l'andamento. Eurostat pubblica con circa due mesi di ritardo.",
+  "mesi": [
+    {
+      "mese": "2025-10",
+      "prezzo": "0,910",
+      "euro": 80965206,
+      "chili": 88988506
+    },
+    {
+      "mese": "2026-01",
+      "prezzo": "0,861",
+      "euro": 81148046,
+      "chili": 94220964
+    },
+    {
+      "mese": "2026-07",
+      "prezzo": "1,155",
+      "euro": 194683134,
+      "chili": 168549397
+    },
+    {
+      "mese": "2026-09",
+      "prezzo": "1,136",
+      "euro": 131335464,
+      "chili": 115611811
+    },
+    {
+      "mese": "2026-10",
+      "prezzo": "1,139",
+      "euro": 127058454,
+      "chili": 111537944
+    }
+  ]
+}
