@@ -48,7 +48,15 @@
   },
   "titoli_letti": 1784,
   "titoli_nuovi": 735,
-  "candidati": 52
+  "candidati": 53,
+  "pesca": {
+   "candidati_nuovi": 1,
+   "numeri": [
+    52,
+    52
+   ],
+   "nota": "due titoli del Paraguay tolti: Google News li data dicembre 2026, ma la pagina è del novembre 2023"
+  }
  },
  "numeri": [
   {
@@ -856,6 +864,21 @@
    "forte": 0,
    "nome": 1,
    "n": 51
+  },
+  {
+   "canale": "pesca",
+   "origine": "pesca multilingua del 23 dicembre",
+   "nazione": "Russia",
+   "tema": "aziende",
+   "fonte_dominio": "1obl.ru",
+   "fonte_nome": "1obl.ru",
+   "data": "2026-12-18",
+   "titolo": "Миасский завод отгрузил первую партию пластиковой флексы для новых бутылок",
+   "sommario": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWExCaFJnRm9QZG9MTFg0VjR4aFU0R0wxbXBzaVZuWVlwX25FUEp0clFEY21mQ1RoNGVxX0pRdFJxT2ZRMFM1MmpmdEsyelZ3MU8xZE9GQ0IzVURodk9CMlNmcjNWUDhSbmQwVmxvM2M2bDE0aWctemJYSGRiMGstU1Q4VzhkM1pwMkpSb0VTYmJJTEE4ZFpCV2pBRmkwTDdPalV5bFB1dXg5UXJYemRHaWlKWEw?oc=5",
+   "forte": 1,
+   "nome": 0,
+   "n": 52
   }
  ]
 }
