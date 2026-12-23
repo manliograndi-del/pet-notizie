@@ -44,7 +44,11 @@ TESTATE = {'polimerica.it': 'Polimerica', 'kunststoffweb.de': 'KunststoffWeb', '
            'm.caizhongshe.cn': 'Caizhongshe', 'cfi.net.cn': 'CFI', 'mk.co.kr': 'Maeil Business', 'euwid-recycling.com': 'EUWID',
            'packaging-journal.de': 'packaging journal', 'indianchemicalnews.com': 'Indian Chemical News',
            'packworld.com': 'Packaging World', 'cehub.jp': 'Circular Economy Hub', 'asiafoodbeverages.com': 'Asia Food Beverages',
-           'pandct.com': 'Process and Control Today'}
+           'pandct.com': 'Process and Control Today',
+           'plasticjournal.net': 'Plastics Journal', 'commoplast.com': 'CommoPlast', 'replas.org.cn': 'ChinaReplas',
+           'zhuansushijie.com': 'Zhuansushijie', 'plaspakasia.com': 'Plaspak Asia', 'sapt.co.za': 'SA Polymer Technology',
+           'mrw.co.uk': 'MRW', 'spnews.com': 'Sustainable Packaging News', 'asiafoodjournal.com': 'Asia Food Journal',
+           'positivelypet.org': 'Positively PET', 'plasticovirtual.com.br': 'Plástico Virtual', 'envaspres.com': 'Envasprés'}
 
 _STOP = {
     'it': 'il lo la i gli le di del della dei delle un una che per con non sono alla nel nella sul sulla più è ma anche dal dalla nelle su in al fino a',

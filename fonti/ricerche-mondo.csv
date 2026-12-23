@@ -59,3 +59,6 @@
 "三房巷","zh-CN","CN","aziende","Cina"
 "华润材料 OR 华润化学材料","zh-CN","CN","aziende","Cina"
 "荣盛石化 OR 海南逸盛 OR 逸盛大化","zh-CN","CN","aziende","Cina"
+"site:commoplast.com PET","en-US","US","mercato","Mondo"
+"site:asiafoodjournal.com (PET OR Sidel OR KHS OR Krones OR Indorama)","en-US","US","tecnica","Mondo"
+"site:zhuansushijie.com (瓶片 OR PET OR 聚酯)","zh-CN","CN","mercato","Cina"
