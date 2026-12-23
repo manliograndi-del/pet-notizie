@@ -3,7 +3,7 @@ name: Prova ditte
 on:
   push:
     branches: [prova-ditte]
-    paths: ['script/prova_ditte.py', 'dati/prova-ditte/siti.tsv']
+    paths: ['script/prova_biscotti.py', 'dati/prova-ditte/siti.tsv']
 permissions:
   contents: write
 jobs:
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python script/prova_ditte.py .
+      - run: python script/prova_biscotti.py .
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
