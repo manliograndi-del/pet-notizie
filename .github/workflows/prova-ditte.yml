@@ -3,7 +3,7 @@ name: Prova ditte
 on:
   push:
     branches: [prova-ditte]
-    paths: ['script/prova_biscotti.py', 'dati/prova-ditte/siti.tsv']
+    paths: ['script/novita_aziende.py', 'fonti/aziende-novita.csv']
 permissions:
   contents: write
 jobs:
@@ -15,7 +15,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python script/prova_biscotti.py .
+      - run: |
+          mkdir -p /tmp/vecchio && git fetch -q --depth=1 origin main && git archive FETCH_HEAD script fonti | tar -x -C /tmp/vecchio && mkdir -p /tmp/vecchio/dati /tmp/dieci
+          cp -r script fonti /tmp/dieci/ && mkdir -p /tmp/dieci/dati
+          (python /tmp/vecchio/script/novita_aziende.py /tmp/vecchio 95 > dati/prova-ditte/novita-prima.txt 2>&1) &
+          (python /tmp/dieci/script/novita_aziende.py /tmp/dieci 10 > dati/prova-ditte/novita-10.txt 2>&1; cat /tmp/dieci/dati/novita-aziende-*.csv > dati/prova-ditte/novita-10.csv) &
+          python script/novita_aziende.py . 95 > dati/prova-ditte/novita-dopo.txt 2>&1
+          cp dati/novita-aziende-$(date +%F).csv dati/prova-ditte/novita-95.csv
+          wait
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

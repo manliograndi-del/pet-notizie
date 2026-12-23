@@ -8,12 +8,18 @@ Per ogni azienda prova, in ordine:
 2. se nessun feed è vivo, legge la pagina e ne ricava i titoli (i link che puntano agli articoli) e,
    dove si trova vicino al link o nel suo indirizzo, la data;
 3. se la pagina indicata non risponde, cerca nella prima pagina del sito un link a «news», «press», «media»…
+Nella colonna «feed» del file, oltre ai feed, si possono scrivere (separati da spazi) queste indicazioni:
+  wp:INDIRIZZO|PEZZO     l'archivio degli articoli di WordPress (…/wp-json/wp/v2/posts); tiene i link che contengono PEZZO
+  mappa:INDIRIZZO|PEZZO  la mappa del sito (sitemap.xml): apre le pagine nuove il cui indirizzo contiene PEZZO
+  pagina:INDIRIZZO       una seconda pagina di notizie da leggere come la prima
+  data:dopo              nella pagina la data sta sempre dopo il titolo (se no si prende la più vicina)
+I titoli trovati così si aggiungono a quelli del feed o della pagina.
 Scrive:
   dati/novita-aziende-AAAA-MM-GG.csv         una riga per titolo (data vuota se la pagina non la mostra)
   fonti/prova-novita-aziende.csv             una riga per azienda: che cosa ha funzionato
 Va lanciato sul PC (dal cloud la rete è chiusa). Solo libreria standard.
 """
-import csv, sys, os, re, html, datetime as dt, urllib.parse, importlib.util
+import csv, sys, os, re, html, json, datetime as dt, urllib.parse, importlib.util
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
@@ -34,10 +40,13 @@ RE_DATE = [
     (re.compile(r'\b(20\d\d)[-/.](\d{1,2})[-/.](\d{1,2})\b'), lambda m: (int(m[1]), int(m[2]), int(m[3]))),
     (re.compile(r'\b(\d{1,2})[./-](\d{1,2})[./-](20\d\d)\b'), lambda m: (int(m[3]), int(m[2]), int(m[1]))),
     (re.compile(r'\b(\d{1,2})\.?\s+([A-Za-zÀ-ÿşğ]{3,})\.?,?\s+(20\d\d)\b'), lambda m: (int(m[3]), mese(m[2]), int(m[1]))),
+    # date spagnole e portoghesi: 18 de junio de 2026
+    (re.compile(r'\b(\d{1,2})\s+de\s+([A-Za-zÀ-ÿ]{3,})\s+(?:de|del)\s+(20\d\d)\b', re.I), lambda m: (int(m[3]), mese(m[2]), int(m[1]))),
     (re.compile(r'\b([A-Za-zÀ-ÿşğ]{3,})\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(20\d\d)\b'), lambda m: (int(m[3]), mese(m[1]), int(m[2]))),
     # date cinesi e giapponesi: 2025年12月3日
     (re.compile(r'(?<!\d)(20\d\d)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日'), lambda m: (int(m[1]), int(m[2]), int(m[3]))),
 ]
+RE_MESE_ANNO = re.compile(r'^([A-Za-zÀ-ÿ]{3,})\s+(20\d\d)\s+\S')   # «September 2026 Selenis acquires…»: solo mese e anno
 RE_CJK = re.compile(r'[\u4e00-\u9fff]')   # caratteri cinesi: un titolo di 8 caratteri vale una frase intera
 
 
@@ -64,12 +73,24 @@ def date_in(testo):
     return sorted(out)
 
 
-def data_vicina(testo, inizio, fine):
+def solo_mese(titolo):
+    """Titolo che comincia con mese e anno. Mese vecchio: il primo di quel mese, così esce dalla finestra.
+    Mese in corso o precedente: '' (il giorno non si sa e non si inventa). None se il titolo non comincia così."""
+    m = RE_MESE_ANNO.match(titolo)
+    if not m or not mese(m[1]):
+        return None
+    a, me = int(m[2]), mese(m[1])
+    return '' if (OGGI.year * 12 + OGGI.month) - (a * 12 + me) <= 1 else '%04d-%02d-01' % (a, me)
+
+
+def data_vicina(testo, inizio, fine, solo_dopo=False):
     """La data più vicina a un link: prima dentro il link, poi la più vicina fra quelle subito prima e subito dopo."""
     dentro = date_in(testo[inizio:fine])
     if dentro:
         return dentro[0][2]
-    dopo = date_in(testo[fine:fine + 600])
+    dopo = date_in(testo[fine:fine + (2500 if solo_dopo else 600)])
+    if solo_dopo:
+        return dopo[0][2] if dopo else ''
     prima = date_in(testo[max(0, inizio - 600):inizio])
     lung = min(600, inizio)
     scelte = []
@@ -140,7 +161,7 @@ def feed_dichiarati(testo, url):
     return out
 
 
-def titoli_pagina(testo, url):
+def titoli_pagina(testo, url, solo_dopo=False):
     """Link agli articoli in una pagina di novità: lista di (data, titolo, link)."""
     qui = urllib.parse.urlparse(url)
     radice_novita = qui.path.rstrip('/')
@@ -173,8 +194,11 @@ def titoli_pagina(testo, url):
         if link in visti:
             continue
         visti.add(link)
-        d = data_vicina(testo, m.start(), m.end())
-        if not d:
+        d = solo_mese(titolo)
+        senza_giorno = d is not None
+        if not senza_giorno:
+            d = data_vicina(testo, m.start(), m.end(), solo_dopo)
+        if not d and not senza_giorno:
             u = re.search(r'/(20\d\d)/(\d{1,2})(?:/(\d{1,2}))?/', p.path + '/')
             if u:
                 try:
@@ -203,7 +227,84 @@ def cerca_pagina_novita(home_testo, home_url):
     return cand[:3]
 
 
+def voci_wp(ind, pezzo):
+    """Gli articoli più recenti dall'archivio WordPress: lista di (data, titolo, link)."""
+    cod, b, err = pf.leggi(ind + '?per_page=30&_fields=date,title,link')
+    if err:
+        return err, []
+    try:
+        out = [(p['date'][:10], pulito(p['title']['rendered']), p['link']) for p in json.loads(b) if pezzo in p['link']]
+    except (ValueError, KeyError, TypeError):
+        return 'risposta non riconosciuta', []
+    return ('ok' if out else 'nessun articolo'), out
+
+
+def voci_mappa(ind, pezzo, massimo=12):
+    """Le pagine nuove dalla mappa del sito. La data della mappa dice solo quando la pagina è stata toccata: se la pagina
+    ne mostra una sua, vale quella (Amcor ritocca in blocco comunicati di anni prima)."""
+    def leggi_mappa(u):
+        cod, b, err = pf.leggi(u)
+        return ('', err) if err else (b.decode('utf-8', 'replace'), '')
+    x, err = leggi_mappa(ind)
+    if err:
+        return err, []
+    testi = [x]
+    figlie = [html.unescape(m) for m in re.findall(r'<sitemap>.*?<loc>\s*([^<]+?)\s*</loc>', x, re.S)]
+    testi += [leggi_mappa(f)[0] for f in figlie[:15]]
+    trovate = {}
+    for y in testi:
+        for blocco in re.findall(r'<url>(.*?)</url>', y, re.S):
+            l = re.search(r'<loc>\s*([^<]+?)\s*</loc>', blocco)
+            d = re.search(r'<lastmod>\s*(\d{4}-\d\d-\d\d)', blocco)
+            if l and d and pezzo in l[1] and d[1] >= DAL.isoformat():
+                trovate[html.unescape(l[1])] = d[1]
+    out = []
+    for link, d in sorted(trovate.items(), key=lambda v: v[1], reverse=True)[:massimo]:
+        t, e = pagina(link)
+        if e:
+            continue
+        og = re.search(r'<meta[^>]+property=["\']og:title["\'][^>]*content="([^"]+)"', t, re.I) or re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S | re.I) \
+            or re.search(r'<title[^>]*>(.*?)</title>', t, re.S | re.I)
+        titolo = pulito(og[1]) if og else ''
+        pub = re.search(r'(?:article:published_time|"datePublished")["\']?[^>\d]{0,40}(20\d\d-\d\d-\d\d)', t)
+        corpo = t[t.lower().find('<h1'):] if '<h1' in t.lower() else t
+        sua = pub[1] if pub else next((v[2] for v in date_in(pulito(corpo)[:1500])), '')
+        d = sua or d
+        if titolo and d >= DAL.isoformat():
+            out.append((d, titolo[:200], link))
+    return 'ok', out
+
+
 def azienda(r):
+    """La lettura di base più le indicazioni speciali (wp:, mappa:, pagina:) scritte nella colonna «feed»."""
+    parti = r['feed'].split()
+    e, voci = azienda_base(r, 'data:dopo' in parti)
+    gia = {v[3] for v in voci}
+    for p in parti:
+        canale, _, resto = p.partition(':')
+        if canale not in ('wp', 'mappa', 'pagina'):
+            continue
+        ind, _, pezzo = resto.partition('|')
+        if canale == 'wp':
+            esito, vv = voci_wp(ind, pezzo)
+        elif canale == 'mappa':
+            esito, vv = voci_mappa(ind, pezzo)
+        else:
+            t, err = pagina(ind)
+            esito, vv = err or 'ok', titoli_pagina(t, ind) if t else []
+        vv = [v for v in vv if (not v[0] or v[0] >= DAL.isoformat()) and v[2] not in gia]
+        gia |= {v[2] for v in vv}
+        voci += [(canale,) + tuple(v) for v in vv]
+        e['passi'] = ' · '.join(x for x in (e['passi'], '%s: %s, %d titoli' % (canale, esito, len(vv))) if x)
+        if vv:
+            e['esito'] = 'letta (%s)' % canale if not e['titoli'] else e['esito'] + ' + ' + canale
+            e['titoli'] += len(vv)
+            e['con_data'] += len([v for v in vv if v[0]])
+            e['ultimo'] = max([e['ultimo']] + [v[0] for v in vv])
+    return e, voci
+
+
+def azienda_base(r, solo_dopo=False):
     nome, url = r['azienda'], r['pagina'].strip()
     home = '%s://%s/' % urllib.parse.urlparse(url)[:2]
     passi = []
@@ -247,7 +348,7 @@ def azienda(r):
     # 2. pagina
     if not testo:
         return dict(r, esito='non raggiungibile', indirizzo=url, titoli=0, con_data=0, ultimo='', passi=' · '.join(passi)), []
-    tt = titoli_pagina(testo, url)
+    tt = titoli_pagina(testo, url, solo_dopo)
     con_data = [t for t in tt if t[0]]
     tenuti = [t for t in tt if not t[0] or t[0] >= DAL.isoformat()]
     if not tt:
