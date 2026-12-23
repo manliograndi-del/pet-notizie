@@ -1,0 +1,40 @@
+# sito|hl|gl|parole
+usinenouvelle.com|fr|FR|PET OR préformes OR bouteilles OR plasturgie
+lejournaldesentreprises.com|fr|FR|PET OR préformes OR plasturgie OR recyclage
+processalimentaire.com|fr|FR|PET OR préformes OR bouteille
+emballagedigest.fr|fr|FR|PET OR préformes OR bouteille
+actu-environnement.com|fr|FR|PET OR bouteilles OR recyclage plastique
+industrytalks.es|es|ES|PET OR envases OR plástico
+economia3.com|es|ES|PET OR envases plástico
+infopack.es|es|ES|PET OR rPET OR preformas
+alimarket.es|es|ES|PET OR rPET OR preformas
+mundoplast.com|es|ES|PET OR rPET OR preformas
+interempresas.net|es|ES|PET OR rPET OR preformas
+europasur.es|es|ES|Indorama OR PET
+brusselstimes.com|en-GB|GB|"PET" plastic OR packaging
+nspackaging.com|en-GB|GB|PET OR preforms
+packagingscotland.com|en-GB|GB|PET OR bottle
+petnology.com|en-US|US|PET OR preform
+plasteurope.com|en-GB|GB|PET
+plasticker.de|de|DE|PET
+kunststoffweb.de|de|DE|PET
+chemietechnik.de|de|DE|PET OR Polyester
+euwid-recycling.de|de|DE|PET
+industriemagazin.at|de|AT|Alpla OR Greiner OR PET
+packaginginsights.com|en-US|US|PET OR rPET
+packagingstrategies.com|en-US|US|PET OR rPET
+packnews.se|sv|SE|PET OR Petainer
+vz.lt|lt|LT|"Neo Group" OR Retal OR PET plastikas
+15min.lt|lt|LT|"Neo Group" OR Retal
+kenthaber27.com|tr|TR|Köksan OR PET
+ekonomigazetesi.com|tr|TR|PET OR Polisan OR Köksan
+gazianteppostasi.com|tr|TR|Köksan OR PET
+engarrafadormoderno.com.br|pt-BR|BR|PET OR pré-formas
+packagingsouthasia.com|en-IN|IN|PET OR preform
+textileworld.com|en-US|US|PET OR rPET OR polyester
+worldbiomarketinsights.com|en-GB|GB|PET OR recycling
+specialchem.com|en-US|US|PET OR copolyester
+chemanager-online.com|de|DE|PET
+opportimes.com|es-419|MX|PET OR Alpek
+powergame.gr|el|GR|PET OR πλαστικ
+refrance.fr|fr|FR|PET OR plastique
