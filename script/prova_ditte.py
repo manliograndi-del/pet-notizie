@@ -92,7 +92,7 @@ def ditta(riga):
                         voci.append((d.group(1)[:10] if d else '', l.group(1)))
             es['mappa_n'] = len(voci)
             es['mappa'] = sorted(voci, reverse=True)[:8]
-            es['mappa_notizie'] = sorted([v for v in voci if SEZ.search(v[1])], reverse=True)[:8]
+            es['mappa_notizie'] = sorted([v for v in voci if SEZ.search(v[1])], reverse=True)[:25]
             if voci:
                 break
     except Exception:
