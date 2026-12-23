@@ -1,0 +1,24 @@
+# Cerca una volta fonti nuove. Vive solo sul ramo prova-fonti: non tocca il sito.
+name: Prova fonti nuove
+on:
+  push:
+    branches: [prova-fonti]
+    paths: ['script/cerca_fonti_nuove.py', 'script/prova_resa.py', '.github/workflows/prova-fonti.yml']
+permissions:
+  contents: write
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python script/cerca_fonti_nuove.py .
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati/prova-fonti
+          git commit -m "Esito della ricerca di fonti nuove"
+          git push origin HEAD:prova-fonti
