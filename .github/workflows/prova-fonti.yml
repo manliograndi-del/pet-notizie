@@ -3,7 +3,7 @@ name: Prova fonti nuove
 on:
   push:
     branches: [prova-fonti]
-    paths: ['script/cerca_fonti_nuove.py', 'script/prova_resa.py', '.github/workflows/prova-fonti.yml']
+    paths: ['script/prova_resa.py', '.github/workflows/prova-fonti.yml']
 permissions:
   contents: write
 jobs:
@@ -15,7 +15,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python script/cerca_fonti_nuove.py .
+      - run: python script/prova_resa.py .
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
