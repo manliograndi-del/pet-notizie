@@ -5,7 +5,7 @@ Uso: python script/prova_ditte.py .
 Legge dati/prova-ditte/siti.tsv (nome, prima pagina, pagine delle notizie da provare) e scrive dati/prova-ditte/esiti.json:
 risposta e testo della prima pagina, voci del menu, pagine di notizie trovate, titoli leggibili, feed, articoli WordPress.
 """
-import sys, os, re, json, html, urllib.parse, importlib.util, traceback
+import sys, os, time, re, json, html, urllib.parse, importlib.util, traceback
 from concurrent.futures import ThreadPoolExecutor
 base = sys.argv[1]
 sys.argv = [sys.argv[0], base]
@@ -103,8 +103,17 @@ def ditta(riga):
 if __name__ == '__main__':
     with open(os.path.join(base, 'dati', 'prova-ditte', 'siti.tsv'), encoding='utf-8') as f:
         righe = [r for r in f if r.strip()]
-    with ThreadPoolExecutor(10) as ex:
-        ris = list(ex.map(ditta, righe))
+    # al massimo 90 secondi in tutto: chi non ha finito viene scritto come «non finito»
+    ex = ThreadPoolExecutor(25)
+    fut = [(r, ex.submit(ditta, r)) for r in righe]
+    fine = time.time() + 90
+    ris = []
+    for r, f in fut:
+        try:
+            ris.append(f.result(timeout=max(0.1, fine - time.time())))
+        except Exception:
+            ris.append({'nome': r.split('\t')[0], 'guasto': 'non finito in 90 secondi'})
     with open(os.path.join(base, 'dati', 'prova-ditte', 'esiti.json'), 'w', encoding='utf-8') as f:
         json.dump(ris, f, ensure_ascii=False, indent=1)
-    print(len(ris), 'siti provati')
+    print(len(ris), 'siti provati', flush=True)
+    os._exit(0)
