@@ -1,4 +1,4 @@
-file scritto e riletto: /tmp/dieci/dati/novita-aziende-2026-12-23.csv · 87 titoli da 19 aziende su 52
+file scritto e riletto: /tmp/dieci/dati/novita-aziende-2026-12-23.csv · 58 titoli da 19 aziende su 52
   Indorama Ventures        Thailandia     pagina letta                                         titoli   1 · con data   0 · ultimo 2026-02-18
   Alpek                    Messico        pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Far Eastern New Century  Taiwan         pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
@@ -31,7 +31,7 @@ file scritto e riletto: /tmp/dieci/dati/novita-aziende-2026-12-23.csv · 87 tito
   Sidel                    Francia        pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   KHS                      Germania       pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Krones                   Germania       pagina letta                                         titoli   1 · con data   0 · ultimo 2026-12-09
-  SIPA                     Italia         pagina letta, titoli senza data + mappa              titoli  30 · con data   1 · ultimo 2026-12-15
+  SIPA                     Italia         letta (mappa)                                        titoli   1 · con data   1 · ultimo 2026-12-15
   SACMI                    Italia         pagina letta                                         titoli   0 · con data   0 · ultimo 2026-10-06
   Netstal                  Svizzera       pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Nissei ASB               Giappone       pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
