@@ -6,6 +6,7 @@ on:
     paths: ['script/novita_aziende.py', 'fonti/aziende-novita.csv', '.github/workflows/prova-ditte.yml']
 permissions:
   contents: write
+concurrency: prova-ditte
 jobs:
   prova:
     runs-on: ubuntu-latest
