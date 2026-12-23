@@ -1,0 +1,25 @@
+# Prova i siti delle ditte dai server di GitHub. Vive solo sul ramo prova-ditte.
+name: Prova ditte
+on:
+  push:
+    branches: [prova-ditte]
+    paths: ['script/prova_ditte.py', 'dati/prova-ditte/siti.tsv']
+permissions:
+  contents: write
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python script/prova_ditte.py .
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati/prova-ditte
+          git diff --cached --quiet || git commit -m "Esiti della prova ditte"
+          git pull --rebase origin prova-ditte
+          git push origin HEAD:prova-ditte
