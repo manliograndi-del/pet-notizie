@@ -24,7 +24,13 @@ AZIENDE = re.compile(r'(Indorama|อินโดรามา|Alpek|Plastipak|ALP
                      r'Carbios|Loop Industries|Eastman|Amcor|Graham Packaging|Ring Container|Pretium|Altium|Logoplaste|Resilux|Petainer|Esterform|'
                      r'Valgroup|Polysmart|Engee|OCTAL|Octal|Sulayr|TorrePet|Extrupet|Safripol|Polyoak|Mpact|PetStar|Envases Universales|'
                      r'Pet Star|Engepack|Professional Recycle|Neo Group|NEO GROUP|Equipolymers|Erema|EREMA|Starlinger|Otto Hofstetter|協栄産業|ウツミ|遠東石塚|豊通ペット|Сенеж|Экопэт|Полиэф|'
-                     r'Veolia PET|Biffa|Coca-Cola HBC|Hon Chuan|宏全|紫江|珠海中富|Zhongfu|Abipet|ABIPET|PETCO|Petcore|NAPCOR|Coripet|Corepla)')
+                     r'Veolia PET|Biffa|Coca-Cola HBC|Hon Chuan|宏全|紫江|珠海中富|Zhongfu|Abipet|ABIPET|PETCO|Petcore|NAPCOR|Coripet|Corepla|'
+                     # le ditte dell'elenco del committente (23 dicembre 2026)
+                     r'Polisan|Selenis|\bCaiba\b|Cainoba|Nosoplas|Plastiverd|Greiner[- ]Packaging|\bSGT\b|Axium Packaging|PDG Plastiques|'
+                     r'\bDentis\b|Daunia Plast|Nord Pal Plast|Plast Emilia|Puccetti Materie|CGN Preform|Rawoplast|Varioform)')
+# Annunci di compravendita e pubblicità in mezzo alle notizie, sito per sito.
+ANNUNCI = {'plasticker.de': re.compile(r'(^(Suche|Biete|Kaufe|Verkaufe|Mahlgut|Regranulat|Ballenware|GMB#)|geschreddert|\b\d+([.,]\d+)? ?(t|to|kg)\b)', re.I),
+           'usinenouvelle.com': re.compile(r'(clef? en main|sachets? préform)', re.I)}
 # Parole di mercato e di commercio che contano anche senza la parola «PET».
 MERCATO = re.compile(r'(anti-?dumping|antidumping|safeguard|salvaguardia|反倾销|chống bán phá giá|dampingi?|countervailing|'
                      r'resin[ae]? PET|PET resin|PET cips|reçine|paraxylene|\bPTA\b|\bMEG\b|bottle[- ]grade)', re.I)
@@ -53,7 +59,9 @@ TESTATE = {'polimerica.it': 'Polimerica', 'kunststoffweb.de': 'KunststoffWeb', '
            'odpady-portal.sk': 'Odpady-portal', 'portalkomunalny.pl': 'Portal Komunalny', 'zf.ro': 'Ziarul Financiar',
            'itek.ru': 'InfoTEK',
            'thehindubusinessline.com': 'The Hindu BusinessLine', 'manilastandard.net': 'Manila Standard',
-           'manufacturingtodayindia.com': 'Manufacturing Today India'}
+           'manufacturingtodayindia.com': 'Manufacturing Today India',
+           'petnology.com': 'PETnology', 'alimarket.es': 'Alimarket', 'usinenouvelle.com': "L'Usine Nouvelle",
+           'plasticker.de': 'plasticker', 'packaginginsights.com': 'Packaging Insights'}
 
 _STOP = {
     'it': 'il lo la i gli le di del della dei delle un una che per con non sono alla nel nella sul sulla più è ma anche dal dalla nelle su in al fino a',
@@ -134,6 +142,8 @@ def giudica(titolo, sommario, dominio, pet_gia=False):
     """Che cosa fare di un titolo: '' = scartare, altrimenti (forte, nome).
     forte = parla di PET o di mercato del PET; nome = cita un'azienda del settore."""
     if SPAM.search(dominio or '') or SPAM_T.search(titolo):
+        return ''
+    if dominio in ANNUNCI and ANNUNCI[dominio].search(titolo):
         return ''
     testo = titolo + ' ' + (sommario or '')
     forte = bool(PET.search(testo)) or bool(MERCATO.search(testo))

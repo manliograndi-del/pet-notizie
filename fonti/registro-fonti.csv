@@ -801,7 +801,7 @@ pressco.com,scartata,,,,mondo,en,,,,,,,,https://www.pressco.com/news/,2,R03+rapp
 mrchub.com,scartata,,,,mondo,en,,,,,,,,https://www.mrchub.com/news,2,R01+R04+R11,
 imarcgroup.com,scartata,,,,mondo,en,,,,,,,,https://www.imarcgroup.com/pet-resin-price-trend,2,R04,rumore: società di ricerche di mercato
 giiresearch.com,scartata,,,,mondo,en,,,,,,,,https://www.giiresearch.com/report/ires2096660-pet-preform-market-global-forecast.html,2,R04,rumore: società di ricerche di mercato
-usinenouvelle.com,scartata,,,,Europa,fr,,,,,,,,https://www.usinenouvelle.com/emballage/emballages-boissons/emballages-de-paria-a-star-voue-aux-gemonies-comment-le-pet-opaque-des-bouteilles-de-lait-a-sauve-sa-peau.RZZ63IIIKVEZXBYWGHDDQH2UWU.html,2,R11,
+usinenouvelle.com,fonte-notizie,media-alta,prova del 23 dicembre 2026,1 Attualità,Europa,fr,"parziale: respinge i lettori automatici, si legge con Google News",,,,,,,https://www.usinenouvelle.com/emballage/emballages-boissons/emballages-de-paria-a-star-voue-aux-gemonies-comment-le-pet-opaque-des-bouteilles-de-lait-a-sauve-sa-peau.RZZ63IIIKVEZXBYWGHDDQH2UWU.html,2,R11,letta dal 23 dicembre 2026 con una ricerca site: su Google News (prima scartata per errore)
 chemrxiv.org,scartata,,,,mondo,en,verifica anti-robot,,,,,,,https://chemrxiv.org/engage/chemrxiv/public-api/v1/items?term=polyethylene%20terephthalate&limit=5&sort=PUBLISHED_DATE_DESC,2,R07,R07: preprint visibili tramite OpenAlex
 ccf.com.cn,scartata,,,,Asia-Pacifico,zh,bloccata agli script,,,,,,,https://www.ccf.com.cn/,1,R01+R10,
 21cp.com,scartata,,,,Asia-Pacifico,zh,bloccata agli script,,,,,,,https://www.21cp.com/,1,R10,
