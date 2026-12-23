@@ -1,4 +1,4 @@
-file scritto e riletto: /tmp/vecchio/dati/novita-aziende-2026-12-23.csv · 140 titoli da 22 aziende su 49
+file scritto e riletto: /tmp/vecchio/dati/novita-aziende-2026-12-23.csv · 127 titoli da 20 aziende su 49
   Indorama Ventures        Thailandia     pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Alpek                    Messico        feed vivo                                            titoli   3 · con data   3 · ultimo 2026-11-25
   Far Eastern New Century  Taiwan         pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
@@ -6,15 +6,15 @@ file scritto e riletto: /tmp/vecchio/dati/novita-aziende-2026-12-23.csv · 140 t
   SABIC                    Arabia Saudita non raggiungibile                                    titoli   0 · con data   0 · ultimo -
   SASA Polyester           Turchia        pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Köksan                   Turchia        pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
-  Neo Group                Lituania       pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
+  Neo Group                Lituania       non raggiungibile                                    titoli   0 · con data   0 · ultimo -
   Novapet                  Spagna         pagina letta                                         titoli   3 · con data   0 · ultimo 2022-09-07
   Equipolymers             Germania       pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Lotte Chemical           Corea del Sud  pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   SK chemicals             Corea del Sud  pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
-  Plastipak                Stati Uniti    feed vivo                                            titoli   6 · con data   6 · ultimo 2026-12-04
+  Plastipak                Stati Uniti    non raggiungibile                                    titoli   0 · con data   0 · ultimo -
   ALPLA                    Austria        feed vivo                                            titoli  10 · con data  10 · ultimo 2026-12-15
   Retal                    Lituania       feed vivo                                            titoli   3 · con data   3 · ultimo 2026-12-09
-  Resilux                  Belgio         pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
+  Resilux                  Belgio         non raggiungibile                                    titoli   0 · con data   0 · ultimo -
   Amcor                    Svizzera       pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Graham Packaging         Stati Uniti    pagina letta                                         titoli   0 · con data   0 · ultimo 2026-07-31
   Petainer                 Regno Unito    pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
@@ -23,7 +23,7 @@ file scritto e riletto: /tmp/vecchio/dati/novita-aziende-2026-12-23.csv · 140 t
   Manjushree               India          pagina letta, titoli senza data                      titoli   1 · con data   0 · ultimo -
   Hon Chuan                Taiwan         pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Pact Group               Australia      feed vivo                                            titoli   2 · con data   2 · ultimo 2026-10-20
-  Polyoak Packaging        Sudafrica      feed vivo                                            titoli   7 · con data   7 · ultimo 2026-11-25
+  Polyoak Packaging        Sudafrica      non raggiungibile                                    titoli   0 · con data   0 · ultimo -
   Envases Universales      Messico        pagina letta, titoli senza data                      titoli   1 · con data   0 · ultimo -
   Ring Container           Stati Uniti    feed vivo                                            titoli   1 · con data   1 · ultimo 2026-12-10
   San Miguel Industrias    Perù           pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
@@ -34,17 +34,17 @@ file scritto e riletto: /tmp/vecchio/dati/novita-aziende-2026-12-23.csv · 140 t
   SIPA                     Italia         pagina letta, titoli senza data                      titoli  29 · con data   0 · ultimo -
   SACMI                    Italia         pagina letta                                         titoli   1 · con data   1 · ultimo 2026-10-06
   Netstal                  Svizzera       pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
-  Nissei ASB               Giappone       pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
+  Nissei ASB               Giappone       non raggiungibile                                    titoli   0 · con data   0 · ultimo -
   SMI                      Italia         pagina letta, titoli senza data                      titoli   1 · con data   0 · ultimo -
-  Tech-Long                Cina           pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
+  Tech-Long                Cina           non raggiungibile                                    titoli   0 · con data   0 · ultimo -
   Erema                    Austria        pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Starlinger               Austria        pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Carbios                  Francia        pagina letta                                         titoli   0 · con data   0 · ultimo 2026-04-01
-  Loop Industries          Canada         non raggiungibile                                    titoli   0 · con data   0 · ultimo -
+  Loop Industries          Canada         pagina senza titoli leggibili (forse fatta con JavaS titoli   0 · con data   0 · ultimo -
   Hengyi Petrochemical     Cina           pagina letta                                         titoli  13 · con data  11 · ultimo 2026-12-18
   Wankai New Materials     Cina           pagina letta                                         titoli  12 · con data   1 · ultimo 2026-09-22
   Billion Industrial (百宏)  Cina           pagina letta                                         titoli   2 · con data   2 · ultimo 2026-12-15
   Demark                   Cina           pagina letta                                         titoli   1 · con data   0 · ultimo 2025-07-21
-  Newamstar                Cina           feed vivo                                            titoli   1 · con data   1 · ultimo 2026-09-24
+  Newamstar                Cina           feed vivo                                            titoli   1 · con data   1 · ultimo 2026-12-02
   Guangzhou Huayan         Cina           pagina letta                                         titoli   7 · con data   5 · ultimo 2026-12-15
   ChinaReplas              Cina           pagina letta                                         titoli  15 · con data  10 · ultimo 2026-12-21
