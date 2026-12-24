@@ -1,0 +1,121 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-22",
+   "tema": "mer",
+   "area": "asia",
+   "paese": "India",
+   "slug": "india-reliance-ivl-dhunseri-alzano-pet",
+   "titolo": "India: Reliance e IVL Dhunseri alzano i prezzi del PET",
+   "riga": "Reliance Industries e IVL Dhunseri Petrochem (marchi ASPET e RAMAPET) aumentano i prezzi del PET sul mercato interno indiano, riferisce Polymerupdate.",
+   "fonti": [
+    44,
+    52
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-21",
+   "tema": "mer",
+   "area": "mondo",
+   "paese": "",
+   "slug": "golfo-pet-in-calo-domanda-debole",
+   "titolo": "Paesi del Golfo: il PET cala con la domanda debole",
+   "riga": "Nei paesi del Consiglio di cooperazione del Golfo i prezzi del PET scendono, con domanda fiacca e scambi prudenti, riferisce Polymerupdate.",
+   "fonti": [
+    57
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-23",
+   "tema": "cli",
+   "area": "asia",
+   "paese": "Giappone",
+   "slug": "giappone-nisshin-oillio-bottiglie-pet-riciclato",
+   "titolo": "Giappone: Nisshin OilliO passa al PET riciclato per le bottiglie da 350 g",
+   "riga": "Il gruppo Nisshin OilliO allarga l'uso di contenitori in PET riciclato: i prodotti in bottiglia di PET da 350 g passano al riciclato.",
+   "fonti": [
+    33,
+    0
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-23",
+   "tema": "tec",
+   "area": "eu",
+   "paese": "Germania",
+   "slug": "germania-alpla-weinton-bottiglia-vino-rpet-cauzione",
+   "titolo": "Germania: ALPLA e WNTN, la prima bottiglia da vino in rPET con cauzione",
+   "riga": "La bottiglia weinton, presentata con ALPLA, è la prima bottiglia da vino in plastica riciclata del sistema di cauzione tedesco DPG: pesa 50 grammi e ha un rivestimento interno studiato per proteggere l'aroma.",
+   "fonti": [
+    31
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-22",
+   "tema": "nor",
+   "area": "mondo",
+   "paese": "",
+   "slug": "mercosur-regole-pet-riciclato-alimenti",
+   "titolo": "Mercosur: nuove regole per il PET riciclato a contatto con gli alimenti",
+   "riga": "Il Mercosur rivede le regole sul PET riciclato per alimenti e apre la strada al riciclo chimico, riferisce PackagingLaw.com.",
+   "fonti": [
+    48
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-15",
+   "tema": "tec",
+   "area": "eu",
+   "paese": "Italia",
+   "slug": "sipa-manutenzione-predittiva-linee-pet",
+   "titolo": "SIPA amplia la manutenzione predittiva per le linee PET",
+   "riga": "SIPA estende la manutenzione predittiva e i servizi digitali per le linee di PET, annuncia l'azienda.",
+   "fonti": [
+    60
+   ],
+   "primo": false
+  }
+ ],
+ "aggiunte": [
+  {
+   "id": "2026-12-12-vietnam-indagine-pet-importato",
+   "fonti": [
+    9,
+    13,
+    29
+   ]
+  },
+  {
+   "id": "2026-12-22-asia-pet-bottiglie-cala-fine-anno",
+   "fonti": [
+    19,
+    16
+   ]
+  },
+  {
+   "id": "2026-12-15-ue-guida-calcolo-riciclato-bottiglie-pet",
+   "fonti": [
+    26
+   ]
+  },
+  {
+   "id": "2026-12-21-regno-unito-cauzione-smiths-news-biffa",
+   "fonti": [
+    38
+   ]
+  },
+  {
+   "id": "2026-12-09-corea-riciclato-obbligatorio-15-40",
+   "fonti": [
+    56
+   ]
+  }
+ ],
+ "candidati_letti": 62,
+ "nota": "Exa non usato: crediti finiti. Esclusi: doni e iniziative di immagine (Kumho, PEACE, Selenis, Amcor Wawa), prezzi giornalieri di MEG, PTA e paraxilene e un impianto di PTA, contratto di Zhengzhou, notizie di borsa (Zijiang, China Resources, Sanfangxiang, Alpek), dazi su prodotti non in PET, bottiglia di carta inglese e microplastiche (articoli generici), due studi su riviste senza riassunto, flaconi per cosmetici, magazzino SACMI, annunci di compravendita."
+}
