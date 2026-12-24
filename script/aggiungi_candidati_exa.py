@@ -1,7 +1,11 @@
 # -*- coding: utf-8 -*-
 """Aggiunge ai candidati del giorno i risultati delle ricerche Exa fatte da Claude nella routine del mattino.
 
-Uso:  python script/aggiungi_candidati_exa.py . AAAA-MM-GG risultati.json [--prova]
+Uso:  python script/aggiungi_candidati_exa.py . AAAA-MM-GG risultati.json [--prova] [--canale web]
+
+Con --canale web (dal 25 dicembre 2026, finché mancano i crediti Exa) i risultati sono quelli delle stesse sei
+ricerche fatte da Claude con la sua ricerca sul web: entrano con canale «web» ed esiti in «esiti.web», così si
+contano a parte da quelli di Exa. Senza l'opzione il canale è «exa».
 
 risultati.json (scritto da Claude con i risultati di web_search_exa, uno per articolo):
   {"ricerche": 6,
@@ -21,6 +25,8 @@ import datetime as dt, importlib.util, json, os, sys
 
 base, GIORNO, FILE = sys.argv[1], sys.argv[2], sys.argv[3]
 PROVA = '--prova' in sys.argv
+CANALE = sys.argv[sys.argv.index('--canale') + 1] if '--canale' in sys.argv else 'exa'
+assert CANALE in ('exa', 'web'), 'canale sconosciuto: ' + CANALE
 G = dt.date.fromisoformat(GIORNO)
 
 # Siti scritti interamente da un'AI o pagine generiche senza cifre verificabili (prova del 16 dicembre 2026).
@@ -73,7 +79,7 @@ def main():
             continue
         visti.update(ii)
         impronte_nuove += ii
-        nuovi.append({'canale': 'exa', 'origine': r.get('ricerca', ''), 'nazione': '', 'tema': r.get('ricerca', ''),
+        nuovi.append({'canale': CANALE, 'origine': r.get('ricerca', ''), 'nazione': '', 'tema': r.get('ricerca', ''),
                       'fonte_dominio': dom, 'fonte_nome': r.get('fonte_nome') or dom, 'data': d.isoformat(),
                       'titolo': t, 'sommario': (r.get('sommario') or '')[:600], 'link': r['link'], 'forte': 1, 'nome': 0})
 
@@ -83,7 +89,7 @@ def main():
     esito = {'ricerche': ingresso.get('ricerche', 0), 'risultati': len(ingresso['risultati']), 'candidati_nuovi': len(nuovi),
              'gia_visti_o_sul_sito': gia, 'vecchi_o_senza_data': vecchi, 'fonti_deboli_scartate': deboli,
              'numeri': [primo, primo + len(nuovi) - 1] if nuovi else []}
-    print('Exa: %(risultati)d risultati · candidati nuovi %(candidati_nuovi)d · già visti o già sul sito '
+    print(CANALE + ': %(risultati)d risultati · candidati nuovi %(candidati_nuovi)d · già visti o già sul sito '
           '%(gia_visti_o_sul_sito)d · vecchi %(vecchi_o_senza_data)d · fonti deboli scartate %(fonti_deboli_scartate)d' % esito)
     for x in nuovi:
         print('  %(n)d  %(data)s  %(fonte_nome)s  %(titolo)s' % x)
@@ -91,7 +97,7 @@ def main():
         return
 
     cand['candidati'] += nuovi
-    cand['esiti']['exa'] = esito
+    cand['esiti'][CANALE] = esito
     cand['esiti']['candidati'] = len(cand['candidati'])
     with open(p_cand, 'w', encoding='utf-8', newline='\n') as f:
         json.dump(cand, f, ensure_ascii=False, indent=1)
@@ -101,7 +107,7 @@ def main():
             f.write('%s %s\n' % (GIORNO, i))
     r = leggi(p_cand)
     assert [c['n'] for c in r['candidati']] == list(range(len(r['candidati']))), 'numeri dei candidati non in fila'
-    assert r['esiti']['exa'] == esito
+    assert r['esiti'][CANALE] == esito
     print('file scritto e riletto: %s' % p_cand)
 
 
