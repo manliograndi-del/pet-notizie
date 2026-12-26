@@ -49,7 +49,16 @@
   },
   "titoli_letti": 1924,
   "titoli_nuovi": 409,
-  "candidati": 25
+  "candidati": 25,
+  "web": {
+   "ricerche": 6,
+   "risultati": 0,
+   "candidati_nuovi": 0,
+   "gia_visti_o_sul_sito": 0,
+   "vecchi_o_senza_data": 0,
+   "fonti_deboli_scartate": 0,
+   "numeri": []
+  }
  },
  "numeri": [],
  "candidati": [
