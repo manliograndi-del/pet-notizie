@@ -1,0 +1,26 @@
+{"notizie": [
+ {"data": "2026-12-27", "tema": "fab", "area": "eu", "paese": "Italia", "slug": "italia-ibg-buccino-linea-pet-riciclato",
+  "titolo": "Italia: IBG avvia a Buccino una linea in PET riciclato",
+  "riga": "IBG, che imbottiglia Pepsi al Sud, avvia nello stabilimento di Buccino una linea in PET riciclato, riferisce Beverfood.",
+  "fonti": [11], "primo": false},
+ {"data": "2026-12-28", "tema": "nor", "area": "asia", "paese": "Corea del Sud", "slug": "corea-quota-riciclato-sale-industria-costi-forniture",
+  "titolo": "Corea del Sud: sale la quota obbligatoria di riciclato, l'industria teme costi e forniture",
+  "riga": "Con l'aumento della quota obbligatoria di materia riciclata nelle bottiglie di PET per bevande, le aziende devono affrontare insieme costi più alti e la difficoltà di trovare il materiale, scrive Edaily.",
+  "fonti": [1], "primo": false},
+ {"data": "2026-12-27", "tema": "mer", "area": "asia", "paese": "Cina", "slug": "cina-pet-bottiglie-produttori-controllano-scorte",
+  "titolo": "Cina: PET per bottiglie, i produttori passano a controllare le scorte",
+  "riga": "Per il PET per bottiglie si passa da scorte che si accumulavano senza volerlo a un controllo attivo dei volumi: cambia l'assetto delle giacenze.",
+  "fonti": [8], "primo": false},
+ {"data": "2026-12-26", "tema": "sci", "area": "mondo", "paese": "", "slug": "catalizzatore-zinco-miscele-poliesteri-senza-solventi",
+  "titolo": "Un catalizzatore di zinco scompone miscele di poliesteri senza solventi",
+  "riga": "Un gruppo di ricerca presenta un catalizzatore a base di zinco, un metallo abbondante, che depolimerizza poliesteri di scarto e loro miscele con altri polimeri senza solventi e senza selezione.",
+  "fonti": [22], "primo": false}
+],
+"aggiunte": [
+ {"id": "2026-12-24-nigeria-indorama-nnpc-metanolo-1-65-miliardi", "fonti": [17, 29, 30, 31, 24]},
+ {"id": "2026-12-21-ivl-kiatnakin-spread-pet-utili", "fonti": [3]},
+ {"id": "2026-12-25-cina-pet-bottiglie-prezzi-forse-in-leggero-calo", "fonti": [27]},
+ {"id": "2026-12-22-stati-uniti-indorama-compra-hiam-auriga", "fonti": [18]}
+],
+"candidati_letti": 32,
+"nota": "Raccolta completa (158 ricerche su 158, 157 feed su 168, ricerca interna 126 siti su 127). Exa ancora senza crediti; la ricerca sul web non ha trovato articoli degli ultimi tre giorni. Fuori: nomine in China Resources, raccolte di bottiglie dei comuni, notizie di borsa, uno studio coreano su materia prima e idrogeno che potrebbe essere quello del Surrey già sul sito."}

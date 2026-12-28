@@ -1,5 +1,85 @@
 [
  {
+  "id": "2026-12-26-catalizzatore-zinco-miscele-poliesteri-senza-solventi",
+  "data": "2026-12-26",
+  "tema": "sci",
+  "area": "mondo",
+  "paese": "",
+  "titolo": "Un catalizzatore di zinco scompone miscele di poliesteri senza solventi",
+  "riga": "Un gruppo di ricerca presenta un catalizzatore a base di zinco, un metallo abbondante, che depolimerizza poliesteri di scarto e loro miscele con altri polimeri senza solventi e senza selezione.",
+  "fonti": [
+   {
+    "nome": "Angewandte Chemie (International ed. in English)",
+    "dominio": "doi.org",
+    "data": "2026-12-26",
+    "titolo": "Versatile Zinc Catalyst for Solvent-Free Selective Polyester Mixture Depolymerization",
+    "lingua": "en",
+    "url": "https://doi.org/10.1002/anie.2703683"
+   }
+  ],
+  "aggiunta": "2026-12-28"
+ },
+ {
+  "id": "2026-12-27-cina-pet-bottiglie-produttori-controllano-scorte",
+  "data": "2026-12-27",
+  "tema": "mer",
+  "area": "asia",
+  "paese": "Cina",
+  "titolo": "Cina: PET per bottiglie, i produttori passano a controllare le scorte",
+  "riga": "Per il PET per bottiglie si passa da scorte che si accumulavano senza volerlo a un controllo attivo dei volumi: cambia l'assetto delle giacenze.",
+  "fonti": [
+   {
+    "nome": "Zhuansushijie",
+    "dominio": "zhuansushijie.com",
+    "data": "2026-12-27",
+    "titolo": "聚酯瓶片：从被动累库到主动控量，库存格局深度重构",
+    "lingua": "zh",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmI1N2dDQ083ZEF3cGN4cE1FNU8xRUx2MXc5ZzdRbUdLRllzOEJLZ2JrS25WZDhFZ1pqLV80Z2dqU0xhMjVEdGFTRVhhaXR5R0duM0RZUWl6aklqQ2tGVnJveUItNnMzMFl5TVpjRmwyalQtZ25HZmxNYWRORms1dlVnWHg0QlU?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-28"
+ },
+ {
+  "id": "2026-12-28-corea-quota-riciclato-sale-industria-costi-forniture",
+  "data": "2026-12-28",
+  "tema": "nor",
+  "area": "asia",
+  "paese": "Corea del Sud",
+  "titolo": "Corea del Sud: sale la quota obbligatoria di riciclato, l'industria teme costi e forniture",
+  "riga": "Con l'aumento della quota obbligatoria di materia riciclata nelle bottiglie di PET per bevande, le aziende devono affrontare insieme costi più alti e la difficoltà di trovare il materiale, scrive Edaily.",
+  "fonti": [
+   {
+    "nome": "이데일리",
+    "dominio": "edaily.co.kr",
+    "data": "2026-12-28",
+    "titolo": "음료 페트병 재생원료 의무비율 상향…업계, 원가 부담·수급 확보 ‘이중고’",
+    "lingua": "ko",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUZnMnpSWUVwR09MQXVCQkFtRXRQUWEyaFlmT0pHSW5ScXNuUEI3ck03b3JNN2U3MHNDYy16WWZKZThUOXAwV25IajdHRXlIRWF2MVcwRjlReWZCM0JFR011amozZVJpN0V0MUo2LUZ1RzBPbE9iSGpGYkRLc0pOTw?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-28"
+ },
+ {
+  "id": "2026-12-27-italia-ibg-buccino-linea-pet-riciclato",
+  "data": "2026-12-27",
+  "tema": "fab",
+  "area": "eu",
+  "paese": "Italia",
+  "titolo": "Italia: IBG avvia a Buccino una linea in PET riciclato",
+  "riga": "IBG, che imbottiglia Pepsi al Sud, avvia nello stabilimento di Buccino una linea in PET riciclato, riferisce Beverfood.",
+  "fonti": [
+   {
+    "nome": "Beverfood.com",
+    "dominio": "beverfood.com",
+    "data": "2026-12-27",
+    "titolo": "IBG, che imbottiglia Pepsi al Sud, avvia a Buccino una linea in PET riciclato",
+    "lingua": "it",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE11bndwd3I5UTBKMUdZb1luMmxqWHE0ekFtN2JDNVVab3VId3g5NklRMzFnUEsxTGRTdWhUbHBrWGNzbnRKaDVkMFM3OHBZOTBfUWZ1YkZROFVHd0hUblZ6VjYyd2lBdFZGeHpybWhXM0NSUQ?oc=5"
+   }
+  ],
+  "aggiunta": "2026-12-28"
+ },
+ {
   "id": "2026-12-26-corea-pet-usato-630-grammi-per-chilo",
   "data": "2026-12-26",
   "tema": "ric",
@@ -51,6 +131,14 @@
     "titolo": "ZCE Feb PET bottle chip contract closes 0.49% lower",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYjZES00zd0huR2h6WXBQSGdQQkE4THFIRTZLMmZTeU9heHRidW10TmdYbTc3R0Z0WWVva3BvNGZ0bWJpbG5DbGpPV09EeGZRQS1RMlJMck9vRWFCaTRjSUFZUWlESGZvcXlyblFFbk1sMk5zU09hTmlZM3ZBeS1md3NBczRweDcxS2JiNGNvNA?oc=5"
+   },
+   {
+    "nome": "CCFGroup",
+    "dominio": "ccfgroup.com",
+    "data": "2026-12-25",
+    "titolo": "PET bottle chip producers mostly lower offers this morning",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbDRjUVVBV2phd1lrWG9uZGROWUZCTUQzZkxCcHFOejU5Zm1yVUZVMV9qem5JdGVOeVhTY3lYd0I3YVdCWHduWmVjRk9GMHQyQndXQ090aWgxUTlDRG1TMGRCekVXcnhWeThFQU16LVRCQ19HUXNMX3g2ZWhHSlotZWJEX3VoazdWRGQzQkstUQ?oc=5"
    }
   ],
   "aggiunta": "2026-12-26"
@@ -391,6 +479,46 @@
     "titolo": "NNPC and Indorama sign $1.65 billion deal to develop 1.75 MTPA methanol plant in Nigeria",
     "lingua": "en",
     "url": "https://www.indianchemicalnews.com/https://www.indianchemicalnews.com/chemical/nnpc-and-indorama-sign-165-billion-deal-to-develop-175-mtpa-methanol-plant-in-nigeria-33152"
+   },
+   {
+    "nome": "Businessamlive",
+    "dominio": "businessamlive.com",
+    "data": "2026-12-27",
+    "titolo": "Indorama signs $1.65bn methanol plant deal with NNPC",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVmFYZ1Y0UklYS3BZWEFycU9SMEF0U2tBQUN5aHJ3NkhPa0N1ck5CM05TWDYxcnBDWDVQQnNHQnRKTU5YVFdPcnliVVYzWGFPdmRSMnRQS0ttLWd4UmJoYkY3YnRBdmx3UHZrSEU3STR0N1RXdnpHa0JFbHV6RDg5a212QmMxZw?oc=5"
+   },
+   {
+    "nome": "Daily Trust",
+    "dominio": "dailytrust.com",
+    "data": "2026-12-25",
+    "titolo": "NNPC, Indorama sign N2.3trn methanol plant deal",
+    "lingua": "",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16a1M1SWE0Sl9jX1drYU5NdWIwaWU5RE9hRnl5WlM4NTRVYU1pZFEyeG00d0FQM2l1ZHVia1Y0T2VKaUpadFpndW1QU1pkMXowUXZ0VDlCb0dzeHhja0M4ZHZ3T1JjODhWdFV1Zm9jbGdwWTR3R2F6LXZn?oc=5"
+   },
+   {
+    "nome": "MarketForces Africa",
+    "dominio": "dmarketforces.com",
+    "data": "2026-12-25",
+    "titolo": "NNPC, Indorama Sign Agreements For US$1.65bn Methanol Plant",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWXJrMVRzSzUzckpiajR0dmVmVGluRmhqXzgzRndCWGpNenV5UGtWcjFkVUtxOVdmUGdCbFpKWHlFSE1ZOWl1NFJOeGpVTm9JSGNEdWM1VC1ManNLa3F5MHhGRkFUN2x1SkgyZk9WVVQ0Q013dUNjU1FMYjc2dWFDZVBPSGJZSnRoMVlTNg?oc=5"
+   },
+   {
+    "nome": "Arise News",
+    "dominio": "arise.tv",
+    "data": "2026-12-25",
+    "titolo": "NNPC, Indorama Sign $1.65bn Deal To Develop Rivers Methanol Plant",
+    "lingua": "en",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb3M0LTBpZVVTRE9vWUJGMTd5UTVKQlJXZ3pFMktZaUJTRFh6aDZIenlxQlcwUEpZSERJTlg1b2N4d0psVlp5QkNkeWJLLXhFWW0zd0RqUTFZSWlUbUxBdml6TGlueVg0OF9aclFCbk5XVnYtVllfRkUzc29HNEV4NEg1WjRzRDBIak1qRGNR?oc=5"
+   },
+   {
+    "nome": "Billionaires.Africa",
+    "dominio": "billionaires.africa",
+    "data": "2026-12-26",
+    "titolo": "Indonesian billionaire Sri Prakash Lohia's Indorama plans $1.65 billion methanol plant in Nigeria",
+    "lingua": "",
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWTNYM3lveEg1UmdFci1mOE5wX0pqTDJ0X0dzLWZCdjl4a1J6d1Q3YlFVZFZGeUJ5VGRENk9objVVbGd1LWpaRG1qVWZWdGozSDAzYl9CWFRzeldFS1BVdkcwMkZVUXBTdHNXMGI3cTVoYTVac3pVYXg1dm80T2V1ODhXejJzVUNMUHBtUDdFSTE3aTJCbTlDVWlidWtBcXhFMWdCbmVTbndiczdrSXRHaXZ3YVpHSDRHYXFLNnNDd3VNNkJTTkNZQ1ZuSjhHcFJFUVB5VlJn?oc=5"
    }
   ],
   "aggiunta": "2026-12-25"
@@ -715,6 +843,14 @@
     "titolo": "Indorama Ventures buys 100% stake in HIAM, boosts US output capacity for Auriga textiles - FashionNetwork",
     "lingua": "en",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZTZvcXlFWVlHQ0JWWmsyVjNGeFJpUS0wRTlWcndNdHBjb3JOVzBXTWxLRzdFMWdCNmNTTnVsWk01c19SbTFJV2JIVDVidk5ucFJ3MjJmUk5hLWNFTE43NFNTQkExMVpoMkJnSnJhRDRRdDdvX2hlaUZJMU5ja3BwZDdPLVFrRm9qTDJjNWlkTEtLbzM2UzU4ZEp2SDA1QjNlRmQ5QzVKLVkwRjY2cFRTQ05lRzZBdkxrakZTM1VJMi1IWmVOQV82UEktdThKVlU?oc=5"
+   },
+   {
+    "nome": "Polyestertime",
+    "dominio": "polyestertime.com",
+    "data": "2026-12-27",
+    "titolo": "Indorama HIAM Acquisition: Powerful US Expansion for Nonwovens",
+    "lingua": "en",
+    "url": "https://www.polyestertime.com/indorama-hiam-acquisition-us/"
    }
   ],
   "aggiunta": "2026-12-23"
@@ -1091,6 +1227,14 @@
     "titolo": "IVL ลุ้นกำไร Q4 แตะ 3.9 พันล้าน รับสเปรด PET ฟื้น โบรกชูเป้า 32.90 บาท",
     "lingua": "th",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1eEJ3c00yeHJBWm1MM3dmdjFwUkFfUDkzdUpybEhvS09VbWtoMUs1Ym9vN0JET3pOeTRvMFRMR1FPeGZmWktXSVlfdw?oc=5"
+   },
+   {
+    "nome": "TrueID",
+    "dominio": "news.trueid.net",
+    "data": "2026-12-28",
+    "titolo": "IVL ดาโออัพกำไรปี 69–70 รับ PET Spread แกร่ง ลุ้นปิดดีล EPL",
+    "lingua": "th",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42eE5EZ3NyeGF2RHVtVTZoZDVCTVV3RGNGSFZlR1dJRG9JeDlIYTRSekNfazFrY3RGX1cwVHlfSGpVNUhRUzJfeVNrN3pzWW1DN08wWld3?oc=5"
    }
   ],
   "aggiunta": "2026-12-21"
