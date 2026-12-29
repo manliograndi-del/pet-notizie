@@ -46,7 +46,19 @@
   },
   "titoli_letti": 1433,
   "titoli_nuovi": 695,
-  "candidati": 40
+  "candidati": 43,
+  "web": {
+   "ricerche": 6,
+   "risultati": 4,
+   "candidati_nuovi": 3,
+   "gia_visti_o_sul_sito": 1,
+   "vecchi_o_senza_data": 0,
+   "fonti_deboli_scartate": 2,
+   "numeri": [
+    40,
+    42
+   ]
+  }
  },
  "numeri": [],
  "candidati": [
@@ -649,6 +661,51 @@
    "forte": 0,
    "nome": 0,
    "n": 39
+  },
+  {
+   "canale": "web",
+   "origine": "cina-india",
+   "nazione": "",
+   "tema": "cina-india",
+   "fonte_dominio": "news.10jqka.com.cn",
+   "fonte_nome": "同花顺财经 (Guangfa Futures)",
+   "data": "2026-12-29",
+   "titolo": "瓶片：供给负荷回升，库存有所累积，加工费回落",
+   "sommario": "Analisi di Guangfa Futures. Al 25 dicembre impianti di PET per bottiglie al 68,8% della capacità (+0,9 punti); scorte in fabbrica 10,64 giorni (+2,41 giorni in una settimana). Prezzo a pronti 8.161 yuan/t il 28 dicembre (-3). Margine di lavorazione a pronti 955 yuan/t, atteso in calo: bassa stagione della domanda. A novembre export 594 mila t, +11,4% in un anno.",
+   "link": "http://news.10jqka.com.cn/20261229/c683363689.shtml",
+   "forte": 1,
+   "nome": 0,
+   "n": 40
+  },
+  {
+   "canale": "web",
+   "origine": "cina-india",
+   "nazione": "",
+   "tema": "cina-india",
+   "fonte_dominio": "news.10jqka.com.cn",
+   "fonte_nome": "同花顺iNews",
+   "data": "2026-12-28",
+   "titolo": "【现货】12月28日各地区瓶片现货市场价格汇总",
+   "sommario": "Prezzi a pronti del 28 dicembre, PET per bottiglie d'acqua: Cina del sud 8.400 yuan/t (-50), Cina del nord 8.320 (-60); per bottiglie d'olio Cina orientale 8.300 (-50).",
+   "link": "http://news.10jqka.com.cn/20261228/c683341901.shtml",
+   "forte": 1,
+   "nome": 0,
+   "n": 41
+  },
+  {
+   "canale": "web",
+   "origine": "prezzi",
+   "nazione": "",
+   "tema": "prezzi",
+   "fonte_dominio": "haberler.com",
+   "fonte_nome": "Haberler",
+   "data": "2026-12-29",
+   "titolo": "PET cips ithalatında tarife kontenjanı kullanım esasları Resmi Gazete'de yayımlandı",
+   "sommario": "Contingente di 10.926 tonnellate di PET in granuli esente dal dazio di salvaguardia per ogni periodo della misura; al massimo 3.642 tonnellate per paese d'origine; assegnazione in ordine di domanda, al massimo 20 tonnellate per licenza.",
+   "link": "https://www.haberler.com/ekonomi/pet-cips-ithalatinda-tarife-kontenjani-kullanim-20570628-haberi/",
+   "forte": 1,
+   "nome": 0,
+   "n": 42
   }
  ]
 }

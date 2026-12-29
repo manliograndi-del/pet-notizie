@@ -1,0 +1,113 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-28",
+   "tema": "fab",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "cina-socio-wankai-vince-asta-sanfangxiang-29-98",
+   "titolo": "Cina: il socio di controllo di Wankai si aggiudica all'asta il 29,98% di Sanfangxiang",
+   "riga": "Zhengkai, che controlla Wankai, ha vinto all'asta giudiziaria il 29,98% di Sanfangxiang; il passaggio delle azioni non è ancora concluso. Su 2,558 miliardi di azioni del socio di controllo messe all'asta ne sono state vendute 2,013 miliardi.",
+   "fonti": [
+    30,
+    34,
+    32
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "nor",
+   "area": "mea",
+   "paese": "Turchia",
+   "slug": "turchia-contingente-10926-tonnellate-pet-granuli",
+   "titolo": "Turchia: 10.926 tonnellate di PET in granuli esenti dal dazio di salvaguardia",
+   "riga": "Fissate le regole del contingente che entra senza la tassa aggiuntiva: 10.926 tonnellate per ogni periodo della misura, al massimo 3.642 per paese d'origine. Si assegna in ordine di domanda, fino a 20 tonnellate per licenza.",
+   "fonti": [
+    42,
+    19,
+    5
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "mer",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "cina-pet-bottiglie-scorte-10-giorni-impianti-68-8",
+   "titolo": "Cina: salgono le scorte di PET per bottiglie, prezzi in lieve calo",
+   "riga": "Per Guangfa Futures al 25 dicembre le fabbriche avevano scorte per 10,64 giorni, 2,41 in più in una settimana, con impianti al 68,8%. Il 28 dicembre il PET per bottiglie d'acqua valeva 8.400 yuan la tonnellata nella Cina del sud (50 in meno) e 8.320 nel nord (60 in meno).",
+   "fonti": [
+    40,
+    41,
+    0
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-28",
+   "tema": "tec",
+   "area": "mondo",
+   "paese": "",
+   "slug": "bottiglie-pet-riutilizzabili-soffiaggio-preforme-79-grammi",
+   "titolo": "Bottiglie di PET riutilizzabili: che cosa cambia nel soffiaggio",
+   "riga": "Plastech spiega come si soffiano le bottiglie di PET da lavare e riempire più volte: preforme pesanti e pareti spesse, difficili da scaldare in modo uniforme. L'esempio, di PET Technologies, è una bottiglia da 1,5 litri fatta con una preforma da 79 grammi.",
+   "fonti": [
+    14
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "sci",
+   "area": "asia",
+   "paese": "Indonesia",
+   "slug": "indonesia-ipb-riuso-bottiglie-pet-limiti",
+   "titolo": "Indonesia: le bottiglie di PET si possono riusare, ma con dei limiti",
+   "riga": "Un esperto dell'IPB dice che le bottiglie di PET si possono riusare per l'acqua da bere, purché siano ancora in buono stato, e ne spiega limiti e rischi.",
+   "fonti": [
+    3,
+    2,
+    4,
+    6
+   ],
+   "primo": false
+  }
+ ],
+ "aggiunte": [
+  {
+   "id": "2026-12-10-turchia-salvaguardia-pet-tre-anni",
+   "fonti": [
+    13,
+    11
+   ]
+  },
+  {
+   "id": "2026-12-21-golfo-pet-in-calo-domanda-debole",
+   "fonti": [
+    16
+   ]
+  },
+  {
+   "id": "2026-12-17-wankai-sanfangxiang-lavorazione-conto-terzi",
+   "fonti": [
+    31
+   ]
+  },
+  {
+   "id": "2026-12-21-ivl-kiatnakin-spread-pet-utili",
+   "fonti": [
+    21
+   ]
+  },
+  {
+   "id": "2026-12-22-stati-uniti-indorama-compra-hiam-auriga",
+   "fonti": [
+    33
+   ]
+  }
+ ],
+ "candidati_letti": 43,
+ "nota": "Raccolta completa (158 ricerche su 158, 160 feed su 168, ricerca interna 127 siti su 127). Exa ancora senza crediti; la ricerca sul web approfondita (modo extended) ha portato 3 candidati, mentre quella normale dei giorni 25-28 non dava niente. Fuori: la galleria di Blesk sulla cauzione ceca (potrebbe essere vecchia), raccolte di bottiglie, notizie di borsa; il bollettino ChinaRePET della settimana 52 è senza data."
+}
