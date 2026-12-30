@@ -1,0 +1,141 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-30",
+   "tema": "fab",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "cina-nabaichuan-80-mila-tonnellate-scaglie-pet",
+   "titolo": "Cina: approvato l'ampliamento di Nabaichuan, 80 mila tonnellate di scaglie di PET in più",
+   "riga": "Anhui Nabaichuan amplia a Hefei il riciclo e la lavorazione di scaglie di bottiglie di PET: 80.000 tonnellate l'anno in più, con un investimento di 374 milioni di yuan. L'ufficio di pianificazione della contea di Feidong ha approvato il piano del progetto.",
+   "fonti": [
+    35
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "mer",
+   "area": "asia",
+   "paese": "Cina",
+   "slug": "cina-pet-bottiglie-8350-sud-29-dicembre",
+   "titolo": "Cina: il PET per bottiglie scende ancora al sud, fermo al nord",
+   "riga": "Il 29 dicembre il PET per bottiglie d'acqua valeva 8.350 yuan la tonnellata nella Cina del sud (50 in meno) e 8.320 nel nord (invariato). Fermo anche il prezzo all'esportazione dall'Asia nord-orientale, 1.115 dollari la tonnellata FOB. Il future di febbraio ha chiuso a +0,03%.",
+   "fonti": [
+    36,
+    37,
+    4,
+    2,
+    20
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-28",
+   "tema": "nor",
+   "area": "nam",
+   "paese": "Stati Uniti",
+   "slug": "stati-uniti-california-approva-piano-imballaggi-sb-54",
+   "titolo": "Stati Uniti: la California approva con condizioni il piano sugli imballaggi",
+   "riga": "Dal 1° gennaio 2027 vale il piano con cui i produttori pagano la gestione degli imballaggi (legge SB 54): 1,105 miliardi di dollari per il primo anno e un anno di tempo per soddisfare le condizioni. Le plastiche coperte vanno riciclate al 30% entro il 1° gennaio 2028.",
+   "fonti": [
+    40
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "nor",
+   "area": "nam",
+   "paese": "Stati Uniti",
+   "slug": "stati-uniti-new-jersey-20-per-cento-riciclato-bevande",
+   "titolo": "Stati Uniti: in New Jersey il riciclato nelle bottiglie per bevande sale al 20%",
+   "riga": "Da gennaio 2027 i contenitori di plastica per bevande devono contenere almeno il 20% di materia riciclata, dal 15% di oggi. Per Polyestertime le regole di California, New Jersey e Oregon possono far crescere la domanda di PET riciclato, ma contano anche offerta, prezzi e impianti.",
+   "fonti": [
+    6
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "ric",
+   "area": "lat",
+   "paese": "Argentina",
+   "slug": "argentina-ushuaia-prima-vendita-pet-recuperato",
+   "titolo": "Argentina: da Ushuaia la prima vendita di PET recuperato, 150 tonnellate",
+   "riga": "Coca-Cola Andina ha comprato da una cooperativa circa 600 balle di PET, che un impianto di Buenos Aires trasformerà in resina riciclata per nuove bottiglie. Ogni ritiro dura circa sette giorni e supera i 6.200 chilometri fra andata e ritorno.",
+   "fonti": [
+    22,
+    39
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-29",
+   "tema": "ric",
+   "area": "mondo",
+   "paese": "",
+   "slug": "vaschette-pet-capacita-riciclo-collo-di-bottiglia",
+   "titolo": "Vaschette di PET: riciclabili, ma la capacità di riciclo è il collo di bottiglia",
+   "riga": "Le vaschette di PET si possono riciclare dal punto di vista tecnico, ma fra raccolta, selezione, lavorazione e riuso restano lacune notevoli, scrive Recycling Magazine.",
+   "fonti": [
+    15
+   ],
+   "primo": false
+  },
+  {
+   "data": "2026-12-28",
+   "tema": "nor",
+   "area": "asia",
+   "paese": "Corea del Sud",
+   "slug": "corea-contenitori-pet-uniti-al-metallo-fuori",
+   "titolo": "Corea del Sud: verso l'uscita i contenitori di PET per alimenti uniti al metallo",
+   "riga": "Nella sua rassegna delle regole ambientali del 2027, Findb scrive che i contenitori di PET per alimenti uniti in un solo pezzo al metallo saranno tolti dal mercato.",
+   "fonti": [
+    27
+   ],
+   "primo": false
+  }
+ ],
+ "aggiunte": [
+  {
+   "id": "2026-12-29-turchia-contingente-10926-tonnellate-pet-granuli",
+   "fonti": [
+    8,
+    9,
+    11,
+    14,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id": "2026-12-10-turchia-salvaguardia-pet-tre-anni",
+   "fonti": [
+    3
+   ]
+  },
+  {
+   "id": "2026-12-21-arabia-saudita-naqi-water-preforme-united-seqa",
+   "fonti": [
+    10
+   ]
+  },
+  {
+   "id": "2026-12-28-corea-quota-riciclato-sale-industria-costi-forniture",
+   "fonti": [
+    38
+   ]
+  },
+  {
+   "id": "2026-12-14-riciclo-pet-anche-idrogeno",
+   "fonti": [
+    33
+   ]
+  }
+ ],
+ "candidati_letti": 41,
+ "nota": "Raccolta completa (158 ricerche su 158, 159 feed su 168, ricerca interna 125 siti su 127). Exa ancora senza crediti; la ricerca sul web approfondita ha portato 5 candidati. Fuori: notizie di borsa (Rongsheng, China Resources, SASA), nomine, prezzi di MEG e paraxilene, blog SIPA, articoli promozionali. La data dell'articolo di ChinaReplas è stata letta sulla pagina."
+}

@@ -50,7 +50,22 @@
   },
   "titoli_letti": 1569,
   "titoli_nuovi": 633,
-  "candidati": 36
+  "candidati": 41,
+  "web": {
+   "ricerche": 6,
+   "risultati": 5,
+   "candidati_nuovi": 5,
+   "gia_visti_o_sul_sito": 0,
+   "vecchi_o_senza_data": 0,
+   "fonti_deboli_scartate": 1,
+   "numeri": [
+    36,
+    40
+   ],
+   "rimessi_a_mano": [
+    40
+   ]
+  }
  },
  "numeri": [],
  "candidati": [
@@ -153,7 +168,7 @@
    "fonte_nome": "",
    "data": "2026-12-29",
    "titolo": "US Recycled Plastics: Powerful 2027 Policy Shift Could Boost PCR Demand",
-   "sommario": "US recycled plastics markets are approaching a decisive year as California, New Jersey and Oregon advance recycling policies. New regulatory requirements could strengthen demand for rPET, rHDPE and rPP in 2027, although supply, pricing and infrastructure will determine how quickly the market respond",
+   "sommario": "US recycled plastics markets are approaching a decisive year as California, New Jersey and Oregon advance recycling policies. New regulatory requirements could strengthen demand for rPET, rHDPE and rPP in 2027, although supply, pricing and infrastructure will determine how quickly the market respond [Letto sulla pagina: New Jersey da gennaio 2027, riciclato nei contenitori di plastica per bevande dal 15 al 20%, negli altri contenitori rigidi dal 10 al 20%.]",
    "link": "https://www.polyestertime.com/us-recycled-plastics-2027/",
    "forte": 1,
    "nome": 0,
@@ -586,13 +601,88 @@
    "tema": "testata",
    "fonte_dominio": "replas.org.cn",
    "fonte_nome": "ChinaReplas",
-   "data": "",
+   "data": "2026-12-30",
    "titolo": "3.74亿元、8万吨：安徽纳百川PET瓶片扩建项目获批",
-   "sommario": "",
+   "sommario": "Data e contenuto letti sulla pagina: Anhui Nabaichuan New Materials, Feidong (Hefei), 80.000 t/anno in più di riciclo e lavorazione di scaglie di bottiglie di PET, 374 milioni di yuan; approvato il piano urbanistico.",
    "link": "https://www.replas.org.cn/2087.html",
    "forte": 1,
    "nome": 0,
    "n": 35
+  },
+  {
+   "canale": "web",
+   "origine": "cina-india",
+   "nazione": "",
+   "tema": "cina-india",
+   "fonte_dominio": "news.10jqka.com.cn",
+   "fonte_nome": "同花顺iNews",
+   "data": "2026-12-29",
+   "titolo": "【现货】12月29日各地区瓶片现货市场价格汇总",
+   "sommario": "Prezzi a pronti del 29 dicembre, yuan/t. PET per bottiglie d'acqua: Cina del sud 8.350 (-50), Cina del nord 8.320 (0). PET per bottiglie d'olio: sud 8.350 (-50), est 8.285 (-15), nord 8.320 (0).",
+   "link": "http://news.10jqka.com.cn/20261229/c683389355.shtml",
+   "forte": 1,
+   "nome": 0,
+   "n": 36
+  },
+  {
+   "canale": "web",
+   "origine": "cina-india",
+   "nazione": "",
+   "tema": "cina-india",
+   "fonte_dominio": "news.10jqka.com.cn",
+   "fonte_nome": "同花顺iNews",
+   "data": "2026-12-30",
+   "titolo": "【现货】12月29日海外各地区瓶片现货市场价格汇总",
+   "sommario": "PET per bottiglie, FOB Asia nord-orientale, 29 dicembre: 1.115 dollari/t, invariato (minimo 1.114, massimo 1.116).",
+   "link": "http://news.10jqka.com.cn/20261230/c683415017.shtml",
+   "forte": 1,
+   "nome": 0,
+   "n": 37
+  },
+  {
+   "canale": "web",
+   "origine": "riciclo",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "en.edaily.co.kr",
+   "fonte_nome": "Edaily",
+   "data": "2026-12-28",
+   "titolo": "Mandatory Recycled Content Ratio for PET Beverage Bottles Raised… Industry Faces ‘Double Burden’ of Rising Costs and Supply Shortages",
+   "sommario": "Quota di riciclato nelle bottiglie di PET per bevande dal 10% al 15% l'anno prossimo e al 40% entro il 2035; 11 aziende; PET riciclato 1.750 won/kg contro 1.350 del vergine.",
+   "link": "https://en.edaily.co.kr/news/eda202612225560",
+   "forte": 1,
+   "nome": 0,
+   "n": 38
+  },
+  {
+   "canale": "web",
+   "origine": "riciclo",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "santacruzalmomento.com.ar",
+   "fonte_nome": "Santa Cruz al Momento",
+   "data": "2026-12-30",
+   "titolo": "Ushuaia concretó su primera venta de PET recuperado",
+   "sommario": "Coca-Cola Andina Argentina ha comprato dalla cooperativa K'AUX circa 150 tonnellate di PET recuperato (circa 600 balle), destinate a un impianto di Buenos Aires che ne fa resina riciclata per nuove bottiglie. Ogni ritiro: circa sette giorni e oltre 6.200 km.",
+   "link": "https://www.santacruzalmomento.com.ar/2026/12/30/ushuaia-concreto-su-primera-venta-de-pet-recuperado",
+   "forte": 1,
+   "nome": 0,
+   "n": 39
+  },
+  {
+   "canale": "web",
+   "origine": "riciclo",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "resource-recycling.com",
+   "fonte_nome": "Resource Recycling",
+   "data": "2026-12-28",
+   "titolo": "CalRecycle conditionally approves SB 54 plan",
+   "sommario": "Il 28 dicembre CalRecycle ha approvato con condizioni il piano di Circular Action Alliance per la responsabilità dei produttori di imballaggi (SB 54), in vigore dal 1° gennaio 2027; condizioni da soddisfare entro il 1° gennaio 2028. Bilancio 2027: 1,105 miliardi di dollari. Riciclo del 30% delle plastiche coperte entro il 1° gennaio 2028; 65% entro il 2032.",
+   "link": "https://resource-recycling.com/policy-now/2026/12/28/calrecycle-conditionally-approves-sb-54-plan/",
+   "forte": 1,
+   "nome": 0,
+   "n": 40
   }
  ]
 }
