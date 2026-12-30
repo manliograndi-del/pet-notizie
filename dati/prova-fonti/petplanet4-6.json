@@ -1,0 +1,280 @@
+[
+{
+"q": "alltrista.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "axens.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bluemountain.nl",
+"hl": "nl",
+"gl": "NL",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cltrading.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 5,
+"i_titoli": []
+},
+{
+"q": "danone.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 13,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "endswasteandbioenergy.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "filigrade.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 6,
+"i_titoli": []
+},
+{
+"q": "glam.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "hypebeast.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 62,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ioniqa.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "kreyenborg.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "medicalxpress.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-11",
+"FAPI PET outperforms CT in detecting peritoneal tumors in ovarian cancer patients",
+"Medical Xpress",
+"P",
+"nuovo"
+],
+[
+"2026-11-06",
+"Real-world interpretations of amyloid PET scans demonstrate strong agreement with those of amyloid PET experts",
+"Medical Xpress",
+"P",
+"nuovo"
+],
+[
+"2026-10-18",
+"Next-generation total-body PET scanner can produce diagnostic-quality images in as little as 1 minute",
+"Medical Xpress",
+"P",
+"nuovo"
+],
+[
+"2026-10-16",
+"Brain PET scans help select and monitor patients for new Alzheimer's drugs",
+"Medical Xpress",
+"P",
+"nuovo"
+],
+[
+"2026-10-06",
+"PSMA PET/CT-targeted biopsy improves detection of clinically significant prostate cancer",
+"Medical Xpress",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "new.abb.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "niagarafallsreview.ca",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "petco.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "prestigeonline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "says.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 18,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "straitstimes.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thepointsguy.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 35,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "um-inc.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "waterbrands.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wtap.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+}
+]
