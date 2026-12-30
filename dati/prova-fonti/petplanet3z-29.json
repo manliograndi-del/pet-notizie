@@ -1,0 +1,249 @@
+[
+{
+"nome": "Eunomia",
+"numeri": 4,
+"ultimo": "2022-09",
+"paese": "",
+"google": [
+"errore HTTP 429"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Comep",
+"numeri": 1,
+"ultimo": "2021-06",
+"paese": "",
+"google": [
+"errore HTTP 429"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "PDG Plastiques",
+"numeri": 5,
+"ultimo": "2025-10",
+"paese": "Francia",
+"google": [
+"errore HTTP 503",
+"errore HTTP 503"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Share",
+"numeri": 1,
+"ultimo": "2022-04",
+"paese": "",
+"google": [
+"errore HTTP 503"
+],
+"titoli": [],
+"sito": {
+"sito": "https://www.share.eu/",
+"titolo": "share Online-Shop | Dein sozialer Warenkorb",
+"via": "mappa https://www.share.eu/sitemap.xml",
+"voci": [
+[
+"2024-11-11",
+"projekte",
+"https://share.eu/blogs/projekte"
+],
+[
+"2024-11-11",
+"projects",
+"https://share.eu/en/blogs/projects"
+],
+[
+"2024-11-11",
+"magazines",
+"https://share.eu/en/blogs/magazines"
+],
+[
+"2024-11-11",
+"magazine",
+"https://share.eu/blogs/magazine"
+],
+[
+"2024-10-14",
+"projekte-5",
+"https://share.eu/blogs/projekte-5"
+],
+[
+"2024-10-14",
+"projekte-4",
+"https://share.eu/blogs/projekte-4"
+],
+[
+"2024-10-14",
+"projekte-3",
+"https://share.eu/blogs/projekte-3"
+],
+[
+"2024-10-14",
+"projekte-2",
+"https://share.eu/blogs/projekte-2"
+],
+[
+"2024-10-14",
+"projects-5",
+"https://share.eu/en/blogs/projects-5"
+],
+[
+"2024-10-14",
+"projects-4",
+"https://share.eu/en/blogs/projects-4"
+],
+[
+"2024-10-14",
+"projects-3",
+"https://share.eu/en/blogs/projects-3"
+],
+[
+"2024-10-14",
+"projects-2",
+"https://share.eu/en/blogs/projects-2"
+]
+],
+"pagina_novita": "https://www.share.eu/pages/presse",
+"n90": 0,
+"pet365": 0
+}
+},
+{
+"nome": "Compair",
+"numeri": 2,
+"ultimo": "2025-05",
+"paese": "",
+"google": [
+"errore HTTP 503"
+],
+"titoli": [],
+"sito": {
+"sito": "https://www.compair.org/",
+"titolo": "Compair S.R.L.",
+"via": "mappa https://www.compair.org/sitemap.xml",
+"voci": [
+[
+"2026-12-30",
+"verniciatore-bassa-pressione-bx1900-vol-pr-est-2020-",
+"https://www.compairsrl.it/product/41765897/verniciatore-bassa-pressione-bx1900-vol-pr-est-2020-"
+],
+[
+"2026-12-30",
+"valve-press",
+"https://www.compairsrl.it/product/41880674/valve-press"
+],
+[
+"2026-12-30",
+"tubo-d-risciacq-p-media-pos-h-60xd-50-40",
+"https://www.compairsrl.it/product/34648820/tubo-d-risciacq-p-media-pos-h-60xd-50-40"
+],
+[
+"2026-12-30",
+"tubo-d-risciacq-p-media-pos-h-60xd-50-32",
+"https://www.compairsrl.it/product/34648819/tubo-d-risciacq-p-media-pos-h-60xd-50-32"
+],
+[
+"2026-12-30",
+"tubo-blu-in-alluminio-per-aria-compressa-5-70-md50",
+"https://www.compairsrl.it/product/40920843/tubo-blu-in-alluminio-per-aria-compressa-5-70-md50"
+],
+[
+"2026-12-30",
+"tubo-blu-in-alluminio-per-aria-compressa-5-70-m-d25",
+"https://www.compairsrl.it/product/40920838/tubo-blu-in-alluminio-per-aria-compressa-5-70-m-d25"
+],
+[
+"2026-12-30",
+"transmitter-press",
+"https://www.compairsrl.it/product/41277889/transmitter-press"
+],
+[
+"2026-12-30",
+"transducer-press",
+"https://www.compairsrl.it/product/41557928/transducer-press"
+],
+[
+"2026-12-30",
+"teste-per-canne-di-compressori",
+"https://www.compairsrl.it/product/40567720/teste-per-canne-di-compressori"
+],
+[
+"2026-12-30",
+"tee-di-derivazione-bassa-pressione-32-mm",
+"https://www.compairsrl.it/product/41791625/tee-di-derivazione-bassa-pressione-32-mm"
+],
+[
+"2026-12-30",
+"system-press-hydrall-contr-autom-2-2",
+"https://www.compairsrl.it/product/34647622/system-press-hydrall-contr-autom-2-2"
+],
+[
+"2026-12-30",
+"system-press-hydrall-contr-autom-1-5",
+"https://www.compairsrl.it/product/34647621/system-press-hydrall-contr-autom-1-5"
+]
+],
+"pagina_novita": "https://www.compair.org/blog",
+"n90": 12,
+"pet365": 0
+}
+},
+{
+"nome": "Kaeser",
+"numeri": 3,
+"ultimo": "2025-10",
+"paese": "",
+"google": "tempo scaduto",
+"titoli": [],
+"sito": {
+"sito": "https://www.kaeser.com/",
+"titolo": "KAESER KOMPRESSOREN – Compressed air system provider",
+"via": "",
+"voci": [],
+"pagina_novita": "https://www.kaeser.com/int-en/company/blog",
+"n90": 0,
+"pet365": 0
+}
+},
+{
+"nome": "TPAC",
+"numeri": 1,
+"ultimo": "2024-04",
+"paese": "",
+"google": "tempo scaduto",
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Oman Industrial Investment Co",
+"numeri": 1,
+"ultimo": "2024-12",
+"paese": "Oman",
+"google": "tempo scaduto",
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Chemetall",
+"numeri": 1,
+"ultimo": "2025-09",
+"paese": "",
+"google": "tempo scaduto",
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Enerpat",
+"numeri": 1,
+"ultimo": "2026-05",
+"paese": "",
+"google": "tempo scaduto",
+"titoli": [],
+"sito": null
+}
+]

@@ -1,0 +1,252 @@
+[
+{
+"q": "a-z-animals.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 520",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "aol.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bizzbuzz.news",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "chenhsong.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": [
+[
+"2026-12-16",
+"Best Injection Molding Machine for PET Preforms: Selection Guide for Packaging Buyers",
+"",
+"P",
+"nuovo"
+]
+]
+},
+{
+"q": "creativebloq.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ecobiz.asia",
+"hl": "it",
+"gl": "IT",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "etvbharat.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "futr.sg",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "gropper.de",
+"hl": "de",
+"gl": "DE",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 404",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "innocent.eu",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 404",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "kens5.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "livefresh.de",
+"hl": "de",
+"gl": "DE",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "myhorrynews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "news4sanantonio.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "passionateinmarketing.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "popbee.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "remezcla.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "soleretriever.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thefinancialexpress.com.bd",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "trinamix.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "vasantha.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wgrz.com",
+"hl": "en-US",
+"gl": "US",
+"google": "errore HTTP 503",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+}
+]
