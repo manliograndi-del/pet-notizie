@@ -1,0 +1,977 @@
+[
+{
+"q": "abc.net.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "adekom.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "alba.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [
+[
+"2026-12-03",
+"ALBA Tridi Obtains APR PCR Certification for rPET Flakes and Pellets - ALBA - Working for a world without waste",
+"alba.com",
+"P",
+"nuovo"
+]
+],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": [
+[
+"2026-12-02",
+"ALBA Tridi Obtains APR PCR Certification for rPET Flakes and Pellets",
+"",
+"P",
+"nuovo"
+]
+]
+},
+{
+"q": "aoki.ch",
+"hl": "de",
+"gl": "CH",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "arburg.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "autodesk.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 22,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "basenor.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 6,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "betapack.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "blueoceanclosures.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 6,
+"i_titoli": []
+},
+{
+"q": "brobible.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 43,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 50,
+"i_titoli": []
+},
+{
+"q": "businesswire.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-03",
+"CORRECTING and REPLACING GETF Launches Partnership for a Circular Tomorrow (PACT) in Pakistan to Strengthen PET Recovery and Recycling​ with support from The Coca-Cola Foundation.",
+"Business Wire",
+"P",
+"nuovo"
+],
+[
+"2026-11-25",
+"GE HealthCare advances total body PET/CT innovation with Omni 128 cm, now 510(k) pending with the U.S. FDA",
+"Business Wire",
+"P",
+"nuovo"
+],
+[
+"2026-10-29",
+"Department of Energy Reinstates Eastman Award to Advance U.S. Manufacturing Leadership and Strengthen the Domestic Recycled Plastics Supply Chain",
+"Business Wire",
+"-",
+"nuovo"
+],
+[
+"2026-10-05",
+"GE HealthCare to Acquire SOFIE Biosciences, Establishing a 'Final Mile' Footprint for PET Radiopharmaceutical Supply in the U.S.",
+"Business Wire",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "canr.msu.edu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 15,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ceresana.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 500",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "chiripalgroup.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "classaction.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "combipack.eu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 4,
+"i_titoli": []
+},
+{
+"q": "coralspringstalk.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 21,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 50,
+"i_titoli": []
+},
+{
+"q": "cyprus-mail.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 49,
+"g_titoli": [],
+"interna": "errore HTTP 410",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "deltaplast.com.tr",
+"hl": "tr",
+"gl": "TR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "dopper.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ecoblue.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "en.brujulabike.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "eubusiness.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "fijiwater.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "foodanddrinkbusiness.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 7,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "foodnavigator.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 27,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "frankenpost.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 30,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "gbnews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 55,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "gigazine.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 32,
+"g_titoli": [
+[
+"2026-10-22",
+"A tasting review of 'Suntory Natural Water Special Plum Squash,' a refreshing drink with a crisp balance of sourness and sweetness, reminiscent of plum syrup mixed with soda.",
+"GIGAZINE",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "gulf-packaging.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "heraldonline.co.zw",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "houstonchronicle.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 47,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ifc.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "independent.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "interzero.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "jss.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 9,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "keykeg.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ksat.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "lbc.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "lindner.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "magnumgroup.in",
+"hl": "en-IN",
+"gl": "IN",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mccverstraete.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "metro.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "missionpet.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mullertechnology.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "newfoodmagazine.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 8,
+"g_titoli": [
+[
+"2026-12-30",
+"Carbios receives positive EFSA opinion for enzyme-based food packaging",
+"New Food",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "newsbytesapp.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 17,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "noticiasambientales.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 15,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "otsuka.co.jp",
+"hl": "ja",
+"gl": "JP",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "packagingsouthasia.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [
+[
+"2026-12-03",
+"Amcor launches UniPak Luma for dairy and food applications",
+"Packaging South Asia",
+"-",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "parisselectbook.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "petform.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pitchonnet.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pmmi.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pressco.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "ps.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "radicigroup.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "repurpose.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "rha.no",
+"hl": "no",
+"gl": "NO",
+"google": "ok",
+"g_voci": 32,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sandbach.nub.news",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 13,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "seekingalpha.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-23",
+"Amcor: A High Yield Wrapped In Value",
+"Seeking Alpha",
+"-",
+"nuovo"
+],
+[
+"2026-11-14",
+"Indorama Ventures Public Company Limited (INDOY) Q3 2026 Earnings Call Transcript",
+"Seeking Alpha",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "siemens-healthineers.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 38,
+"g_titoli": [
+[
+"2026-11-26",
+"Royal Free London Pioneers New Cancer Imaging Pathway for Pregnant Patients Using Whole-Body PET/CT",
+"Siemens Healthineers",
+"P",
+"nuovo"
+],
+[
+"2026-11-09",
+"Biograph Vision Quadra PET/CT Scanner",
+"Siemens Healthineers",
+"P",
+"nuovo"
+],
+[
+"2026-11-09",
+"Biograph Vision PET/CT Scanner",
+"Siemens Healthineers",
+"P",
+"nuovo"
+],
+[
+"2026-11-09",
+"Biograph PET/CT family scanners",
+"Siemens Healthineers",
+"P",
+"nuovo"
+],
+[
+"2026-10-24",
+"Expanding the PET/CT Frontier",
+"Siemens Healthineers",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "smh.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sphere.eu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 6,
+"i_titoli": []
+},
+{
+"q": "sudpack.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "swissinfo.ch",
+"hl": "de",
+"gl": "CH",
+"google": "ok",
+"g_voci": 17,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "theadvocate.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 24,
+"g_titoli": [],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thefederal.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 12,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thenews-messenger.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [
+[
+"2026-11-11",
+"Evergreen Recycling plant sold for $7 million",
+"Fremont News-Messenger",
+"-",
+"nuovo"
+]
+],
+"interna": "errore HTTP 402",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thesun.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 410",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "toly.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "tribune.net.ph",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "unisensor.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "vegasinsider.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wasteboards.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wholefoodsmarket.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "worldfirst.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 10,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+}
+]
