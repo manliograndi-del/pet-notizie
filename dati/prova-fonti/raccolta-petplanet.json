@@ -1,0 +1,105 @@
+{
+ "giorno": "2026-12-30",
+ "dal": "2026-12-27",
+ "raccolto_alle": "2026-12-30T16:02Z",
+ "esiti": {
+  "ricerche": 10,
+  "ricerche_riuscite": 10,
+  "ricerche_senza_titoli": 7,
+  "ricerche_fallite": 0,
+  "motivi_ricerche_fallite": [],
+  "feed": 5,
+  "feed_riusciti": 5,
+  "feed_falliti": [],
+  "aziende_lette": 0,
+  "aziende_errore": "",
+  "giganti_cina": {
+   "Sanfangxiang (三房巷) · borsa": "ok: 30 annunci letti, 6 tenuti",
+   "China Resources Chemical Materials (华润材料) · borsa": "ok: 30 annunci letti, 1 tenuti",
+   "Rongsheng Petrochemical (荣盛石化) · borsa": "ok: 30 annunci letti, 0 tenuti",
+   "Rongsheng Petrochemical (荣盛石化) · sito": "ok: 2 notizie"
+  },
+  "scienza": {
+   "Europe PMC": "ok, 9 letti",
+   "Polymers": "ok, 100 letti",
+   "Recycling": "ok, 100 letti",
+   "Packaging Technology and Science": "ok, 35 letti",
+   "Journal of Applied Polymer Science": "ok, 113 letti",
+   "Polymer Engineering and Science": "ok, 120 letti",
+   "Phys.org": "ok, 30 letti",
+   "titoli tenuti": 5
+  },
+  "ricerca_interna": {
+   "siti": 0,
+   "riusciti": 0,
+   "falliti": [],
+   "titoli": 0
+  },
+  "titoli_letti": 19,
+  "titoli_nuovi": 7,
+  "candidati": 4
+ },
+ "numeri": [],
+ "candidati": [
+  {
+   "canale": "azienda",
+   "origine": "Sanfangxiang (三房巷)",
+   "nazione": "Cina",
+   "tema": "resina",
+   "fonte_dominio": "static.cninfo.com.cn",
+   "fonte_nome": "Sanfangxiang (三房巷) · annuncio in borsa",
+   "data": "2026-12-31",
+   "titolo": "*ST三房（600370）：江苏三房巷聚材股份有限公司关于公司股票被实施退市风险警示及其他风险警示相关事项的进展公告",
+   "sommario": "",
+   "link": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761233.PDF",
+   "forte": 0,
+   "nome": 1,
+   "n": 0
+  },
+  {
+   "canale": "azienda",
+   "origine": "Sanfangxiang (三房巷)",
+   "nazione": "Cina",
+   "tema": "resina",
+   "fonte_dominio": "static.cninfo.com.cn",
+   "fonte_nome": "Sanfangxiang (三房巷) · annuncio in borsa",
+   "data": "2026-12-31",
+   "titolo": "*ST三房（600370）：江苏三房巷聚材股份有限公司关于下属公司部分债务逾期进展的公告",
+   "sommario": "",
+   "link": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225761235.PDF",
+   "forte": 0,
+   "nome": 1,
+   "n": 1
+  },
+  {
+   "canale": "feed",
+   "origine": "gr3n-recycling.com",
+   "nazione": "",
+   "tema": "",
+   "fonte_dominio": "gr3n-recycling.com",
+   "fonte_nome": "",
+   "data": "2026-12-30",
+   "titolo": "Inside MADE: from PET waste to pure monomers in four steps",
+   "sommario": "",
+   "link": "https://gr3n-recycling.com/inside-made-pet-waste-pure-monomers/",
+   "forte": 1,
+   "nome": 0,
+   "n": 2
+  },
+  {
+   "canale": "google-news",
+   "origine": "\"Plan Vale\" envases",
+   "nazione": "Uruguay",
+   "tema": "cauzione",
+   "fonte_dominio": "eltelegrafo.com",
+   "fonte_nome": "El Telégrafo",
+   "data": "2026-12-28",
+   "titolo": "Plan VALE aportará U$S 400.000 a Paysandú para fortalecer la gestión de residuos - El Telégrafo",
+   "sommario": "Plan VALE aportará U$S 400.000 a Paysandú para fortalecer la gestión de residuos El Telégrafo",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGxySlktY0FxYkUwdUhKcjRZOFJhdE4xVTBmeFU3VWlRVzJaZERTeTNuLXhqekJiT0QyRUhWWlFzbEdacVV3OHVyYXhqZ3RpTU1yd0JqaFNfMS1zM1BzdHpjRVpuaXB6WVkzRlE0ZDBHazRFTFZ6dF9EOEF1VHRvamZ3cHRyUFdIcHg1eFlGcjhMMUVhc2RLRXVqTGVMXzhEVDRaQWNvclVFa3lwMmxEdUJNbU5PaDA?oc=5",
+   "forte": 0,
+   "nome": 1,
+   "n": 3
+  }
+ ]
+}
