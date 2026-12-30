@@ -3,7 +3,7 @@ name: Prova nomi PETplanet
 on:
   push:
     branches: [prova-petplanet]
-    paths: ['script/pesca_petplanet3.py', 'script/prova_raccolta_petplanet.py', '.github/workflows/prova-petplanet.yml']
+    paths: ['script/pesca_petplanet4.py', 'dati/prova-fonti/petplanet4-siti.tsv']
 permissions:
   contents: write
 jobs:
@@ -13,14 +13,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: ['0','1','2','3','4','5','6','7','8','9','raccolta']
+        parte: ['0','1','2','3','4','5','6','7','8','9']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          if [ "${{ matrix.parte }}" = raccolta ]; then python script/prova_raccolta_petplanet.py .; else python script/pesca_petplanet3.py . ${{ matrix.parte }} 10; fi
+          python script/pesca_petplanet4.py . ${{ matrix.parte }} 10
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
