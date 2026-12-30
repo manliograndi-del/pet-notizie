@@ -1,0 +1,1449 @@
+[
+{
+"q": "abc-compressors.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 28,
+"i_titoli": []
+},
+{
+"q": "actiphwater.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "aktien.news",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "analyticalscience.wiley.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "aptarclosures.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "atlascopco.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "barebells.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bericap.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [
+[
+"2026-10-13",
+"BERICAP at BrauBeviale 2026: Innovative Closures for Convenient, Circular Beverage Packaging",
+"Bericap",
+"-",
+"noto"
+]
+],
+"interna": "errore HTTP 503",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "blooloop.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "brewbound.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "businesspost.ng",
+"hl": "en-NG",
+"gl": "NG",
+"google": "ok",
+"g_voci": 6,
+"g_titoli": [
+[
+"2026-12-03",
+"Indorama, Nigerian Breweries, Genesis Energy to Build Recycled PET Factory",
+"Business Post Nigeria",
+"P",
+"nuovo"
+]
+],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "campine.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "cemnet.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "chemengonline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [
+[
+"2026-12-04",
+"Loop Industries launches pre-FEED engineering for first European facility",
+"ChemEngOnline",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "claranor.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "cocacolaep.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [
+[
+"2026-11-05",
+"Coca-Cola and Shell Pilipinas renew partnership to support PET bottle collection and recycling",
+"Coca-Cola Europacific Partners",
+"P",
+"noto"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "coral.eu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "cyclos.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 3,
+"i_titoli": []
+},
+{
+"q": "deccanherald.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "discoverwildlife.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 406",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "eastman.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 20,
+"g_titoli": [
+[
+"2026-12-24",
+"Eastman increases EODs prices on January 7, 2027",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-12-15",
+"A Better Circle — Eastman Sustainability Report 2026",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-12-03",
+"Eastman Increases Dividend for 17th Consecutive Year",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-11-01",
+"Eastman increases Specialty Plasticizers prices on November 1, 2026",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-11-01",
+"Eastman increases Plasticizers prices on November 1, 2026",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-10-31",
+"Eastman increases EODs prices on October 31, 2026",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-10-29",
+"Eastman Announces Third-Quarter 2026 Financial Results",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-10-29",
+"DOE Reinstates Award to Advance Eastman’s U.S. Recycling Supply Chain",
+"Eastman",
+"-",
+"noto"
+],
+[
+"2026-10-24",
+"Eastman CP 377W Water-Reducible Chlorinated Polyolefin Adhesion Promoter",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-10-22",
+"Eastman Esmeri SK1N10 Micropowder | Skin and Sun Care",
+"Eastman",
+"-",
+"nuovo"
+],
+[
+"2026-10-08",
+"Eastman Schedules Third-Quarter 2026 Financial Results Release",
+"Eastman",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "elsevier.es",
+"hl": "es",
+"gl": "ES",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-22",
+"Temas: PET/TC con PSMA",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-21",
+"Temas: Test de equilibrio peritoneal (PET)",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-21",
+"Temas: PET/TC 18F-colina",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-21",
+"Temas: PET con [18F]FDG",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-21",
+"Temas: FDG-PET-CT",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-21",
+"Temas: 18F- FDG PET/CT",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-20",
+"Temas: PET/CT, SPECT/CT",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-20",
+"Temas: PET con [¹⁸F]FDG",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-19",
+"Temas: PSMA-PET/TC",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-19",
+"Temas: PET/TC 18-FDG",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-19",
+"Temas: PET/TAC- 18F-FDG",
+"www.elsevier.com",
+"P",
+"nuovo"
+],
+[
+"2026-12-19",
+"Imagen molecular en la infección osteoarticular crónica: de la gammagrafía ósea a la PET con [18F]FDG",
+"www.elsevier.com",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "essexlive.news",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 34,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fdiforum.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "flexblow.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "foodmanufacture.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-15",
+"Putin claims Trump has personally asked him not to seize Coca-Cola HBC’s assets",
+"Food Manufacture",
+"-",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "france3-regions.franceinfo.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-27",
+"\"L'eau est encore bonne\" : les températures douces amènent baigneurs et touristes sur le littoral en cette fin d'année",
+"France 3 Régions",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fuldaerzeitung.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 6,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "getecha.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "grocerytrader.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "heilig.at",
+"hl": "de",
+"gl": "AT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 1,
+"i_titoli": []
+},
+{
+"q": "homesandgardens.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 68,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "icihaiti.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: BadGzipFile",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "imperial.ac.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 14,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "insidefmcg.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-01",
+"Suntory rolls out new marketing campaign for V Energy",
+"Inside FMCG",
+"-",
+"nuovo"
+]
+],
+"interna": "ok",
+"i_voci": 20,
+"i_titoli": []
+},
+{
+"q": "jnm.snmjournals.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-03",
+"Total-Body 18F-FAPI PET/CT for Assessment of Metabolic Dysfunction–Associated Steatotic Liver Disease: A Pilot Study",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-03",
+"PSMA PET in Prostate Cancer: Do We Need Biopsy?",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Why Most PET of Lung and Head-and-Neck Cancer Will Be PET/CT",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Tumor Blood Flow Measured by PET Dynamic Imaging of First-Pass",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"The Promise of Immuno-PET in Radioimmunotherapy",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Serial Multitracer PET/CT for Characterization of the Inflammation–Fibrosis Axis in Liver Injury",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Science, Mentorship, and Total-Body PET: A Conversation Between Simon Cherry and Johannes Czernin",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Progression After PRRT Is Not Just RECIST: Rethinking the Role of SSTR PET",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"PET/CT Today and Tomorrow",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Nonsteroidal 18F-Labeled PET Tracer for Imaging Androgen Receptors",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"N PET as a Vascular Biomarker in Chronic Obstructive Pulmonary Disease",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Is Dedicated Breast PET Really Happening?",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Ga-DOTATOC PET/CT in Patients with Metastatic Neuroendocrine Tumor",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"FIGURE 3. | PET/CT Image Navigation and Communication",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"F-FDG PET of Experimental Staphylococcus aureus Osteomyelitis and Normal Bone Healing",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"F-FDG PET Interpretation in Diffuse Large B-Cell Lymphoma: Importance of the Reference Background",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"F-FDG Endometrial and Ovarian Uptake in Pre- and Postmenopausal Patients: Assessment by PET/CT",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Evaluation of the In Vivo PET Generator 140Nd/140Pr Using a HER2-Targeting Agent",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Do Implanted Pacemaker Leads and ICD Leads Cause Metal-Related Artifact in Cardiac PET/CT?",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-12-01",
+"Clinical Myocardial Perfusion PET/CT",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-11-19",
+"Dynamic 18F-FDG Imaging of the Brain Using Total-Body PET in Patients with Genitourinary Cancer: A Pilot Study",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-11-12",
+"Appropriate Use Criteria for 18F-Floretyrosine (FET) PET Imaging in Patients with Primary Brain Tumors",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-11-12",
+"A SPECT-Guided, PET-Sparing Algorithm for PSMA Radiopharmaceutical Therapy Evaluation (SPARE)",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-11-01",
+"Targeted PET Imaging of Pseudomonas aeruginosa Using a [68Ga]Ga-Pyoverdines Cocktail",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-11-01",
+"PSMA PET Imaging for Prostate Cancer Recurrence After Minimally Invasive Focal Therapy: A Single-Center Retrospective Study",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-11-01",
+"PET Imaging of Tumor-Associated Macrophage Dynamics and Response to Clinical Treatment for Potential Translation",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-11-01",
+"Contribution of Myelin Content to the PET-Measured Amyloid Burden",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-30",
+"Prostate-Specific Membrane Antigen PET/CT Complements MRI for Focal Therapy Selection in Prostate Cancer: A Whole-Mount Histopathologic Study",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-29",
+"TBRmax After FDA Approval of [18F]FET PET: 1 Name, 2 Measurements",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-29",
+"Impact of PSMA PET/CT Staging on Long-Term Outcomes in Patients with Clinically Localized Prostate Cancer: Results of a Large Single-Center Cohort",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-23",
+"Clinical Value of [68Ga]Ga-FAPI-46 PET/CT Versus [18F]FDG PET/CT for Primary Staging of Gastroesophageal Adenocarcinoma: Results from a Prospective Northern European Trial",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-22",
+"[18F]DOPA PET Reveals Metabolically Active Transcriptomic States Associated with Clinical Outcome in Pancreatic Neuroendocrine Tumors",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-22",
+"F-FDG PET in the Differentiation of Patients with Cognitive Decline",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-15",
+"[18F]F-AraG PET Imaging of Immunometabolic Activity in Individuals Without Malignancy",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-15",
+"F]FDG Uptake by Solid Tumors on PET/MRI: A Prospective, Multicenter Study Using the QIBA Protocol",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-15",
+"F]FDG PET with CT-Free Attenuation Correction for Staging Hodgkin Lymphoma in Pregnancy",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-15",
+"Design and Development of NeuroSphere PET: A Next-Generation 7-T MR-Compatible Dedicated Brain PET Scanner",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+],
+[
+"2026-10-08",
+"Ga-Labeled Dimeric Cyclic Peptide for Nectin-4–Targeted PET Imaging: From Preclinical Evaluation to First-in",
+"Journal of Nuclear Medicine",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "kebo.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "krcrtv.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-25",
+"PET OF THE WEEK: Meet Cascade, a playful kitten searching for a forever home",
+"KRCR",
+"P",
+"nuovo"
+],
+[
+"2026-12-11",
+"PET OF THE WEEK: Meet puppy siblings Flurry and Aspen",
+"KRCR",
+"P",
+"nuovo"
+],
+[
+"2026-12-04",
+"PET OF THE WEEK: Meet Hank, Haven Humane's brindle hound",
+"KRCR",
+"P",
+"nuovo"
+],
+[
+"2026-11-27",
+"PET OF THE WEEK: Meet Holly, the shy tabby with an affectionate side",
+"KRCR",
+"P",
+"nuovo"
+],
+[
+"2026-11-20",
+"PET OF THE WEEK: Meet Love, the 2-year-old pit bull mix",
+"KRCR",
+"P",
+"nuovo"
+],
+[
+"2026-11-06",
+"PET OF THE WEEK: Meet Dobby, the last of 9 rescued dogs to be adopted",
+"KRCR",
+"P",
+"nuovo"
+],
+[
+"2026-10-23",
+"PET OF THE WEEK: Meet Rachel, the playful 4-month-old kitten",
+"KRCR",
+"P",
+"nuovo"
+]
+],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "latimes.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "lesechos.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 24,
+"g_titoli": [],
+"interna": "errore HTTP 410",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "maag-group.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mashable.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "messedusseldorf.es",
+"hl": "es",
+"gl": "ES",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "mintel.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 37,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 12,
+"i_titoli": []
+},
+{
+"q": "movacolor.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "ndtvprofit.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-10-30",
+"UP PET 2026: Shoes Off, Jewellery Removed, Hair Checked As Candidates Face Strict Entry Checks",
+"NDTV Profit",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "news18.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "nordesign.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "originmaterials.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "packagingdigest.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 35,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "parade.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "petfoodindustry.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pilotonline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 68,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "plasticsystems.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 3,
+"i_titoli": []
+},
+{
+"q": "premiumtimesng.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 13,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "promec.it",
+"hl": "it",
+"gl": "IT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 4,
+"i_titoli": []
+},
+{
+"q": "qz.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-10-27",
+"Antimatter facts: 10 topics from positrons to PET scans",
+"qz.com",
+"P",
+"nuovo"
+],
+[
+"2026-10-26",
+"7 dog breeds that love cold weather, from Malamutes to Saint Bernards",
+"qz.com",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "repeet.in",
+"hl": "en-IN",
+"gl": "IN",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "rfi.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 25,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "san-x.co.jp",
+"hl": "ja",
+"gl": "JP",
+"google": "ok",
+"g_voci": 21,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "scmp.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "shadpolymers.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "slrmag.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "southhams-today.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 8,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "stupiddope.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-11-07",
+"I JUST WANT TO PET MY DOG Archives",
+"stupidDOPE",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 307",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sutco.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "errore HTTP 404",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "telegraphindia.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-11-27",
+"IBPS RRB Office Assistant PET Admit Card 2026 Released; Check Download Steps and Exam Dates",
+"Telegraph India",
+"P",
+"nuovo"
+],
+[
+"2026-11-12",
+"IBPS RRB PO PET Admit Card 2026 Released; Download Link Active Till November 16",
+"Telegraph India",
+"P",
+"nuovo"
+],
+[
+"2026-10-15",
+"Kolkata Police Constable PET Admit Card 2026 Released; Physical Tests From October 28",
+"Telegraph India",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thedrive.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "themanufacturer.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thestar.com.my",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "todaysveterinarybusiness.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 17,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "trendhunter.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 25,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ukrainian-hemp.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "varioform.at",
+"hl": "de",
+"gl": "AT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 8,
+"i_titoli": []
+},
+{
+"q": "vttresearch.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "weil.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wnyt.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 24,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 24,
+"i_titoli": []
+},
+{
+"q": "zimmermann.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+}
+]
