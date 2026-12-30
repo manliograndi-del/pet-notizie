@@ -1,0 +1,267 @@
+[
+{
+"q": "afcompressors.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 4,
+"i_titoli": []
+},
+{
+"q": "asianews.network",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 41,
+"g_titoli": [
+[
+"2026-10-02",
+"After jute, India seeks anti-dumping duty on PET film from Bangladesh",
+"Asia News Network",
+"P",
+"noto"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "blueairsystems.com.br",
+"hl": "pt-BR",
+"gl": "BR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 2,
+"i_titoli": []
+},
+{
+"q": "chroniclelive.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "dairynews.today",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 6,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "en.oninvest.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fibre2fashion.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 19,
+"g_titoli": [
+[
+"2026-11-03",
+"EU imposes 39.8-48.1% duties on China PET spunbond",
+"Fibre2Fashion",
+"P",
+"nuovo"
+],
+[
+"2026-10-12",
+"Bangladesh seeks end to Indian anti-dumping duties on jute, PET film",
+"Fibre2Fashion",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fzine.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "houseofheat.co",
+"hl": "es-419",
+"gl": "CO",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "investors.technipenergies.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "koreatimes.co.kr",
+"hl": "ko",
+"gl": "KR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "medianews4u.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 27,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "neste.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "niagara.at",
+"hl": "de",
+"gl": "AT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pet-europe.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "ppc.land",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 46,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sa.gov",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 13,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "stcatharinesstandard.ca",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thelist.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 31,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "uk.investing.com",
+"hl": "pt-BR",
+"gl": "BR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "vitavate.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wral.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+}
+]
