@@ -3,7 +3,7 @@ name: Prova nomi PETplanet
 on:
   push:
     branches: [prova-petplanet]
-    paths: ['script/pesca_petplanet2.py', '.github/workflows/prova-petplanet.yml']
+    paths: ['script/pesca_petplanet3.py', 'script/prova_raccolta_petplanet.py', '.github/workflows/prova-petplanet.yml']
 permissions:
   contents: write
 jobs:
@@ -13,16 +13,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: ['due']
+        parte: ['0','1','2','3','4','5','6','7','8','9','raccolta']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python script/pesca_petplanet2.py .
+      - run: |
+          if [ "${{ matrix.parte }}" = raccolta ]; then python script/prova_raccolta_petplanet.py .; else python script/pesca_petplanet3.py . ${{ matrix.parte }} 10; fi
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add dati/prova-fonti
           git commit -m "Esito: chi parla dei nomi di PETplanet"
-          for i in 1 2 3 4 5; do git pull --rebase origin prova-petplanet && git push origin HEAD:prova-petplanet && break; sleep $((RANDOM % 8 + 2)); done
+          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do git pull --rebase origin prova-petplanet && git push origin HEAD:prova-petplanet && break; sleep $((RANDOM % 8 + 2)); done
