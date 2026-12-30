@@ -1,0 +1,308 @@
+[
+{
+"q": "7news.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ameripen.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "berlinpackaging.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [
+[
+"2026-10-26",
+"2 oz Clear PET Plastic Boston Round Bottles (Cap Not Included) - 351256",
+"Berlin Packaging",
+"P",
+"nuovo"
+],
+[
+"2026-10-21",
+"250 mL 43mm Clear PET Cylinder Foamer Style Bottle (Cap Not Included) - 351380",
+"Berlin Packaging",
+"P",
+"nuovo"
+],
+[
+"2026-10-19",
+"2 oz Amber PET Plastic Wide Mouth Packer Bottles (Cap Not Included) - 351250",
+"Berlin Packaging",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cellucomp.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "corporate.petco.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "e24.no",
+"hl": "no",
+"gl": "NO",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "esquire.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fox11online.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 76,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "greenbaypressgazette.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 14,
+"g_titoli": [],
+"interna": "errore HTTP 402",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "indaver.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 415",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "johnsoncountypost.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 8,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "leverage.com.tr",
+"hl": "tr",
+"gl": "TR",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "morningstar.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-29",
+"Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
+"Morningstar",
+"P",
+"nuovo"
+],
+[
+"2026-12-02",
+"Loop Industries Signs Pre-FEED Engineering Contract for the First European Infinite Loop(TM) Facility",
+"Morningstar",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "news.utexas.edu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "ohchr.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "polymersolutions.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 12,
+"i_titoli": []
+},
+{
+"q": "purebeverages.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "silvalac.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "tekedia.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "tpr.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 14,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "uva.nl",
+"hl": "nl",
+"gl": "NL",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wboc.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-11-06",
+"PULIXIN Advances PET Sheet Manufacturing for Food and Industrial Packaging",
+"WBOC TV",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "zigwheels.ph",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [
+[
+"2026-11-05",
+"Shell PH, Coca-Cola renew alliance to push PET bottle collection, recycling",
+"Zigwheels",
+"P",
+"noto"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+}
+]
