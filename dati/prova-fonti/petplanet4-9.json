@@ -1,0 +1,268 @@
+[
+{
+"q": "americancraftbeer.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "beritakota.id",
+"hl": "id",
+"gl": "ID",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "burtsbees.com.tr",
+"hl": "tr",
+"gl": "TR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cordis.europa.eu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 23,
+"g_titoli": [
+[
+"2026-11-06",
+"UPSCALING OF INNOVATIVE PROCESSES FOR THE RECYCLING OF PET FROM COMPLEX WASTES: A CASE STUDY INVOLVING MECHANICAL AND ENZYMATIC SORTING APPLIED TO TYRES, TEXTILES AND HOSES | WHITE",
+"CORDIS",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "dogster.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-10-14",
+"How Much Does a Husky Cost? 2026 Price Guide",
+"Dogster",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "enoberg.it",
+"hl": "it",
+"gl": "IT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "footyheadlines.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "goodnewsnetwork.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 15,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 50,
+"i_titoli": []
+},
+{
+"q": "imdvista.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "jakarta.suaramerdeka.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "legis1.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 6,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mmoexp.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "news.sbs.co.kr",
+"hl": "ko",
+"gl": "KR",
+"google": "ok",
+"g_voci": 48,
+"g_titoli": [
+[
+"2026-10-20",
+"[취재파일] 페트병 200개 넣어야 2,000원…12억은 왜 통장에 못 갔나",
+"news.sbs.co.kr",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "nylon.com.sg",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "plasticsindustry.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pti.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "side.es",
+"hl": "es",
+"gl": "ES",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "taiwan.ahk.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thetimes-tribune.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "usatoday.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 402",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wbir.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wxii12.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+}
+]
