@@ -1,0 +1,28 @@
+en-US|US|Gneuss OR Polymetrix OR Boretech OR Sorema OR Herbold PET OR rPET OR recycling
+en-GB|GB|"Petcore Europe" OR "Plastics Recyclers Europe" OR RecyClass PET
+en-US|US|NAPCOR OR "Association of Plastic Recyclers" PET
+en-US|US|"Niagara Bottling" plant
+en-GB|GB|gr3n OR DePoly OR Ioniqa OR JEPLAN OR "Samsara Eco" PET
+de|AT|"PET to PET" OR Vöslauer OR "PET-Recycling Schweiz" PET
+de|DE|"Forum Rezyklat" OR Interzero OR "PET-Schalen" PET OR Rezyklat
+es-419|MX|"Arca Continental" OR PetStar OR Bepensa acopio OR reciclaje OR planta PET
+tr|TR|PAGEV PET
+en-AU|AU|"Circular Plastics Australia" OR Cleanaway OR "Asahi Beverages" PET
+en-IN|IN|"Ganesha Ecosphere" OR "Magpet Polymers" OR "Chemco" OR "Race Eco Chain" OR "Hitesh Plastics" PET OR rPET
+en-IN|IN|"Varun Beverages" PET OR preform OR recycling
+it|IT|SIAPI OR "Pegaso Industries" OR Sorema OR Amut OR Piovan OR Moretto PET OR riciclo
+ja|JP|東洋製罐 OR 吉野工業所 OR 大日本印刷 OR 北海製罐 ペットボトル
+en-US|US|"Origin Materials" OR Avantium OR Sustainea PET OR PEF
+en-GB|GB|IonKraft OR Packamama OR Paboco bottle OR packaging
+th|TH|ENVICCO OR EcoBlue OR ไทยเบฟเวอเรจ rPET OR รีไซเคิล
+en-AE|AE|BariQ OR Beeah OR Agthia OR DGrade PET OR rPET
+en-ZA|ZA|"Coca-Cola Beverages Africa" OR Mohinani PET OR preform OR recycling
+en-US|US|"Evergreen Recycling" OR Circularix OR "Republic Services" OR "Blue Polymers" PET
+nl|NL|Cirrec OR Faerch OR 4PET OR Umincorp PET
+sv|SE|"Svensk Plaståtervinning" OR Returpack PET OR plast
+es-419|UY|"Plan Vale" envases
+en-US|US|Bericap OR "United Caps" OR Corvaglia closures OR caps bottle
+en-GB|GB|Enviroo OR Viridor OR Recoup PET
+de|DE|Coperion OR "BB Engineering" OR Reifenhäuser OR Gneuß PET
+en-US|US|Tomra OR Sesotec OR Stadler OR "AMP Robotics" PET flake OR bottles
+en-US|US|Suntory PET bottle OR preform
