@@ -1,0 +1,1233 @@
+[
+{
+"q": "abc.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 9,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "actu.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 404",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "aktiencheck.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 39,
+"g_titoli": [
+[
+"2026-12-03",
+"Loop Industries Aktie: Plus 92 Prozent – Europas erste Recyclinganlage nimmt Form an",
+"AktienCheck.de",
+"-",
+"nuovo"
+],
+[
+"2026-12-03",
+"Loop Industries Aktie fast verdoppelt: Europa-Werk nimmt Gestalt an – und ein Direktor kauft und kauft",
+"AktienCheck.de",
+"-",
+"nuovo"
+],
+[
+"2026-12-02",
+"Chefwechsel, Kapitalerhöhung, Delisting-Warnung: Loop Industries Aktie stürzt auf neue Tiefs",
+"AktienCheck.de",
+"-",
+"nuovo"
+],
+[
+"2026-11-29",
+"Carbios Aktie: ADISECT fordert neue Führung",
+"AktienCheck.de",
+"-",
+"nuovo"
+],
+[
+"2026-11-27",
+"Loop Industries: Aktie bricht nach CEO-Rücktritt ein",
+"AktienCheck.de",
+"-",
+"nuovo"
+]
+],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "andor.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "aquafil.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "errore HTTP 415",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "auntminnie.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-10",
+"F-18 flotufolastat PET triples detection of prostate cancer",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-12-03",
+"RSNA: New PET tracer detects cardiac amyloidosis, reveals subtype",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-12-02",
+"ASNC updates cardiac PET radiotracer, protocol guideline",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-29",
+"RSNA: FDG-PET outperforms MRI in breast cancer",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-29",
+"GE HealthCare features new total-body PET/CT, CT systems",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-25",
+"GE HealthCare submits new total-body PET/CT for FDA clearance",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-24",
+"iSeek Biopharma doses first patient in Cu-64 immune cell PET study",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-23",
+"Curium gets FDA fast track designation for Cu-64 PSMA-PET agent",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-19",
+"PET/MRI reveals potential driver of migraine",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-18",
+"FDG-PET/CT tracks response, guides biopsy in resistant GIST",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-18",
+"FAPI-PET uptake rises with liver fibrosis stage",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-13",
+"Appropriate use criteria issued for FET-PET brain imaging",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-11",
+"Actinium Pharmaceuticals launches HER3-targeted PET trial",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-11-03",
+"Immuno-PET/CT detects myeloma missed by FDG-PET/CT",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-10-29",
+"Fluciclovine PET detects disease in half of PSMA-negative patients",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-10-28",
+"MRI, PET reveal distinct brain changes in loneliness and social isolation",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-10-20",
+"FAPI-PET detects more HCC lesions than FDG-PET",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-10-12",
+"Bayer touts I-124 evuzamitide PET study",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-10-07",
+"SNMMI: PSMA-PET/CT-guided biopsy improves prostate cancer detection",
+"AuntMinnie",
+"P",
+"nuovo"
+],
+[
+"2026-10-05",
+"PSMA-PET scans guide LDR brachytherapy in prostate cancer",
+"AuntMinnie",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "barrons.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 34,
+"g_titoli": [],
+"interna": "errore HTTP 401",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bestmediainfo.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 7,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bloomberg.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "briefly.co.za",
+"hl": "en-ZA",
+"gl": "ZA",
+"google": "ok",
+"g_voci": 24,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "businesstoday.in",
+"hl": "en-IN",
+"gl": "IN",
+"google": "ok",
+"g_voci": 42,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cancernetwork.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 54,
+"g_titoli": [
+[
+"2026-12-13",
+"PET-Guided Abbreviated Therapy Yields 80% 10-Year TTP in Limited-Stage DLBCL",
+"CancerNetwork",
+"P",
+"nuovo"
+],
+[
+"2026-11-04",
+"CD38-Targeted Immuno-PET Helps Detect Active Multiple Myeloma",
+"CancerNetwork",
+"P",
+"nuovo"
+],
+[
+"2026-11-03",
+"AI-Measured Tumor Volume on PSMA PET-CT Linked With Survival in Prostate Cancer",
+"CancerNetwork",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cen.acs.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 12,
+"g_titoli": [
+[
+"2026-11-03",
+"Business Watch: US reinstates grant for Eastman PET recycling plant, and more",
+"Chemical & Engineering News",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "chemtrend.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "clariant.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 10,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "coldjet.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "coralspringsflnews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cypet.eu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "delish.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 10,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "doloop.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "eatingwell.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 24,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "emballagedigest.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 20,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "eu-startups.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "fiercepharma.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fluidsolids.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "foodmanufacturing.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 19,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "franceinfo.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-27",
+"\"L'eau est encore bonne\" : les températures douces amènent baigneurs et touristes sur le littoral en cette fin d'année",
+"France 3 Régions",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "gazettengr.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 9,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ghanabusinessnews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "guardian.ng",
+"hl": "en-NG",
+"gl": "NG",
+"google": "ok",
+"g_voci": 29,
+"g_titoli": [
+[
+"2026-12-20",
+"WASIU ABOLAJI BALOGUN: The Visionary Founder Driving Nigeria's Circular Economy Through Polysmart Group's Innovation and Strategic Investments",
+"The Guardian Nigeria News",
+"-",
+"noto"
+],
+[
+"2026-11-01",
+"Ooni hails Polysmart’s $60 million recycling plant",
+"The Guardian Nigeria News",
+"-",
+"noto"
+],
+[
+"2026-10-26",
+"Polysmart to commission Africa’s largest food-grade rPET plant October 29",
+"The Guardian Nigeria News",
+"P",
+"noto"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "heraldgoa.in",
+"hl": "en-IN",
+"gl": "IN",
+"google": "ok",
+"g_voci": 20,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "hotspawn.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 15,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ideal-investisseur.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 7,
+"g_titoli": [
+[
+"2026-11-27",
+"Carbios met fin à son partenariat avec Wankai, les banques prêtes à financer Longlaville",
+"Idéal Investisseur",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "indenpharma.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 415",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "insideretail.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 20,
+"i_titoli": []
+},
+{
+"q": "jsm.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 9,
+"i_titoli": []
+},
+{
+"q": "kestrel-vision.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "kronesrecycling.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "latribune.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "lindner-washtech.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 415",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "machinepoint.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [
+[
+"2026-11-03",
+"KHS Plasmax 12Dkhs plasmax 12d 2009 coating machine deposits glass on the inside of a pet bottle to achieve barrier properties of 2009 used",
+"MachinePoint",
+"-",
+"nuovo"
+],
+[
+"2026-10-14",
+"Used SACMI CCM32MB of 2015 for sale",
+"MachinePoint",
+"-",
+"nuovo"
+],
+[
+"2026-10-05",
+"Used SIPA SFL 4/4 of 2014 for sale",
+"MachinePoint",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "matrixbottling.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "metissue.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [
+[
+"2026-12-23",
+"Indorama Ventures to Acquire Full Ownership of HIAM, Strengthen US Nonwovens Operations",
+"METissue",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mirror.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "msmeafricaonline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "nestle.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "newsbreak.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-27",
+"Donald Trump’s DOJ Moves to Sideline Judge Scrutinizing His Pet Projects",
+"NewsBreak: Local News & Alerts",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "nordpal.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "othalo.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "packagingnews.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 6,
+"g_titoli": [
+[
+"2026-11-05",
+"Amcor posts 7% sales growth as volumes strengthen",
+"PKN Packaging News",
+"-",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "paradepets.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "petfoodprocessing.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pirg.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "plastisud.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "premiumwaters.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "propet.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "raceecochain.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": [
+[
+"2026-12-18",
+"rPET Granules Explained: How Recycled PET Is Made and Used",
+"",
+"P",
+"nuovo"
+],
+[
+"2026-12-04",
+"PET Bottle Scrap Price per Kg in India: Factors Affecting Market Rates",
+"",
+"P",
+"nuovo"
+],
+[
+"2026-12-02",
+"PET Waste Supply for Recyclers: How to Secure Consistent, Audited Feedstock",
+"",
+"P",
+"nuovo"
+],
+[
+"2026-11-28",
+"Recycled PET Bags: How Used Plastic Bottles Become Eco-Friendly Bags for Brands",
+"",
+"P",
+"nuovo"
+],
+[
+"2026-11-16",
+"Bottle-to-Bottle Recycling: How Used PET Bottles Become New Packaging",
+"",
+"P",
+"nuovo"
+]
+]
+},
+{
+"q": "republicservices.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [
+[
+"2026-11-22",
+"Industrial Maintenance Technician - A in Indianapolis, Indiana, 46217 | Skilled Trades at Republic Services",
+"Republic Services",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "rfidjournal.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "sanbenedetto.it",
+"hl": "it",
+"gl": "IT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sctimes.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "errore HTTP 402",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "shopping.yahoo.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-03",
+"Husky parents believe this vacuum is a beast for pet hair — it’s still on sale after Black Friday",
+"Yahoo",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "smartcompany.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 13,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "spectrumlocalnews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 93,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sudouest.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 98,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "svz.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "textiletoday.com.bd",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "theengineer.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thenationonlineng.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 7,
+"g_titoli": [
+[
+"2026-11-16",
+"FCMB supports Polysmart with N40 billion as firm commissions 60,000 tonne food-grade rPET plant",
+"The Nation Newspaper",
+"P",
+"noto"
+],
+[
+"2026-10-27",
+"Polysmart to open food-grade rPET recycling plant Oct. 29",
+"The Nation Newspaper",
+"P",
+"noto"
+],
+[
+"2026-10-26",
+"Polysmart to commission Africa’s largest food-grade rPET recycling plant 0ct. 29",
+"The Nation Newspaper",
+"P",
+"noto"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thestreet.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 73,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "tokenpost.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "tribune.com.pk",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 40,
+"g_titoli": [
+[
+"2026-10-17",
+"Govt, MNCs in deadlock over PET bottle ban",
+"The Express Tribune",
+"P",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "uliveto.it",
+"hl": "it",
+"gl": "IT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "varunbeverages.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "walesonline.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "weinton.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "world-grain.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 8,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "zmescience.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 50,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+}
+]
