@@ -1,0 +1,1072 @@
+[
+{
+"q": "ablogtowatch.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "adnews.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 10,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "aldi.es",
+"hl": "es",
+"gl": "ES",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "aplussingapore.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "asahi-kasei.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "autorecyclingworld.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "bbc.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bevindustry.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 9,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bmt.in",
+"hl": "en-IN",
+"gl": "IN",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "buhler.it",
+"hl": "it",
+"gl": "IT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bworldonline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 27,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "caprisun.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "change.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cincinnati.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 402",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cleanaway.in",
+"hl": "en-IN",
+"gl": "IN",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "communitynews.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "cosmeticsbusiness.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 17,
+"g_titoli": [
+[
+"2026-11-12",
+"Toly and Eastman introduce Gemini, a new standard in sustainable luxury packaging",
+"Cosmetics Business",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "dailymail.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "dentsu-ho.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "drinks-intel.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "ecoticias.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 8,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "english.mathrubhumi.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "euwid-recycling.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [
+[
+"2026-11-27",
+"Carbios loses partner for scale-up of its recycling technology in China",
+"EUWID Recycling and Waste Management",
+"-",
+"noto"
+],
+[
+"2026-10-29",
+"Danone pledges changes to recycled-content claims on PET bottles",
+"EUWID Recycling and Waste Management",
+"P",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fimic.it",
+"hl": "it",
+"gl": "IT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "foodandwine.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 65,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "foodtechbiz.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 10,
+"g_titoli": [
+[
+"2026-12-22",
+"Kamson achieves full flexibility with Sidel Aseptic PET solution",
+"FoodTechBiz",
+"P",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "freejobalert.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-29",
+"DSSSB Assistant Superintendent PET Result 2026 Out - Download e-Dossier Shortlist & Cut Off PDF",
+"FreeJobAlert.Com",
+"P",
+"nuovo"
+],
+[
+"2026-12-26",
+"JKSSB Exam Calendar 2027 Out - Download Annual OMR, PET/PST and Skill Test Schedule PDF",
+"FreeJobAlert.Com",
+"P",
+"nuovo"
+],
+[
+"2026-12-24",
+"OSSC CRE PMT PET Exam Date 2027 Out - Check Physical Test Schedule and Admit Card Date",
+"FreeJobAlert.Com",
+"P",
+"nuovo"
+],
+[
+"2026-12-22",
+"BRO LDC PET Date 2026 Out - Download SSC CHSLE 2025 Shortlisted Candidates List PDF",
+"FreeJobAlert.Com",
+"P",
+"nuovo"
+],
+[
+"2026-12-16",
+"TNUSRB Sub-Inspector Revised Provisional Selection List 2026 Out - Download CV, PMT, ET & PET PDF",
+"FreeJobAlert.Com",
+"P",
+"nuovo"
+],
+[
+"2026-12-04",
+"CG Forest Guard Written Exam Candidate List 2026 Out - Download Revised List & PET Ineligible Lists PDF",
+"FreeJobAlert.Com",
+"P",
+"nuovo"
+],
+[
+"2026-12-02",
+"UPSSSC Excise Constable PET Date 2026 Out - Check PST & PET Schedule at upsssc.gov.in",
+"FreeJobAlert.Com",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "gdxl.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "globenewswire.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-11-26",
+"Carbios provides an update on its projects",
+"GlobeNewswire",
+"-",
+"noto"
+],
+[
+"2026-11-23",
+"Alpek Announces Results of Cash Tender Offers for its Outstanding Senior Notes",
+"GlobeNewswire",
+"-",
+"noto"
+],
+[
+"2026-11-16",
+"Alpek Announces Commencement of Cash Tender Offers for up",
+"GlobeNewswire",
+"-",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "gulfnews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-27",
+"Sharjah opens advanced cancer centre with PET/CT scans",
+"Gulf News",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "hertex.ch",
+"hl": "de",
+"gl": "CH",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 1,
+"i_titoli": []
+},
+{
+"q": "hyderabadmail.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 78,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ifeu.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "indiantelevision.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-30",
+"IndusInd Bank appoints Hitesh Chaudhari as VP marketing, head of consumer and market insights",
+"Indian Television Dot Com",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "iom3.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "just-food.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 14,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "kiefer.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "kwwl.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 96,
+"g_titoli": [
+[
+"2026-12-07",
+"Pet of the Week: Meet Perry the Siberian Husky",
+"KWWL",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "legit.ng",
+"hl": "en-NG",
+"gl": "NG",
+"google": "ok",
+"g_voci": 50,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "liverpoolecho.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "maidubai.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mdjonline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "miamiherald.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 37,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "moldintec.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "muzzicycles.com.br",
+"hl": "pt-BR",
+"gl": "BR",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "news.careers360.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [
+[
+"2026-12-15",
+"UPSSSC PET 2026 final answer key out at upsssc.gov.in; check shift-wise PDF",
+"Careers360",
+"P",
+"nuovo"
+],
+[
+"2026-11-02",
+"UPSSSC PET Answer Key 2026 out; check steps to download provisional key, calculate score",
+"Careers360",
+"P",
+"nuovo"
+],
+[
+"2026-10-13",
+"Kolkata police constable result 2026 out; 47,943 candidates shortlisted for PMT, PET",
+"Careers360",
+"P",
+"nuovo"
+],
+[
+"2026-10-12",
+"UPSSSC PET city intimation slip 2026 released at upsssc.gov.in; exam from October 25",
+"Careers360",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "newsweek.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "nutritioninsight.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "otto-systems.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "packamama.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pembinavalleyonline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 9,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pethelpful.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "plantservices.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "polyrecycling.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pressreader.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-26",
+"MERRY AND SAFE: 5 TIPS TO KEEP YOUR PET HEALTHY DURING THE HOLIDAY SEASON",
+"PressReader",
+"P",
+"nuovo"
+],
+[
+"2026-12-21",
+"INMAS opens cyclotron, PET-CT and genomics facilities in Chattogram",
+"PressReader",
+"P",
+"nuovo"
+],
+[
+"2026-11-20",
+"Polysmart Commission­s 60,000-Tonne Food-Grade RPET Plant",
+"PressReader",
+"P",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pttglobal.eu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "rebo.nl",
+"hl": "nl",
+"gl": "NL",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "resourcemedia.eco",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "riviera-maya-news.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "santavittoria.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "serioplast.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sikora.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "snkrdunk.com",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "springwise.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sumitomo-chem.co.jp",
+"hl": "ja",
+"gl": "JP",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "talkingretail.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "thecitizen.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "thegoan.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 19,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "theoceancleanup.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thetakeout.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 13,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "torquenews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "tskg-hd.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [
+[
+"2026-11-26",
+"Japan's first \"Space Brewing Beer Project\" to be fully implemented in the Japanese Experiment Module \"Kibo\" of the International Space Station. — Developing specialized PET bottles",
+"東洋製罐グループホールディングス株式会社",
+"P",
+"nuovo"
+]
+],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "upm.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 8,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "vergemagazine.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 34,
+"g_titoli": [
+[
+"2026-12-14",
+"SEVEN WAYS TO MAKE CHRISTMAS HAPPIER FOR YOUR PETS, ACCORDING TO A PET BEHAVIOUR EXPERT!",
+"Verge Magazine",
+"P",
+"nuovo"
+],
+[
+"2026-11-17",
+"DOGS TRUST REVEALS HALF OF UK DOG OWNERS WOULD GIVE UP THEIR DREAM HOME FOR THEIR PET",
+"Verge Magazine",
+"P",
+"nuovo"
+]
+],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "wastetodaymagazine.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [
+[
+"2026-12-10",
+"Tomra offers modular RVMs",
+"Waste Today -",
+"-",
+"noto"
+],
+[
+"2026-12-07",
+"Stadler identifies regional sorting priorities",
+"Waste Today -",
+"-",
+"nuovo"
+],
+[
+"2026-10-30",
+"Eastman’s US chemical recycling grant restored",
+"Waste Today -",
+"-",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wildplastic.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wpsdlocal6.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 44,
+"g_titoli": [],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+}
+]
