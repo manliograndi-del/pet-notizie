@@ -1,0 +1,318 @@
+[
+{
+"q": "alvinology.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "beck-automation.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 415",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "boldoutline.in",
+"hl": "en-IN",
+"gl": "IN",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "consultancy.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "desmoinesregister.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-02",
+"ASNC Releases New Guideline for Cardiac PET Radiotracers and Protocols",
+"The Des Moines Register",
+"P",
+"nuovo"
+],
+[
+"2026-11-05",
+"Five Reputable PET Preform Manufacturers in China 2026: Advancing Beverage Packaging",
+"The Des Moines Register",
+"P",
+"noto"
+]
+],
+"interna": "errore HTTP 402",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "engineeringnews.co.za",
+"hl": "en-ZA",
+"gl": "ZA",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fillico.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "globalair.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "igus.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ipb.ac.id",
+"hl": "id",
+"gl": "ID",
+"google": "ok",
+"g_voci": 16,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "ky3.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 64,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mgronline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "news-medical.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 60,
+"g_titoli": [
+[
+"2026-12-10",
+"FAPI PET outperforms contrast-enhanced CT in detecting ovarian cancer spread",
+"News-Medical",
+"P",
+"nuovo"
+],
+[
+"2026-12-07",
+"Specialized PET scans reliably track breast cancer spread to the bone",
+"News-Medical",
+"P",
+"nuovo"
+],
+[
+"2026-10-20",
+"New PET imaging approach detects nearly all kidney cancer lesions",
+"News-Medical",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ntcp.nl",
+"hl": "nl",
+"gl": "NL",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "plasteurope.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 36,
+"g_titoli": [
+[
+"2026-12-15",
+"LOOP INDUSTRIES: Tech planning begins for German PET recycling plant / Start-up now targeted for 2031",
+"Plasteurope.com",
+"P",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "privatejetcardcomparisons.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "screenrant.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "streetinsider.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-29",
+"Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
+"StreetInsider",
+"P",
+"nuovo"
+],
+[
+"2026-12-21",
+"Loop Industries Welcomes Canada-India Trade Milestone, Highlights US$146 Million Investment in Gujarat",
+"StreetInsider",
+"-",
+"noto"
+],
+[
+"2026-12-02",
+"Loop Industries signs pre-FEED contract for European PET recycling plant",
+"StreetInsider",
+"P",
+"nuovo"
+],
+[
+"2026-11-25",
+"Loop Industries names new interim CEO and raises $5.9M via stock sale",
+"StreetInsider",
+"-",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thermalcare.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "unipack.es",
+"hl": "es",
+"gl": "ES",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "watergen.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wthr.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+}
+]
