@@ -1,131 +1,131 @@
 # nomi ricavati dall'archivio di PETplanet 2021-2026 | espressione | c chiaro, a ambiguo | edizioni | ricerche
-Gneuss|Gneu(ss|ß)|c|en-US:US,de:DE|"Gneuss" PET;;"Gneuss" rPET OR recycling
-Intravis|INTRAVIS|c|en-US:US,de:DE|"Intravis" preform OR PET OR bottle
-Boretech|Bo-?Re-?Tech|c|en-US:US,zh-TW:TW|"Boretech" PET;;寶綠特
-PET Technologies|PET Technologies|c|en-US:US,uk:UA|"PET Technologies" blow OR preform
-MHT|\bMHT\b|a|en-US:US,de:DE|"MHT" preform mold OR mould;;"MHT Mold" Hochheim
-Tomra|TOMRA|c|en-US:US,de:DE|"Tomra" PET flakes OR bottles
-Avient ColorMatrix|Avient|c|en-US:US|"Avient" PET;;"ColorMatrix" PET
-NGR|\bNGR\b|Next Generation Recycling|a|en-US:US,de:AT|"Next Generation Recycling" PET
-Sesotec|Sesotec|c|en-US:US,de:DE|"Sesotec" PET OR recycling
-Corvaglia|Corvaglia|c|en-US:US,de:CH|"Corvaglia" caps OR closures OR Verschlüsse
-Sorema|Sorema|c|en-US:US,it:IT|"Sorema" PET OR recycling OR riciclo
-Polymetrix|Polymetrix|c|en-US:US,zh-CN:CN|"Polymetrix" PET;;"Polymetrix" rPET;;三联虹普 聚酯 OR rPET
-Repi|\bRepi\b|a|en-US:US,it:IT|"Repi" PET additives OR colours;;"Repi" additivi PET
-Sukano|Sukano|c|en-US:US,de:CH|"Sukano" PET
-Origin Materials|Origin Materials|c|en-US:US|"Origin Materials" PET caps
-Agr International|\bAgr\b|a|en-US:US|"Agr International" bottle OR preform
-Herbold|Herbold|c|en-US:US,de:DE|"Herbold" PET OR washing OR Waschanlage
-Petcore Europe|Petcore|c|en-GB:GB|"Petcore Europe"
-Plastics Recyclers Europe|Plastics Recyclers Europe|c|en-GB:GB|"Plastics Recyclers Europe" PET
-RecyClass|RecyClass|c|en-GB:GB|"RecyClass" PET
-UNESDA|UNESDA|c|en-GB:GB|"UNESDA" PET OR rPET
-Natural Mineral Waters Europe|Natural Mineral Waters Europe|c|en-GB:GB|"Natural Mineral Waters Europe"
-Recoup|\bRECOUP\b|a|en-GB:GB|"Recoup" plastic bottles recycling
-NAPCOR|NAPCOR|c|en-US:US|"NAPCOR" PET
-APR|Association of Plastic Recyclers|c|en-US:US|"Association of Plastic Recyclers" PET
-Ameripen IBWA PMMI|Ameripen|IBWA|PMMI|c|en-US:US|"Ameripen" OR "IBWA" PET bottle;;"PMMI" PET bottle
-ABIPET|Abipet|c|pt-BR:BR|"Abipet"
-PAGEV|PAGEV|c|tr:TR|"PAGEV" PET
-Petco Africa|\bPETCO\b|a|en-ZA:ZA,en-KE:KE|"PETCO" PET bottles recycling
-GS4Plastic Eunomia|Eunomia|c|en-GB:GB|"Eunomia" PET bottles OR rPET
-nova-Institut ifeu|nova-Instit|ifeu|c|en-GB:GB,de:DE|"nova-Institute" PET OR PEF;;"ifeu" PET-Flasche OR Ökobilanz
-Forum Rezyklat cyclos|Forum Rezyklat|cyclos|c|de:DE|"Forum Rezyklat" PET;;"cyclos-HTP" PET
-Interzero|Interzero|c|de:DE,en-GB:GB|"Interzero" PET OR Kunststoff
-Veolia PET|Veolia|c|de:DE,sv:SE,de:CH,fr:FR|"Veolia" PET
-Systemiq|Systemiq|c|en-GB:GB|"Systemiq" PET OR polyester
-Circularix|Circularix|c|en-US:US|"Circularix" PET
-Evergreen Recycling|Evergreen|a|en-US:US|"Evergreen" rPET OR "PET recycling" Clyde OR Riverside
-rPlanet Earth CarbonLite|rPlanet|CarbonLite|c|en-US:US|"rPlanet Earth";;"CarbonLite" PET
-Republic Services Blue Polymers|Republic Services|Blue Polymers|c|en-US:US|"Republic Services" PET polymer center OR flake
-Niagara Bottling|Niagara Bottling|c|en-US:US|"Niagara Bottling" plant OR PET
-Ice River Blue Mountain|Ice River|Blue Mountain Plastics|c|en-CA:CA|"Ice River" PET OR recycling OR plastic
-Corpus Christi Polymers|Corpus Christi Polymers|c|en-US:US|"Corpus Christi Polymers"
-Circular Plastics Australia|Circular Plastics Australia|c|en-AU:AU|"Circular Plastics Australia" PET
-Cleanaway|Cleanaway|c|en-AU:AU|"Cleanaway" PET
-EcoBlue|EcoBlue|c|en-US:TH,th:TH|"EcoBlue" rPET OR recycling
-Envicco PTTGC|ENVICCO|PTT Global Chemical|c|en-US:TH,th:TH|"Envicco" rPET;;"Envicco"
-PETValue Philippines|PET ?Value|c|en-PH:PH|"PETValue" Philippines OR Cavite
-Amandina Bumi Nusantara|Amandina|c|id:ID,en-ID:ID|"Amandina Bumi Nusantara"
-Ngoc Nghia|Ngọc Nghĩa|Ngoc Nghia|c|vi:VN|"Nhựa Ngọc Nghĩa"
-VietCycle|VietCycle|c|vi:VN|"VietCycle" nhựa
-Magpet Polymers|Magpet|c|en-IN:IN|"Magpet"
-Chemco|Chemco|c|en-IN:IN|"Chemco" PET OR preforms OR recycling
-Ganesha Ecopet|Ganesha Eco|c|en-IN:IN,hi:IN|"Ganesha Ecosphere" rPET;;"Ganesha Ecopet"
-Hitesh Plastics|Hitesh Plastics|c|en-IN:IN|"Hitesh Plastics"
-Race Eco Chain|Race Eco|c|en-IN:IN|"Race Eco Chain" PET
-Varun Beverages|Varun Beverages|c|en-IN:IN|"Varun Beverages" PET recycling OR preform OR backward
-LNJ GreenPET|LNJ Green|c|en-IN:IN|"LNJ GreenPET"
-Ester Industries|Ester Industries|c|en-IN:IN|"Ester Industries" PET OR Loop
-BariQ|\bBariQ\b|c|en-US:EG,ar:EG|"BariQ" PET OR recycling;;"بريق" تدوير بلاستيك
-Bee'ah|BEEAH|c|en-AE:AE|"Beeah" PET OR rPET
-Agthia|Agthia|c|en-AE:AE|"Agthia" rPET OR PET
-DGrade Repeet|DGrade|Repeet|c|en-AE:AE|"DGrade" PET;;"Repeet" PET
-Sarooj Oman|Sarooj|c|en-US:OM|"Sarooj" PET OR water bottles
-Omniya PET|Omniya|a|ar:SA,en-US:SA|"Omniya" PET recycling
-Mohinani Polytank|Mohinani|Polytank|Sonnex|c|en-GH:GH,en-NG:NG|"Mohinani" PET;;"Polytank" OR "Sonnex Packaging" PET
-Coca-Cola Beverages Africa|Coca-Cola Beverages Africa|c|en-ZA:ZA,en-KE:KE|"Coca-Cola Beverages Africa" PET OR preform OR recycling
-PetStar|PetStar|c|es-419:MX|"PetStar" reciclaje
-Arca Continental|Arca Continental|c|es-419:MX,es-419:EC|"Arca Continental" PET OR reciclado
-Coca-Cola Andina Re-Ciclar|Re-Ciclar|Embonor|c|es-419:CL,es-419:AR|"Re-Ciclar" planta PET;;"Embonor" PET
-CPC Cilpen|Cilpen|Commercial Plastics|c|en-US:US,en-NG:NG|"Cilpen";;"Commercial Plastics" PET preforms
-Plan Vale Uruguay|Plan Vale|CIEMSA|c|es-419:UY|"Plan Vale" envases
-Ecoiberia|Ecoib[eé]ria|c|pt-PT:PT|"Ecoibéria" PET
-Sulayr|Sulayr|c|es:ES|"Sulayr" PET
-Enviroo|Enviroo|c|en-GB:GB|"Enviroo" PET
-Viridor PET|Viridor|c|en-GB:GB|"Viridor" PET
-Faerch Cirrec|F[aæ]e?rch|Cirrec|c|nl:NL,da:DK,en-GB:GB|"Cirrec" PET;;"Faerch" PET
-4PET HVC NL|4PET|c|nl:NL|"4PET" recycling
-Umincorp|Umincorp|c|nl:NL|"Umincorp"
-Svensk Plastatervinning|Svensk Plaståtervinning|c|sv:SE|"Svensk Plaståtervinning"
-Returpack Pantamera|Returpack|Pantamera|c|sv:SE|"Returpack" PET
-Dansk Retursystem|Dansk Retursystem|c|da:DK|"Dansk Retursystem" plast OR PET
-Infinitum Norge|Infinitum|a|no:NO|"Infinitum" pant plastflasker
-PET to PET Osterreich|PET to PET|PET-to-PET|c|de:AT|"PET to PET" Müllendorf
-PolyRecycling Schweiz|Poly ?Recycling|c|de:CH|"PET-Recycling Schweiz";;"Poly Recycling" Bilten OR Frauenfeld
-Reiling|Reiling|a|de:DE|"Reiling" PET Recycling
-Romei GDB|Genossenschaft Deutscher Brunnen|c|de:DE|"Genossenschaft Deutscher Brunnen" PET
-Aloxe|Aloxe|c|fr:FR|"Aloxe" PET
-Valorplast|Valorplast|c|fr:FR|"Valorplast" PET
-Indaver Schroll|Schroll|a|fr:FR|"Schroll" recyclage plastique PET
-Gr3n|gr3n|c|en-GB:GB,it:IT,es:ES|"gr3n" PET
-DePoly|DePoly|c|en-GB:GB,fr:CH|"DePoly" PET
-Ioniqa Koch|Ioniqa|c|en-GB:GB,nl:NL|"Ioniqa" PET
-JEPLAN|JEPLAN|c|ja:JP,en-US:US|"JEPLAN" PET;;ジェプラン PET
-Samsara Eco|Samsara Eco|c|en-AU:AU|"Samsara Eco"
-SK chemicals Axens|SK ?chemicals|Axens|c|en-US:US,ko:KR|"SK chemicals" recycling PET;;"Axens" PET Rewind
-Avantium|Avantium|c|nl:NL|"Avantium" PEF
-Suntory|Suntory|c|en-GB:GB,ja:JP|"Suntory" PET preform OR bottle;;サントリー プリフォーム
-Yoshino Toyo Seikan|吉野工業所|東洋製罐|北海製罐|c|ja:JP|吉野工業所 ペットボトル;;東洋製罐 ペットボトル
-DNP Utsumi|大日本印刷|DNP|c|ja:JP|DNP PETボトル 無菌充填
-GDXL Himile China molds|広州达意隆|达意隆|星联|c|zh-CN:CN|星联 瓶坯模具;;瓶坯 模具 OR 注塑机;;食品级 再生PET OR rPET
-Wahaha Nongfu|娃哈哈|农夫山泉|c|zh-CN:CN|娃哈哈 OR 农夫山泉 瓶坯 OR rPET
-Cypet|Cypet|c|en-GB:GB,el:CY|"Cypet"
-Pegaso SIAPI SMI|SIAPI|Pegaso|a|it:IT|"Siapi" soffiaggio PET;;"Pegaso Industries" PET
-Moretto Piovan|Moretto|Piovan|a|it:IT,en-US:US|"Moretto" PET essiccazione OR drying;;"Piovan" PET
-Amut|\bAmut\b|a|it:IT,en-US:US|"Amut" PET washing OR riciclo
-Maag Buhler|\bMaag\b|a|en-US:US|"Maag" PET pelletizing OR recycling
-Coperion|Coperion|c|en-US:US,de:DE|"Coperion" PET recycling
-Stadler Unisensor|Unisensor|\bStadler\b|a|de:DE,en-GB:GB|"Unisensor" PET;;"Stadler" sorting PET plant
-BMT Side PTI|\bPTI\b|a|en-US:US|"Plastic Technologies" PET preform;;"PTI" PET bottle OR preform
-StackTeck Niigon|StackTeck|Niigon|c|en-CA:CA|"StackTeck";;"Niigon"
-Petka mould Turkey|Petka|c|tr:TR|"Petka Kalıp";;"Petka" preform
-Has Plastik|Has Plastik|c|tr:TR|"Has Plastik"
-Holland Colours|Holland Colours|c|nl:NL,en-GB:GB|"Holland Colours"
-Cold Jet Plasmatreat|Plasmatreat|c|en-US:US,de:DE|"Plasmatreat" PET
-Uhde Inventa-Fischer|Inventa-Fischer|c|en-US:US,de:DE,zh-CN:CN|"Uhde Inventa-Fischer"
-Oerlikon BB Engineering|BB Engineering|Oerlikon|c|en-US:US,de:DE|"BB Engineering" PET;;"Oerlikon" PET recycling
-Sumitomo Demag|Sumitomo|c|en-US:US,de:DE|"Sumitomo (SHI) Demag" PET
-MAS Bandera Reifenhauser|Reifenhäuser|\bMAS\b|a|de:DE|"Reifenhäuser" PET;;"MAS" Extruder PET
-AMP WeSort Recycleye Greyparrot|AMP Robotics|WeSort|Recycleye|c|en-US:US,de:DE|"AMP Robotics" PET;;"Recycleye" PET;;"WeSort" PET
-PureCycle Milliken|Milliken|c|en-US:US|"Milliken" PET
-Penn Color|Penn Color|c|en-US:US|"Penn Color" PET
-Pact Asahi Beverages|Asahi|a|en-AU:AU|"Asahi Beverages" PET OR rPET
-San Benedetto Ferrarelle|Ferrarelle|c|it:IT|"Ferrarelle" PET Presenzano OR rPET
-Eckes Voslauer|V[öo]slauer|Eckes|c|de:AT,de:DE|"Vöslauer" PET;;"Eckes-Granini" PET OR rPET
-Pramia Hartwall|Pramia|c|fi:FI|"Pramia Plastic";;"Palpa" muovipullo
-Closure legislation Bericap UnitedCaps|BERICAP|United Caps|c|en-GB:GB,de:DE,fr:FR|"Bericap" PET OR closure;;"United Caps" closure
-Packamama Paboco|Packamama|Paboco|c|en-GB:GB|"Packamama" rPET;;"Paboco"
-IonKraft Magnomer|IonKraft|Magnomer|c|en-GB:GB,de:DE|"IonKraft";;"Magnomer" PET
-Sustainea Braskem Novozymes|Sustainea|c|pt-BR:BR,en-US:US|"Sustainea" MEG
-Bantam Circular PET|Bantam Materials|c|en-US:US|"Bantam Materials" PET
+Gneuss	Gneu(ss|ß)	c	en-US:US,de:DE	"Gneuss" PET;;"Gneuss" rPET OR recycling
+Intravis	INTRAVIS	c	en-US:US,de:DE	"Intravis" preform OR PET OR bottle
+Boretech	Bo-?Re-?Tech	c	en-US:US,zh-TW:TW	"Boretech" PET;;寶綠特
+PET Technologies	PET Technologies	c	en-US:US,uk:UA	"PET Technologies" blow OR preform
+MHT	\bMHT\b	a	en-US:US,de:DE	"MHT" preform mold OR mould;;"MHT Mold" Hochheim
+Tomra	TOMRA	c	en-US:US,de:DE	"Tomra" PET flakes OR bottles
+Avient ColorMatrix	Avient	c	en-US:US	"Avient" PET;;"ColorMatrix" PET
+NGR	\bNGR\b|Next Generation Recycling	a	en-US:US,de:AT	"Next Generation Recycling" PET
+Sesotec	Sesotec	c	en-US:US,de:DE	"Sesotec" PET OR recycling
+Corvaglia	Corvaglia	c	en-US:US,de:CH	"Corvaglia" caps OR closures OR Verschlüsse
+Sorema	Sorema	c	en-US:US,it:IT	"Sorema" PET OR recycling OR riciclo
+Polymetrix	Polymetrix	c	en-US:US,zh-CN:CN	"Polymetrix" PET;;"Polymetrix" rPET;;三联虹普 聚酯 OR rPET
+Repi	\bRepi\b	a	en-US:US,it:IT	"Repi" PET additives OR colours;;"Repi" additivi PET
+Sukano	Sukano	c	en-US:US,de:CH	"Sukano" PET
+Origin Materials	Origin Materials	c	en-US:US	"Origin Materials" PET caps
+Agr International	\bAgr\b	a	en-US:US	"Agr International" bottle OR preform
+Herbold	Herbold	c	en-US:US,de:DE	"Herbold" PET OR washing OR Waschanlage
+Petcore Europe	Petcore	c	en-GB:GB	"Petcore Europe"
+Plastics Recyclers Europe	Plastics Recyclers Europe	c	en-GB:GB	"Plastics Recyclers Europe" PET
+RecyClass	RecyClass	c	en-GB:GB	"RecyClass" PET
+UNESDA	UNESDA	c	en-GB:GB	"UNESDA" PET OR rPET
+Natural Mineral Waters Europe	Natural Mineral Waters Europe	c	en-GB:GB	"Natural Mineral Waters Europe"
+Recoup	\bRECOUP\b	a	en-GB:GB	"Recoup" plastic bottles recycling
+NAPCOR	NAPCOR	c	en-US:US	"NAPCOR" PET
+APR	Association of Plastic Recyclers	c	en-US:US	"Association of Plastic Recyclers" PET
+Ameripen IBWA PMMI	Ameripen|IBWA|PMMI	c	en-US:US	"Ameripen" OR "IBWA" PET bottle;;"PMMI" PET bottle
+ABIPET	Abipet	c	pt-BR:BR	"Abipet"
+PAGEV	PAGEV	c	tr:TR	"PAGEV" PET
+Petco Africa	\bPETCO\b	a	en-ZA:ZA,en-KE:KE	"PETCO" PET bottles recycling
+GS4Plastic Eunomia	Eunomia	c	en-GB:GB	"Eunomia" PET bottles OR rPET
+nova-Institut ifeu	nova-Instit|ifeu	c	en-GB:GB,de:DE	"nova-Institute" PET OR PEF;;"ifeu" PET-Flasche OR Ökobilanz
+Forum Rezyklat cyclos	Forum Rezyklat|cyclos	c	de:DE	"Forum Rezyklat" PET;;"cyclos-HTP" PET
+Interzero	Interzero	c	de:DE,en-GB:GB	"Interzero" PET OR Kunststoff
+Veolia PET	Veolia	c	de:DE,sv:SE,de:CH,fr:FR	"Veolia" PET
+Systemiq	Systemiq	c	en-GB:GB	"Systemiq" PET OR polyester
+Circularix	Circularix	c	en-US:US	"Circularix" PET
+Evergreen Recycling	Evergreen	a	en-US:US	"Evergreen" rPET OR "PET recycling" Clyde OR Riverside
+rPlanet Earth CarbonLite	rPlanet|CarbonLite	c	en-US:US	"rPlanet Earth";;"CarbonLite" PET
+Republic Services Blue Polymers	Republic Services|Blue Polymers	c	en-US:US	"Republic Services" PET polymer center OR flake
+Niagara Bottling	Niagara Bottling	c	en-US:US	"Niagara Bottling" plant OR PET
+Ice River Blue Mountain	Ice River|Blue Mountain Plastics	c	en-CA:CA	"Ice River" PET OR recycling OR plastic
+Corpus Christi Polymers	Corpus Christi Polymers	c	en-US:US	"Corpus Christi Polymers"
+Circular Plastics Australia	Circular Plastics Australia	c	en-AU:AU	"Circular Plastics Australia" PET
+Cleanaway	Cleanaway	c	en-AU:AU	"Cleanaway" PET
+EcoBlue	EcoBlue	c	en-US:TH,th:TH	"EcoBlue" rPET OR recycling
+Envicco PTTGC	ENVICCO|PTT Global Chemical	c	en-US:TH,th:TH	"Envicco" rPET;;"Envicco"
+PETValue Philippines	PET ?Value	c	en-PH:PH	"PETValue" Philippines OR Cavite
+Amandina Bumi Nusantara	Amandina	c	id:ID,en-ID:ID	"Amandina Bumi Nusantara"
+Ngoc Nghia	Ngọc Nghĩa|Ngoc Nghia	c	vi:VN	"Nhựa Ngọc Nghĩa"
+VietCycle	VietCycle	c	vi:VN	"VietCycle" nhựa
+Magpet Polymers	Magpet	c	en-IN:IN	"Magpet"
+Chemco	Chemco	c	en-IN:IN	"Chemco" PET OR preforms OR recycling
+Ganesha Ecopet	Ganesha Eco	c	en-IN:IN,hi:IN	"Ganesha Ecosphere" rPET;;"Ganesha Ecopet"
+Hitesh Plastics	Hitesh Plastics	c	en-IN:IN	"Hitesh Plastics"
+Race Eco Chain	Race Eco	c	en-IN:IN	"Race Eco Chain" PET
+Varun Beverages	Varun Beverages	c	en-IN:IN	"Varun Beverages" PET recycling OR preform OR backward
+LNJ GreenPET	LNJ Green	c	en-IN:IN	"LNJ GreenPET"
+Ester Industries	Ester Industries	c	en-IN:IN	"Ester Industries" PET OR Loop
+BariQ	\bBariQ\b	c	en-US:EG,ar:EG	"BariQ" PET OR recycling;;"بريق" تدوير بلاستيك
+Bee'ah	BEEAH	c	en-AE:AE	"Beeah" PET OR rPET
+Agthia	Agthia	c	en-AE:AE	"Agthia" rPET OR PET
+DGrade Repeet	DGrade|Repeet	c	en-AE:AE	"DGrade" PET;;"Repeet" PET
+Sarooj Oman	Sarooj	c	en-US:OM	"Sarooj" PET OR water bottles
+Omniya PET	Omniya	a	ar:SA,en-US:SA	"Omniya" PET recycling
+Mohinani Polytank	Mohinani|Polytank|Sonnex	c	en-GH:GH,en-NG:NG	"Mohinani" PET;;"Polytank" OR "Sonnex Packaging" PET
+Coca-Cola Beverages Africa	Coca-Cola Beverages Africa	c	en-ZA:ZA,en-KE:KE	"Coca-Cola Beverages Africa" PET OR preform OR recycling
+PetStar	PetStar	c	es-419:MX	"PetStar" reciclaje
+Arca Continental	Arca Continental	c	es-419:MX,es-419:EC	"Arca Continental" PET OR reciclado
+Coca-Cola Andina Re-Ciclar	Re-Ciclar|Embonor	c	es-419:CL,es-419:AR	"Re-Ciclar" planta PET;;"Embonor" PET
+CPC Cilpen	Cilpen|Commercial Plastics	c	en-US:US,en-NG:NG	"Cilpen";;"Commercial Plastics" PET preforms
+Plan Vale Uruguay	Plan Vale|CIEMSA	c	es-419:UY	"Plan Vale" envases
+Ecoiberia	Ecoib[eé]ria	c	pt-PT:PT	"Ecoibéria" PET
+Sulayr	Sulayr	c	es:ES	"Sulayr" PET
+Enviroo	Enviroo	c	en-GB:GB	"Enviroo" PET
+Viridor PET	Viridor	c	en-GB:GB	"Viridor" PET
+Faerch Cirrec	F[aæ]e?rch|Cirrec	c	nl:NL,da:DK,en-GB:GB	"Cirrec" PET;;"Faerch" PET
+4PET HVC NL	4PET	c	nl:NL	"4PET" recycling
+Umincorp	Umincorp	c	nl:NL	"Umincorp"
+Svensk Plastatervinning	Svensk Plaståtervinning	c	sv:SE	"Svensk Plaståtervinning"
+Returpack Pantamera	Returpack|Pantamera	c	sv:SE	"Returpack" PET
+Dansk Retursystem	Dansk Retursystem	c	da:DK	"Dansk Retursystem" plast OR PET
+Infinitum Norge	Infinitum	a	no:NO	"Infinitum" pant plastflasker
+PET to PET Osterreich	PET to PET|PET-to-PET	c	de:AT	"PET to PET" Müllendorf
+PolyRecycling Schweiz	Poly ?Recycling	c	de:CH	"PET-Recycling Schweiz";;"Poly Recycling" Bilten OR Frauenfeld
+Reiling	Reiling	a	de:DE	"Reiling" PET Recycling
+Romei GDB	Genossenschaft Deutscher Brunnen	c	de:DE	"Genossenschaft Deutscher Brunnen" PET
+Aloxe	Aloxe	c	fr:FR	"Aloxe" PET
+Valorplast	Valorplast	c	fr:FR	"Valorplast" PET
+Indaver Schroll	Schroll	a	fr:FR	"Schroll" recyclage plastique PET
+Gr3n	gr3n	c	en-GB:GB,it:IT,es:ES	"gr3n" PET
+DePoly	DePoly	c	en-GB:GB,fr:CH	"DePoly" PET
+Ioniqa Koch	Ioniqa	c	en-GB:GB,nl:NL	"Ioniqa" PET
+JEPLAN	JEPLAN	c	ja:JP,en-US:US	"JEPLAN" PET;;ジェプラン PET
+Samsara Eco	Samsara Eco	c	en-AU:AU	"Samsara Eco"
+SK chemicals Axens	SK ?chemicals|Axens	c	en-US:US,ko:KR	"SK chemicals" recycling PET;;"Axens" PET Rewind
+Avantium	Avantium	c	nl:NL	"Avantium" PEF
+Suntory	Suntory	c	en-GB:GB,ja:JP	"Suntory" PET preform OR bottle;;サントリー プリフォーム
+Yoshino Toyo Seikan	吉野工業所|東洋製罐|北海製罐	c	ja:JP	吉野工業所 ペットボトル;;東洋製罐 ペットボトル
+DNP Utsumi	大日本印刷|DNP	c	ja:JP	DNP PETボトル 無菌充填
+GDXL Himile China molds	広州达意隆|达意隆|星联	c	zh-CN:CN	星联 瓶坯模具;;瓶坯 模具 OR 注塑机;;食品级 再生PET OR rPET
+Wahaha Nongfu	娃哈哈|农夫山泉	c	zh-CN:CN	娃哈哈 OR 农夫山泉 瓶坯 OR rPET
+Cypet	Cypet	c	en-GB:GB,el:CY	"Cypet"
+Pegaso SIAPI SMI	SIAPI|Pegaso	a	it:IT	"Siapi" soffiaggio PET;;"Pegaso Industries" PET
+Moretto Piovan	Moretto|Piovan	a	it:IT,en-US:US	"Moretto" PET essiccazione OR drying;;"Piovan" PET
+Amut	\bAmut\b	a	it:IT,en-US:US	"Amut" PET washing OR riciclo
+Maag Buhler	\bMaag\b	a	en-US:US	"Maag" PET pelletizing OR recycling
+Coperion	Coperion	c	en-US:US,de:DE	"Coperion" PET recycling
+Stadler Unisensor	Unisensor|\bStadler\b	a	de:DE,en-GB:GB	"Unisensor" PET;;"Stadler" sorting PET plant
+BMT Side PTI	\bPTI\b	a	en-US:US	"Plastic Technologies" PET preform;;"PTI" PET bottle OR preform
+StackTeck Niigon	StackTeck|Niigon	c	en-CA:CA	"StackTeck";;"Niigon"
+Petka mould Turkey	Petka	c	tr:TR	"Petka Kalıp";;"Petka" preform
+Has Plastik	Has Plastik	c	tr:TR	"Has Plastik"
+Holland Colours	Holland Colours	c	nl:NL,en-GB:GB	"Holland Colours"
+Cold Jet Plasmatreat	Plasmatreat	c	en-US:US,de:DE	"Plasmatreat" PET
+Uhde Inventa-Fischer	Inventa-Fischer	c	en-US:US,de:DE,zh-CN:CN	"Uhde Inventa-Fischer"
+Oerlikon BB Engineering	BB Engineering|Oerlikon	c	en-US:US,de:DE	"BB Engineering" PET;;"Oerlikon" PET recycling
+Sumitomo Demag	Sumitomo	c	en-US:US,de:DE	"Sumitomo (SHI) Demag" PET
+MAS Bandera Reifenhauser	Reifenhäuser|\bMAS\b	a	de:DE	"Reifenhäuser" PET;;"MAS" Extruder PET
+AMP WeSort Recycleye Greyparrot	AMP Robotics|WeSort|Recycleye	c	en-US:US,de:DE	"AMP Robotics" PET;;"Recycleye" PET;;"WeSort" PET
+PureCycle Milliken	Milliken	c	en-US:US	"Milliken" PET
+Penn Color	Penn Color	c	en-US:US	"Penn Color" PET
+Pact Asahi Beverages	Asahi	a	en-AU:AU	"Asahi Beverages" PET OR rPET
+San Benedetto Ferrarelle	Ferrarelle	c	it:IT	"Ferrarelle" PET Presenzano OR rPET
+Eckes Voslauer	V[öo]slauer|Eckes	c	de:AT,de:DE	"Vöslauer" PET;;"Eckes-Granini" PET OR rPET
+Pramia Hartwall	Pramia	c	fi:FI	"Pramia Plastic";;"Palpa" muovipullo
+Closure legislation Bericap UnitedCaps	BERICAP|United Caps	c	en-GB:GB,de:DE,fr:FR	"Bericap" PET OR closure;;"United Caps" closure
+Packamama Paboco	Packamama|Paboco	c	en-GB:GB	"Packamama" rPET;;"Paboco"
+IonKraft Magnomer	IonKraft|Magnomer	c	en-GB:GB,de:DE	"IonKraft";;"Magnomer" PET
+Sustainea Braskem Novozymes	Sustainea	c	pt-BR:BR,en-US:US	"Sustainea" MEG
+Bantam Circular PET	Bantam Materials	c	en-US:US	"Bantam Materials" PET

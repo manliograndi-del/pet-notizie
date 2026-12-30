@@ -41,6 +41,8 @@ for p in ('pesca.json', 'ditte.json'):
     for x in json.load(open(os.path.join(D, p), encoding='utf-8'))['siti']: NOTI[base(x['dominio'])].add('uscito il 23')
 for r in leggif('fonti/ricerca-interna.csv'): NOTI[base(nd(r['dominio']))].add('ricerca interna attiva')
 AMI = [(n, rx, ch, hl, gl, q, w) for n, rx, ch, ed, qq in DITTE for hl, gl in ed for q in qq for w in (' when:1y', '')]
+PARTE = sys.argv[2]
+AMI = [] if PARTE == 'siti' else AMI[int(PARTE)::3]
 print('ami', len(AMI), flush=True)
 def apri(u, giri=2, pausa=40):
     e = ''
@@ -118,7 +120,7 @@ def prova(b):
     vv = [y for y in v if y['d'] and P2.search(y['t'] + ' ' + y['s'])]
     if v: r.update(interna=len(v), interna_pet_90g=[(y['d'].date().isoformat(), y['t']) for y in vv if y['d'] > Q90][:8], interna_pet=len(vv))
     return r
-PROPRI = [x.lower() for x in open(os.path.join(D, 'petplanet-siti.txt'), encoding='utf-8').read().split()]
+PROPRI = [x.lower() for x in open(os.path.join(D, 'petplanet-siti.txt'), encoding='utf-8').read().split()] if PARTE == 'siti' else []
 def proprio(d):
     r = prova(d); r['noto'] = sorted(NOTI.get(base(d), []))
     for q in ('site:%s when:1y' % d,):
@@ -133,10 +135,10 @@ def proprio(d):
     return r
 with ThreadPoolExecutor(6) as ex: PROPRI = list(ex.map(proprio, dict.fromkeys(PROPRI)))
 print('siti propri', len(PROPRI), flush=True)
-with ThreadPoolExecutor(32) as ex: PR = {r['dominio']: r for r in ex.map(prova, [b for b in sorted(S, key=peso, reverse=True) if 'registro' not in NOTI.get(b, ()) and 'ricerca interna attiva' not in NOTI.get(b, ())][:1100])}
+with ThreadPoolExecutor(32) as ex: PR = {r['dominio']: r for r in ex.map(prova, [b for b in sorted(S, key=peso, reverse=True) if 'registro' not in NOTI.get(b, ()) and 'ricerca interna attiva' not in NOTI.get(b, ())][:300])}
 def riga(b):
     x = S[b]; return dict(dominio=b, nome=x['nome'], noto=sorted(NOTI.get(b, [])), peso=round(peso(b), 1), ditte={k: len(v) for k, v in x['ditte'].items()}, titoli_n=len(x['titoli']), titoli=sorted(x['titoli'].values(), reverse=True)[:40], prova=PR.get(b))
 out = dict(giorno=OGGI.isoformat(), diario=diario, propri=PROPRI, siti=[riga(b) for b in sorted(S, key=peso, reverse=True)])
-p = os.path.join(D, 'petplanet.json')
+p = os.path.join(D, 'petplanet-%s.json' % PARTE)
 with open(p, 'w', encoding='utf-8') as f: json.dump(out, f, ensure_ascii=False, indent=0)
 print('scritto', len(json.load(open(p, encoding='utf-8'))['siti']))
