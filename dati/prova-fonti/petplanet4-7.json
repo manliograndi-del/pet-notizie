@@ -1,0 +1,957 @@
+[
+{
+"q": "abcnews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-10-16",
+"Huskydoodle lost during avalanche miraculously found after two days - ABC News",
+"ABC News - Breaking News, Latest News and Videos",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "adgully.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 17,
+"g_titoli": [
+[
+"2026-11-10",
+"Mankind’s PetStar launches ‘Picture 10 Lakh Ki’ campaign to drive pet store engagement",
+"Adgully",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "alcircle.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "apartmenttherapy.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "argaam.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "automotiveworld.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "basf.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "beverage-digest.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bluepolymers.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 9,
+"i_titoli": []
+},
+{
+"q": "brusselstimes.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 14,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "buyfoodwithplastic.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "capecod.gov",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ch.marketscreener.com",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 8,
+"g_titoli": [
+[
+"2026-12-21",
+"Gurit Holding AG schließt Offshore-Vereinbarung mit Windturbinen-OEM zur Lieferung von Balsaflex- und Kerdyn-PET-Kernmaterialien",
+"MarketScreener Schweiz",
+"P",
+"nuovo"
+],
+[
+"2026-11-25",
+"GE HealthCare Technologies bringt Omni 128 cm PET/CT auf den US-Markt",
+"MarketScreener Schweiz",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cilpenglobal.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 7,
+"i_titoli": []
+},
+{
+"q": "clcv.org",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "commondreams.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 11,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "corpoplast.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "daara.co.kr",
+"hl": "ko",
+"gl": "KR",
+"google": "ok",
+"g_voci": 30,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "democrata.es",
+"hl": "es",
+"gl": "ES",
+"google": "ok",
+"g_voci": 35,
+"g_titoli": [
+[
+"2026-12-21",
+"Loop Industries celebra el hito comercial Canadá-India y destaca su inversión de 146 millones USD en Gujarat",
+"Demócrata",
+"-",
+"nuovo"
+],
+[
+"2026-12-07",
+"Técnicas Reunidas diseñará la ingeniería conceptual de una planta de reciclaje químico de PET en Alemania",
+"Demócrata",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "dovgan.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ecopolymers.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 1,
+"i_titoli": []
+},
+{
+"q": "engel.at",
+"hl": "de",
+"gl": "AT",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "europeansting.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 100,
+"i_titoli": []
+},
+{
+"q": "filmfare.com",
+"hl": "pt-BR",
+"gl": "BR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "foodanddrinktechnology.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 14,
+"g_titoli": [
+[
+"2026-12-16",
+"Hybrid beverage filling: KHS and CCI rethink production",
+"Food and Drink Technology",
+"-",
+"nuovo"
+]
+],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "foodprocessing.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 9,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "fraunhofer.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "gcrmag.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "globalcosmeticsnews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "errore HTTP 502",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "gulfcoastnewsnow.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 77,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "herboldmeckesheim.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "htw-molds.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 4,
+"i_titoli": []
+},
+{
+"q": "ifema.es",
+"hl": "es",
+"gl": "ES",
+"google": "ok",
+"g_voci": 6,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "indianexpress.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "intravis.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "just-drinks.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "kiefel.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ksdk.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "lefigaro.fr",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "livemint.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "maguire.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mcgc.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non raggiungibile: URLError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mexicobusiness.news",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 27,
+"g_titoli": [
+[
+"2026-11-17",
+"Recycled PET Nears Price Parity in Mexico",
+"Mexico Business News",
+"P",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mk.co.kr",
+"hl": "ko",
+"gl": "KR",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "mumbrella.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 5,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 20,
+"i_titoli": []
+},
+{
+"q": "news-press.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 34,
+"g_titoli": [],
+"interna": "errore HTTP 402",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "newsinfo.inquirer.net",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "nutraceuticalbusinessreview.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 18,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "otto-hofstetter.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "packagingstrategies.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 42,
+"g_titoli": [
+[
+"2026-12-01",
+"La Casera switches to 100% recycled PET packaging",
+"Packaging Strategies",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "patch.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "petgazette.biz",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 7,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "pix11.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 54,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "polymetrix.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "presse-citron.net",
+"hl": "fr",
+"gl": "FR",
+"google": "ok",
+"g_voci": 10,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "psuconnect.in",
+"hl": "en-IN",
+"gl": "IN",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [
+[
+"2026-11-16",
+"RRB CEN 09/2025 PET Shortlist Out – 7450 Candidates for Level-1 Posts",
+"PSU Connect",
+"P",
+"nuovo"
+]
+],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "rdleverage.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "repurposeglobal.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ricoh.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sandiegouniontribune.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-13",
+"From The Beatles and Beach Boys to Tom Petty and Frank Zappa, 2026 box sets run the gamut",
+"San Diego Union-Tribune",
+"-",
+"nuovo"
+],
+[
+"2026-10-19",
+"Pet of the week: Bouncy young Husky who loves to snuggle",
+"San Diego Union-Tribune",
+"-",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "seqagroup.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "signalhfx.ca",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "smi.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sporked.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 24,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 12,
+"i_titoli": []
+},
+{
+"q": "sukano.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "systemiq.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "thebrakereport.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "theglobeandmail.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-21",
+"Loop Industries Welcomes Canada-India Trade Milestone, Highlights US$146 Million Investment in Gujarat",
+"The Globe and Mail",
+"-",
+"noto"
+],
+[
+"2026-12-18",
+"Carbios Reports Positive EFSA Opinion for CARBIOS Active® Food-Contact Use",
+"The Globe and Mail",
+"-",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thenextweb.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 7,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thesun.ie",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "topclassactions.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 31,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "tsi.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 7,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "unitedcaps.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 404",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "ventureburn.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "wastemanagementreview.com.au",
+"hl": "en-AU",
+"gl": "AU",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "whowhatwhy.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "worldpet.com.br",
+"hl": "pt-BR",
+"gl": "BR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+}
+]
