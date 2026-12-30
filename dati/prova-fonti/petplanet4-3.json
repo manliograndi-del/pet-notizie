@@ -1,0 +1,383 @@
+[
+{
+"q": "abc10.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non raggiungibile: TimeoutError",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "arol.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bleedingcool.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "chosun.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-21",
+"PET scans reveal senescent cells in cancer patient",
+"Chosunbiz",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cullmantribune.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 100,
+"i_titoli": []
+},
+{
+"q": "edexlive.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 8,
+"g_titoli": [
+[
+"2026-10-30",
+"UP schools closed in Noida for PET; rain prompts holidays in Shravasti and Ballia",
+"EdexLive",
+"P",
+"nuovo"
+],
+[
+"2026-10-13",
+"Kolkata police constable result 2026 declared; 47,943 candidates qualify for PMT, PET",
+"EdexLive",
+"P",
+"nuovo"
+],
+[
+"2026-10-12",
+"UPSSSC PET city intimation slip 2026 released at upsssc.gov.in; know how to check exam district",
+"EdexLive",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "eurekalert.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-19",
+"Fig.2. Exclusive, quantitative chemical conversion of polyester (PET) textile waste to raw chemicals (chemical recycling) through catalytic reaction with alcohols.",
+"EurekAlert!",
+"P",
+"nuovo"
+],
+[
+"2026-12-19",
+"Exclusive chemical recycling, upcycling of polyesters, PET bottle, textile waste mixtures",
+"EurekAlert!",
+"P",
+"noto"
+],
+[
+"2026-12-18",
+"PSMA PET/CT associated with improved long-term patient outcomes in prostate cancer patients",
+"EurekAlert!",
+"P",
+"nuovo"
+],
+[
+"2026-12-15",
+"Seeing in color what PET scans miss",
+"EurekAlert!",
+"P",
+"nuovo"
+],
+[
+"2026-11-06",
+"Real-world interpretations of amyloid PET scans demonstrate strong agreement with those of amyloid PET experts",
+"EurekAlert!",
+"P",
+"nuovo"
+],
+[
+"2026-11-02",
+"Open-source software standardizes Tau PET image analysis for neurodegenerative disease research",
+"EurekAlert!",
+"P",
+"nuovo"
+],
+[
+"2026-10-20",
+"New PET imaging approach detects almost all lesions in common form of kidney cancer",
+"EurekAlert!",
+"P",
+"nuovo"
+],
+[
+"2026-10-18",
+"Next-generation total-body PET scanner can produce diagnostic-quality images in as little as one minute",
+"EurekAlert!",
+"P",
+"nuovo"
+],
+[
+"2026-10-14",
+"Brain PET scans help select and monitor patients for new Alzheimer’s drugs",
+"EurekAlert!",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "futurism.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 29,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "haip-solutions.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "interestingengineering.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 22,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "kgns.tv",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "maag.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "naw.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 4,
+"i_titoli": []
+},
+{
+"q": "newswav.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pegasoindustries.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": [
+[
+"2026-11-10",
+"Pegaso Industries sarà presente alla fiera PLASTIMAGEN 2026",
+"",
+"-",
+"nuovo"
+],
+[
+"2026-11-10",
+"Pegaso Industries sarà presente alla fiera PLASTIC & RUBBER 2026",
+"",
+"-",
+"nuovo"
+]
+]
+},
+{
+"q": "portsmouth.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 73,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "resourcewise.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "sportschosun.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thegrocer.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-17",
+"PET plastic: government scraps plans for £200m tariffs",
+"The Grocer",
+"P",
+"noto"
+],
+[
+"2026-12-16",
+"MPs demand explanation over PET tariff plans",
+"The Grocer",
+"P",
+"noto"
+],
+[
+"2026-12-01",
+"Drinks companies hopeful of u-turn on £200m PET tariff plans",
+"The Grocer",
+"P",
+"nuovo"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "triodos-im.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "vilsa.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "wheninmanila.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 19,
+"g_titoli": [
+[
+"2026-11-13",
+"Make Recycling Fun: Enchanted Kingdom Unveils Joint PET Bottle Collection Program",
+"When In Manila",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+}
+]
