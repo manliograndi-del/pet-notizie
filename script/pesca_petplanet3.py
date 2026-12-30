@@ -93,13 +93,21 @@ def novita(n):
 with open(os.path.join(D, 'petplanet3-nomi.tsv'), encoding='utf-8') as f: R = [l.rstrip('\n').split('\t') for l in f][P::T]
 print('nomi', len(R), flush=True)
 def salva(o):
-    with open(os.path.join(D, 'petplanet3-%d.json' % P), 'w', encoding='utf-8') as f: json.dump(o, f, ensure_ascii=False, indent=0)
+    with open(os.path.join(D, 'petplanet3%s-%d.json' % ('' if T == 10 else 'z', P)), 'w', encoding='utf-8') as f: json.dump(o, f, ensure_ascii=False, indent=0)
 def cauto(f, *a):
     try: return f(*a)
     except Exception as e: return ('errore ' + type(e).__name__, [])
-with ThreadPoolExecutor(3) as g, ThreadPoolExecutor(24) as w:
+FINE = time.time() + 240
+g, w = ThreadPoolExecutor(3), ThreadPoolExecutor(24)
+if True:
     fn = [g.submit(cauto, notizie, r) for r in R]; fs = [w.submit(cauto, novita, r[0]) for r in R]
     out = []
     for r, a, b in zip(R, fn, fs):
-        n = a.result(); z = b.result(); out.append(dict(nome=r[0], numeri=int(r[1]), ultimo=r[2], paese=r[3], google=n[0], titoli=n[1], sito=z if isinstance(z, dict) else None))
+        
+        try: n = a.result(timeout=max(1, FINE - time.time()))
+        except Exception: n = ('tempo scaduto', [])
+        try: z = b.result(timeout=max(1, FINE - time.time()))
+        except Exception: z = None
+        out.append(dict(nome=r[0], numeri=int(r[1]), ultimo=r[2], paese=r[3], google=n[0], titoli=n[1], sito=z if isinstance(z, dict) else None))
 salva(out); print('scritti', len(out), 'con sito', sum(bool(x['sito']) for x in out), 'con titoli', sum(bool(x['titoli']) for x in out))
+sys.stdout.flush(); os._exit(0)

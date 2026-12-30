@@ -13,14 +13,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: ['0','1','2','3','4','5','6','7','8','9']
+        parte: ['0','1','2','3','4','5','6','7','8','9','raccolta']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: |
-          python script/pesca_petplanet4.py . ${{ matrix.parte }} 10
+          if [ "${{ matrix.parte }}" = raccolta ]; then python script/prova_raccolta_petplanet.py .; else python script/pesca_petplanet3.py . $((10 * ${{ matrix.parte }} + 9)) 100; python script/pesca_petplanet4.py . ${{ matrix.parte }} 10; fi
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

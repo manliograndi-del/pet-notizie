@@ -29,7 +29,7 @@ AZIENDE = re.compile(r'(Indorama|อินโดรามา|Alpek|Plastipak|ALP
                      r'Polisan|Selenis|\bCaiba\b|Cainoba|Nosoplas|Plastiverd|Greiner[- ]Packaging|\bSGT\b|Axium Packaging|PDG Plastiques|'
                      r'\bDentis\b|Daunia Plast|Nord Pal Plast|Plast Emilia|Puccetti Materie|CGN Preform|Rawoplast|Varioform|'
                      # nomi letti in PETplanet (30 dicembre 2026)
-                     r'GR3N|Gr3n|IonKraft|PET to PET|Niagara Bottling|PAGEV|Plan V(?:ale|ALE)\b|RecyClass|Plastics Recyclers Europe|\bMAS (?:extruder|introduces|standardises|launches))')
+                     r'GR3N|Gr3n|IonKraft|PET to PET|Niagara Bottling|Kl(?:ö|oe)ckner Pentaplast|Koch Technology Solutions|ALBA Tridi|PAGEV|Plan V(?:ale|ALE)\b|RecyClass|Plastics Recyclers Europe|\bMAS (?:extruder|introduces|standardises|launches))')
 # Annunci di compravendita e pubblicità in mezzo alle notizie, sito per sito.
 ANNUNCI = {'plasticker.de': re.compile(r'(^(Suche|Biete|Kaufe|Verkaufe|Mahlgut|Regranulat|Ballenware|GMB#)|geschreddert|\b\d+([.,]\d+)? ?(t|to|kg)\b)', re.I),
            'pet2pet.at': re.compile(r'(\(m,w,d\)|Mitarbeiter:in|Lehrling|Stellen)', re.I),
