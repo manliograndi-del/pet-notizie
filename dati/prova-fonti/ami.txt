@@ -1,0 +1,73 @@
+# lingua hl | paesi | ricerche separate da ;;  (la prima è sempre quella delle preforme)
+en-US|US|"PET preform" OR "PET preforms";;"PET resin" price OR prices;;"PET bottle" OR "PET bottles" plant;;rPET recycling;;"bottle-grade PET" OR "bottle grade PET";;"PET packaging" machine OR line;;"PET recycling" plant
+en-GB|GB|"PET preform" OR "PET preforms";;rPET OR "PET resin";;"PET bottles" recycling OR factory;;"PET packaging"
+en-IN|IN|"PET preform" OR "PET preforms";;"PET resin" OR "PET chips";;"PET bottles" recycling OR plant;;rPET
+en-AU|AU,NZ|"PET preform" OR "PET bottles";;rPET recycling
+en-CA|CA|"PET preform" OR "PET bottles";;rPET recycling
+en-ZA|ZA|"PET preform" OR "PET bottles";;rPET OR "PET recycling"
+en-NG|NG,GH,KE,ET,UG,TZ,ZW,NA|"PET preform" OR "PET preforms";;"PET bottles" recycling OR factory
+en-PK|PK,BD,LK,NP|"PET preform" OR "PET resin";;"PET bottles" recycling OR factory
+en-SG|SG,MY,PH,HK,ID|"PET preform" OR "PET resin";;"PET bottles" OR rPET recycling
+en-AE|AE,SA,EG,IL,LB,QA|"PET preform" OR "PET resin";;"PET bottles" OR rPET recycling
+it|IT,CH|"preforme" PET OR "preforme in PET";;"bottiglie in PET" OR "bottiglie PET";;"resina PET" OR "granulo PET";;rPET OR "PET riciclato";;"imballaggi in PET" OR "vaschette in PET"
+fr|FR,BE,CH,CA,MA,SN|"préformes" PET OR "préforme PET";;"bouteilles en PET" OR "bouteilles PET" usine OR recyclage;;"résine PET" OR rPET OR "PET recyclé";;"emballages en PET" OR "barquettes PET"
+de|DE,AT,CH|"PET-Preforms" OR "PET-Vorformlinge" OR Preformen;;"PET-Flaschen" Recycling OR Werk OR Anlage;;rPET OR "PET-Rezyklat";;"PET-Preise" OR "PET-Granulat";;"PET-Verpackung" OR "PET-Schalen"
+nl|NL,BE|"PET-preforms" OR "PET preforms";;"PET-flessen" recycling OR fabriek;;rPET OR "PET-recycling" OR "PET-schalen"
+es|ES|"preformas de PET" OR "preformas PET";;"botellas de PET" OR "botellas PET" planta OR reciclaje;;"resina PET" OR rPET;;"envases de PET" OR "envases PET"
+es-419|MX,AR,CO,CL,PE,EC,GT,BO,CR,DO,UY,PY,VE|"preformas de PET" OR "preformas PET";;"botellas de PET" OR "botellas PET" planta OR reciclaje;;"resina PET" OR rPET OR "PET reciclado"
+pt-BR|BR|"pré-formas" PET OR "preformas PET";;"garrafas PET" fábrica OR reciclagem;;"resina PET" OR "PET reciclado" OR rPET;;"embalagens PET" OR "embalagem PET"
+pt-PT|PT,AO,MZ|"pré-formas" PET OR "preformas PET";;"garrafas PET" OR "garrafas de PET" OR "PET reciclado"
+ro|RO,MD|"preforme PET";;"sticle PET" OR "PET-uri" fabrică OR reciclare;;rPET OR "ambalaje PET"
+pl|PL|"preformy PET" OR "preform PET";;"butelki PET" OR "butelek PET" recykling OR fabryka;;rPET OR "regranulat PET" OR "granulat PET"
+cs|CZ|"PET preformy" OR "preformy";;"PET lahve" OR "PET lahví" recyklace OR výroba;;rPET OR "PET obaly"
+sk|SK|"PET preformy" OR "predlisky PET";;"PET fľaše" OR "PET fliaš" recyklácia OR výroba
+hu|HU|"PET előforma" OR "PET preform";;"PET-palack" OR "PET palack" újrahasznosítás OR gyár;;rPET
+sl|SI|"PET predoblike" OR "predoblike";;"PET embalaža" OR "plastenke PET"
+hr|HR,BA|"PET predforme" OR "predforme";;"PET ambalaža" OR "PET boce" reciklaža OR tvornica
+sr|RS|"PET predforme" OR "ПЕТ амбалажа";;"PET ambalaža" OR "PET flaše" reciklaža OR fabrika
+bg|BG|"ПЕТ преформи" OR "PET преформи";;"ПЕТ бутилки" OR "PET бутилки" рециклиране OR завод
+el|GR,CY|"προφόρμες PET" OR "προπλάσματα PET";;"φιάλες PET" OR "μπουκάλια PET" ανακύκλωση OR εργοστάσιο;;rPET
+tr|TR|"PET preform" OR "preform üretim";;"PET şişe" geri dönüşüm OR fabrika;;"PET reçine" OR "PET cips" OR rPET
+ru|RU,KZ,BY,UZ|"ПЭТ-преформы" OR "ПЭТ преформ" OR "преформ";;"ПЭТ-бутылки" OR "ПЭТ-бутылок" завод OR переработка;;"ПЭТФ" OR "ПЭТ-гранулят" OR "вторичный ПЭТ";;"ПЭТ-упаковка" OR "ПЭТ-тара"
+uk|UA|"ПЕТ-преформи" OR "ПЕТ преформ";;"ПЕТ-пляшки" OR "ПЕТ-пляшок" завод OR переробка;;"ПЕТ-гранулят" OR rPET
+lt|LT|"PET ruošiniai" OR "PET preformos";;"PET buteliai" OR "PET butelių" perdirbimas OR gamykla;;rPET
+lv|LV|"PET sagataves";;"PET pudeles" OR "PET pudeļu" pārstrāde OR rūpnīca
+et|EE|"PET toorikud" OR "PET-pudelid" OR "PET pudelid"
+sv|SE|"PET-preform" OR preformar;;"PET-flaskor" återvinning OR fabrik;;rPET
+no|NO|"PET-preform" OR "PET-flasker" gjenvinning OR fabrikk;;rPET
+da|DK|"PET-preform" OR "PET-flasker" genanvendelse OR fabrik;;rPET OR "PET-bakker"
+fi|FI|"PET-aihiot" OR "PET-pullot" OR "PET-pullojen";;rPET OR "PET-muovi"
+is|IS|"PET flöskur" OR "plastflöskur" endurvinnsla
+sq|AL|"shishe PET" OR "ambalazhe PET" riciklim
+mk|MK|"ПЕТ амбалажа" OR "ПЕТ шишиња"
+ka|GE|"პეტ ბოთლები" OR "PET ბოთლი" OR "პრეფორმა"
+hy|AM|"ՊԷՏ" OR "PET շշեր" OR "պլաստիկ շշեր"
+az|AZ|"PET butulka" OR "PET qab" OR "preform"
+he|IL|"בקבוקי PET" OR "פריפורמים" OR "PET ממוחזר"
+ar|EG,SA,AE,MA,DZ,IQ,JO|"بريفورم" OR "بريفورمات" PET;;"عبوات PET" OR "زجاجات PET" مصنع OR تدوير;;"بولي إيثيلين تيريفثالات" OR "راتنج PET" OR rPET
+fa|IR|"پریفرم" OR "پریفرم PET";;"بطری پت" OR "بطری PET" بازیافت OR کارخانه;;"پت گرید بطری" OR "پلی اتیلن ترفتالات"
+ur|PK|"پی ای ٹی" بوتلیں OR "PET بوتل"
+hi|IN|"पेट बोतल" OR "पीईटी बोतल" OR "PET बोतल" रीसाइक्लिंग OR फैक्ट्री;;"पीईटी" प्लास्टिक रीसाइक्लिंग
+bn|BD,IN|"পেট বোতল" OR "PET বোতল" কারখানা OR রিসাইক্লিং;;"প্রিফর্ম" OR "পেট ফ্লেক্স"
+ta|IN|"PET பாட்டில்" OR "பெட் பாட்டில்" மறுசுழற்சி
+te|IN|"PET బాటిల్స్" OR "పెట్ బాటిల్"
+mr|IN|"पेट बाटली" OR "PET बाटल्या"
+gu|IN|"PET બોટલ" OR "પેટ બોટલ"
+si|LK|"PET බෝතල්" OR "ප්ලාස්ටික් බෝතල්" ප්‍රතිචක්‍රීකරණ
+id|ID|"preform PET" OR "botol preform";;"botol PET" daur ulang OR pabrik;;"resin PET" OR rPET OR "PET daur ulang"
+ms|MY|"preform PET" OR "botol PET" kitar OR kilang
+vi|VN|"phôi PET" OR "phôi chai";;"chai PET" OR "chai nhựa PET" tái chế OR nhà máy;;"hạt nhựa PET" OR rPET OR "nhựa PET"
+th|TH|"พรีฟอร์ม" OR "พรีฟอร์ม PET";;"ขวด PET" รีไซเคิล OR โรงงาน;;"เม็ดพลาสติก PET" OR rPET
+km|KH|"ដប PET" OR "ដបប្លាស្ទិក" កែច្នៃ
+my|MM|"PET ဘူး" OR "ပလတ်စတစ်ဘူး"
+ja|JP|"プリフォーム" PET OR ペットボトル;;"PETボトル" 工場 OR 設備 OR 新設;;"PET樹脂" OR "再生PET";;"ボトルtoボトル" OR "使用済みPETボトル";;"ペットボトル" 価格 OR 落札
+ko|KR|"프리폼" 페트 OR PET;;"페트병" 재활용 OR 공장;;"페트칩" OR "PET 수지" OR "재생 페트" OR "재생페트";;"PET 용기" OR "페트 용기"
+zh-CN|CN|"瓶坯" OR "PET瓶坯";;"聚酯瓶片" 价格 OR 产能;;"再生PET" OR rPET OR "再生聚酯";;"PET瓶" 生产线 OR 工厂;;"吹瓶机" OR "注坯"
+zh-TW|TW,HK|"瓶胚" OR "PET瓶胚";;"寶特瓶" 回收 OR 工廠;;"PET瓶" OR "聚酯粒" OR rPET
+mn|MN|"PET сав" OR "хуванцар сав" дахин боловсруулах
+sw|KE,TZ|"chupa za PET" OR "chupa za plastiki" kiwanda OR urejelezaji
+af|ZA|"PET-bottels" OR "plastiekbottels" herwinning
+am|ET|"ፔት ጠርሙስ" OR "የፕላስቲክ ጠርሙስ"
+ca|ES|"ampolles de PET" OR "PET reciclat" OR "envasos de PET"
+eu|ES|"PET botilak" OR "PET birziklatua"
+gl|ES|"botellas de PET" OR "envases de PET" reciclaxe

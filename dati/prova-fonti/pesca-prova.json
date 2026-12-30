@@ -1,0 +1,147 @@
+{
+"\"preforme PET\" OR \"reciclarea PET\" OR \"ambalaje PET\" OR \"PET-uri\" fabrică OR \"Pet Star\" OR rPET": {
+"esito": "errore HTTP 429"
+},
+"\"PET fľaše\" OR \"PET fliaš\" OR \"PET obaly\" OR rPET": {
+"esito": "ok",
+"letti": 1,
+"buoni": 0,
+"titoli": []
+},
+"\"PET lahví\" recyklace OR závod OR výroba OR zálohování OR \"PET obaly\" OR rPET": {
+"esito": "ok",
+"letti": 8,
+"buoni": 3,
+"titoli": [
+[
+"2026-12-18",
+"Proti zálohování PET lahví neexistuje platný argument, říká aktivista a ekolog Mojmír Vlašín – fotogalerie",
+"Budějcká Drbna",
+"https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWUo1UVVlTENza09qVlJ2aEItSTdmWE42cElBSHNhWVNZMlc5Y3BzZXI4UUhhQTQxb29jb1lwb1hYMDRoU0JIbEZqRzN0WllvbWRrZU9vN28xaHRfU0VDc1NJVmhBUE5zaHRsZ0lOVlZqeXVKU3Y3REFGeGxSWXpWUHcyd1EyLWlyWTZ1S2ZfdU9pWjRERHZLTXh3NDd1NGc0cGZjOXA0enhubFlNVDVueFFkY2NGdEw5bzFBSTdWdXRNUUttaDRHRGxpS2pMUl9wME5GQXRJVWJSd3ZG?oc=5"
+],
+[
+"2026-12-11",
+"Premiér Babiš jednal v Mattoni 1873 o recyklaci PET lahví i o vysoké škole",
+"Karlovarský deník",
+"https://news.google.com/rss/articles/CBMiugFBVV95cUxOcjE1ZWhQaGtyQVVHbWJGa1B3NVg5OUVUejBJWThjb0M1UzF2RXpwZVkwVVptU1E3NHRuWHU2c3IxdmpQaDlEMUxSckR1akFocEhnNWtMcXJiXzhHMnZJeGkta2hTM000OHBESTMwX2NEVDJJSlVqUFVYUGl4d3JDeUZkbENpbWhiNjFRaHJYamRoS0N6WFhIM0hIcmI4WkdudXUycjhqS0RsanhoeGh2eVk0OGxWRHhyMmc?oc=5"
+],
+[
+"2026-12-11",
+"Alžírský inženýr postavil dům z obyčejných PET lahví za 6 tisíc korun. Odolává vedru i přívalovým dešťům",
+"Seznam",
+"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNTYxc04yVHdnc25LMFE0WGxJYnRCVVotdHRFQ2dPeTdsc2tvUFJ1Z2wxUERyUjZGSGYteHYxLUMtQl9iRXlOaWFlMW56SXVUdUY5RlBOcW9nXzd2RVNWOEZCNGNMSHBNYjA1RGk5OFZaalNxQUdDRmQ5Sl9qYUpxM0VWcldYbG9FQ1JnRHhVUV9kN2tBNEhpcjBMck1CVjZIbTVrZ1A3cmNHZGtpUTVmZG1OUGtKZkxGOXhSel8zbFVyT2tsNWd2cUkxX3pocjhFdkxnekdhS25CVnBEV1E?oc=5"
+]
+]
+},
+"\"PET-palack\" OR \"PET palack\" OR \"PET-újrahasznosítás\" OR rPET": {
+"esito": "errore HTTP 429"
+},
+"\"resin PET\" OR \"botol PET\" OR rPET": {
+"esito": "ok",
+"letti": 4,
+"buoni": 2,
+"titoli": [
+[
+"2026-12-17",
+"Inggris belum menerapkan langkah-langkah pengamanan sementara terhadap PET impor.",
+"Vietnam.vn",
+"https://news.google.com/rss/articles/CBMijgFBVV95cUxOTmZ2aVpGSlNpTF9YWGlUOFliek42UjFBVEYwX014UG5CUzVxZ19vTlkyTVJ0UWVZMDlIckZLaGY1S1NoMnZiQ0F5MnB2bTBUdW1BQlhKT2Z5Z19zQmZRZjd5b2hzckJ5THhBQkVwZTk3RzZBbFpzbnhWTUtwSTgzcUsxVWRnUnZMQnFvSjZR?oc=5"
+],
+[
+"2026-11-30",
+"Surya Indo Plastic Raih Packindo Star Award 2026 lewat Inovasi Kemasan Dome Delight yang Ramah Lingkungan 100 Persen r-PET",
+"Biz Kompas",
+"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcDF3akQ4V0VwWW80WE9CeFA0NkxOZFZJM1M2Vk9pQnRUQ0pZTVFSdGV0Y1RkV2xybGFMb1NseUlRcWxxM2ktT0dseXBxWDZqVncwbW9yME9UdjJpbXVpMzFCSXhMcmxsRDNDcjNVYmh6c0tZOWFiMkI2QWRPTmJnZW1jMmtQaW1TVzVGb2dIYlNBeVVMQzM5dElQbUJNSDFodHpzQUxPeUVrcVh1RG5tdFBwU0xMdk1STmpTdS1GdEoyUQ?oc=5"
+]
+]
+},
+"site:infonegocios.com.py PET": {
+"esito": "ok",
+"letti": 9,
+"buoni": 0,
+"titoli": []
+},
+"\"Circular PET\" Paraguay": {
+"esito": "errore HTTP 429"
+},
+"site:1obl.ru пластик завод Миасс": {
+"esito": "ok",
+"letti": 12,
+"buoni": 10,
+"titoli": [
+[
+"2026-12-23",
+"В Копейске передали государственные награды сотрудникам завода «Пластмасс»",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMirgFBVV95cUxNNlpkRTFKcE4ydWQ3cTZ6V1VXWlpUdjI4N3pqUWdQYmpuVDU3X25faFozeHVEMVhqOHpObzVQaVZpX1FFSHZjdjl4NXNtOEE5QjRDVWZGY20xbVI0N0VqUk41dG45TFVkUDNfUm80bFNFdmg5MUxDUDdJUm1PdHVIZHl4VS13SXZXOEU2aWVmZHc5M1lET3BJYTJsamhzcW1oM0RtelFNR3M2WGVKeWc?oc=5"
+],
+[
+"2026-12-19",
+"Челябинская семья завела коз и делает мороженое из козьего молока",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVkNiU0JKMDhqZlJoLWF2WVExMFJ3NVMtTnlrZ1ZwYVphRUpja3BELUdCYmQ5WENCdG85cDY4N1BKYUtYM2RXLUFWT0IzZ0hmeFNxaGlFRFUyYWthaTV4ZG1vODQ2MkNsbTY3MklGeDA4WUh3djVRMUpLaHphbkljTzVZOWJCSFFhVXNEek0ydDdXTFZ0WFZJZEF1WDAtMDhEdWJkQ19tX3A?oc=5"
+],
+[
+"2026-12-18",
+"Миасский завод отгрузил первую партию пластиковой флексы для новых бутылок",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxPWExCaFJnRm9QZG9MTFg0VjR4aFU0R0wxbXBzaVZuWVlwX25FUEp0clFEY21mQ1RoNGVxX0pRdFJxT2ZRMFM1MmpmdEsyelZ3MU8xZE9GQ0IzVURodk9CMlNmcjNWUDhSbmQwVmxvM2M2bDE0aWctemJYSGRiMGstU1Q4VzhkM1pwMkpSb0VTYmJJTEE4ZFpCV2pBRmkwTDdPalV5bFB1dXg5UXJYemRHaWlKWEw?oc=5"
+],
+[
+"2026-12-18",
+"Воздух, вода и земля: Челябинская область подводит экологические итоги 2026 года",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMivAFBVV95cUxQdTNNZExYMFdQdFZ0a0Vkc1VxZWlVcURsZGE3UmU2NFVQaDUxSXB6YklXbm9yWHo4Zk5VWDUxbVJDQ1p2TVUwek5aVk40ZEZuRFFOS1Z2c2Joa1NCWGtWd1h6eW9ZUGxNWUVPa2FEU3B4UGUzNFp2VXZxT0tGa0YwZTZNRzE3RkR6WmdFSUl1T2pIMk8xSmt4bTY2RktKVzI4bmxlWHpVM2hiSGlMbTZtLTliblJ0LW9jbVI2eg?oc=5"
+],
+[
+"2026-12-16",
+"Тренды-2027 в питании южноуральцев: натуральная еда, белок и паназиатская кухня",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMivwFBVV95cUxQblBZR0VjRW1tbVoxN2Rnd19pU1ZyNXZXblQ1WWtCMDJLLTJLRVNhZHVncFR6M0c4aXl2N0VlejY4dWVaZnpoVnBjVXNVMnAwQ3Q5ZDRtcXFPbmROQTFTUXJJTHZoOU9scGhMWjNEQzNIUHE2SXNMd1p0UGE2bk4xWHZzM0oweG12Z0FaQjVuNlRYdXI5cllKeGR4eEk2V0FVNGZFTUluWFYtWldDeFMtUmdfX1hlRDNndXhMdXJhNA?oc=5"
+],
+[
+"2026-12-03",
+"Челябинец создает модели городского транспорта из бумаги",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSDB3dW1JZi1ZX21PelVXYkNkUzV1MFBHQV9oVkFEU29jaXl4UW9uY01GWENpVWtObl9sTlNBamZuWGlMeUFRRmhieFU2MTM1RzNBVmp5clhvZmRWNWFWdlFmWlQxdVF3Wk50QXJuQWE2dWVoOTNKUlVlaVN1ejFHQi00aGVQZ3N1dHZiSW0xU2RVX0ZzU2w1UmJrVWxqdFk1VnlHWDdobm9wRVdQdUVXSUFHVUpTa1FRRF9ObHVOMWJ0T3BNVWo0Sw?oc=5"
+],
+[
+"2026-12-01",
+"На Челябинском промышленном форуме показали станки с ЧПУ, дроны и роботов",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMisgFBVV95cUxQekxUZU9DOUlJbWxVZEZFM3g0V2JPZzR4QXk2NFg1eXM5QTUwdmc3LWpMMUtiQmZIQ3pVc3JGUzVTdnByZlVRbzZ5Y2ZZVlhmMG5mV2dCZ1FodUk1NzhSU0YzdTdmdUl2Nmp5ZjAySTBURGh6QUZFZDRnS3l4WFJvRldYWXl1ZXFjZFljcXNfUlE3MXg2SnFxWXgyRW1KaWJsNGd5WU5uVnA1VWNLbUpOaXdB?oc=5"
+],
+[
+"2026-12-01",
+"В Челябинской области ликвидировали крупный цех по производству наркотиков",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZmptTlpsRDNkcnpUS09NWXNwbGZ0M3R0bUotVWdzTnJKN1I0SklaSW4zTG1Vb05XNlNxWDBheUpjV2tjNW00a1plaU1RdGJ4RkVxd2ViN3ZGazUyenFhbGpMUGYtZ3dTU0MyY0FGXzBHOHppbi1HT0RYWFVyT0NTb0lHd01Ia3Y2cTZoeDdCdDBjQ0tJd1QydEZCWFA5VDMyY3A3cnR0c2ZBZTlQaFhjdmlMQUktd0RyNVY4?oc=5"
+],
+[
+"2026-11-28",
+"В Челябинске открыли обновленное пространство для подростков",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMiogFBVV95cUxQTEk1anhkUkRLRDBzN0J1VEVNUUxaLUxHNHVUckFJWUZEYUM1MlBUY1F0VlpRdXpYRm12dXFHUUVRMnF4ZlA1WHFRaXR0THJLeDRVNE94dGRLNjZUSm9MazR2ZkU2d2ZiMnhfdG9YTEphQVY4M01VU3VwbC1PTTM3MTRYbVgzUkRfZElmd0JmeFZqdFc2MTNRTUhockczdHlNNUE?oc=5"
+],
+[
+"2026-11-27",
+"Делегация Беларуси прибыла с рабочим визитом на Южный Урал",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMioAFBVV95cUxOMTB6U0NzRDFfZkxqeFp1Qm1CYWlTRFFqMXBDR2FqRm8ybE5xMXRqS1ZKRW40VG9ZMEFmczA0NWVJWEFKd3U1WnhwRXNKbVZmNWEtTk95ZU9Sb014YnI4dnk1by1ZV01GaWRkeUpKalJ3LVp3aVpKckR0Z3Z5T0hxT05XSDRqcUVfSkxRS3o5VEJWd3dFVjhCZ3k5T0lGY3NN?oc=5"
+]
+]
+},
+"Миасский завод пластик флекса": {
+"esito": "ok",
+"letti": 1,
+"buoni": 1,
+"titoli": [
+[
+"2026-12-18",
+"Миасский завод отгрузил первую партию пластиковой флексы для новых бутылок",
+"1obl.ru",
+"https://news.google.com/rss/articles/CBMitAFBVV95cUxPWExCaFJnRm9QZG9MTFg0VjR4aFU0R0wxbXBzaVZuWVlwX25FUEp0clFEY21mQ1RoNGVxX0pRdFJxT2ZRMFM1MmpmdEsyelZ3MU8xZE9GQ0IzVURodk9CMlNmcjNWUDhSbmQwVmxvM2M2bDE0aWctemJYSGRiMGstU1Q4VzhkM1pwMkpSb0VTYmJJTEE4ZFpCV2pBRmkwTDdPalV5bFB1dXg5UXJYemRHaWlKWEw?oc=5"
+]
+]
+}
+}

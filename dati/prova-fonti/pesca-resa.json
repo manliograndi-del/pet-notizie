@@ -1,0 +1,1000 @@
+{
+"zf.ro": {
+"esito": "ok",
+"tot": 18,
+"pet": 2,
+"esempi": [
+[
+"2026-07-29",
+"Pagina verde. GreenTech: fabrica din Buzău procesează PET provenit din România, dar..."
+],
+[
+"2026-06-27",
+"Cum arată harta colectării plasticului. Cantitatea colectată de PET-uri cu sigla SGR..."
+]
+]
+},
+"profit.ro": {
+"esito": "ok",
+"tot": 45,
+"pet": 1,
+"esempi": [
+[
+"2026-04-20",
+"FOTO O companie românească va avea cea mai mare capacitate de reciclare a PET-ului din Europa într-o singură unitate de producție. Professional Recycle extinde fabrica din Târgu Mureș"
+]
+]
+},
+"economica.net": {
+"esito": "ok",
+"tot": 8,
+"pet": 0,
+"esempi": []
+},
+"economedia.ro": {
+"esito": "ok",
+"tot": 1,
+"pet": 0,
+"esempi": []
+},
+"revistabiz.ro": {
+"esito": "ok",
+"tot": 25,
+"pet": 1,
+"esempi": [
+[
+"2026-04-20",
+"Professional Recycle va avea la Târgu Mureș cea mai mare capacitate de reciclare a PET-ului din Europa"
+]
+]
+},
+"business-review.eu": {
+"esito": "ok",
+"tot": 6,
+"pet": 1,
+"esempi": [
+[
+"2026-04-20",
+"Professional Recycle, based in Târgu Mureș, will have the largest factory for PET recycling in Europe by 2026"
+]
+]
+},
+"romania-insider.com": {
+"esito": "ok",
+"tot": 3,
+"pet": 1,
+"esempi": [
+[
+"2026-04-21",
+"Professional Recycle’s Târgu Mureș plant set to become Europe’s largest PET recycling unit"
+]
+]
+},
+"itek.ru": {
+"esito": "ok",
+"tot": 4,
+"pet": 2,
+"esempi": [
+[
+"2026-05-15",
+"«Татнефть» запустила производство параксилола и готовит запуск крупного ПЭТФ-кластера"
+],
+[
+"2026-01-27",
+"«Татнефть» в 2029 году запустит производство ТФК, параксилола и ПЭТФ"
+]
+]
+},
+"business-gazeta.ru": {
+"esito": "ok",
+"tot": 27,
+"pet": 2,
+"esempi": [
+[
+"2026-05-31",
+"Запуск гексена, поддержка ПЭТФ-цепочки и новые шины: топ-20 хороших новостей о химии в Татарстане"
+],
+[
+"2026-05-18",
+"Рафинат Яруллин о ПЭТФ-проекте «Татнефти»: «Против этого полимера все воюют, но все его используют»"
+]
+]
+},
+"abireg.ru": {
+"esito": "ok",
+"tot": 12,
+"pet": 2,
+"esempi": [
+[
+"2026-05-01",
+"Правительство направит 50 млрд рублей на субсидирование ПЭТФ-проекта «Татнефти» в Нижнекамске"
+],
+[
+"2026-04-10",
+"Объем инвестиций в проект «Татнефти» по производству ТФК и ПЭТФ в Татарстане оценивается в 300 млрд рублей"
+]
+]
+},
+"interfax.ru": {
+"esito": "ok",
+"tot": 10,
+"pet": 2,
+"esempi": [
+[
+"2026-08-03",
+"В Северной Осетии тушат пожар на производстве ПЭТ-пленок \"Кетон\""
+],
+[
+"2026-04-29",
+"РФ просубсидирует проект \"Татнефти\" по выпуску ПЭТФ в Нижнекамске на 50 млрд рублей"
+]
+]
+},
+"1obl.ru": {
+"esito": "ok",
+"tot": 78,
+"pet": 1,
+"esempi": [
+[
+"2026-12-18",
+"Миасский завод отгрузил первую партию пластиковой флексы для новых бутылок"
+]
+]
+},
+"shokuhin.net": {
+"esito": "ok",
+"tot": 77,
+"pet": 11,
+"esempi": [
+[
+"2026-10-19",
+"伊藤園「タリーズコーヒー」から新シリーズ 創業の地名を冠した「シアトルスタイル」のペットボトルコーヒー発売"
+],
+[
+"2026-09-26",
+"「クラフトボス 甘くないイタリアーノ」好調 ラテ専用ミルクの賛否両論でペットボトルコーヒーに馴染みのない新規ユーザーを 獲得"
+],
+[
+"2026-08-05",
+"自販機でのラベルレスペットボトルの販売を解禁 循環経済実現へ前進 ボトルtoボトル水平リサイクル推進加速に期待感"
+],
+[
+"2026-06-14",
+"UCC、原材料コーヒーのみでBMIが高めの方の安静時のエネルギー消費の向上をサポートするペットボトルコーヒーが好調"
+],
+[
+"2026-04-29",
+"缶やペットボトルのコーヒー飲料でミルク入りのラテ系飲料が多様化"
+],
+[
+"2026-04-18",
+"アサヒ飲料 「ワンダ」 で「新・朝専用コーヒーとして勝負していく」 ペットボトルコーヒーを刷新"
+],
+[
+"2026-03-28",
+"独自路線歩む伊藤園「タリーズコーヒー」 ペットボトルコーヒー刷新 市場の流れと一線を画しコーヒー好きな人に照準"
+],
+[
+"2026-03-22",
+"UCC、日本初のペットボトルコーヒー開発 原材料コーヒーのみで「おいしく飲むことで自分をととのえる」新価値創造"
+],
+[
+"2026-03-20",
+"ペットボトルコーヒーは「実はもっとすっきりしておいしい」 「クラフトボス」では取り切れない若年層へ苦くない新商品"
+],
+[
+"2026-03-07",
+"サントリー、ペットボトルコーヒー活性化へ品揃え拡充 「クラフトボス」と「スターバックス」を磨き「ボススタンド」新発売"
+]
+]
+},
+"sustainablejapan.jp": {
+"esito": "ok",
+"tot": 10,
+"pet": 2,
+"esempi": [
+[
+"2026-08-26",
+"【オーストラリア】アサヒ子会社、清涼飲料ペットボトル全製品100%再生プラに切替 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs"
+],
+[
+"2026-02-03",
+"【日本】大塚製薬、100％再生PET樹脂使用PETボトル容器採用。飲料製品90%以上対象 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs"
+]
+]
+},
+"yano.co.jp": {
+"esito": "ok",
+"tot": 9,
+"pet": 1,
+"esempi": [
+[
+"2026-03-26",
+"PETボトルリサイクル国内市場に関する調査を実施（2025年）"
+]
+]
+},
+"chemicaldaily.com": {
+"esito": "ok",
+"tot": 100,
+"pet": 1,
+"esempi": [
+[
+"2026-12-15",
+"ＰＥＴボトル水平リサイクル率、４０％を達成"
+]
+]
+},
+"dellows.jp": {
+"esito": "ok",
+"tot": 100,
+"pet": 3,
+"esempi": [
+[
+"2026-12-23",
+"日清オイリオ、350gPETボトルに再生PET樹脂を30％使用"
+],
+[
+"2026-12-21",
+"鹿児島県垂水市など、使用済みPETボトルの再生で連携協定"
+],
+[
+"2026-12-19",
+"エクシードジャパンがことりすしシリーズよりペットボトルカバーなどを発売"
+]
+]
+},
+"textileexcellence.com": {
+"esito": "ok",
+"tot": 4,
+"pet": 1,
+"esempi": [
+[
+"2026-06-20",
+"India Slaps 5 Year Anti-Dumping Duty on Chinese PET Resin to Shield Domestic Industry"
+]
+]
+},
+"thehindubusinessline.com": {
+"esito": "ok",
+"tot": 9,
+"pet": 3,
+"esempi": [
+[
+"2026-04-28",
+"Srichakra to invest ₹425 crore in rPET capacity, targets ₹1,000 crore in FY27"
+],
+[
+"2026-04-02",
+"Centre’s 40% mandate to accelerate adoption of recycled PET"
+],
+[
+"2026-03-16",
+"FSSAI approves 17 r-PET manufacturing facilities : APR Bharat"
+]
+]
+},
+"fnbnews.com": {
+"esito": "ok",
+"tot": 0,
+"pet": 0,
+"esempi": []
+},
+"thecsruniverse.com": {
+"esito": "ok",
+"tot": 5,
+"pet": 3,
+"esempi": [
+[
+"2026-10-14",
+"HCCB, Mysuru City Corporation Launch PET Bottle Collection Drive at Dasara 2026"
+],
+[
+"2026-09-08",
+"HCCB Launches Used PET Bottle Collection Drive at Velankanni Festival"
+],
+[
+"2026-05-27",
+"India’s r-PET Industry Faces Underutilisation Despite 40% Recycled Content Mandate"
+]
+]
+},
+"manufacturingtodayindia.com": {
+"esito": "ok",
+"tot": 15,
+"pet": 4,
+"esempi": [
+[
+"2026-10-29",
+"Atlas Copco brings new rotary screw tech to PET plants"
+],
+[
+"2026-08-27",
+"APR Bharat’s PET drive reaches nearly 1 Million Indians"
+],
+[
+"2026-06-03",
+"Chemco Group secures FSSAI rPET authorisation"
+],
+[
+"2026-04-30",
+"APR Bharat confirms r-PET capacity for upcoming mandate"
+]
+]
+},
+"energy-news.co.kr": {
+"esito": "ok",
+"tot": 13,
+"pet": 2,
+"esempi": [
+[
+"2026-03-11",
+"폐PET 분해 기술 개발…투명 페트병 원료·수소 생산"
+],
+[
+"2026-01-27",
+"버려진 페트병, 수거부터 재활용까지 ‘논스톱’"
+]
+]
+},
+"energydaily.co.kr": {
+"esito": "ok",
+"tot": 21,
+"pet": 6,
+"esempi": [
+[
+"2026-11-12",
+"환경공단, 태국 페트병 무인회수기 확대 검토…재활용기업 해외 진출 지원"
+],
+[
+"2026-09-07",
+"페트병 재생원료 의무율 10%→15% 상향…2027년부터 11개 음료업체 적용"
+],
+[
+"2026-08-10",
+"PET-금속 결합 포장 퇴출…기후부, 식품용 재생원료 품질 높인다"
+],
+[
+"2026-07-13",
+"카페·패스트푸드 2만2천여 매장 '탈플라스틱' 동참… 다회용컵 쓰면 최대 800원 혜택"
+],
+[
+"2026-04-28",
+"“석유 의존 끊는다”…탈플라스틱 순환경제 대전환 로드맵 가동"
+],
+[
+"2026-04-13",
+"“일회용컵 하나 덜 쓰면 10% 감량”…정부, 플라스틱 줄이기 범국민 캠페인"
+]
+]
+},
+"impacton.net": {
+"esito": "ok",
+"tot": 62,
+"pet": 14,
+"esempi": [
+[
+"2026-11-20",
+"미 워싱턴주, 재생 플라스틱 함량 미달 38곳 벌금…미 최대 슈퍼마켓 체인도 제재"
+],
+[
+"2026-11-16",
+"EU, 식품용 재생 플라스틱 증빙 강화…적합성 서류 없으면 원료 인수 제한"
+],
+[
+"2026-11-12",
+"BNEF, 한국 플라스틱 재활용률 8개 시장 중 1위…2040년 재생원료 전환율 21% 그쳐"
+],
+[
+"2026-11-09",
+"EU, 재생 PET·화학원료 세이프가드 조사…한국산 테레프탈산도 대상"
+],
+[
+"2026-10-30",
+"폭스바겐·현대차, EU 재생플라스틱 함량·출처 검증 의무화에 대응 본격화"
+],
+[
+"2026-10-27",
+"알디, 재생 플라스틱 50% 쓰고도 추가 비용 없어…비결은 유색 수지"
+],
+[
+"2026-09-30",
+"아반티움, 세계 첫 바이오 플라스틱 원료 FDCA 상업생산…연말 PEF 공급"
+],
+[
+"2026-09-10",
+"레고 가문, 플라스틱 재활용 기술에 2조원 ‘베팅’"
+],
+[
+"2026-09-10",
+"美·中, 자동차 재생 플라스틱 ‘매스밸런스’ 기준 마련…EU 규제 대응"
+],
+[
+"2026-09-07",
+"토탈에너지스 코르비온, 폐플라스틱 재생 실증…바이오플라스틱 PPWR 대응"
+]
+]
+},
+"foodnews.co.kr": {
+"esito": "ok",
+"tot": 18,
+"pet": 2,
+"esempi": [
+[
+"2026-08-10",
+"PET 용기-금속 분리 어려운 결합재질 사용 금지…식품용기 재생원료 품질 확보"
+],
+[
+"2026-04-06",
+"신선 식품산업, 친환경 포장으로 대전환...플라스틱 퇴출 속도 낸다"
+]
+]
+},
+"engjournal.co.kr": {
+"esito": "ok",
+"tot": 2,
+"pet": 1,
+"esempi": [
+[
+"2026-08-18",
+"PET 성형의 ‘감각’을 데이터로… AI 블로우 플랫폼 만든다"
+]
+]
+},
+"hydrogennews.co.kr": {
+"esito": "ok",
+"tot": 5,
+"pet": 2,
+"esempi": [
+[
+"2026-11-04",
+"빛과 열로 폐페트병 재활용…분리·회수 공정 간소화"
+],
+[
+"2026-10-27",
+"투명 페트병·캔 넣으면 10원···생활 속 재활용 촉진"
+]
+]
+},
+"odpady-portal.sk": {
+"esito": "ok",
+"tot": 33,
+"pet": 11,
+"esempi": [
+[
+"2026-09-24",
+"Francúzsko nezavedie plošné zálohovanie fliaš. Chce dobrovoľný model"
+],
+[
+"2026-09-03",
+"Prečo sa zhoršili v triedení: Bardejov prišiel o čísla z výkupu a spomína aj zálohovanie (diel 2/3)"
+],
+[
+"2026-08-10",
+"Zálohovanie PET fliaš sa presúva aj na čerpacie stanice"
+],
+[
+"2026-07-17",
+"Cez zálohovanie v prvom polroku 2026 pretiekla rekordná suma. Sumarizujeme finančné toky"
+],
+[
+"2026-07-06",
+"Nové pravidlá pre PET fľaše: EÚ upravila výpočet recyklovaného obsahu"
+],
+[
+"2026-05-21",
+"Portugalsko spustilo zálohový systém. Digitálnu infraštruktúru dodala slovenská firma"
+],
+[
+"2026-05-14",
+"Ako chcel Taraba zoštátniť zálohový systém a potom si to rozmyslel (sumarizujeme)"
+],
+[
+"2026-04-28",
+"Správca zálohovania si môže vydýchnuť. Koaličný poslanec stiahol návrh, Tarabova novela zamrzla"
+],
+[
+"2026-01-29",
+"Vyzbierali menej obalov, ale na splnenie cieľa to stačilo. Správca zálohovania ukázal výsledky"
+],
+[
+"2026-01-27",
+"Pritieklo 226 mil. eur, zálohovanie bolo vlani v pluse. Vysvetľujeme finančné toky (+grafy)"
+]
+]
+},
+"ekonomickydenik.cz": {
+"esito": "ok",
+"tot": 19,
+"pet": 2,
+"esempi": [
+[
+"2026-09-10",
+"Červený odmítá zálohy na PET lahve, u plechovek zvažuje digitální systém"
+],
+[
+"2026-06-29",
+"Budou se v Česku zálohovat PET lahve? Vláda chce jiné řešení. Teď musí prokázat, že funguje"
+]
+]
+},
+"vnbusiness.vn": {
+"esito": "ok",
+"tot": 2,
+"pet": 1,
+"esempi": [
+[
+"2026-10-15",
+"PET Việt Nam đối mặt nguy cơ hạn ngạch từ EU"
+]
+]
+},
+"bnews.vn": {
+"esito": "ok",
+"tot": 13,
+"pet": 1,
+"esempi": [
+[
+"2026-12-19",
+"Anh chưa áp dụng biện pháp tự vệ tạm thời với sản phẩm PET Việt Nam"
+]
+]
+},
+"petrotimes.vn": {
+"esito": "ok",
+"tot": 12,
+"pet": 2,
+"esempi": [
+[
+"2026-04-24",
+"PVChem tiên phong đầu tư tái chế nhựa PET"
+],
+[
+"2026-01-09",
+"PVChem ký hợp đồng hợp tác kinh doanh dự án Nhà máy Tái chế nhựa PET"
+]
+]
+},
+"cambodiainvestmentreview.com": {
+"esito": "ok",
+"tot": 1,
+"pet": 1,
+"esempi": [
+[
+"2026-01-21",
+"Groundbreaking Ceremony for First Food-grade PET Plastic Recycling Facility in Pursat, Cambodia"
+]
+]
+},
+"infonegocios.com.py": {
+"esito": "ok",
+"tot": 10,
+"pet": 0,
+"esempi": []
+},
+"5dias.com.py": {
+"esito": "ok",
+"tot": 17,
+"pet": 3,
+"esempi": [
+[
+"2026-12-18",
+"Ganancias de Industrias PET van cuesta arriba tras difícil año"
+],
+[
+"2026-12-15",
+"Paraguay apuesta por la sostenibilidad con la inauguración de Circular PET"
+],
+[
+"2026-04-24",
+"INPET S.A.E.C.A. impulsa exportaciones de envases PET y posiciona a Paraguay como referente regional"
+]
+]
+},
+"revistaeconomia.com": {
+"esito": "ok",
+"tot": 3,
+"pet": 1,
+"esempi": [
+[
+"2026-12-03",
+"Grupo AJE invierte más de US$ 10 millones en nueva planta de reciclaje de PET en Huaral"
+]
+]
+},
+"revistaaral.com": {
+"esito": "ok",
+"tot": 62,
+"pet": 2,
+"esempi": [
+[
+"2026-12-17",
+"La industria de bebidas refrescantes eleva al 61% el uso de PET reciclado en sus envases"
+],
+[
+"2026-12-09",
+"Aneabe cifra en un 50% el uso de PET reciclado en las botellas de agua mineral en España"
+]
+]
+},
+"compromisorse.com": {
+"esito": "ok",
+"tot": 35,
+"pet": 2,
+"esempi": [
+[
+"2026-12-18",
+"La industria de las bebidas refrescantes alcanza un 61% de material reciclado en sus envases de plástico PET"
+],
+[
+"2026-12-11",
+"El sector de aguas minerales alcanza el 50 % de PET reciclado en España (Medio Ambiente)"
+]
+]
+},
+"techpress.es": {
+"esito": "ok",
+"tot": 11,
+"pet": 2,
+"esempi": [
+[
+"2026-12-16",
+"Los refrescos elevan al 61% el PET reciclado de sus envases"
+],
+[
+"2026-12-10",
+"Itene utiliza visión e inteligencia artificial para mejorar el reciclaje de envases PET y PE"
+]
+]
+},
+"diarioinduscom.com.br": {
+"esito": "ok",
+"tot": 12,
+"pet": 0,
+"esempi": []
+},
+"economiacircolare.com": {
+"esito": "ok",
+"tot": 14,
+"pet": 1,
+"esempi": [
+[
+"2026-07-02",
+"Bottiglie PET: nuove regole UE sul contenuto riciclato"
+]
+]
+},
+"portalkomunalny.pl": {
+"esito": "ok",
+"tot": 59,
+"pet": 25,
+"esempi": [
+[
+"2026-12-15",
+"Przyszłość ROP i systemu kaucyjnego. Wokół sporów o koszty, kontrolę i surowce"
+],
+[
+"2026-12-09",
+"System kaucyjny nie dla wszystkich? MKiŚ odpowiada na pytania Rzecznika Praw Obywatelskich"
+],
+[
+"2026-11-17",
+"Folia, butelki i… zanieczyszczenia. Co się kryje w żółtym worku?"
+],
+[
+"2026-11-12",
+"System kaucyjny a poziomy recyklingu. Problem gmin i ROP"
+],
+[
+"2026-11-05",
+"System kaucyjny na szkło? Raport “Nowy Biznesplan dla Szkła 2026–2030” wskazuje alternatywne rozwiązanie"
+],
+[
+"2026-10-27",
+"System kaucyjny w Polsce: Bilans roku i skutki dla gmin"
+],
+[
+"2026-10-27",
+"Od butelkomatu do butelki. Pierwsze miesiące systemu kaucyjnego"
+],
+[
+"2026-10-22",
+"Raport Deloitte: Polski system kaucyjny wymaga usprawnienia"
+],
+[
+"2026-10-15",
+"System kaucyjny a opłaty za śmieci. Co czeka gminy?"
+],
+[
+"2026-10-06",
+"Sortownie odpadów a system kaucyjny: rola AI i automatyzacji"
+]
+]
+},
+"wyborcza.biz": {
+"esito": "ok",
+"tot": 52,
+"pet": 14,
+"esempi": [
+[
+"2026-12-23",
+"Małpki z wódką Polacy piją na potęgę. Rząd nie chce wciągnąć ich do systemu kaucyjnego"
+],
+[
+"2026-09-25",
+"Vouchery na butelki i puszki będą ważne nawet 120 dni. Rewolucja w systemie kaucyjnym"
+],
+[
+"2026-08-22",
+"Zapchane, zepsute, mało wydajne butelkomaty. Czas powiedzieć wprost, kto nam zohydził system kaucyjny"
+],
+[
+"2026-07-16",
+"Kolejna dziura w systemie kaucyjnym. Odkrył ją już Lidl, wie o niej Biedronka"
+],
+[
+"2026-05-24",
+"Sam zrobił butelkomat i na systemie kaucyjnym zarobił 4 tys. zł. Oto szczegóły zarobku pana Wiesława"
+],
+[
+"2026-05-07",
+"System kaucyjny nagradza za wytrwałość i pomysłowość. Nowi rekordziści"
+],
+[
+"2026-04-08",
+"Ile zarobił rekordzista na systemie kaucyjnym? 1000 butelek to nowa norma"
+],
+[
+"2026-03-26",
+"System kaucyjny do poprawki. Problemy ze zwrotem butelek i odbiorem pieniędzy"
+],
+[
+"2026-03-11",
+"Z butelką na Słowację, czyli jak Polak system kaucyjny zhackował. Oto sekret"
+],
+[
+"2026-03-06",
+"Pan Marek z systemu kaucyjnego dorabia do emerytury. Kwoty robią wrażenie"
+]
+]
+},
+"sostav.ru": {
+"esito": "ok",
+"tot": 42,
+"pet": 4,
+"esempi": [
+[
+"2026-11-27",
+"Производство ПЭТ-флаконов с распылителем на заказ"
+],
+[
+"2026-09-24",
+"Рейтинг производителей ПЭТ-упаковки и тары в России"
+],
+[
+"2026-08-24",
+"Кастомизация ПЭТ-флаконов для парфюмерии: методы декорирования"
+],
+[
+"2026-06-03",
+"Логистика и хранение ПЭТ-тары: как избежать потерь при транспортировке"
+]
+]
+},
+"labelsandlabeling.com": {
+"esito": "ok",
+"tot": 10,
+"pet": 1,
+"esempi": [
+[
+"2026-06-03",
+"Chemco to manufacture food-grade rPET resin"
+]
+]
+},
+"strtrade.com": {
+"esito": "ok",
+"tot": 1,
+"pet": 1,
+"esempi": [
+[
+"2026-08-14",
+"AD/CVD News: PET Resin, Shrimp, Soybean Meal, Steel Fittings, Tubular Goods"
+]
+]
+},
+"hortidaily.com": {
+"esito": "ok",
+"tot": 27,
+"pet": 1,
+"esempi": [
+[
+"2026-12-17",
+"South Africa's only PET recycler helps retailer reach lofty packaging goals"
+]
+]
+},
+"malaymail.com": {
+"esito": "ok",
+"tot": 13,
+"pet": 1,
+"esempi": [
+[
+"2026-04-10",
+"Malaysia PET plastic prices up 40pc as shortage hits packaging supply chain"
+]
+]
+},
+"nairametrics.com": {
+"esito": "ok",
+"tot": 19,
+"pet": 2,
+"esempi": [
+[
+"2026-10-26",
+"Polysmart To Commission Africa’s Largest Food-Grade rPET Recycling Plant 0ct. 29"
+],
+[
+"2026-10-25",
+"Polysmart Packaging Pays Off ₦5.7bn Across Four CP Series,Quietly Building Africa’s Largest Food-Grade rPET Plant"
+]
+]
+},
+"utilities-me.com": {
+"esito": "ok",
+"tot": 1,
+"pet": 1,
+"esempi": [
+[
+"2026-04-30",
+"Green Muscat launches PET recycling facility in Oman"
+]
+]
+},
+"manilastandard.net": {
+"esito": "ok",
+"tot": 7,
+"pet": 3,
+"esempi": [
+[
+"2026-11-22",
+"PET preform plant to rise in Bacolod"
+],
+[
+"2026-05-05",
+"NSSI establishes first food-grade PET bottle-to-bottle recycling facility in Visayas and Mindanao"
+],
+[
+"2026-02-10",
+"Feed your empty PET bottles into SM’s new green recycling machines"
+]
+]
+},
+"emitennews.com": {
+"esito": "ok",
+"tot": 1,
+"pet": 1,
+"esempi": [
+[
+"2026-08-09",
+"Potensi Daur Ulang PET Capai 435 Ribu Ton Setahun"
+]
+]
+},
+"brusselstimes.com": {
+"esito": "ok",
+"tot": 27,
+"pet": 2,
+"esempi": [
+[
+"2026-09-01",
+"EU merger approval clears new joint control in Spain’s PET packaging market"
+],
+[
+"2026-08-03",
+"EU approves new PET-focused partnership, dismissing competition fears"
+]
+]
+},
+"punkt4.info": {
+"esito": "ok",
+"tot": 3,
+"pet": 1,
+"esempi": [
+[
+"2026-06-02",
+"Basel lanciert Recyclingprojekt für PET und Aluminium"
+]
+]
+},
+"agroinform.hu": {
+"esito": "ok",
+"tot": 33,
+"pet": 4,
+"esempi": [
+[
+"2026-12-06",
+"Vége a műanyag palackok korszakának? Megérkezett a trónkövetelő"
+],
+[
+"2026-11-23",
+"Elnyelte az automata az 50 forintos palackodat, de mi lesz vele utána? Te tudod?"
+],
+[
+"2026-08-12",
+"Gyökeresen megváltoznak a PET-újrahasznosítás szabályai"
+],
+[
+"2026-07-23",
+"Olasz gyártmányú félautomata palackozó monoblokk (400–500 palack/óra) csendes italokhoz – például borokhoz, mézborokhoz és más szénsavmentes italokhoz"
+]
+]
+},
+"greenfo.hu": {
+"esito": "ok",
+"tot": 7,
+"pet": 3,
+"esempi": [
+[
+"2026-10-29",
+"Átalakítják a falusi palackvisszaváltási rendszert"
+],
+[
+"2026-10-01",
+"Miért nem átlátszóan tiszta némely PET-palack?"
+],
+[
+"2026-08-26",
+"Eltűnhetnek a többutas palackok, mire újragondolják a hulladékgazdálkodást"
+]
+]
+},
+"corriere.it": {
+"esito": "ok",
+"tot": 19,
+"pet": 0,
+"esempi": []
+},
+"repubblica.it": {
+"esito": "ok",
+"tot": 4,
+"pet": 0,
+"esempi": []
+},
+"ilsole24ore.com": {
+"esito": "ok",
+"tot": 7,
+"pet": 0,
+"esempi": []
+},
+"lemonde.fr": {
+"esito": "ok",
+"tot": 1,
+"pet": 0,
+"esempi": []
+},
+"faz.net": {
+"esito": "ok",
+"tot": 27,
+"pet": 0,
+"esempi": []
+},
+"elpais.com": {
+"esito": "ok",
+"tot": 6,
+"pet": 0,
+"esempi": []
+},
+"nytimes.com": {
+"esito": "ok",
+"tot": 6,
+"pet": 0,
+"esempi": []
+},
+"ft.com": {
+"esito": "ok",
+"tot": 2,
+"pet": 0,
+"esempi": []
+}
+}

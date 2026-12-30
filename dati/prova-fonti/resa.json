@@ -1,0 +1,2907 @@
+{
+"scelti": {
+"euwid.de": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"ipfjapan.jp": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"polyglobe.net": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"ki.de": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"industrysourcing.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 8,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"echemi.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 22,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"lookingplas.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 2,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"ip1689.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"replanetmagazine.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"tecnaplastics.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"isri.org": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastechmag.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"sapt.co.za": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-12-04",
+"Indorama Ventures, Rebhan launch glass-like PET for premium beauty brands",
+"https://sapt.co.za/indorama-ventures-rebhan-launch-glass-like-pet-for-premium-beauty-brands/"
+],
+[
+"2026-11-06",
+"PETCORE EUROPE",
+"https://sapt.co.za/event/petcore-europe/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-12-04",
+"Indorama Ventures, Rebhan launch glass-like PET for premium beauty brands - SA Polymer Technology"
+]
+]
+},
+"polymerbazaar.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"tecnoplastonline.net": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plasticsandrubberreview.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"foodincanada.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 60,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"refreshmentmag.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 4,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"elempaque.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"spnews.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 22,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-11-30",
+"UK PET Packaging Manufacturers and Recyclers Warn Tariff Loophole Could Shift Manufacturing Overseas and Cost British Jobs - Sustainable Packaging News"
+]
+]
+},
+"plastemart.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 18,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"tecnoedizioni.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"hmel.in": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"polymermis.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 2,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"guidechem.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 16,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"circular-economy-news.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 3,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-10-29",
+"Polysmart to Commission $60 Million PET Recycling Plant in Nigeria - Circular Economy News"
+]
+]
+},
+"plastex.uz": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"tecnalimentaria.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 2,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packagingsummit.earth": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"ricicla.tv": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"anarpla.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"bpf.co.uk": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 2,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-11-12",
+"PET Resin Imports: Comments on the TRA’s Provisional Findings Due by 22 November - British Plastics Federation"
+]
+]
+},
+"recycletheone.com": {
+"wp_esito": "non raggiungibile: RemoteDisconnected",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"wastetodaymagazine.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 12,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"chemnet.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 4,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-10-30",
+"50% tariff! Canada's PET exports to the US are going to be blocked. - ChemNet News"
+]
+]
+},
+"news.chemnet.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 4,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-10-30",
+"50% tariff! Canada's PET exports to the US are going to be blocked. - ChemNet News"
+]
+]
+},
+"foodbusinessafrica.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"asianpackaging.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"aipack.com.au": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"thaiplastics.org": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"wastemanagementreview.com.au": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"positivelypet.org": {
+"wp_esito": "ok",
+"wp_pet": 5,
+"wp_titoli": 4,
+"wp_esempi": [
+[
+"2026-12-07",
+"Can PET Plastic Bottles Be Recycled Into New Bottles? Yes, and Here’s How",
+"https://positivelypet.org/blog/how-many-times-can-a-plastic-bottle-be-recycled/"
+],
+[
+"2026-12-03",
+"University of Michigan Fans Break World Record for Second Year in a Row at 2026 Recycle Bowl",
+"https://positivelypet.org/blog/2026-recycle-bowl-record/"
+],
+[
+"2026-11-11",
+"2025 PET Recycling Report: Why US Recycling Policies Matter",
+"https://positivelypet.org/blog/2025-pet-recycling-report-us-policy/"
+],
+[
+"2026-10-13",
+"A Practical Path Forward: Husky’s Jolene Milne Discusses PET Decarbonization on Redefining Plastics",
+"https://positivelypet.org/blog/husky-jolene-milne-pet-decarbonization-redefining-plastics/"
+],
+[
+"2026-10-07",
+"Why Is PET Plastic Recycling Infrastructure Also Climate Infrastructure?",
+"https://positivelypet.org/blog/pet-recycling-climate-infrastructure/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 3,
+"gn_pet": 3,
+"gn_esempi": [
+[
+"2026-12-07",
+"Can PET Plastic Bottles Be Recycled Into New Bottles? Yes, and Here’s How - Positively PET"
+],
+[
+"2026-11-11",
+"2025 PET Recycling Report: Why US Recycling Policies Matter - Positively PET"
+],
+[
+"2026-10-07",
+"Why Is PET Plastic Recycling Infrastructure Also Climate Infrastructure? - Positively PET"
+]
+]
+},
+"incpen.org": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"brazilianplastics.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastitaly.it": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"mypc.co.in": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"associazionetmp.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"k-online.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"mrw.co.uk": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 4,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"modernplasticsindia.com": {
+"wp_esito": "ok",
+"wp_pet": 4,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-12-16",
+"Best Recycling Technology Provider",
+"https://modernplasticsindia.com/best-recycling-technology-provider/news/press-release/"
+],
+[
+"2026-11-07",
+"Atlas Copco Launches Industry-First Zgh 100–200 Vsd+ Rotary Screw Booster At Drinktec India 2026",
+"https://modernplasticsindia.com/atlas-copco-launches-industry-first-zgh-100-200-vsd-rotary-screw-booster-at-drinktec-india-2026/news/press-release/"
+],
+[
+"2026-11-05",
+"Turning Trash into Treasure – Starlinger",
+"https://modernplasticsindia.com/turning-trash-into-treasure-starlinger/news/press-release/"
+],
+[
+"2026-09-26",
+"Competek Showcases a Complete Path to Lightweight PET Bottles",
+"https://modernplasticsindia.com/competek-showcases-a-complete-path-to-lightweight-pet-bottles/news/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastverarbeiter.de": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastikcity.co.uk": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastikmedia.co.uk": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastribution.co.uk": {
+"wp_esito": "errore HTTP 404",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"beverage-digest.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 4,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"polymerbranch.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"envaspres.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 2,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plasticsdecorating.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 2,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"abiplast.org.br": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"emballagedigest.fr": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"foodanddrinktechnology.com": {
+"wp_esito": "non raggiungibile: TimeoutError",
+"gn_esito": "ok",
+"gn_tot": 12,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"foodtechbiz.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 8,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-12-22",
+"Kamson achieves full flexibility with Sidel Aseptic PET solution - FoodTechBiz"
+]
+]
+},
+"injectionmouldingasia.com": {
+"wp_esito": "errore HTTP 500",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"icpe.in": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"grocerytradenews.com": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-02",
+"OPACKGROUP Unveils Recyclable Sleeve for rPET Bottles",
+"https://www.grocerytradenews.com/opackgroup-circu-sleeve-rpet-bottles/"
+],
+[
+"2026-10-26",
+"EU Bottle Claims Change for Coca-Cola, Nestlé and Danone",
+"https://www.grocerytradenews.com/eu-bottle-recycling-claims-coca-cola-nestle-danone/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 25,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-11-02",
+"OPACKGROUP Circu-sleeve Targets Better PET Recycling - Grocery Trade News"
+]
+]
+},
+"plasticjournal.net": {
+"wp_esito": "ok",
+"wp_pet": 9,
+"wp_titoli": 8,
+"wp_esempi": [
+[
+"2026-12-18",
+"【2026年12月のPETボトル市況】発生減で輸出業者の仕入れ競争が過熱、価格変動も敏感に 利用率義務化や次期容リ入札、トレー向け需要が焦点 ",
+"https://plasticjournal.net/backnumber/market-index-and-data/26043.html"
+],
+[
+"2026-12-02",
+"【ウツミリサイクルシステムズ】 PETボトル再生の先駆け、11月末に民事再生 繊維向け受注が急減、設備増強の負担重く ",
+"https://plasticjournal.net/backnumber/companies-and-people/25960.html"
+],
+[
+"2026-11-20",
+"【2026年11月のPETボトル市況】 事業系PET、騰勢鈍化も原料需給にタイト感再生PET利用率の義務化、40％案が浮上 ",
+"https://plasticjournal.net/backnumber/market-index-and-data/25772.html"
+],
+[
+"2026-11-19",
+"【PETボトルリサイクル推進協議会】 B to B比率40％に到達、数値規制の導入には慎重姿勢 新計画では2030年度までに石油由来樹脂の使用65％削減へ ",
+"https://plasticjournal.net/backnumber/companies-and-people/25761.html"
+],
+[
+"2026-11-12",
+"【経済産業省】 PETボトルの再生材利用率義務化に向けた検討を開始再生材の安定需要創出に向けて、先行事例として提案 ",
+"https://plasticjournal.net/backnumber/topics/25662.html"
+],
+[
+"2026-11-10",
+"【キリンビバレッジグループ】 事業系PET、九州・中四国の既存商流を生かし国内循環へ 岩本商店が13社を束ね、マスバランスでＢtoＢにつなぐ ",
+"https://plasticjournal.net/backnumber/companies-and-people/25644.html"
+],
+[
+"2026-10-27",
+"【2026年10月のPETボトル市況】 廃PETボトル、発生減と争奪戦で一段高に 大手の原料囲い込み、中国産PETのAD関税失効も焦点に ",
+"https://plasticjournal.net/backnumber/market-index-and-data/25495.html"
+],
+[
+"2026-10-20",
+"【華興】 4万t/年のPETボトルをスマートファクトリーでフレーク化 高度選別ライン・生産管理システムの機械販売も展開へ ",
+"https://plasticjournal.net/backnumber/market-index-and-data/25430.html"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"recyclingmagazine.nl": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"brauwelt.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"esmmagazine.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 15,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"eplastics.pl": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"freshplaza.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 30,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-12-14",
+"South Africa's only PET recycler helps retailer reach lofty packaging goals - FreshPlaza"
+]
+]
+},
+"chemicaldaily.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"polymery.ru": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"jpi.or.jp": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"chemicalweekly.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"svetplastu.eu": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packagingconnections.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 13,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-02-11",
+"UFlex Introduces F-HSS Mono-Material PET Film for - Packaging Connections"
+]
+]
+},
+"plas.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 47,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packagingscotland.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-10-05",
+"DRS panel explores reprocessing and redistribution of PET - Packaging Scotland"
+]
+]
+},
+"plasticportal.sk": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plasticportal.eu": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 83,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-12-03",
+"For Sale: PET regrind 40t - Classifieds Ads - PlasticPortal.eu"
+]
+]
+},
+"replas.org.cn": {
+"wp_esito": "errore HTTP 404",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"afvalonline.nl": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packagingtechtoday.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-06",
+"The Optimization of PET Packaging Productions",
+"https://www.packagingtechtoday.com/featureds/the-optimization-of-pet-packaging-productions/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 63,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"imbottigliamento.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"mplast.by": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"beverage-world.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"interplasinsights.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastnet.se": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastmatch.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"kierunekchemia.pl": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plasticovirtual.com.br": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-21",
+"Comissão Europeia lança guia sobre PET reciclado em garrafas de bebidas",
+"https://plasticovirtual.com.br/comissao-europeia-lanca-guia-sobre-pet-reciclado-em-garrafas-de-bebidas/"
+],
+[
+"2026-12-18",
+"Vila de Natal transforma garrafas PET em decoração em Minas Gerais",
+"https://plasticovirtual.com.br/vila-de-natal-transforma-garrafas-pet-em-decoracao-em-minas-gerais/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packagingcluster.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"mideastplast.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"itene.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"aimplas.es": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"recyclingmarkets.net": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"tpia.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastics-japan.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packnet.co.kr": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"opakowanie.pl": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-12-08",
+"Rynek opakowań do wina stawia na lekkie szkło i recykling",
+"https://opakowanie.pl/rynek-opakowan-do-wina-stawia-na-lekkie-szklo-i-recykling/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packagingpolska.pl": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"commoplast.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 28,
+"gn_pet": 2,
+"gn_esempi": [
+[
+"2026-12-18",
+"Article - China’s PET bottle prices fall to multi-month lows after futures limit-down - CommoPlast"
+],
+[
+"2026-12-03",
+"Article - Cost push lifts China’s PET bottle offers, but forward discounts keep buyers cautious - CommoPlast"
+]
+]
+},
+"kunststofenrubber.nl": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-23",
+"Vesper: ‘Kunststofgrondstoffen dalen na zomerpiek, karton wordt duurder’",
+"https://kunststofenrubber.nl/2026/11/23/vesper-kunststofgrondstoffen-dalen-na-zomerpiek-karton-wordt-duurder/"
+],
+[
+"2026-11-23",
+"Sinterklaas in zicht: dit speculaasbakje laat zien wat nu al mogelijk is met gerecycled PET",
+"https://kunststofenrubber.nl/2026/11/23/sinterklaas-in-zicht-dit-speculaasbakje-laat-zien-wat-nu-al-mogelijk-is-met-gerecycled-pet/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"cppia.com.cn": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"tworzywa.org": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"recyclingnet.se": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"fnbnews.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"scrapmonster.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 100,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"polymerinnovationblog.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packnet.es": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"retailactual.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"alchempro.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"portalspozywczy.pl": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 12,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"zhuansushijie.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"chemietechnik.de": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"etmm-online.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"kankyo-business.jp": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"newstree.kr": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"industriaquimica.es": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"techpress.es": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"touchpoint.news": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"asiafoodjournal.com": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 25,
+"gn_pet": 2,
+"gn_esempi": [
+[
+"2026-12-02",
+"KEO cuts PET bottle weight by up to 31% in Saint Nicholas redesign with Sidel - Asia Food Journal"
+],
+[
+"2026-11-11",
+"Indorama Ventures showcases PET circularity at SX2026, highlights policy shifts and opportunities shaping the future of recycling - Asia Food Journal"
+]
+]
+},
+"polskiprzemysl.com.pl": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"esgnews.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-09-28",
+"Meta Backs MacroCycle rPET Plant With Multiyear Procurement Deal",
+"https://esgnews.com/meta-backs-macrocycle-rpet-plant-with-multiyear-procurement-deal/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 4,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"manufacturingtodayindia.com": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 4,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-10-29",
+"Atlas Copco brings new rotary screw tech to PET plants - Manufacturing Today India"
+]
+]
+},
+"chemicals.economictimes.indiatimes.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 11,
+"gn_pet": 2,
+"gn_esempi": [
+[
+"2026-11-11",
+"India’s chemical MSMEs: growing rPET demand and PET catalyst innovation open new opportunities - ET Chemicals"
+],
+[
+"2026-09-26",
+"Europe weighs tougher import controls as PET and resin producers seek relief - ET Chemicals"
+]
+]
+},
+"nna.jp": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"vendingnews.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"ctiweb.co.jp": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 8,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-10-04",
+"DNP Develops Aseptic Filling-Compatible Container: PET Cup-Type Will Extend Shelf Life of Chilled Beverages - www.ctiweb.co.jp"
+]
+]
+},
+"compromisorse.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"infopackaging.it": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"greenreport.it": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packagingdigest.com": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 27,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2018-07-29",
+"Packaging materials: Frosted PET bottles - Packaging Digest"
+]
+]
+},
+"insights.regenport.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plaspakasia.com": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-07",
+"KEO Group and Sidel Reduce PET Bottle Weight by Up to 31%",
+"https://plaspakasia.com/news-post/keo-group-and-sidel-reduce-pet-bottle-weight-by-up-to-31/?utm_source=rss&utm_medium=rss&utm_campaign=keo-group-and-sidel-reduce-pet-bottle-weight-by-up-to-31"
+],
+[
+"2026-12-07",
+"Indorama Ventures Registers PHP417 Million PET Preform Investment in the Philippines",
+"https://plaspakasia.com/news-post/indorama-ventures-registers-php417-million-pet-preform-investment-in-the-philippines/?utm_source=rss&utm_medium=rss&utm_campaign=indorama-ventures-registers-php417-million-pet-preform-investment-in-the-philippines"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 6,
+"gn_pet": 1,
+"gn_esempi": [
+[
+"2026-12-07",
+"Indorama Ventures Registers PHP417 Million PET Preform Investment in the Philippines - plaspakasia.com"
+]
+]
+},
+"plasticsrubberasia.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"emballagesmagazine.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"actu-environnement.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"recyclingmagazin.de": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"getraenke-news.de": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packreport.de": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"infopack.es": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"aneabe.com": {
+"wp_esito": "errore HTTP 404",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"mysteel.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"thinkfood.co.kr": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"stock.stockstar.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"freshplaza.es": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"softgoods.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"bir.org": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 6,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"inpia.ir": {
+"wp_esito": "ok",
+"wp_pet": 3,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-10-25",
+"اروپا در آستانه بررسی محدودیت واردات پلاستیک از چین؛ PET در اولویت اقدامات حفاظتی",
+"https://inpia.ir/%d8%a7%d8%b1%d9%88%d9%be%d8%a7-%d8%af%d8%b1-%d8%a2%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d8%a8%d8%b1%d8%b1%d8%b3%db%8c-%d9%85%d8%ad%d8%af%d9%88%d8%af%db%8c%d8%aa-%d9%88%d8%a7%d8%b1%d8%af%d8%a7%d8%aa-%d9%be/"
+],
+[
+"2026-10-19",
+"ضایعات بسته‌بندی در مسیر قطعات خودرو؛ معرفی کامپاندهای جدید BASF",
+"https://inpia.ir/%d8%b6%d8%a7%db%8c%d8%b9%d8%a7%d8%aa-%d8%a8%d8%b3%d8%aa%d9%87%d8%a8%d9%86%d8%af%db%8c-%d8%af%d8%b1-%d9%85%d8%b3%db%8c%d8%b1-%d9%82%d8%b7%d8%b9%d8%a7%d8%aa-%d8%ae%d9%88%d8%af%d8%b1%d9%88%d8%9b/"
+],
+[
+"2026-10-19",
+"بازیافت آنزیمی PET به آزمون صنعتی می‌رسد",
+"https://inpia.ir/%d8%a8%d8%a7%d8%b2%db%8c%d8%a7%d9%81%d8%aa-%d8%a2%d9%86%d8%b2%db%8c%d9%85%db%8c-pet-%d8%a8%d9%87-%d8%a2%d8%b2%d9%85%d9%88%d9%86-%d8%b5%d9%86%d8%b9%d8%aa%db%8c-%d9%85%db%8c%d8%b1%d8%b3%d8%af/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"nipna.ir": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"shana.ir": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"plastandpack.ir": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"gomutimes.co.jp": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-11-11",
+"三井化学らが連携協定締結 新たな資源循環モデルの構築へ",
+"https://www.gomutimes.co.jp/?p=218736"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"upakovano.ru": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"rcycle.net": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"e-plastic.ru": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"ambalajhaber.com": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"muanyagipariszemle.hu": {
+"wp_esito": "non raggiungibile: URLError",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"packaging360.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"smithers.com": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 2,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"tecnicasreunidas.es": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-12-07",
+"Técnicas Reunidas awards engineering contract for a chemical recycling plant in Germany",
+"https://www.tecnicasreunidas.es/tecnicas-reunidas-awards-engineering-contract-for-a-chemical-recycling-plant-in-germany/"
+]
+],
+"gn_esito": "ok",
+"gn_tot": 1,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"businessanalytiq.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": [],
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"mees.com": {
+"wp_esito": "non feed",
+"gn_esito": "ok",
+"gn_tot": 0,
+"gn_pet": 0,
+"gn_esempi": []
+},
+"oilandgasmiddleeast.com": {
+"wp_esito": "errore HTTP 403",
+"gn_esito": "ok",
+"gn_tot": 3,
+"gn_pet": 0,
+"gn_esempi": []
+}
+},
+"registro_wp": {
+"petpla.net": {
+"wp_esito": "ok",
+"wp_pet": 16,
+"wp_titoli": 8,
+"wp_esempi": [
+[
+"2026-12-21",
+"Upgraded US recycling facility to recover additional 5.6 million lbs of PET annually",
+"https://petpla.net/2026/12/21/upgraded-us-recycling-facility-to-recover-additional-5-6-million-lbs-of-pet-annually/"
+],
+[
+"2026-12-17",
+"Hybrid PET filling line combines carbonated and hot-fill production",
+"https://petpla.net/2026/12/17/hybrid-pet-filling-line-combines-carbonated-and-hot-fill-production/"
+],
+[
+"2026-12-15",
+"CSIR-NIIST opens bio-bottle production plant as PET alternative",
+"https://petpla.net/2026/12/15/csir-niist-opens-bio-bottle-production-plant-as-pet-alternative/"
+],
+[
+"2026-12-14",
+"Starlinger: Best Recycling Technology provider",
+"https://petpla.net/2026/12/14/starlinger-best-recycling-technology-provider/"
+],
+[
+"2026-12-10",
+"Sustainea and GR3N partner to combine recycled PTA and bio-based MEG in renewable PET production",
+"https://petpla.net/2026/12/10/sustainea-and-gr3n-partner-to-combine-recycled-pta-and-bio-based-meg-in-renewable-pet-production/"
+],
+[
+"2026-12-03",
+"Petainer lifts CDP scores to A- for Climate Change and B- for Water Security",
+"https://petpla.net/2026/12/03/petainer-lifts-cdp-scores-to-a-for-climate-change-and-b-for-water-security/"
+],
+[
+"2026-12-03",
+"Market Survey 11/2026 – Compressors",
+"https://petpla.net/2026/12/03/market-survey-11-2026-compressors/"
+],
+[
+"2026-12-01",
+"Suntory Beverage & Food Iberia converts La Casera to 100% rPET",
+"https://petpla.net/2026/12/01/suntory-beverage-food-iberia-converts-la-casera-to-100-rpet/"
+]
+]
+},
+"plastmagazine.it": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-05",
+"Nuovi codici doganali UE per le scaglie di PET",
+"https://www.plastmagazine.it/nuovi-codici-doganali-ue-scaglie-pet/"
+]
+]
+},
+"elipso.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"packaging-journal.de": {
+"wp_esito": "ok",
+"wp_pet": 7,
+"wp_titoli": 7,
+"wp_esempi": [
+[
+"2026-12-08",
+"Planung für PET-Recyclinganlage in Schwarzheide gestartet",
+"https://packaging-journal.de/planung-fuer-pet-recyclinganlage-in-schwarzheide-gestartet/"
+],
+[
+"2026-12-01",
+"Sidel reduziert PET-Flaschengewicht für Mineralwasser",
+"https://packaging-journal.de/sidel-reduziert-pet-flaschengewicht-fuer-mineralwasser/"
+],
+[
+"2026-11-23",
+"Japan: Bottle-to-Bottle-Quote bei PET steigt auf 40 Prozent",
+"https://packaging-journal.de/japan-bottle-to-bottle-quote-bei-pet-steigt-auf-40-prozent/"
+],
+[
+"2026-11-12",
+"Liveo Research verkauft PET-Sparte an Pentapart",
+"https://packaging-journal.de/liveo-research-verkauft-pet-sparte-an-pentapart/"
+],
+[
+"2026-11-11",
+"USA: PET-Sammelquote sinkt, Rezyklateinsatz steigt",
+"https://packaging-journal.de/usa-sinkende-pet-sammelquote-steigender-rezyklateinsatz/"
+],
+[
+"2026-11-11",
+"PET-Recycling Schweiz deckelt Rezyklatanteil",
+"https://packaging-journal.de/pet-recycling-schweiz-deckelt-rezyklatanteil/"
+],
+[
+"2026-10-21",
+"Avery Dennison erhält RecyClass-Technologiezulassung für Etiketten auf PET-Trays",
+"https://packaging-journal.de/avery-dennison-erhaelt-recyclass-technologiezulassung-fuer-etiketten-auf-pet-trays/"
+]
+]
+},
+"plasticosemrevista.com.br": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"federazionegommaplastica.it": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-12",
+"UE – Avvio di un’indagine di salvaguardia sulle importazioni di PET e materie prime correlate",
+"https://www.federazionegommaplastica.it/politica-industriale-e-commerciale/ue-avvio-di-unindagine-di-salvaguardia-sulle-importazioni-di-pet-e-materie-prime-correlate/"
+]
+]
+},
+"resource-recycling.com": {
+"wp_esito": "ok",
+"wp_pet": 3,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-11-18",
+"EU PET import codes set to begin",
+"https://resource-recycling.com/plastics/2026/11/18/eu-pet-import-codes-set-to-begin/"
+],
+[
+"2026-11-11",
+"PET imports reshape US markets as demand grows",
+"https://resource-recycling.com/plastics/2026/11/11/pet-imports-reshape-us-markets-as-demand-grows/"
+],
+[
+"2026-10-30",
+"DOE reinstates $375m Eastman recycling grant",
+"https://resource-recycling.com/plastics/2026/10/30/eastman-375m-doe-grant-reinstated/"
+]
+]
+},
+"forum-pet.de": {
+"wp_esito": "ok",
+"wp_pet": 5,
+"wp_titoli": 4,
+"wp_esempi": [
+[
+"2026-12-08",
+"rPET-Anteil in PET-Getränkeflaschen steigt auf 58,3 Prozent",
+"https://www.forum-pet.de/rpet-anteil-in-pet-getraenkeflaschen-steigt/"
+],
+[
+"2026-11-26",
+"PET-Recycling: Ein Erfolgsmodell für Deutschland",
+"https://www.forum-pet.de/pet-recycling-ein-erfolgsmodell-fuer-deutschland/"
+],
+[
+"2026-11-18",
+"PET-Recycling in Deutschland 2025: 98 Prozent der PET-Getränkeflaschen werden recycelt",
+"https://www.forum-pet.de/pet-recycling-in-deutschland-2025/"
+],
+[
+"2026-11-05",
+"20 Jahre DPG: Wie Organisation und Technik in Deutschland ein Pfand-Rekordsystem etabliert haben",
+"https://www.forum-pet.de/20-jahre-dpg-pet-recycling/"
+],
+[
+"2026-10-01",
+"Studie zu PET-Getränkeflaschen: Recycling in Deutschland übertrifft EU-Vorgaben deutlich",
+"https://www.forum-pet.de/studie-zu-pet-getraenkeflaschen-recycling-2025/"
+]
+]
+},
+"napcor.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-10-07",
+"Why Is PET Plastic Recycling Infrastructure Also Climate Infrastructure?",
+"https://napcor.com/blog/pet-recycling-climate-infrastructure/"
+]
+]
+},
+"container-recycling.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"buonrendere.it": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-25",
+"Allarmante per nove italiani su dieci la dispersione delle bottiglie di plastica nell’ambiente: sette su dieci chiedono il deposito cauzionale",
+"https://buonrendere.it/2026/11/25/per-nove-italiani-su-dieci-allarmante-la-dispersione-delle-bottiglie-di-plastica-nellambiente-sette-su-dieci-chiedono-il-deposito-cauzionale/"
+]
+]
+},
+"ippr.it": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-09",
+"COMPOUND PET",
+"https://www.ippr.it/prodotti/compound-pet-2/"
+]
+]
+},
+"ecodallecitta.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"pti-usa.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-10-22",
+"PreTemp: A Better Read on PET Preform Temperature ",
+"https://www.plastictechnologies.com/pretemp-a-better-read-on-pet-preform-temperature/"
+]
+]
+},
+"breakfreefromplastic.org": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-09-29",
+"Campanha Aldeias Indígenas sem plástico PET e outras garrafas",
+"https://www.breakfreefromplastic.org/messages/campanha-aldeias-indigenas-sem-plastico-pet-e-outras-garrafas/"
+]
+]
+},
+"foodpackagingforum.org": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-11-02",
+"Nigeria unveils plastics regulations with recycled-content targets and chemical restrictions",
+"https://foodpackagingforum.org/news/nigeria-unveils-plastics-regulations-with-recycled-content-targets-and-chemical-restrictions"
+]
+]
+},
+"beverfood.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-12-17",
+"PET riciclato, l’UE stabilisce quando la plastica smette di essere un rifiuto",
+"https://www.beverfood.com/pet-riciclato-ue-end-of-waste-plastica/"
+]
+]
+},
+"alpek.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"plastonline.org": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-01",
+"Alleggerire le bottiglie in PET per acqua",
+"https://plastonline.org/news-di-settore/alleggerire-le-bottiglie-in-pet-per-acqua/"
+],
+[
+"2026-11-29",
+"Pannelli solari ultraflessibili con PET al posto del vetro",
+"https://plastonline.org/news-di-settore/pannelli-solari-ultraflessibili-con-pet-al-posto-del-vetro/"
+]
+]
+},
+"packagingmea.com": {
+"wp_esito": "ok",
+"wp_pet": 3,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-04",
+"Sidel and KEO cut PET weight by 31% in redesigned 750 ml Saint Nicholas water bottle",
+"https://www.packagingmea.com/sidel-and-keo-cut-pet-weight-by-31-in-redesigned-750-ml-saint-nicholas-water-bottle/?utm_source=rss&utm_medium=rss&utm_campaign=sidel-and-keo-cut-pet-weight-by-31-in-redesigned-750-ml-saint-nicholas-water-bottle"
+],
+[
+"2026-11-20",
+"Polysmart commissions first phase of food-grade PET recycling expansion in Nigeria",
+"https://www.packagingmea.com/polysmart-commissions-first-phase-of-food-grade-pet-recycling-expansion-in-nigeria/?utm_source=rss&utm_medium=rss&utm_campaign=polysmart-commissions-first-phase-of-food-grade-pet-recycling-expansion-in-nigeria"
+],
+[
+"2026-11-09",
+"Uganda breaks ground on UGX 29 billion packaging plant to reduce import dependence",
+"https://www.packagingmea.com/uganda-breaks-ground-on-ugx-29-billion-packaging-plant-to-reduce-import-dependence/?utm_source=rss&utm_medium=rss&utm_campaign=uganda-breaks-ground-on-ugx-29-billion-packaging-plant-to-reduce-import-dependence"
+]
+]
+},
+"plastix.it": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-12-03",
+"Il PET fa bene anche ai capelli",
+"https://www.plastix.it/il-pet-fa-bene-anche-ai-capelli/"
+]
+]
+},
+"ambienteplastico.com": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-13",
+"Piovan incorpora radiofrecuencia al secado de PET y rPET; busca reducir consumo energético y tiempos de producción",
+"https://ambienteplastico.com/piovan-genesys-hertz-secado-pet-rpet-radiofrecuencia/"
+],
+[
+"2026-10-14",
+"10 productos hechos con plásticos reciclados que impulsan la sostenibilidad",
+"https://ambienteplastico.com/10-productos-plasticos-reciclados-sostenibilidad/"
+]
+]
+},
+"renewable-carbon.eu": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"petrecycling.ch": {
+"wp_esito": "ok",
+"wp_pet": 9,
+"wp_titoli": 5,
+"wp_esempi": [
+[
+"2026-12-10",
+"Der neue PETflash No. 91 ist da",
+"https://petrecycling.ch/aktuelles/der-neue-petflash-no-91-ist-da/"
+],
+[
+"2026-12-07",
+"No. 91 Winter 2026",
+"https://petrecycling.ch/petflash/e-petflash/no-91-winter-2026/"
+],
+[
+"2026-12-01",
+"Raus aus dem Haus 2026",
+"https://petrecycling.ch/aktuelles/raus-aus-dem-haus-2026/"
+],
+[
+"2026-11-26",
+"PET-Sammeln im Test: Basel-Stadt zieht positive Zwischenbilanz",
+"https://petrecycling.ch/aktuelles/pet-sammeln-im-test-basel-stadt-zieht-positive-zwischenbilanz/"
+],
+[
+"2026-11-19",
+"Vom Berg ins Tal – und zurück in den PET-Kreislauf",
+"https://petrecycling.ch/aktuelles/vom-berg-ins-tal-und-zurueck-in-den-pet-kreislauf/"
+],
+[
+"2026-11-05",
+"Neue Branchenvereinbarung sichert Qualität des Schweizer Recycling-PET",
+"https://petrecycling.ch/aktuelles/neue-branchenvereinbarung-sichert-qualitaet-des-schweizer-recycling-pet/"
+],
+[
+"2026-10-29",
+"Was im PET-Ballen steckt",
+"https://petrecycling.ch/aktuelles/was-im-pet-ballen-steckt/"
+],
+[
+"2026-10-22",
+"Shaun das Schaf sammelt PET-Flaschen",
+"https://petrecycling.ch/aktuelles/shaun-das-schaf-sammelt-pet-flaschen/"
+]
+]
+},
+"riciclanews.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"opis.com": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-10-22",
+"China’s rPET Flake Prices Steady Amid Cooler Weather, Rising vPET: Sources",
+"https://www.opis.com/resources/energy-market-news-from-opis/chinas-rpet-flake-prices-steady-amid-cooler-weather-rising-vpet-sources/"
+],
+[
+"2026-10-14",
+"China’s rPET Flake Prices Rise as Cooler Weather Tightens Supply: Sources",
+"https://www.opis.com/resources/energy-market-news-from-opis/chinas-rpet-flake-prices-rise-as-cooler-weather-tightens-supply-sources/"
+]
+]
+},
+"packagingnews.co.uk": {
+"wp_esito": "ok",
+"wp_pet": 3,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-22",
+"Government rejects watchdog’s call for PET import tariffs",
+"https://www.packagingnews.co.uk/news/government-rejects-watchdogs-call-for-pet-import-tariffs-22-12-2026"
+],
+[
+"2026-12-11",
+"DRS & trays | Who gets the good plastic?",
+"https://www.packagingnews.co.uk/top-story/drs-trays-who-gets-the-good-plastic-11-12-2026"
+],
+[
+"2026-11-30",
+"UK PET manufacturers warn tariff loophole could shift manufacturing overseas",
+"https://www.packagingnews.co.uk/news/retailers/uk-pet-manufacturers-warn-tariff-loophole-could-shift-manufacturing-overseas-30-11-2026"
+]
+]
+},
+"bottledwater.org": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-02",
+"Recycled Plastic (rPET) Water Bottles: Safety, Quality & Color FAQs",
+"https://bottledwater.org/recycled-plastic-rpet-water-bottles-safety-quality-color-faqs/"
+],
+[
+"2026-09-24",
+"IBWA Urges UN Negotiators to Strengthen Recycling, Not Ban PET ",
+"https://bottledwater.org/ibwa-urges-un-negotiators-to-strengthen-recycling-not-ban-pet/"
+]
+]
+},
+"bebeez.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"plasticsrecycling.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"embalagemmarca.com.br": {
+"wp_esito": "ok",
+"wp_pet": 3,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-16",
+"Xandô amplia portfólio com a linha +Fibras",
+"https://embalagemmarca.com.br/setor-mercados/xando-fibras/"
+],
+[
+"2026-10-30",
+"Sidel engaja cadeia de fornecedores para meta Net Zero e reduz 6.300 toneladas de CO2 com tecnologia rPET",
+"https://embalagemmarca.com.br/tipos-de-embalagens/sidel-rpet/"
+],
+[
+"2026-10-30",
+"Avery Dennison recebe aprovação tecnológica da RecyClass para bandejas de PET",
+"https://embalagemmarca.com.br/setores/avery-dennison-bandejas-de-pet/"
+]
+]
+},
+"ssnp.co.jp": {
+"wp_esito": "ok",
+"wp_pet": 4,
+"wp_titoli": 3,
+"wp_esempi": [
+[
+"2026-11-28",
+"PETボトル水平リサイクル率40%に、4年間でほぼ倍増 国内資源循環が前進",
+"https://www.ssnp.co.jp/beverage/713349/"
+],
+[
+"2026-11-15",
+"サントリー「クラフトボス クロワッサンラテ」 人気ベーカリーと共同開発",
+"https://www.ssnp.co.jp/beverage/711387/"
+],
+[
+"2026-10-21",
+"サントリー、100%リサイクルPETボトル累計240億本突破",
+"https://www.ssnp.co.jp/beverage/707878/"
+],
+[
+"2026-10-03",
+"経産省、横浜で循環型消費を身近に PAC-MANで参加促す、サントリーは水平リサイクル訴求",
+"https://www.ssnp.co.jp/beverage/705272/"
+]
+]
+},
+"alimentibevande.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"foodbusinessmea.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"thepackman.in": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-12-08",
+"Krones develops integrated aseptic filling systems for higher speeds and flexibility",
+"https://thepackman.in/krones-develops-integrated-aseptic-filling-systems-for-higher-speeds-and-flexibility/?utm_source=rss&utm_medium=rss&utm_campaign=krones-develops-integrated-aseptic-filling-systems-for-higher-speeds-and-flexibility"
+]
+]
+},
+"packagingmag.co.za": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"plasticsinfo.co.za": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"paiscircular.cl": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"engarrafadormoderno.com.br": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"kaohooninternational.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-11-09",
+"Indorama Ventures CSO Urges Thailand to Build on Green Policies to Unlock Sustainable Growth",
+"https://www.kaohooninternational.com/sustainability/594196"
+]
+]
+},
+"pactgroup.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"retalgroup.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-12-03",
+"Global Key Account Manager (preforms, closures)",
+"https://www.retalgroup.com/job/global-key-account-manager-preforms-closures/"
+]
+]
+},
+"petainer.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"valgroupco.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-09-30",
+"Da preforma à logística: os desafios das embalagens para água mineral",
+"https://www.valgroupco.com/produtos/embalagens-para-agua-mineral/"
+]
+]
+},
+"corepla.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"abipet.org.br": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"recyclinginternational.com": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-12-19",
+"Danone alters labels after ‘greenwash’ backlash",
+"https://recyclinginternational.com/commodities/plastics-recycling/danone-alters-labels-after-greenwash-backlash/65734/"
+],
+[
+"2026-11-17",
+"Brussels investigates ‘threatening’ PET imports",
+"https://recyclinginternational.com/commodities/plastics-recycling/brussels-investigates-threatening-pet-imports/65419/"
+]
+]
+},
+"petco.co.za": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-11-24",
+"Petco’s Story of how a PET bottle is recycled.",
+"https://petco.co.za/stream/#video-14608"
+],
+[
+"2026-11-17",
+"Webinar 2 – End-of-life solutions and impacts on PET recycling",
+"https://petco.co.za/stream/biodegradable-compostable-packaging/#ep-14569"
+]
+]
+},
+"coripet.it": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-11-18",
+"CON CORIPET… SIAMO RIDOTTI BENE",
+"https://coripet.it/2026/11/18/coripet-aderisce-alla-settimana-europea-per-la-riduzione-dei-rifiuti-2026-con-il-progetto-siamo-ridotti-bene/"
+],
+[
+"2026-10-05",
+"CORIPET ESTENDE IL SUO MODELLO DI ECONOMIA CIRCOLARE ALLE REGGETTE",
+"https://coripet.it/2026/10/05/coripet-modello-reggette/"
+]
+]
+},
+"jeplan.co.jp": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-12-21",
+"JEPLAN、鹿児島県垂水市・エスオーシーとともに「循環型社会の構築に向けた連携協定」を締結 － ボトルtoボトル リサイクルの協働により日本国内のPETボトルの循環利用を推進 － ",
+"https://www.jeplan.co.jp/2026/12/21/23644/"
+],
+[
+"2026-11-26",
+"BRING事業",
+"https://www.jeplan.co.jp/business/bring/"
+]
+]
+},
+"bottlebill.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"citeo.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"tomra.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"closedlooppartners.com": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-17",
+"Closed Loop Partners and American Beverage Association Back Major Equipment Upgrade at Circular Services’ Sarasota Recycling Facility, Strengthening PET and Aluminum Supp",
+"https://www.closedlooppartners.com/closed-loop-partners-and-american-beverage-association-back-major-equipment-upgrade-at-circular-services-sarasota-recycling-facility-strengthening-pet-and-aluminum-supply-chains-in-florida/?utm_source=rss&utm_medium=rss&utm_campaign=closed-loop-partners-and-american-beverage-association-back-major-equipment-upgrade-at-circular-services-sarasota-recycling-facility-strengthening-pet-and-aluminum-supply-chains-in-florida"
+],
+[
+"2026-10-13",
+"Closed Loop Partners Provides Multi-Million-Dollar Catalytic Loan to Scale Local Recycling Infrastructure in Pennsylvania",
+"https://www.closedlooppartners.com/closed-loop-partners-provides-multi-million-dollar-catalytic-loan-to-scale-local-recycling-infrastructure-in-pennsylvania/?utm_source=rss&utm_medium=rss&utm_campaign=closed-loop-partners-provides-multi-million-dollar-catalytic-loan-to-scale-local-recycling-infrastructure-in-pennsylvania"
+]
+]
+},
+"americanrecycler.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-30",
+"Recycled PET use hits record high despite declining water bottle collection rates",
+"https://americanrecycler.com/plastics-recycling/recycled-pet-use-hits-record-high-despite-declining-water-bottle-collection-rates/?utm_source=rss&utm_medium=rss&utm_campaign=recycled-pet-use-hits-record-high-despite-declining-water-bottle-collection-rates"
+]
+]
+},
+"newamstar.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"netstal.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"rdworldonline.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"czapp.com": {
+"wp_esito": "ok",
+"wp_pet": 3,
+"wp_titoli": 3,
+"wp_esempi": [
+[
+"2026-12-03",
+"Did 2026 Deliver on PET Packaging Regulation?",
+"https://www.czapp.com/analyst-insights/did-2026-deliver-on-pet-packaging-regulation/"
+],
+[
+"2026-11-03",
+"PET Circularity Must Adapt to Local Recycling Systems and Regulations",
+"https://www.czapp.com/analyst-insights/pet-circularity-must-adapt-to-local-recycling-systems-and-regulations/"
+],
+[
+"2026-09-30",
+"Why PET Circularity Depends on More Than Design",
+"https://www.czapp.com/analyst-insights/why-pet-circularity-depends-on-more-than-design/"
+]
+]
+},
+"environmentalintegrity.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"elceo.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"plasticseurope.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"letsrecycle.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"cehub.jp": {
+"wp_esito": "ok",
+"wp_pet": 4,
+"wp_titoli": 3,
+"wp_esempi": [
+[
+"2026-12-16",
+"人工芝の水平リサイクルと油入りボトルの回収装置。萩原工業と日清オイリオの実証、環境省事業に採択",
+"https://cehub.jp/news/hagihara-nisshin-oillio-moe-plastic-recycling-demonstration/"
+],
+[
+"2026-11-26",
+"横浜市、タイルカーペット・アルミサッシ・石膏ボードの水平リサイクル実証を開始。公民連携で作業工数やコストを検証",
+"https://cehub.jp/news/yokohama-horizontal-recycling-building-materials/"
+],
+[
+"2026-11-18",
+"経産省、PETボトルの再生プラ利用率に数値基準を検討へ。2026年度中に制度の方向性整理",
+"https://cehub.jp/news/meti-recycled-plastic-content-standard-pet-bottles/"
+],
+[
+"2026-09-29",
+"日本製鋼所とキリン、PETを95％以上分解するアルカリ解重合技術の実証に成功。量産に向けた知見も取得",
+"https://cehub.jp/news/jsw-kirin-pet-alkaline-depolymerization-demonstration/"
+]
+]
+},
+"avantium.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"zerowasteeurope.eu": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"ilfattoalimentare.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"assobibe.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"nielseniq.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"proplast.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"repi.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"piovan.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"paceindia.org.in": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"packnews.se": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"insidewaste.com.au": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-12-20",
+"New method for polyester and textile waste",
+"https://www.insidewaste.com.au/new-method-for-polyester-and-textile-waste/"
+]
+]
+},
+"ecoce.mx": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"packonline.nl": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-24",
+"MultiTray laat zien wat nu al mogelijk is met gerecycled PET",
+"https://www.verpact.nl/nl/actueel/nieuws-sinterklaas-zicht-dit-speculaasbakje-laat-zien-wat-nu-al-mogelijk-met-gerecycled-pet#new_tab?utm_source=rss&utm_medium=rss&utm_campaign=multitray-laat-zien-wat-nu-al-mogelijk-is-met-gerecycled-pet"
+],
+[
+"2026-11-02",
+"OPACKGROUP ontwerpt duurzame sleeve voor flessen",
+"https://www.packonline.nl/nieuws/opackgroup-ontwerpt-duurzame-sleeve-voor-flessen?utm_source=rss&utm_medium=rss&utm_campaign=opackgroup-ontwerpt-duurzame-sleeve-voor-flessen"
+]
+]
+},
+"anep-pet.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"foodweb.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"gdoweek.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"assobioplastiche.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"packagingherald.cz": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-12-09",
+"Pregis představil recyklovatelnou metalizovanou PE fólii pro vysokobariérové obaly potravin",
+"https://www.packagingherald.cz/novinky-akce/pregis-predstavil-recyklovatelnou-metalizovanou-pe-folii-pro-vysokobarierove-obaly-potravin/"
+]
+]
+},
+"antaresvisiongroup.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"e-gazette.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"alimentando.info": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"recoverweb.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"comunivirtuosi.org": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-26",
+"Allarmante per nove italiani su dieci la dispersione delle bottiglie di plastica nell’ambiente: sette su dieci chiedono il deposito cauzionale",
+"https://comunivirtuosi.org/allarmante-per-nove-italiani-su-dieci-la-dispersione-delle-bottiglie-di-plastica-nellambiente-sette-su-dieci-chiedono-il-deposito-cauzionale/"
+]
+]
+},
+"polyoakpackaging.co.za": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"novapet.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"envases.mx": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-10-27",
+"Envases Brazil opens PET recycling plant in Ponta Grossa",
+"https://www.envases.mx/en/cases/brazil-pet-recycling-plant/"
+]
+]
+},
+"neogroup.eu": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"thisdaylive.com": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-11-20",
+"Polysmart Commissions 60,000-Tonne Food-Grade rPET Plant",
+"https://www.thisdaylive.com/2026/11/20/polysmart-commissions-60000-tonne-food-grade-rpet-plant/"
+]
+]
+},
+"eu-recycling.com": {
+"wp_esito": "ok",
+"wp_pet": 3,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-11-06",
+"Warum Vielseitigkeit zu einer Schlüssel­kompetenz der Kreislaufwirtschaft wird",
+"https://eu-recycling.com/Archive/51835"
+],
+[
+"2026-10-07",
+"PET-Recyclinganlage MOPET Belgium nimmt Betrieb auf",
+"https://eu-recycling.com/Archive/51626"
+],
+[
+"2026-10-06",
+"Studie zu Recycling von PET-Schalen zeigt Handlungsbedarf",
+"https://eu-recycling.com/Archive/51597"
+]
+]
+},
+"herbold.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"residuosprofesional.com": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-23",
+"Recicladores prevén que el SDDR mejore la calidad del PET destinado a reciclaje",
+"https://www.residuosprofesional.com/sddr-mejore-calidad-pet-reciclaje/"
+],
+[
+"2026-12-21",
+"Un nuevo proceso convierte residuos de PET en productos químicos de alto valor e hidrógeno",
+"https://www.residuosprofesional.com/residuos-de-pet-productos-quimicos-hidrogeno/"
+]
+]
+},
+"danskretursystem.dk": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"recoup.org": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 2,
+"wp_esempi": [
+[
+"2026-12-17",
+"Government Rejects Trade Remedies Authority’s Recommendation on PET Imports",
+"https://www.recoup.org/members-update/government-issues-response-to-trade-remedies-authoritys-recommendation-regarding-a-provisional-safeguard-measure-on-pet-imports/"
+],
+[
+"2026-11-19",
+"Reconomy Warns Proposed PET Tariff Could Increase Packaging Costs",
+"https://www.recoup.org/members-update/reconomy-warns-proposed-pet-tariff-could-increase-packaging-costs/"
+]
+]
+},
+"recyclingportal.eu": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-09-30",
+"BASF erweitert Ultradur®-Portfolio um neue Typen auf Basis von Post-Consumer-PET",
+"https://recyclingportal.eu/archive/97698"
+]
+]
+},
+"320grad.de": {
+"wp_esito": "ok",
+"wp_pet": 2,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-10-26",
+"Danone streicht das „nochmal“",
+"https://320grad.de/2026/10/26/danone-streicht-das-nochmal/"
+],
+[
+"2026-10-01",
+"PET-Flaschen enthalten im Schnitt 58 Prozent Rezyklat",
+"https://320grad.de/2026/10/01/pet-flaschen-enthalten-im-schnitt-58-prozent-rezyklat/"
+]
+]
+},
+"circularonline.co.uk": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"gneuss.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"pellencst.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"circulatecapital.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"garbo.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"kunststoffverpackungen.de": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-10-01",
+"Studie zu PET-Getränkeflaschen: Recycling in Deutschland übertrifft EU-Vorgaben deutlich",
+"https://kunststoffverpackungen.de/studie-zu-pet-getraenkeflaschen-recycling-2025/"
+]
+]
+},
+"plasticsengineering.org": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 0,
+"wp_esempi": [
+[
+"2026-12-17",
+"Thinner Polymer Coatings Support High-Performance Fiber Packaging",
+"https://www.plasticsengineering.org/2026/12/thinner-polymer-coatings-support-high-performance-fiber-packaging-012781/"
+]
+]
+},
+"coperion.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"oprl.org.uk": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"recyclingpartnership.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"calrecycle.ca.gov": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"siapi.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"blogs.duanemorris.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"bmmagazine.co.uk": {
+"wp_esito": "ok",
+"wp_pet": 1,
+"wp_titoli": 1,
+"wp_esempi": [
+[
+"2026-12-18",
+"Government rejects 65 per cent tariff on imported PET plastic",
+"https://bmmagazine.co.uk/news/government-rejects-pet-plastic-tariff/"
+]
+]
+},
+"changingmarkets.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"ilsalvagente.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"oceana.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"iscc-system.org": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"corvaglia.com": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"uiltec.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+},
+"flai.it": {
+"wp_esito": "ok",
+"wp_pet": 0,
+"wp_titoli": 0,
+"wp_esempi": []
+}
+}
+}

@@ -1,0 +1,1304 @@
+[
+{
+"sito": "usinenouvelle.com",
+"google": [
+"ok",
+100,
+[
+[
+"2026-12-22",
+"Machine d'ensachage & sachets préformés - système complet clef en main",
+false
+],
+[
+"2026-12-01",
+"Carbios met fin à son partenariat stratégique avec le chinois Wankai",
+false
+],
+[
+"2026-11-26",
+"Recyclage des polymères : nouvelles difficultés en vue pour Carbios qui ne pourra plus compter sur Wankai",
+false
+],
+[
+"2026-11-20",
+"Emballages : chez SGT, Jérôme Empereur succède à Yves Cury aux commandes de l’ex-Axium Packaging",
+false
+],
+[
+"2026-11-18",
+"Recyclage du PET : Eastman privilégie (pour le moment) Kingsport plutôt que Longview ou Port‑Jérôme",
+false
+],
+[
+"2026-11-05",
+"A Bayonne, Suez cède son site de tri de bouteilles en PET à Environnement Massif Central",
+true
+],
+[
+"2026-10-28",
+"Matériaux : Plastipak a inauguré son centre dédié au PET en Italie",
+false
+],
+[
+"2026-10-15",
+"Comment GeNi va agréger les données des tests de contact alimentaire avec le PET",
+false
+],
+[
+"2026-10-07",
+"Emballages : Alpla pousse les feux en Turquie et aux États-Unis",
+false
+],
+[
+"2026-09-30",
+"«Dès 2027, la bouteille de Cristaline de 1,5 litre contiendra 50% de rPET» : grâce à sa nouvelle ligne, Sources Alma augmente la part de plastique recyclé pour l’embouteillage",
+true
+],
+[
+"2026-09-25",
+"Emballages : de paria à star ! Voué aux gémonies, comment le PET opaque des bouteilles de lait a sauvé sa peau...",
+true
+]
+]
+],
+"interna": [
+"errore HTTP 403",
+0,
+[]
+]
+},
+{
+"sito": "lejournaldesentreprises.com",
+"google": [
+"ok",
+100,
+[]
+],
+"feed": [
+"https://www.lejournaldesentreprises.com/rss",
+50,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "processalimentaire.com",
+"google": [
+"ok",
+27,
+[
+[
+"2026-12-15",
+"Impactgroup. absorbe la PME mayennaise Europlastiques",
+false
+]
+]
+],
+"feed": [
+"https://www.processalimentaire.com/rss.xml",
+1,
+[],
+"2026-10-21"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "emballagedigest.fr",
+"google": [
+"ok",
+55,
+[
+[
+"2026-11-30",
+"Krones lance une nouvelle variante de sa Varioline 1M",
+false
+],
+[
+"2026-11-30",
+"Amcor innove avec un nouveau bouchon à vis léger et recyclable",
+true
+]
+]
+],
+"feed": [
+"https://www.emballagedigest.fr/feed/",
+10,
+[],
+"2026-12-23"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+},
+{
+"sito": "actu-environnement.com",
+"google": [
+"ok",
+37,
+[]
+],
+"feed": [
+"https://www.actu-environnement.com/rss",
+6,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "industrytalks.es",
+"google": [
+"ok",
+12,
+[]
+],
+"feed": [
+"https://www.industrytalks.es/feed/",
+10,
+[],
+"2026-12-23"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+},
+{
+"sito": "economia3.com",
+"google": [
+"ok",
+3,
+[]
+],
+"feed": [
+"https://www.economia3.com/feed/",
+10,
+[],
+"2026-12-23"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+},
+{
+"sito": "infopack.es",
+"google": [
+"ok",
+2,
+[]
+],
+"interna": [
+"non raggiungibile: URLError",
+0,
+[]
+]
+},
+{
+"sito": "alimarket.es",
+"google": [
+"ok",
+100,
+[
+[
+"2026-12-21",
+"Haier presenta su cafetera espresso I-Master Compact 5",
+false
+],
+[
+"2026-12-11",
+"Sustainea se alía con Gr3n Recyclcing para desarrollar PET a partir de materiales circulares",
+true
+],
+[
+"2026-12-07",
+"Novapet Envase da continuidad a sus fuertes inversiones en ampliación de capacidad",
+true
+],
+[
+"2026-12-01",
+"KKR se convierte en el nuevo accionista mayoritario de Logoplaste",
+false
+],
+[
+"2026-11-27",
+"Caiba ejecuta inversiones productivas millonarias",
+false
+],
+[
+"2026-10-28",
+"Amcor presentará sus envases para marca de distribuidor en Privel",
+false
+]
+]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "mundoplast.com",
+"google": [
+"ok",
+62,
+[
+[
+"2026-12-16",
+"KEO reduce el peso de las botellas de PET un 31% gracias a Sidel",
+true
+],
+[
+"2026-11-19",
+"La Comisión Europea investiga las importaciones de PET",
+true
+],
+[
+"2026-11-18",
+"Nuevos códigos aduaneros de la UE para escamas de PET",
+true
+],
+[
+"2026-11-17",
+"Medidas antidumping para las importaciones chinas de tejidos no tejidos de PET",
+false
+]
+]
+],
+"feed": [
+"https://www.mundoplast.com/feed/",
+50,
+[
+[
+"2026-12-16",
+"KEO reduce el peso de las botellas de PET un 31% gracias a Sidel",
+true
+],
+[
+"2026-11-26",
+"Plastipak suma un nuevo centro de PET en Italia",
+true
+]
+],
+"2026-12-23"
+],
+"interna": [
+"ok",
+50,
+[
+[
+"2026-12-16",
+"KEO reduce el peso de las botellas de PET un 31% gracias a Sidel",
+true
+],
+[
+"2026-11-26",
+"Plastipak suma un nuevo centro de PET en Italia",
+true
+],
+[
+"2026-11-24",
+"Nuevo propietario en el reciclador TorrePet",
+true
+],
+[
+"2026-11-19",
+"La Comisión Europea investiga las importaciones de PET",
+true
+],
+[
+"2026-11-18",
+"Nuevos códigos aduaneros de la UE para escamas de PET",
+true
+],
+[
+"2026-11-17",
+"Medidas antidumping para las importaciones chinas de tejidos no tejidos de PET",
+false
+],
+[
+"2026-11-12",
+"La experiencia de un reciclador indio, cliente de Starlinger",
+false
+],
+[
+"2026-10-06",
+"La gama Ultradur de BASF suma nuevos grados con PET reciclado posconsumo",
+false
+]
+]
+]
+},
+{
+"sito": "interempresas.net",
+"google": [
+"ok",
+100,
+[
+[
+"2026-12-22",
+"La industria de bebidas refrescantes eleva al 61% el plástico reciclado en sus envases PET",
+true
+],
+[
+"2026-12-21",
+"Un tarro de PET reciclable con apariencia de cristal para la cosmética de lujo",
+true
+],
+[
+"2026-12-10",
+"Técnicas Reunidas realizará la ingeniería conceptual para una planta de reciclaje químico de PET en Alemania",
+true
+],
+[
+"2026-11-10",
+"Plasma atmosférico en línea para mejorar la adhesión sobre PP, PE, PET y PA",
+false
+]
+]
+],
+"feed": [
+"https://www.interempresas.net/rss",
+163,
+[
+[
+"2026-12-23",
+"La industria de bebidas refrescantes eleva al 61% el plástico reciclado en sus envases PET",
+true
+],
+[
+"2026-12-23",
+"Erema amplía su gama ReadyMac con una nueva máquina de reciclaje de hasta 900 kg/h",
+false
+],
+[
+"2026-12-23",
+"Caterpillar amplía su gama de productos en Europa con la presentación de los compactadores de suelos Cat CS7 y CP7",
+false
+],
+[
+"2026-12-22",
+"IA y análisis predictivo, tecnologías con mayor impacto futuro en el campo",
+false
+]
+],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "europasur.es",
+"google": [
+"ok",
+13,
+[
+[
+"2026-11-18",
+"Indorama prevé incorporar hidrógeno verde a su producción para descarbonizar la actividad de su planta de San Roque",
+false
+],
+[
+"2026-10-15",
+"Acerinox, Moeve e Indorama reciben 28,4 millones de ayudas del Gobierno para compensar las emisiones de CO2",
+false
+],
+[
+"2026-09-25",
+"Indorama busca un crecimiento sostenible en su planta de San Roque de la mano de la Junta",
+false
+]
+]
+],
+"feed": [
+"https://www.europasur.es/rss",
+126,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "brusselstimes.com",
+"google": [
+"ok",
+1,
+[]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "nspackaging.com",
+"google": [
+"ok",
+0,
+[]
+],
+"interna": [
+"non raggiungibile: URLError",
+0,
+[]
+]
+},
+{
+"sito": "packagingscotland.com",
+"google": [
+"ok",
+20,
+[
+[
+"2026-10-05",
+"DRS panel explores reprocessing and redistribution of PET",
+false
+]
+]
+],
+"feed": [
+"https://www.packagingscotland.com/feed/",
+10,
+[],
+"2026-12-23"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+},
+{
+"sito": "petnology.com",
+"google": [
+"ok",
+26,
+[
+[
+"2026-12-14",
+"Ring Container Technologies named 2026 Supplier Partner of the Year for Packaging by Association for Dressings & Sauces",
+true
+],
+[
+"2026-12-08",
+"Loop Industries signs Pre-FEED engineering contract for the first European Infinite Loop(TM) facility",
+false
+],
+[
+"2026-11-30",
+"ICIS: UK PET, rPET safeguard proposal draws strong opposition in current form following industry consultation",
+false
+],
+[
+"2026-11-27",
+"Suntory Beverage and Food Iberia: La Casera® is now made entirely from rPET",
+false
+],
+[
+"2026-11-27",
+"Carbios provides an update on its projects in China and France",
+false
+],
+[
+"2026-11-17",
+"Roller Bottles for Greiner Bio-One: Decades of collaboration for the highest quality standards in the pharmaceutical sector",
+false
+],
+[
+"2026-11-11",
+"Brau Beviale 2026: KHS stretch blow molding technology",
+false
+],
+[
+"2026-11-05",
+"rPET limit to ensure material quality: Up to 75 per cent rPET content for PET bottles made in Switzerland",
+false
+],
+[
+"2026-11-05",
+"PETCORE EUROPE: New EU Customs Codes for PET Flakes from January 2027",
+false
+],
+[
+"2026-10-30",
+"Circu-sleeve: OPACKGROUP & Morssinkhof-Rymoplast apply post-consumer recycled stretch sleeve to recycled PET bottle and cap",
+false
+],
+[
+"2026-10-26",
+"Polysmart to commission Africa’s largest food-grade rPET recycling plant 0ct. 29th",
+false
+],
+[
+"2026-10-23",
+"A new level of precision: Sidel reveals high-performance filling for edible oil",
+false
+],
+[
+"2026-10-16",
+"Plastipak opens PET material center in Verbania, Italy, to advance recycled content solutions",
+true
+],
+[
+"2026-10-15",
+"SOREMA to supply the largest food-grade PET recycling plant in Nigeria to Indorama Ventures",
+false
+],
+[
+"2026-10-14",
+"Husky showcases the power of integrated solutions at Fakuma 2026",
+false
+],
+[
+"2026-10-06",
+"Carbios and the Fiber-to-Fiber Consortium successfully validate the industrial-scale production of recycled polyester T-shirts made from complex plastic and textile waste",
+false
+]
+]
+],
+"interna": [
+"errore HTTP 404",
+0,
+[]
+]
+},
+{
+"sito": "plasteurope.com",
+"google": [
+"ok",
+69,
+[
+[
+"2026-12-20",
+"PET RECYCLING SWITZERLAND",
+false
+],
+[
+"2026-12-18",
+"Leaders sign free-trade pact / Most tariffs to end on European cars, plastics / Impact on processors varies",
+false
+],
+[
+"2026-12-15",
+"Swiss tech firm partners with renewable chemicals company Sustainea on recycled and biobased PET production",
+false
+],
+[
+"2026-12-15",
+"LOOP INDUSTRIES: Tech planning begins for German PET recycling plant / Start-up now targeted for 2031",
+true
+],
+[
+"2026-11-19",
+"PET RECYCLING CHINA: Recyclers expand food-grade rPET capabilities despite domestic approval uncertainty / Chinese companies secure US, European safety assessments / New recycling standards, EU cooperation | Plasteurope.com",
+false
+],
+[
+"2026-10-28",
+"BASF: Ultradur grades contain up to 30% recycled PET / Compounds target structural automotive applications",
+false
+]
+]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "plasticker.de",
+"google": [
+"ok",
+100,
+[
+[
+"2026-12-21",
+"PET Umreifungsbänder geschreddert, grün, sauber, Post-Industrial – 46 t + 23 t alle 2 Monate",
+false
+],
+[
+"2026-12-19",
+"GMB#3893 (2017) 212MM EREMA VACUREMA BASIC 2321T PELLETIZING LINE",
+false
+],
+[
+"2026-12-18",
+"Erema: Erste \"Vacunite\"-Anlage für PET-Flaschenrecycling in Vietnam in Betrieb",
+false
+],
+[
+"2026-12-14",
+"Reiling: Neuer Recyclingstandort in Ennigerloh mit Option auf PET-Rezyklatproduktion",
+false
+],
+[
+"2026-12-14",
+"Mahlgut ex PET Rynite FR530/ natur/73779",
+false
+],
+[
+"2026-12-11",
+"Loop Industries: Vorplanung für PET-Recyclinganlage mit 70.000 Jahrestonnen in Schwarzheide gestartet",
+false
+],
+[
+"2026-12-09",
+"10 Jahre PET-Aufbereitung bei Texplast in Wolfen",
+false
+],
+[
+"2026-11-27",
+"Carbios: Partnerschaft mit Wankai für enzymatisches PET-Recycling in China endet",
+false
+],
+[
+"2026-11-27",
+"Alpla: Ralf Mandelatz übernimmt die Leitung der PET-Recyclingbetriebe BTB und Texplast",
+false
+],
+[
+"2026-11-23",
+"Suche PET Klumpen / Mahlgut – regelmäßig 200 t",
+false
+],
+[
+"2026-11-17",
+"Liveo Research: PET-Schrumpffoliengeschäft an Investorengruppe um Pentapart verkauft",
+false
+],
+[
+"2026-11-10",
+"Petcore Europe: PET-Flakes erhalten ab Januar 2027 eigene EU-Zolltarifnummern",
+false
+]
+]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "kunststoffweb.de",
+"google": [
+"ok",
+100,
+[
+[
+"2026-12-11",
+"Logoplaste: KKR schließt Kauf des Verpackungsherstellers ab",
+true
+],
+[
+"2026-11-17",
+"PET: Neue Zolltarifnummern für Mahlgut und Granulat im Januar",
+false
+],
+[
+"2026-10-30",
+"Cainoba: Zusammenschluss von Caiba und Nosoplás rückt näher",
+false
+],
+[
+"2026-10-29",
+"Loop Industries: Spezialist für PET-Recycling braucht mehr Geld",
+false
+]
+]
+],
+"feed": [
+"https://www.kunststoffweb.de/rss",
+1,
+[],
+"2026-12-21"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "chemietechnik.de",
+"google": [
+"ok",
+40,
+[]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "euwid-recycling.de",
+"google": [
+"ok",
+13,
+[
+[
+"2026-12-22",
+"PET-Aufbereitung von Remondis in Elsteraue steht nach Brand still",
+true
+],
+[
+"2026-12-21",
+"EU-Kommission veröffentlicht Praxisleitfaden zum Rezyklateinsatz in PET-Flaschen",
+true
+],
+[
+"2026-11-27",
+"Carbios verliert Partner für industrielle Skalierung in China",
+false
+],
+[
+"2026-11-26",
+"Alpla: Ralf Mandelatz wird Recyclingchef Deutschland",
+false
+],
+[
+"2026-11-12",
+"USA: Weniger PET-Flaschen gesammelt und mehr PET-Rezyklate importiert",
+true
+],
+[
+"2026-10-27",
+"Loop Industries: Geplante PET-Recyclinganlage in Indien soll deutlich kleiner ausfallen",
+false
+],
+[
+"2026-09-29",
+"Carbios produziert T-Shirts aus recyceltem Polyester",
+false
+]
+]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "industriemagazin.at",
+"google": [
+"ok",
+2,
+[]
+],
+"feed": [
+"https://www.industriemagazin.at/rss.xml",
+25,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "packaginginsights.com",
+"google": [
+"ok",
+72,
+[
+[
+"2026-12-18",
+"KHS equips Coca-Cola bottler with hybrid PET filling line to boost flexibility",
+true
+],
+[
+"2026-12-08",
+"Krones tackles flexible packaging recycling challenges with hot-caustic washing technology",
+true
+],
+[
+"2026-12-08",
+"Biffa: UK packaging reforms must go beyond recycling to unlock true circularity",
+true
+],
+[
+"2026-11-23",
+"Pack Expo 2026: KHS USA on material reduction and flexibility in beverage packing",
+false
+],
+[
+"2026-11-19",
+"US PET recycling stalls as \"record\" recycled imports fuel competition",
+true
+],
+[
+"2026-11-17",
+"Eastman and Araven bring BPA-free packaging to professional kitchens",
+false
+],
+[
+"2026-11-13",
+"Sidel to spotlight liquid packaging technologies in Japan",
+false
+],
+[
+"2026-11-12",
+"BrauBeviale 2026: KHS targets energy savings and downtime with glass bottling retrofits",
+false
+],
+[
+"2026-11-11",
+"Sidel signs aseptic and PET bottling deal with CR Beverage",
+true
+],
+[
+"2026-11-11",
+"Amcor links pack innovation with changing US consumer habits",
+true
+],
+[
+"2026-11-06",
+"Krones launches compact beverage packer with 180-degree crate flow reversal",
+false
+],
+[
+"2026-11-06",
+"Biffa upgrades UK recycling facility in “significant” use of pEPR funding",
+false
+],
+[
+"2026-11-06",
+"Amcor unveils recyclable flip-top closure for sauces and dressings",
+true
+],
+[
+"2026-10-16",
+"Amcor teams with partners on single-dose pet nutrition packaging for China",
+false
+],
+[
+"2026-10-15",
+"Sidel targets label material reduction with EvoDeco Next",
+true
+],
+[
+"2026-10-13",
+"KHS and Rhodius scale resealable aluminum bottle production in Germany",
+true
+],
+[
+"2026-10-13",
+"Berlin Packaging expands spirits portfolio with lightweight PET and customizable glass",
+true
+],
+[
+"2026-10-05",
+"ALPLA expands US plastic bottle production with Las Vegas plant",
+true
+],
+[
+"2026-10-02",
+"SIG boosts aseptic filling capacity with compact Neo machines",
+false
+]
+]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "packagingstrategies.com",
+"google": [
+"ok",
+59,
+[
+[
+"2026-12-04",
+"Amcor launches UniPak Luma with up to 35% less plastic for dairy and food applications",
+false
+],
+[
+"2026-12-01",
+"La Casera switches to 100% recycled PET packaging",
+false
+],
+[
+"2026-11-06",
+"PULIXIN expands its PET sheet product range",
+false
+]
+]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "packnews.se",
+"google": [
+"errore HTTP 429",
+0,
+[]
+],
+"feed": [
+"https://www.packnews.se/feed/",
+10,
+[],
+"2026-12-23"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+},
+{
+"sito": "vz.lt",
+"google": [
+"ok",
+4,
+[]
+],
+"feed": [
+"https://www.vz.lt/rss",
+50,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "15min.lt",
+"google": [
+"ok",
+6,
+[]
+],
+"feed": [
+"https://www.15min.lt/rss",
+20,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "kenthaber27.com",
+"google": [
+"ok",
+20,
+[
+[
+"2026-12-17",
+"Gaziantep’in sanayi devi Köksan, başarısını bir kez daha taçlandırdı",
+true
+]
+]
+],
+"interna": [
+"errore HTTP 403",
+0,
+[]
+]
+},
+{
+"sito": "ekonomigazetesi.com",
+"google": [
+"ok",
+100,
+[
+[
+"2026-12-18",
+"Kansai Polisan Boya 2027 büyüme stratejisini belirledi",
+false
+]
+]
+],
+"feed": [
+"https://www.ekonomigazetesi.com/rss",
+25,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "gazianteppostasi.com",
+"google": [
+"ok",
+71,
+[
+[
+"2026-12-18",
+"Gaziantep’in Yıldızları Arasında Köksan Holding",
+false
+]
+]
+],
+"feed": [
+"https://www.gazianteppostasi.com/rss.xml",
+50,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "engarrafadormoderno.com.br",
+"google": [
+"ok",
+5,
+[
+[
+"2026-11-13",
+"Valgroup redireciona investimentos para acelerar crescimento estratégico na Europa",
+false
+]
+]
+],
+"feed": [
+"https://www.engarrafadormoderno.com.br/feed/",
+10,
+[],
+"2026-12-23"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+},
+{
+"sito": "packagingsouthasia.com",
+"google": [
+"ok",
+34,
+[
+[
+"2026-12-20",
+"Coca-Cola bottler İçecek Türkiye and KHS tech",
+true
+],
+[
+"2026-12-05",
+"Indorama Ventures retains no. 1 ranking in ChemScore 2026",
+true
+],
+[
+"2026-11-10",
+"Amcor’s new lightweight closure enhances recyclability",
+true
+]
+]
+],
+"interna": [
+"errore HTTP 403",
+0,
+[]
+]
+},
+{
+"sito": "textileworld.com",
+"google": [
+"ok",
+26,
+[
+[
+"2026-10-08",
+"Selenis Acquires Polisan Hellas Assets And Expands Specialty Copolyester Production To More Than 200,000 Tonnes By 2028",
+false
+]
+]
+],
+"feed": [
+"https://www.textileworld.com/feed/",
+10,
+[],
+"2026-12-22"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+},
+{
+"sito": "worldbiomarketinsights.com",
+"google": [
+"ok",
+3,
+[]
+],
+"feed": [
+"https://www.worldbiomarketinsights.com/feed/",
+10,
+[
+[
+"2026-12-17",
+"EFSA backs Carbios’ food-contact enzyme",
+false
+]
+],
+"2026-12-22"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+},
+{
+"sito": "specialchem.com",
+"google": [
+"ok",
+22,
+[
+[
+"2026-12-22",
+"GERM uses Eastman's copolyester for transparent tea chambers in premium tumblers",
+false
+],
+[
+"2026-10-15",
+"Impact modifiers: How to select the right grade for plastics?",
+false
+]
+]
+],
+"interna": [
+"errore HTTP 403",
+0,
+[]
+]
+},
+{
+"sito": "chemanager-online.com",
+"google": [
+"ok",
+3,
+[]
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "opportimes.com",
+"google": [
+"ok",
+0,
+[]
+],
+"feed": [
+"https://www.opportimes.com/feed/",
+1,
+[],
+"2026-12-22"
+],
+"interna": [
+"ok",
+1,
+[]
+]
+},
+{
+"sito": "powergame.gr",
+"google": [
+"ok",
+100,
+[]
+],
+"feed": [
+"https://www.powergame.gr/feed/",
+40,
+[],
+"2026-12-23"
+],
+"interna": [
+"non feed",
+0,
+[]
+]
+},
+{
+"sito": "refrance.fr",
+"google": [
+"ok",
+12,
+[
+[
+"2026-11-28",
+"Carbios : le partenaire chinois Wankai s’en va, les banques restent pour l’usine de Longlaville",
+false
+],
+[
+"2026-09-25",
+"Carbios : la technologie française de recyclage du PET prend-elle le train chinois avant le train français ?",
+false
+]
+]
+],
+"feed": [
+"https://www.refrance.fr/feed/",
+10,
+[],
+"2026-12-23"
+],
+"interna": [
+"ok",
+10,
+[]
+]
+}
+]

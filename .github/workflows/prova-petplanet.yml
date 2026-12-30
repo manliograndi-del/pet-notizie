@@ -1,0 +1,24 @@
+# Cerca una volta le fonti che parlano dei nomi letti in PETplanet. Vive solo su questo ramo: non tocca il sito.
+name: Prova nomi PETplanet
+on:
+  push:
+    branches: [prova-petplanet]
+    paths: ['script/pesca_petplanet*.py', '.github/workflows/prova-petplanet.yml']
+permissions:
+  contents: write
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python script/pesca_petplanet.py .
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dati/prova-fonti
+          git commit -m "Esito: chi parla dei nomi di PETplanet"
+          git push origin HEAD:prova-petplanet

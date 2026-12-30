@@ -1,0 +1,65 @@
+zf.ro|ro|RO|PET preforme OR PET reciclare OR PET-uri
+profit.ro|ro|RO|PET preforme OR PET reciclare
+economica.net|ro|RO|PET preforme OR PET reciclare
+economedia.ro|ro|RO|PET preforme OR PET reciclare
+revistabiz.ro|ro|RO|PET reciclare
+business-review.eu|en-US|US|PET recycling OR PET bottles
+romania-insider.com|en-US|US|PET recycling OR PET bottles
+itek.ru|ru|RU|ПЭТФ OR ПЭТ
+business-gazeta.ru|ru|RU|ПЭТФ OR ПЭТ
+abireg.ru|ru|RU|ПЭТФ OR ПЭТ
+interfax.ru|ru|RU|ПЭТФ OR ПЭТ
+1obl.ru|ru|RU|ПЭТ OR пластик завод
+shokuhin.net|ja|JP|ペットボトル OR PETボトル OR ボトルtoボトル
+sustainablejapan.jp|ja|JP|PETボトル OR 再生PET
+yano.co.jp|ja|JP|PETボトル OR ペットボトル
+chemicaldaily.com|ja|JP|PET樹脂 OR PETボトル OR ＰＥＴ
+dellows.jp|ja|JP|PETボトル OR 再生PET
+textileexcellence.com|en-IN|IN|PET recycling OR rPET OR PET resin
+thehindubusinessline.com|en-IN|IN|rPET OR "PET resin" OR "PET bottles"
+fnbnews.com|en-IN|IN|rPET OR "PET bottles"
+thecsruniverse.com|en-IN|IN|rPET OR "PET bottles"
+manufacturingtodayindia.com|en-IN|IN|rPET OR "PET bottles" OR "PET plants"
+energy-news.co.kr|ko|KR|페트병 OR PET
+energydaily.co.kr|ko|KR|페트병 OR PET
+impacton.net|ko|KR|페트 OR PET
+foodnews.co.kr|ko|KR|페트병 OR PET
+engjournal.co.kr|ko|KR|PET OR 블로우
+hydrogennews.co.kr|ko|KR|페트병
+odpady-portal.sk|sk|SK|PET fľaše OR zálohovanie
+ekonomickydenik.cz|cs|CZ|PET lahve
+vnbusiness.vn|vi|VN|nhựa PET
+bnews.vn|vi|VN|nhựa PET
+petrotimes.vn|vi|VN|nhựa PET
+cambodiainvestmentreview.com|en-US|US|PET recycling OR PET bottles
+infonegocios.com.py|es-419|PY|PET
+5dias.com.py|es-419|PY|envases PET OR botellas PET
+revistaeconomia.com|es-419|PE|PET botellas
+revistaaral.com|es|ES|PET reciclado OR envases PET
+compromisorse.com|es|ES|PET reciclado OR botellas PET
+techpress.es|es|ES|PET reciclado OR envases PET
+diarioinduscom.com.br|pt-BR|BR|PET embalagem OR resina PET
+economiacircolare.com|it|IT|bottiglie PET OR rPET
+portalkomunalny.pl|pl|PL|butelki PET OR rPET
+wyborcza.biz|pl|PL|butelki PET OR system kaucyjny
+sostav.ru|ru|RU|ПЭТ
+labelsandlabeling.com|en-US|US|PET recycling OR rPET
+strtrade.com|en-US|US|"PET resin" OR "PET sheet"
+hortidaily.com|en-US|US|PET packaging
+malaymail.com|en-MY|MY|PET plastic OR PET bottles
+nairametrics.com|en-NG|NG|PET bottles OR rPET
+utilities-me.com|en-AE|AE|PET recycling
+manilastandard.net|en-PH|PH|PET bottles OR PET preform
+emitennews.com|id|ID|PET botol OR resin PET
+brusselstimes.com|en-US|US|PET bottles OR PET packaging
+punkt4.info|de|CH|PET Recycling
+agroinform.hu|hu|HU|PET palack
+greenfo.hu|hu|HU|PET palack
+corriere.it|it|IT|"bottiglie in PET" OR "plastica PET" OR rPET
+repubblica.it|it|IT|"bottiglie in PET" OR "plastica PET" OR rPET
+ilsole24ore.com|it|IT|"bottiglie in PET" OR "plastica PET" OR rPET
+lemonde.fr|fr|FR|"bouteilles PET" OR "bouteilles en PET" OR "plastique PET"
+faz.net|de|DE|"PET-Flaschen" OR PET Recycling
+elpais.com|es|ES|"botellas de PET" OR "plástico PET"
+nytimes.com|en-US|US|"PET plastic" OR "PET bottles"
+ft.com|en-GB|GB|"PET plastic" OR "PET bottles"
