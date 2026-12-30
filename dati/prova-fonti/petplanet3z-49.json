@@ -1,0 +1,202 @@
+[
+{
+"nome": "Eckes-Granini",
+"numeri": 5,
+"ultimo": "2026-06",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "MHT",
+"numeri": 16,
+"ultimo": "2026-01",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [
+[
+"2026-07-27",
+"MHT CET 2026 Option Entry: CAP Round 4 Choice Filling, Steps, Instructions & Tips",
+"shiksha.com",
+"Shiksha.com",
+true,
+false
+],
+[
+"2026-07-17",
+"MHT CET counselling 2026: CAP registration deadline extended again; check revised schedule here",
+"timesofindia.indiatimes.com",
+"The Times of India",
+true,
+false
+]
+],
+"sito": null
+},
+{
+"nome": "Bekum",
+"numeri": 5,
+"ultimo": "2025-09",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": {
+"sito": "https://www.bekum.com/",
+"titolo": "Bekum - Extrusionsblasformmaschinen seit 1959",
+"via": "",
+"voci": [],
+"pagina_novita": "https://www.bekum.com/newsletter/",
+"n90": 0,
+"pet365": 0
+}
+},
+{
+"nome": "Döhler",
+"numeri": 2,
+"ultimo": "2023-12",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Esselunga",
+"numeri": 1,
+"ultimo": "2022-12",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Raa Brewing",
+"numeri": 1,
+"ultimo": "2023-09",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Future Plast",
+"numeri": 1,
+"ultimo": "2024-05",
+"paese": "Emirati Arabi Uniti",
+"google": [
+"ok",
+"ok"
+],
+"titoli": [],
+"sito": {
+"sito": "https://www.futureplast.net/",
+"titolo": "Home - Future Plast",
+"via": "feed https://futureplast.net/feed/",
+"voci": [
+[
+"2025-09-22",
+"Hello world!",
+"Welcome to WordPress. This is your first post. Edit or delete it, then start writing! Read more at Future Plast"
+]
+],
+"pagina_novita": "https://futureplast.net/news/",
+"n90": 0,
+"pet365": 0
+}
+},
+{
+"nome": "Huel",
+"numeri": 1,
+"ultimo": "2025-01",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [
+[
+"2026-09-11",
+"Huel serves high-protein ramen in plastic cup with separable cardboard wrap",
+"packagingeurope.com",
+"Packaging Europe",
+true,
+false
+]
+],
+"sito": null
+},
+{
+"nome": "University of Copenhagen",
+"numeri": 1,
+"ultimo": "2025-10",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [
+[
+"2026-08-24",
+"A multimodal total-body dynamic [18F]FDG PET/CT/MRI dataset of 100 healthy humans | Scientific Data",
+"nature.com",
+"Nature",
+false,
+true
+],
+[
+"2026-07-27",
+"Automatic deep learning-based tumor segmentation for PET-CT in mice with an uncertainty quantification module",
+"nature.com",
+"Nature",
+false,
+true
+],
+[
+"2026-07-27",
+"A PET reporter ligand for quantitative imaging of gene expression in the brain",
+"nature.com",
+"Nature",
+false,
+true
+],
+[
+"2026-07-08",
+"Convergent increases in serotonin 1B receptor binding following ketamine and electroconvulsive therapy: a multi-centre bayesian re-analysis of PET data | Molecular Psychiatry",
+"nature.com",
+"Nature",
+false,
+true
+]
+],
+"sito": null
+},
+{
+"nome": "UCIMA",
+"numeri": 1,
+"ultimo": "2026-07",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": {
+"sito": "https://www.ucima.com/",
+"titolo": "UCIMA",
+"via": "",
+"voci": [],
+"pagina_novita": "https://www.ucima.com/ultime-novita/",
+"n90": 0,
+"pet365": 0
+}
+}
+]

@@ -1,0 +1,267 @@
+[
+{
+"q": "abc15.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 47,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "aseelwater.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "blockclubchicago.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 33,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "chromatographyonline.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "dairybusinessmea.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "efcooling.de",
+"hl": "de",
+"gl": "DE",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "examinerlive.co.uk",
+"hl": "en-GB",
+"gl": "GB",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "futurity.org",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 10,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "hlc.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 9,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "investing.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [
+[
+"2026-12-03",
+"Loop Industries starts pre-FEED for European PET recycling plant By Investing.com",
+"Investing.com India",
+"P",
+"noto"
+],
+[
+"2026-12-03",
+"Loop Industries signs pre-FEED contract for European PET recycling plant - Investing.com",
+"Investing.com",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "koolrockradio.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "marketwatch.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 401",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "nerdschalk.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "newswire.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 14,
+"g_titoli": [
+[
+"2026-12-17",
+"On and Loop Industries Sign Multi-Year Offtake Agreement for Twist(TM) Circular Polyester Made From Textile Waste",
+"Newswire.com",
+"-",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "pelabellers.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "powerjet.ch",
+"hl": "de",
+"gl": "CH",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "roi-nj.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 13,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "starnewskorea.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 66,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "thejournal.ie",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 37,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "tucson.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 78,
+"g_titoli": [],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "vir.com.vn",
+"hl": "vi",
+"gl": "VN",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wnypapers.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 7,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+}
+]
