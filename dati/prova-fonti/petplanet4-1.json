@@ -1,0 +1,268 @@
+[
+{
+"q": "9to5toys.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 47,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 50,
+"i_titoli": []
+},
+{
+"q": "ampacet.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "bikepacking.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 4,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 61,
+"i_titoli": []
+},
+{
+"q": "chemcogroup.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "cotnyl.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "easternprogress.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 62,
+"g_titoli": [
+[
+"2026-10-05",
+"MR PURRS PATÉ FEASTS WINS 2026 PET INNOVATION AWARD FOR CAT FOOD",
+"Eastern Progress",
+"P",
+"nuovo"
+]
+],
+"interna": "errore HTTP 429",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "esterindustries.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 8,
+"i_titoli": []
+},
+{
+"q": "freshplaza.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 13,
+"g_titoli": [
+[
+"2026-12-14",
+"South Africa's only PET recycler helps retailer reach lofty packaging goals",
+"FreshPlaza",
+"P",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "griceconnect.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 46,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "independent.ie",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 100,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "jpnn.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "lifestyleasia.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 49,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "motan.com.tr",
+"hl": "tr",
+"gl": "TR",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 4,
+"i_titoli": []
+},
+{
+"q": "news.vt.edu",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 33,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "packsysglobal.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "polyperception.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "quantumzeitgeist.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 2,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 200,
+"i_titoli": []
+},
+{
+"q": "sneakernews.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 1,
+"g_titoli": [],
+"interna": "errore HTTP 403",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "telixpharma.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 9,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 10,
+"i_titoli": []
+},
+{
+"q": "tribuneonlineng.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 3,
+"g_titoli": [
+[
+"2026-10-05",
+"NAFDAC seizes N300m sachet, PET-bottled alcoholic drinks in Lagos",
+"Tribune Online",
+"P",
+"noto"
+]
+],
+"interna": "non è un feed",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "valorplast.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 0,
+"g_titoli": [],
+"interna": "errore HTTP 500",
+"i_voci": 0,
+"i_titoli": []
+},
+{
+"q": "wgme.com",
+"hl": "en-US",
+"gl": "US",
+"google": "ok",
+"g_voci": 71,
+"g_titoli": [],
+"interna": "ok",
+"i_voci": 0,
+"i_titoli": []
+}
+]

@@ -1,0 +1,383 @@
+[
+{
+"nome": "Neo Group",
+"numeri": 5,
+"ultimo": "2026-01",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": {
+"sito": "https://www.neo-group.it/",
+"titolo": "Home page - NEO GROUP",
+"via": "feed https://www.neo-group.it/blog/x5feed.php",
+"voci": [
+[
+"2021-03-24",
+"Dai una seconda vita alle tue stampanti.",
+"NEO GROUP è lieta di aderire alla nuova iniziativa di Evolis per ridurre l'impatto ambientale e supportare i Paesi emergenti! L'iniziativa consiste nel ritirare le vecchie Primacy, ancora funzionanti,"
+],
+[
+"2021-03-10",
+"Certificazione centro assistenza tecnico",
+"Siamo felici di essere stati riconosciuti anche quest'anno come un eccellenza nel servizio di assistenza tecnico EVOLIS. Per il quarto ano consecutivo abbiamo raggiunto l'ambito riconoscimento tra i P"
+]
+],
+"pagina_novita": "https://www.neo-group.it/blog/index.php",
+"n90": 0,
+"pet365": 0
+}
+},
+{
+"nome": "Garnier",
+"numeri": 2,
+"ultimo": "2022-12",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [
+[
+"2026-04-03",
+"Garnier Partners with Rolling Stone to Share the C-Cret to Glowing Skin: Micellar Cleansing Water with Vitamin C",
+"rollingstone.com",
+"Rolling Stone",
+true,
+false
+]
+],
+"sito": {
+"sito": "https://www.garnier.com/",
+"titolo": "Hair Care, Hair Styling, Hair Color & Skin Care Products - Garnier",
+"via": "",
+"voci": [],
+"pagina_novita": "https://www.garnier.com/newsletter-sign-up-page",
+"n90": 0,
+"pet365": 0
+}
+},
+{
+"nome": "Unilever",
+"numeri": 1,
+"ultimo": "2021-10",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [
+[
+"2026-12-24",
+"Unilever, CCC, YPSA celebrate plastic waste management achievements",
+"daily-sun.com",
+"www.daily-sun.com",
+true,
+false
+],
+[
+"2026-12-24",
+"Unilever Bangladesh, Chattogram City Corporation and YPSA advance inclusive plastic waste management in Chattogram",
+"thefinancialexpress.com.bd",
+"The Financial Express",
+true,
+false
+],
+[
+"2026-11-01",
+"Decoding Beauty Breakthroughs: Unilever Files Patent on Waterless Lamellar Wash Powder",
+"cosmeticsandtoiletries.com",
+"Cosmetics & Toiletries",
+true,
+false
+],
+[
+"2026-09-24",
+"Paper-Powered Packaging: Unilever Joins the PaperFlex Consortium",
+"beautymatter.com",
+"BeautyMatter",
+true,
+false
+],
+[
+"2026-09-22",
+"Why PepsiCo, Diageo, and Unilever Are Betting on Paper Bottles",
+"barrons.com",
+"Barron's",
+true,
+false
+],
+[
+"2026-09-16",
+"Unilever, PepsiCo among founding members of paper-based packaging consortium",
+"packagingstrategies.com",
+"Packaging Strategies",
+true,
+false
+],
+[
+"2026-09-16",
+"Unilever joins consortium to accelerate innovation of paper-based flexible packaging",
+"unilever.com",
+"Unilever Global",
+true,
+false
+],
+[
+"2026-06-23",
+"Department of Environment and Unilever Vietnam to launch new plastic circularity program",
+"en.vneconomy.vn",
+"Vietnam Economic Times",
+true,
+false
+],
+[
+"2026-06-11",
+"How Hindustan Unilever Limited's \"Start A Little Good – Plastic\" Campaign Turned a Trash Problem Into a Human Story",
+"markhub24.com",
+"MarkHub24",
+true,
+false
+],
+[
+"2026-04-27",
+"The bill is due: Filipino communities demand Unilever pay for decades of plastic pollution",
+"greenpeace.org",
+"Greenpeace",
+true,
+false
+],
+[
+"2026-04-02",
+"Packaging Synergy with the McCormick & Unilever Foods Merger",
+"packagingdigest.com",
+"Packaging Digest",
+true,
+false
+],
+[
+"2026-03-26",
+"Unilever Ghana launches recycling initiative, transforms used toothpaste tubes into school furniture",
+"myjoyonline.com",
+"MyJoyOnline",
+true,
+false
+],
+[
+"2026-03-20",
+"Unilever meets own plastic reduction goals, but Greenpeace questions real impact",
+"packaginginsights.com",
+"Packaging Insights",
+true,
+false
+],
+[
+"2026-03-13",
+"Unilever criticized for plastics approach",
+"recyclingtoday.com",
+"Recycling Today",
+true,
+false
+],
+[
+"2026-02-05",
+"Ottawa launches reusable packaging project with Walmart, Unilever & P&G",
+"packaginginsights.com",
+"Packaging Insights",
+true,
+false
+],
+[
+"2026-01-26",
+"Unilever and Saica Group develop paper band for deodorant packaging",
+"packagingeurope.com",
+"Packaging Europe",
+true,
+false
+],
+[
+"2026-01-25",
+"From detergents to recycled polymers: the former Unilever in Pozzilli, Molise, starts again",
+"en.ilsole24ore.com",
+"Il Sole 24 ORE",
+true,
+false
+],
+[
+"2026-01-12",
+"Unilever and Saica Group announce an ongoing collaboration to reduce plastic use in promotional packaging",
+"saica.com",
+"Grupo Saica",
+true,
+false
+]
+],
+"sito": null
+},
+{
+"nome": "Extrupet",
+"numeri": 3,
+"ultimo": "2025-11",
+"paese": "Sudafrica",
+"google": [
+"ok",
+"ok"
+],
+"titoli": [],
+"sito": {
+"sito": "https://www.extrupet.com/",
+"titolo": "Extrupet",
+"via": "feed https://extrupet.com/feed/",
+"voci": [
+[
+"2021-07-20",
+"Section 18 Compliance",
+""
+],
+[
+"2020-09-03",
+"Shrink Sleeves Recyclability",
+""
+]
+],
+"pagina_novita": "https://extrupet.com/latest-news/",
+"n90": 0,
+"pet365": 0
+}
+},
+{
+"nome": "HZDR",
+"numeri": 1,
+"ultimo": "2022-10",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "LanzaTech",
+"numeri": 2,
+"ultimo": "2024-12",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": {
+"sito": "https://www.lanzatech.com/",
+"titolo": "LanzaTech – Recycling carbon with biology",
+"via": "feed https://lanzatech.com/feed/",
+"voci": [
+[
+"2025-03-04",
+"LanzaTech Announces Progress on Strategic Actions to Sharpen Business Focus and Improve Cost Structure",
+"Executing initiatives to streamline priorities and drive approximately $30 million of annual cash operating expense reductions Reschedules fourth quarter and full-year 2024 earnings conference call CH"
+],
+[
+"2025-02-21",
+"LanzaTech Announces Date for Fourth Quarter and Full-Year 2024 Earnings Release and Conference Call",
+"CHICAGO, Feb. 20, 2025 (GLOBE NEWSWIRE) — LanzaTech Global, Inc. (NASDAQ: LNZA) (“LanzaTech” or the “Company”), a carbon management company providing a differentiated syngas-to-ethanol solution, today"
+],
+[
+"2025-01-28",
+"Haffner Energy, LanzaJet, and LanzaTech Join Forces to Unlock Alcohol-To-Jet SAF Production from Biomass Residues",
+"VITRY-LE-FRANÇOIS, France and CHICAGO, Jan. 28, 2025 (GLOBE NEWSWIRE) — Haffner Energy, a leading advanced solid biomass-to-clean fuels solutions provider, LanzaTech, a carbon management company provi"
+],
+[
+"2025-01-23",
+"LanzaTech Appoints Regenerate Power’s Reyad Fezzani to Board of Directors",
+"Fezzani’s three decades of global energy expertise and leadership in renewable energy development will bolster LanzaTech’s mission to globally deploy its leading carbon management technology"
+],
+[
+"2025-01-21",
+"LanzaTech to Form New Joint Venture and Launch Spin-Out of LanzaX Business, and Appoints Interim CFO of LanzaTech",
+"Announces intent to spin out and form a growth-oriented joint venture for LanzaX, the Company’s differentiated synthetic biology platform, with Tharsis Capital joining as new LanzaX strategic partner "
+],
+[
+"2025-01-06",
+"Smart Money Circle Show Hosted by Adam Sarhan: This CEO Is Using Biology To Make The World Better – Dr. Jennifer Holmgren, CEO, LanzaTech $LNZA",
+"January 6, 2025 Video Notes: This CEO Is Using Biology To Make The World Better – Dr. Jennifer Holmgren, CEO, LanzaTech $LNZA Name: Dr. Jennifer Holmgren Title: Chair and CEO of LanzaTech Global, Inc."
+],
+[
+"2024-12-31",
+"Shareholder Letter: December 2024",
+"As we begin a new year, I want to extend my heartfelt gratitude for your support of LanzaTech over the past 12 months. Despite headwinds, we have celebrated significant milestones that demonstrate the"
+],
+[
+"2024-12-19",
+"Technip Energies and LanzaTech Awarded Funding from the U.S. Department of Energy for Commercializing Breakthrough CO2 to Ethylene Technology",
+"CHICAGO, Dec. 18, 2024 (GLOBE NEWSWIRE) — Technip Energies (PARIS:TE) and LanzaTech Global, Inc. (NASDAQ: LNZA) (“LanzaTech”) announced that the U.S. Department of Energy (DOE) Office of Clean Energy "
+],
+[
+"2024-12-11",
+"ArcelorMittal and LanzaTech Announce Ethanol Production Milestone and Shipment of First Barge from Flagship Steelanol Facility in Belgium",
+"CHICAGO, Dec. 11, 2024 (GLOBE NEWSWIRE) — LanzaTech Global, Inc. (NASDAQ: LNZA) (“LanzaTech”), the carbon recycling company transforming above-ground carbon into sustainable fuels, chemicals, material"
+],
+[
+"2024-11-25",
+"LanzaTech Appoints TechnipFMC’s Former Executive Chairman Thierry Pilenko to Board of Directors",
+"Pilenko’s four decades of energy and infrastructure expertise adds operational leadership depth as LanzaTech continues global deployment and scaling of its carbon management solution"
+]
+],
+"pagina_novita": "https://lanzatech.com/blog/",
+"n90": 0,
+"pet365": 0
+}
+},
+{
+"nome": "Delta Engineering",
+"numeri": 2,
+"ultimo": "2024-07",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Sarooj Water",
+"numeri": 1,
+"ultimo": "2024-11",
+"paese": "Oman",
+"google": [
+"ok",
+"ok"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Wahaha",
+"numeri": 2,
+"ultimo": "2026-07",
+"paese": "Cina",
+"google": [
+"ok",
+"ok"
+],
+"titoli": [],
+"sito": null
+},
+{
+"nome": "Latteria Soresina",
+"numeri": 1,
+"ultimo": "2026-04",
+"paese": "",
+"google": [
+"ok"
+],
+"titoli": [
+[
+"2026-10-12",
+"Latteria Sociale Valtellina chooses PET for milk packaging",
+"foodbev.com",
+"FoodBev Media",
+false,
+true
+]
+],
+"sito": null
+}
+]
