@@ -1,0 +1,33 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-30", "tema": "mer", "area": "asia", "paese": "Cina",
+   "slug": "cina-pet-bottiglie-8300-sud-30-dicembre",
+   "titolo": "Cina: il PET per bottiglie scende a 8.300 yuan al sud, in calo anche al nord",
+   "riga": "Il 30 dicembre il PET per bottiglie d'acqua valeva 8.300 yuan la tonnellata nella Cina del sud (50 in meno) e 8.280 nel nord (40 in meno). Il PET per bottiglie d'olio nella Cina orientale era a 8.250 (35 in meno). Il future di febbraio ha chiuso a −0,05%.",
+   "fonti": [42, 14], "primo": false
+  },
+  {
+   "data": "2026-12-30", "tema": "ric", "area": "asia", "paese": "India",
+   "slug": "india-balle-bottiglie-pet-rialzo-1-2-rupie",
+   "titolo": "India: le balle di bottiglie di PET rincarano di 1–2 rupie al chilo",
+   "riga": "BigMint spiega il rialzo con la raccolta scarsa, il greggio sostenuto e gli acquisti fatti in anticipo per le scorte.",
+   "fonti": [20], "primo": false
+  },
+  {
+   "data": "2026-12-30", "tema": "ric", "area": "asia", "paese": "Corea del Sud",
+   "slug": "corea-superbin-600-milioni-contenitori-11-mila-tonnellate",
+   "titolo": "Corea del Sud: SuperBin raccoglie 600 milioni di contenitori e vende 11.000 tonnellate di riciclato",
+   "riga": "Nel 2026 l'azienda ha ritirato 600 milioni fra bottiglie di PET, lattine e cartoni per bevande, circa 20 al secondo. Platum aggiunge che ha venduto 11.000 tonnellate di materia prima riciclata, senza dire nel titolo in quanto tempo.",
+   "fonti": [12, 26], "primo": false
+  }
+ ],
+ "aggiunte": [
+  {"id": "2026-12-23-spagna-riciclatori-cauzione-qualita-pet", "fonti": [22]},
+  {"id": "2026-12-29-turchia-contingente-10926-tonnellate-pet-granuli", "fonti": [39]},
+  {"id": "2026-12-28-cina-socio-wankai-vince-asta-sanfangxiang-29-98", "fonti": [35, 41]},
+  {"id": "2026-12-01-chilsung-cider-bottiglie-riciclate", "fonti": [5]}
+ ],
+ "candidati_letti": 43,
+ "nota": "Raccolta completa (176 ricerche su 176, 167 feed su 174, ricerca interna 128 siti su 128). La ricerca sul web ha portato 1 candidato (prezzi in Cina). Fuori: Danone in Indonesia (31.505 tonnellate raccolte, ma il dato è del 2024: letto sulla pagina), iniziativa di Dunamu in Corea, notizie di borsa, cause e debiti di Sanfangxiang, catalizzatore al titanio (articoli del 22 dicembre, troppo vecchi)."
+}

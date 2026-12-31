@@ -45,7 +45,19 @@
   },
   "titoli_letti": 1823,
   "titoli_nuovi": 706,
-  "candidati": 42
+  "candidati": 43,
+  "web": {
+   "ricerche": 6,
+   "risultati": 1,
+   "candidati_nuovi": 1,
+   "gia_visti_o_sul_sito": 0,
+   "vecchi_o_senza_data": 0,
+   "fonti_deboli_scartate": 1,
+   "numeri": [
+    42,
+    42
+   ]
+  }
  },
  "numeri": [],
  "candidati": [
@@ -678,6 +690,21 @@
    "forte": 0,
    "nome": 1,
    "n": 41
+  },
+  {
+   "canale": "web",
+   "origine": "cina-india",
+   "nazione": "",
+   "tema": "cina-india",
+   "fonte_dominio": "news.10jqka.com.cn",
+   "fonte_nome": "同花顺财经 (10jqka)",
+   "data": "2026-12-30",
+   "titolo": "【现货】12月30日各地区瓶片现货市场价格汇总",
+   "sommario": "PET per bottiglie d'acqua: Cina del sud 8.300 yuan/t (-50), Cina del nord 8.280 (-40). Per bottiglie d'olio: sud 8.300 (-50), est 8.250 (-35), nord 8.280 (-40).",
+   "link": "http://news.10jqka.com.cn/20261230/c683436172.shtml",
+   "forte": 1,
+   "nome": 0,
+   "n": 42
   }
  ]
 }
