@@ -45,7 +45,19 @@
   },
   "titoli_letti": 1418,
   "titoli_nuovi": 694,
-  "candidati": 44
+  "candidati": 48,
+  "web": {
+   "ricerche": 6,
+   "risultati": 4,
+   "candidati_nuovi": 4,
+   "gia_visti_o_sul_sito": 0,
+   "vecchi_o_senza_data": 0,
+   "fonti_deboli_scartate": 1,
+   "numeri": [
+    44,
+    47
+   ]
+  }
  },
  "numeri": [],
  "candidati": [
@@ -708,6 +720,66 @@
    "forte": 0,
    "nome": 0,
    "n": 43
+  },
+  {
+   "canale": "web",
+   "origine": "cina-india",
+   "nazione": "",
+   "tema": "cina-india",
+   "fonte_dominio": "news.10jqka.com.cn",
+   "fonte_nome": "10jqka",
+   "data": "2026-12-31",
+   "titolo": "【现货】12月31日各地区瓶片现货市场价格汇总",
+   "sommario": "Yuan/t: bottiglie d'acqua sud 8350 (+50), nord 8310 (+30); bottiglie d'olio sud 8350 (+50), est 8300 (+50), nord 8310 (+30).",
+   "link": "http://news.10jqka.com.cn/20261231/c683485371.shtml",
+   "forte": 1,
+   "nome": 0,
+   "n": 44
+  },
+  {
+   "canale": "web",
+   "origine": "riciclo",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "karmactive.com",
+   "fonte_nome": "Karmactive",
+   "data": "2027-01-01",
+   "titolo": "Connecticut plastic bottle law starts Jan. 1: the 25% recycled-content rule and $500 fee explained",
+   "sommario": "Dal 1 gennaio 2027 almeno il 25% di riciclato post-consumo in media sui contenitori di plastica per bevande di ogni produttore; 30% dal 1 gennaio 2032. Confermato dalla pagina del DEEP (portal.ct.gov).",
+   "link": "https://www.karmactive.com/connecticut-plastic-bottle-recycled-content-law-2027",
+   "forte": 1,
+   "nome": 0,
+   "n": 45
+  },
+  {
+   "canale": "web",
+   "origine": "riciclo",
+   "nazione": "",
+   "tema": "riciclo",
+   "fonte_dominio": "greensavers.sapo.pt",
+   "fonte_nome": "Green Savers",
+   "data": "2026-12-31",
+   "titolo": "Sistema Volta poupou 11,6 milhões de euros ao Estado e 2,4 milhões às autarquias em 2026, calcula a ZERO",
+   "sommario": "Bottiglie di plastica riciclate da 26 mila t nel 2025 a 40 mila nel 2026 (+56%). Risparmio stimato circa 14 milioni di euro. Contributo UE da 800 a 1.200 euro/t nel 2027.",
+   "link": "https://greensavers.sapo.pt/sistema-volta-poupou-116-milhoes-de-euros-ao-estado-e-24-milhoes-as-autarquias-em-2026-calcula-a-zero/",
+   "forte": 1,
+   "nome": 0,
+   "n": 46
+  },
+  {
+   "canale": "web",
+   "origine": "italia",
+   "nazione": "",
+   "tema": "italia",
+   "fonte_dominio": "diariodelweb.it",
+   "fonte_nome": "Diario del Web",
+   "data": "2027-01-01",
+   "titolo": "Plastica riciclata, dal 1° gennaio gli acquisti entrano nell'incentivo: perché contano anche le fabbriche",
+   "sommario": "Acquisti dal 1 gennaio al 31 luglio 2027, credito fino al 36%, tetto 20.000 euro per impresa, 4 milioni in tutto; manca il decreto attuativo.",
+   "link": "https://diariodelweb.it/trend/ambiente-clima/plastica-riciclata-dal-1-gennaio-gli-acquisti-entrano-nellincentivo-perche-contano-anche-le-fabbriche",
+   "forte": 1,
+   "nome": 0,
+   "n": 47
   }
  ]
 }

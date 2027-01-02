@@ -1,0 +1,49 @@
+{
+ "notizie": [
+  {
+   "data": "2026-12-31", "tema": "mer", "area": "asia", "paese": "Cina",
+   "slug": "cina-pet-bottiglie-8350-sud-31-dicembre",
+   "titolo": "Cina: il PET per bottiglie chiude l'anno in rialzo, 8.350 yuan al sud",
+   "riga": "Il 31 dicembre il PET per bottiglie d'acqua valeva 8.350 yuan la tonnellata nella Cina del sud (50 in più) e 8.310 nel nord (30 in più). Il PET per bottiglie d'olio nella Cina orientale era a 8.300 (50 in più).",
+   "fonti": [44], "primo": false
+  },
+  {
+   "data": "2027-01-01", "tema": "nor", "area": "nam", "paese": "Stati Uniti",
+   "slug": "stati-uniti-connecticut-25-per-cento-riciclato-bevande",
+   "titolo": "Stati Uniti: in Connecticut almeno il 25% di riciclato nei contenitori per bevande",
+   "riga": "Dal 1° gennaio 2027 i contenitori di plastica per bevande devono avere almeno il 25% di riciclato post-consumo, calcolato come media di ogni produttore e non bottiglia per bottiglia. Dal 2032 si sale al 30%.",
+   "fonti": [45], "primo": false
+  },
+  {
+   "data": "2026-12-31", "tema": "ric", "area": "eu", "paese": "Portogallo",
+   "slug": "portogallo-cauzione-volta-40-mila-tonnellate-bottiglie",
+   "titolo": "Portogallo: con la cauzione le bottiglie di plastica riciclate salgono a 40.000 tonnellate",
+   "riga": "Secondo i calcoli dell'associazione ZERO, nel 2026 il sistema Volta ha portato le bottiglie riciclate da 26.000 a 40.000 tonnellate (+56%) e ha fatto risparmiare circa 14 milioni di euro a Stato e comuni.",
+   "fonti": [46], "primo": false
+  },
+  {
+   "data": "2027-01-01", "tema": "ric", "area": "nam", "paese": "Stati Uniti",
+   "slug": "stati-uniti-meta-macrocycle-primo-impianto-rpet",
+   "titolo": "Stati Uniti: Meta sostiene il primo impianto di PET riciclato di MacroCycle",
+   "riga": "Meta comprerà per più anni i certificati ambientali legati al PET riciclato di MacroCycle, e questo può aiutare a finanziare l'impianto: circa 5.000 tonnellate l'anno, nel sud-est del paese, con un processo a solvente. L'accordo è di fine settembre; PlasticsToday ne scrive il 1° gennaio.",
+   "fonti": [8], "primo": false
+  },
+  {
+   "data": "2026-12-31", "tema": "tec", "area": "mondo", "paese": "",
+   "slug": "erema-filtro-laser-contatto-alimenti",
+   "titolo": "Erema: filtri che perdono meno materiale e una strada più lunga per il contatto con gli alimenti",
+   "riga": "Robert Wahlmüller di Erema dice che negli impianti recenti il filtro laser ha ridotto di circa il 50% il materiale perso. Per il PET da bottiglia a bottiglia le approvazioni ci sono da oltre 25 anni; per le altre plastiche serve materiale in ingresso quasi tutto già approvato per alimenti.",
+   "fonti": [34, 33], "primo": false
+  }
+ ],
+ "aggiunte": [
+  {"id": "2026-12-23-polonia-cauzione-piu-alta-da-gennaio", "fonti": [5]},
+  {"id": "2026-12-09-decreto-ambiente-credito-imposta-riciclata", "fonti": [47]},
+  {"id": "2026-12-09-corea-riciclato-obbligatorio-15-40", "fonti": [3]},
+  {"id": "2026-12-29-argentina-ushuaia-prima-vendita-pet-recuperato", "fonti": [9]},
+  {"id": "2026-12-24-nigeria-indorama-nnpc-metanolo-1-65-miliardi", "fonti": [16, 32]},
+  {"id": "2026-12-01-chilsung-cider-bottiglie-riciclate", "fonti": [28]}
+ ],
+ "candidati_letti": 48,
+ "nota": "Raccolta completa (176 ricerche su 176, 167 feed su 174). Ricerca sul web: 4 candidati. Corretta la notizia del 23 dicembre sulla Polonia: sale la tariffa a carico delle aziende, non la cauzione. Fuori: crollo dei future cinesi del PET (Google News lo data 1 gennaio, ma l'articolo è del 14 dicembre), birra in PET in India (articolo vecchio), iniziative di Dunamu, cause e debiti di Sanfangxiang, promozioni dei supermercati in Romania e Repubblica Ceca."
+}
