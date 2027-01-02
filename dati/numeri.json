@@ -2,25 +2,25 @@
  {
   "nome": "PET per bottiglie",
   "dove": "future quotati in Cina",
-  "valore": "7.750",
+  "valore": "8.098",
   "unita": "yuan per tonnellata",
-  "variazione": "−1,77%",
-  "verso": "giu",
-  "data": "2026-12-24",
-  "fonte": "Stockstar",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNYlZhWGxBbTRyQTZHd2xLMTFjR3NYNmtlMGNiRmFpRU4wdnVuZzljZzMybksycU0tOXdnQktJTi0yN1lmU0w0TkY4TDhCcHNEU2syeTRzalNtLWhwakFucXJkeng?oc=5",
-  "titolo_fonte": "12月24日瓶片期货收盘下跌1.77%，报7750元_综合资讯"
+  "variazione": "+6,02%",
+  "verso": "su",
+  "data": "2026-12-31",
+  "fonte": "JRJ",
+  "url": "https://finance.jrj.com.cn/2026/12/31152859728991.shtml",
+  "titolo_fonte": "期货收盘：沪铜涨8.18%，LPG涨7.41%，瓶片涨6.02%，50涨9跌"
  },
  {
   "nome": "PTA",
   "dove": "future quotati in Cina",
-  "valore": "5.942",
+  "valore": "6.248",
   "unita": "yuan per tonnellata",
-  "variazione": "−1,66%",
-  "verso": "giu",
-  "data": "2026-12-24",
-  "fonte": "Stockstar",
-  "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PemFkdWoxRGRwc1hjN2F2bk1kSGlSYVhFRjIxeUVWdVR1SEN4WVVLLUpTZ01lcFlzUzN0MndNbXlBOF96eHh0VTROc3dwYTJBUk9uYXRlNlNmU21VRUxpWEhVYkg?oc=5",
-  "titolo_fonte": "12月24日PTA期货收盘下跌1.66%，报5942元_综合资讯"
+  "variazione": "+6,01%",
+  "verso": "su",
+  "data": "2026-12-31",
+  "fonte": "JRJ",
+  "url": "https://finance.jrj.com.cn/2026/12/31152859728991.shtml",
+  "titolo_fonte": "期货收盘：沪铜涨8.18%，LPG涨7.41%，瓶片涨6.02%，50涨9跌"
  }
 ]
